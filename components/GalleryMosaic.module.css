@@ -307,3 +307,16 @@
     grid-row: span 2;
   }
 }
+
+/* phones get the full-screen stories, larger screens the mosaic */
+.phone {
+  display: none;
+}
+@media (max-width: 680px) {
+  .phone {
+    display: block;
+  }
+  .desk {
+    display: none;
+  }
+}

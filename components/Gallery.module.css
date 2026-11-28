@@ -248,3 +248,41 @@
 .tall {
   grid-row: span 2;
 }
+
+/* "Show all N moments" under a long gallery */
+.moreWrap {
+  display: flex;
+  justify-content: center;
+  margin-top: 1.4rem;
+}
+.moreBtn {
+  font-family: inherit;
+  font-size: 0.74rem;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: var(--color-gold-deep);
+  background: transparent;
+  border: 1px solid var(--color-gold-soft);
+  border-radius: 30px;
+  padding: 0.7rem 1.6rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.moreBtn:hover {
+  background: var(--color-gold-deep);
+  border-color: var(--color-gold-deep);
+  color: var(--color-paper);
+}
+
+/* phones get the full-screen stories, larger screens the mosaic */
+.phone {
+  display: none;
+}
+@media (max-width: 680px) {
+  .phone {
+    display: block;
+  }
+  .desk {
+    display: none;
+  }
+}

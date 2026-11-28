@@ -4,6 +4,7 @@ import * as React from "react";
 import Image from "next/image";
 import styles from "./GalleryMosaic.module.css";
 import LazyClip from "./LazyClip";
+import GalleryStories from "./GalleryStories";
 import { isPeopleVisualisation, VISUALISATION_NOTE, VISUALISATION_TAG } from "@/lib/visualisation";
 
 /** vertical: a tall 9:16 clip (gets a tall tile) · sound: spoken and subtitled, opens with sound */
@@ -50,6 +51,11 @@ export default function GalleryMosaic({ items, initial = 6 }: { items: Item[]; i
 
   return (
     <div className={styles.wrap}>
+      {/* phones: full-screen stories, like the hero — every moment, not just the first few */}
+      <div className={styles.phone}>
+        <GalleryStories items={items.map((g) => ({ image: g.image, video: g.video, poster: g.poster, caption: g.caption, sound: g.sound }))} />
+      </div>
+      <div className={styles.desk}>
       <div className={`${styles.mosaic} ${collapsed ? styles.isCollapsed : ""}`}>
         {visible.map((g, i) => (
           <button
@@ -98,6 +104,7 @@ export default function GalleryMosaic({ items, initial = 6 }: { items: Item[]; i
           </button>
         </div>
       )}
+      </div>
 
       {open && (
         <div className={styles.lightbox} role="dialog" aria-modal="true" aria-label={open.caption ?? "Image"} onClick={close}>

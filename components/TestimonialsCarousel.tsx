@@ -89,7 +89,9 @@ export default function TestimonialsCarousel({
   if (!n) return null;
   const go = (i: number) => setIdx(((i % n) + n) % n);
 
-  // Position each slide by its signed distance from the focused one.
+  // Position each slide by its signed distance from the focused one. Every card
+  // keeps the same size: the neighbours sit side by side, a little dimmer, and
+  // fade out toward the edges of the stage (on phones the next card peeks in).
   function place(i: number): React.CSSProperties {
     let off = (((i - idx) % n) + n) % n;
     if (off > n / 2) off -= n;
@@ -97,31 +99,22 @@ export default function TestimonialsCarousel({
     const dir = off < 0 ? -1 : 1;
     const base = "translate(-50%, -50%)";
     if (off === 0)
-      return { left: "50%", transform: `${base} scale(1)`, opacity: 1, filter: "none", zIndex: 4, pointerEvents: "auto" };
-    if (wide && cw) {
-      // Positions in px from the centre of the full-width stage.
-      const card = Math.min(cw * 0.34, 330);
-      const at = (x: number) => `calc(50% + ${dir * x}px)`;
-      if (a === 1)
-        return { left: at(card * 0.74), width: card, transform: `${base} scale(0.86)`, opacity: 0.85, filter: "brightness(0.78)", zIndex: 3, pointerEvents: "auto", cursor: "pointer" };
-      // Beyond the middle three: each card a little smaller, overlapping the one
-      // before it by the same share, and dimmer, until they leave the screen.
-      let x = card * 0.74;
-      let prev = 0.86;
-      let sc = prev;
-      for (let k = 2; k <= a; k++) {
-        sc = Math.max(0.5, 0.72 - 0.05 * (k - 2));
-        x += ((prev + sc) / 2) * card * 0.75;
-        prev = sc;
-      }
-      const dim = Math.max(0.28, 0.6 - 0.07 * (a - 2));
-      return { left: at(x), width: card, transform: `${base} scale(${sc})`, opacity: Math.max(0.35, 0.8 - 0.08 * (a - 2)), filter: `brightness(${dim})`, zIndex: Math.max(0, 3 - a + 1), pointerEvents: a === 2 ? "auto" : "none", cursor: "pointer" };
-    }
-    if (a === 1)
-      return { left: `${50 + dir * 33}%`, transform: `${base} scale(0.82)`, opacity: 0.62, filter: "brightness(0.7) blur(0.4px)", zIndex: 3, pointerEvents: "auto", cursor: "pointer" };
-    if (a === 2)
-      return { left: `${50 + dir * 57}%`, transform: `${base} scale(0.66)`, opacity: 0.28, filter: "brightness(0.5) blur(1.3px)", zIndex: 2, pointerEvents: "none" };
-    return { left: `${50 + dir * 82}%`, transform: `${base} scale(0.58)`, opacity: 0, filter: "blur(2px)", zIndex: 1, pointerEvents: "none" };
+      return { left: "50%", transform: base, opacity: 1, filter: "none", zIndex: 4, pointerEvents: "auto" };
+    // the card's width as laid out by the CSS (wide / tablet / phone)
+    const card = wide ? Math.min(cw * 0.34, 330) : cw < 620 ? Math.min(cw * 0.74, 320) : Math.min(cw * 0.6, 330);
+    const gap = wide ? 22 : 14;
+    const x = a * (card + gap);
+    const far = wide ? a > 3 : a > 1;
+    return {
+      left: `calc(50% + ${dir * x}px)`,
+      ...(wide ? { width: card } : {}),
+      transform: base,
+      opacity: far ? 0 : Math.max(0.45, 1 - 0.18 * a),
+      filter: `brightness(${Math.max(0.55, 0.88 - 0.1 * (a - 1))})`,
+      zIndex: 3,
+      pointerEvents: far ? "none" : "auto",
+      cursor: "pointer",
+    };
   }
 
   return (

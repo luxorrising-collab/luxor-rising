@@ -43,9 +43,9 @@ sections:
     visible: false
   - section: guarantee
     visible: false
-  - section: gallery
-    visible: true
   - section: socialProof
+    visible: true
+  - section: gallery
     visible: true
   - section: threshold
     visible: false

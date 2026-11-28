@@ -4,6 +4,7 @@ import { useCallback, useEffect, useState } from "react";
 import Image from "next/image";
 import styles from "./Gallery.module.css";
 import LazyClip from "./LazyClip";
+import GalleryStories from "./GalleryStories";
 import { isPeopleVisualisation, VISUALISATION_NOTE, VISUALISATION_TAG } from "@/lib/visualisation";
 
 export type GalleryImage = {
@@ -40,6 +41,11 @@ type Tile = GalleryImage | GalleryPlaceholder;
 
 export default function Gallery({ tiles }: { tiles: Tile[] }) {
   const photos = tiles.filter((t): t is GalleryImage => !("placeholder" in t));
+  // A long gallery opens with its first tiles and a "Show all" button, so the page
+  // stays light (the clips load only as they come near anyway).
+  const [all, setAll] = useState(false);
+  const collapsible = tiles.length > 30;
+  const shown = collapsible && !all ? tiles.slice(0, 20) : tiles;
   const [openIndex, setOpenIndex] = useState<number | null>(null);
   const [reduced, setReduced] = useState(false);
 
@@ -74,8 +80,15 @@ export default function Gallery({ tiles }: { tiles: Tile[] }) {
 
   return (
     <>
+      {/* phones: full-screen stories, like the hero */}
+      <div className={styles.phone}>
+        <GalleryStories
+          items={photos.map((p) => ({ image: p.src, video: p.video, poster: p.poster, caption: p.caption, alt: p.alt, sound: p.sound }))}
+        />
+      </div>
+      <div className={styles.desk}>
       <div className={styles.mosaic}>
-        {tiles.map((t, i) => {
+        {shown.map((t, i) => {
           if ("placeholder" in t) {
             return (
               <figure
@@ -115,6 +128,14 @@ export default function Gallery({ tiles }: { tiles: Tile[] }) {
             </figure>
           );
         })}
+      </div>
+      {collapsible && (
+        <div className={styles.moreWrap}>
+          <button type="button" className={styles.moreBtn} aria-expanded={all} onClick={() => setAll((v) => !v)}>
+            {all ? "Show less" : `Show all ${tiles.length} moments`}
+          </button>
+        </div>
+      )}
       </div>
 
       <div

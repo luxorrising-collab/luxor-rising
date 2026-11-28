@@ -1,9 +1,10 @@
 "use client";
 
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useMemo, useState } from "react";
 import Image from "next/image";
 import styles from "./Gallery.module.css";
 import LazyClip from "./LazyClip";
+import { fillRows, fitTail, type Span } from "@/lib/gallery-fit";
 import GalleryStories from "./GalleryStories";
 import { isPeopleVisualisation, VISUALISATION_NOTE, VISUALISATION_TAG } from "@/lib/visualisation";
 
@@ -39,13 +40,26 @@ export type GalleryPlaceholder = {
 
 type Tile = GalleryImage | GalleryPlaceholder;
 
+const ROWS = 4; // the condensed opening, and what each "Show more" adds
+const COLS = 4; // the mosaic's columns on screens wider than a phone
+const SPAN: Record<string, Span> = { feat: [2, 2], wide: [2, 1], tall: [1, 2] };
+
 export default function Gallery({ tiles }: { tiles: Tile[] }) {
   const photos = tiles.filter((t): t is GalleryImage => !("placeholder" in t));
-  // A long gallery opens with its first tiles and a "Show all" button, so the page
-  // stays light (the clips load only as they come near anyway).
-  const [all, setAll] = useState(false);
-  const collapsible = tiles.length > 30;
-  const shown = collapsible && !all ? tiles.slice(0, 20) : tiles;
+  // The gallery opens condensed; "Show more" opens the next part, and the button
+  // follows to the end of it — so a big gallery unfolds step by step, lightly.
+  // Every step is a number of complete rows (see lib/gallery-fit): never a ragged edge.
+  const spans = useMemo<Span[]>(() => tiles.map((t) => (t.span ? SPAN[t.span] : [1, 1])), [tiles]);
+  const [rows, setRows] = useState(ROWS);
+  const { count, clip } = useMemo(() => fillRows(spans, COLS, rows), [spans, rows]);
+  const expandable = useMemo(() => fillRows(spans, COLS, ROWS).count < spans.length, [spans]);
+  const shown = tiles.slice(0, count);
+  const collapsed = count < tiles.length;
+  const tail = useMemo(
+    () => (collapsed ? {} : fitTail(spans, COLS, (i) => tiles[i].span === "tall")),
+    [collapsed, spans, tiles],
+  );
+  const tailStyle = (i: number) => (tail[i] ? { gridColumn: `span ${tail[i][0]}`, gridRow: `span ${tail[i][1]}` } : undefined);
   const [openIndex, setOpenIndex] = useState<number | null>(null);
   const [reduced, setReduced] = useState(false);
 
@@ -87,7 +101,10 @@ export default function Gallery({ tiles }: { tiles: Tile[] }) {
         />
       </div>
       <div className={styles.desk}>
-      <div className={styles.mosaic}>
+      <div
+        className={`${styles.mosaic} ${collapsed ? styles.isCollapsed : ""}`}
+        style={clip ? { maxHeight: `calc(${rows} * 190px + ${rows - 1} * 0.6rem)`, overflow: "hidden" } : undefined}
+      >
         {shown.map((t, i) => {
           if ("placeholder" in t) {
             return (
@@ -111,6 +128,7 @@ export default function Gallery({ tiles }: { tiles: Tile[] }) {
             <figure
               key={i}
               className={`${styles.tile} ${t.span ? styles[t.span] : ""}`}
+              style={tailStyle(i)}
               onClick={() => setOpenIndex(idx)}
             >
               {t.video ? (
@@ -119,7 +137,7 @@ export default function Gallery({ tiles }: { tiles: Tile[] }) {
                   <span className={styles.playBadge}>Film</span>
                 </>
               ) : (
-                <Image src={t.src} alt={t.alt} fill sizes="(max-width: 680px) 50vw, 25vw" />
+                <Image src={t.src} alt={t.alt} fill sizes={t.span === "feat" || tail[i]?.[0] === 2 ? "(max-width: 1200px) 50vw, 580px" : "(max-width: 1200px) 25vw, 290px"} />
               )}
               <figcaption className={styles.caption}>
                 {t.caption}
@@ -128,12 +146,24 @@ export default function Gallery({ tiles }: { tiles: Tile[] }) {
             </figure>
           );
         })}
+        {collapsed && <div className={styles.fade} aria-hidden />}
       </div>
-      {collapsible && (
+      {expandable && (
         <div className={styles.moreWrap}>
-          <button type="button" className={styles.moreBtn} aria-expanded={all} onClick={() => setAll((v) => !v)}>
-            {all ? "Show less" : `Show all ${tiles.length} moments`}
-          </button>
+          {count < tiles.length ? (
+            <button type="button" className={styles.moreBtn} onClick={() => setRows((r) => r + ROWS)}>
+              Show more · {tiles.length - count} {tiles.length - count === 1 ? "moment" : "moments"} left
+            </button>
+          ) : (
+            <button type="button" className={styles.moreBtn} onClick={(e) => {
+                // back to the top of the gallery, not somewhere down the shortened page
+                const section = e.currentTarget.closest("section");
+                setRows(ROWS);
+                requestAnimationFrame(() => section?.scrollIntoView({ block: "start" }));
+              }}>
+              Show less
+            </button>
+          )}
         </div>
       )}
       </div>

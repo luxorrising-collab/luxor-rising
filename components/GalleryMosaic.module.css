@@ -320,3 +320,23 @@
     display: none;
   }
 }
+
+/* newly revealed tiles arrive softly */
+.gm {
+  animation: gmIn 0.55s cubic-bezier(0.2, 0.7, 0.3, 1) both;
+}
+@keyframes gmIn {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .gm {
+    animation: none;
+  }
+}

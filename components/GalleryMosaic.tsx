@@ -4,23 +4,38 @@ import * as React from "react";
 import Image from "next/image";
 import styles from "./GalleryMosaic.module.css";
 import LazyClip from "./LazyClip";
+import { fillRows, fitTail, type Span } from "@/lib/gallery-fit";
 import GalleryStories from "./GalleryStories";
 import { isPeopleVisualisation, VISUALISATION_NOTE, VISUALISATION_TAG } from "@/lib/visualisation";
 
 /** vertical: a tall 9:16 clip (gets a tall tile) · sound: spoken and subtitled, opens with sound */
 type Item = { image?: string; video?: string; poster?: string; caption?: string; vertical?: boolean; sound?: boolean };
 
-export default function GalleryMosaic({ items, initial = 6 }: { items: Item[]; initial?: number }) {
-  const [expanded, setExpanded] = React.useState(false);
+const COLS = 3; // the mosaic's columns on screens wider than a phone
+const ROWS = 4; // the condensed opening, and what each "Show more" adds
+
+export default function GalleryMosaic({ items }: { items: Item[]; /** kept for callers; the opening is set by rows now */ initial?: number }) {
+  // opens condensed; each "Show more" opens the next part, the button following to its end
+  // Every step is a number of complete rows (see lib/gallery-fit): never a ragged edge.
+  const spans = React.useMemo<Span[]>(() => {
+    const big = items.findIndex((g) => !g.vertical);
+    return items.map((g, i) => (g.vertical ? [1, 3] : i === big ? [2, 2] : [1, 1]));
+  }, [items]);
+  const [rows, setRows] = React.useState(ROWS);
+  const { count, clip } = React.useMemo(() => fillRows(spans, COLS, rows), [spans, rows]);
+  const expandable = React.useMemo(() => fillRows(spans, COLS, ROWS).count < spans.length, [spans]);
   const [openIdx, setOpenIdx] = React.useState<number | null>(null);
   const [reduced, setReduced] = React.useState(false);
   React.useEffect(() => {
     setReduced(window.matchMedia?.("(prefers-reduced-motion: reduce)").matches ?? false);
   }, []);
 
-  const collapsible = items.length > initial;
-  const collapsed = collapsible && !expanded;
-  const visible = collapsed ? items.slice(0, initial) : items;
+  const collapsed = count < items.length;
+  const visible = items.slice(0, count);
+  const tail = React.useMemo(
+    () => (collapsed ? {} : fitTail(spans, COLS, (i) => !!items[i].vertical)),
+    [collapsed, spans, items],
+  );
 
   const close = React.useCallback(() => setOpenIdx(null), []);
   const step = React.useCallback(
@@ -56,12 +71,16 @@ export default function GalleryMosaic({ items, initial = 6 }: { items: Item[]; i
         <GalleryStories items={items.map((g) => ({ image: g.image, video: g.video, poster: g.poster, caption: g.caption, sound: g.sound }))} />
       </div>
       <div className={styles.desk}>
-      <div className={`${styles.mosaic} ${collapsed ? styles.isCollapsed : ""}`}>
+      <div
+        className={`${styles.mosaic} ${collapsed ? styles.isCollapsed : ""}`}
+        style={clip ? { maxHeight: `calc(${rows} * 172px + ${rows - 1} * 0.55rem)`, overflow: "hidden" } : undefined}
+      >
         {visible.map((g, i) => (
           <button
             type="button"
             key={g.image || g.video || i}
             className={`${styles.gm} ${g.vertical ? styles.gmTall : i === bigIdx ? styles.gmBig : ""}`}
+            style={tail[i] ? { gridColumn: `span ${tail[i][0]}`, gridRow: `span ${tail[i][1]}` } : undefined}
             onClick={() => setOpenIdx(i)}
             aria-label={g.caption ? `Enlarge: ${g.caption}` : g.video ? "Play clip" : "Enlarge image"}
           >
@@ -92,16 +111,22 @@ export default function GalleryMosaic({ items, initial = 6 }: { items: Item[]; i
         {collapsed && <div className={styles.fade} aria-hidden />}
       </div>
 
-      {collapsible && (
+      {expandable && (
         <div className={styles.moreWrap}>
-          <button
-            type="button"
-            className={styles.moreBtn}
-            aria-expanded={expanded}
-            onClick={() => setExpanded((v) => !v)}
-          >
-            {expanded ? "Show less" : `Show all ${items.length} moments`}
-          </button>
+          {count < items.length ? (
+            <button type="button" className={styles.moreBtn} onClick={() => setRows((r) => r + ROWS)}>
+              Show more · {items.length - count} {items.length - count === 1 ? "moment" : "moments"} left
+            </button>
+          ) : (
+            <button type="button" className={styles.moreBtn} onClick={(e) => {
+                // back to the top of the gallery, not somewhere down the shortened page
+                const section = e.currentTarget.closest("section");
+                setRows(ROWS);
+                requestAnimationFrame(() => section?.scrollIntoView({ block: "start" }));
+              }}>
+              Show less
+            </button>
+          )}
         </div>
       )}
       </div>

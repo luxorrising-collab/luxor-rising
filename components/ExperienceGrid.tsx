@@ -200,6 +200,10 @@ function ExpCard({
     setOpen(next);
     if (next) start();
     else if (!hovering.current) vidRef.current?.pause();
+    // phones: an opened card grows to the full row; keep it in view as it moves
+    if (window.matchMedia?.("(max-width: 560px)").matches) {
+      window.requestAnimationFrame(() => cardRef.current?.scrollIntoView({ block: "nearest", behavior: "smooth" }));
+    }
   };
   const onLeave = () => {
     hovering.current = false;
@@ -308,6 +312,9 @@ function ExpCard({
         </span>
       )}
       <div className={styles.expScrim} />
+      {/* phones: a quick round "+" in the corner of the compact card (the full
+          "Add to my day" button shows once the card is opened) */}
+      {e.slug && !clone && <AddToDay slug={e.slug} name={e.place || e.h} variant="card" className={styles.expAddRound} />}
 
       <div className={styles.expTx}>
         {e.place && e.place !== e.h && (

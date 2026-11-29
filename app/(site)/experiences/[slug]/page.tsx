@@ -342,7 +342,8 @@ export default async function ExperienceDetailPage({ params }: { params: Promise
     ],
     // The honeymoon: the couple visualisations between real Nile and dawn photographs.
     "isis-and-osiris-honeymoon": [
-      { type: "video", ...clip("desert", "couple-stars"), position: "45% 45%" },
+      // phones show a ~27%-wide slice: centred on the couple
+      { type: "video", ...clip("desert", "couple-stars"), position: "30% 45%" },
       { type: "video", ...clip("sky", "couple-balloons"), position: "38% 45%" },
       { type: "image", src: "/images/experiences/real/balloons-01.jpg", alt: entry.title, position: "50% 50%" },
       realHero("felucca", "50% 50%"),
@@ -350,7 +351,8 @@ export default async function ExperienceDetailPage({ params }: { params: Promise
       { type: "image", src: "/images/experiences/real/nile-03.jpg", alt: entry.title, position: "50% 50%" },
     ],
     "like-an-eagle": [
-      { type: "image", src: "/images/experiences/real/balloons-01.jpg", alt: entry.title, position: "50% 50%" },
+      // phones: centred on the balloons over the Theban hills
+      { type: "image", src: "/images/experiences/real/balloons-01.jpg", alt: entry.title, position: "35% 50%" },
       realHero("stargazing", "60% 50%"),
       { type: "image", src: "/images/experiences/real/nile-03.jpg", alt: entry.title, position: "50% 50%" },
       realHero("felucca", "50% 50%"),
@@ -537,6 +539,10 @@ export default async function ExperienceDetailPage({ params }: { params: Promise
         }
       : {};
 
+  // Earlier or searched-for names, so search engines and AI answers tie them to this page.
+  const ALT_NAMES: Record<string, string[]> = {
+    "isis-and-osiris-honeymoon": ["The Isis & Osiris Honeymoon", "Isis and Osiris honeymoon in Luxor"],
+  };
   const JSON_LD = {
     "@context": "https://schema.org",
     "@graph": [
@@ -551,6 +557,7 @@ export default async function ExperienceDetailPage({ params }: { params: Promise
       {
         "@type": "Product",
         name: entry.title,
+        ...(ALT_NAMES[slug] ? { alternateName: ALT_NAMES[slug] } : {}),
         image: heroImageUrl ? [heroImageUrl, ...galleryImageUrls] : galleryImageUrls,
         description: entry.hook,
         brand: { "@type": "Brand", name: "Luxor Rising" },

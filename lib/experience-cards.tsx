@@ -280,6 +280,7 @@ const CARD_TO_SLUG: Record<string, string> = {
   "El Quseir & Wadi el-Gemal": "el-quseir-wadi-el-gemal",
   // the signature experiences (2026-11)
   "Initiation to Power": "initiation-to-power",
+  "Isis & Osiris: A Love Story, Lived": "isis-and-osiris-honeymoon",
   "The Isis & Osiris Honeymoon": "isis-and-osiris-honeymoon",
   "Fly Like an Eagle": "like-an-eagle",
   "The Ancient Journey": "ancient-journey",

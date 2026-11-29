@@ -304,7 +304,7 @@ export default async function ConciergeDayPage() {
   // The signature experiences: shown once on this page, as one block of four.
   const FOR_WHOM: Record<string, string> = {
     "initiation-to-power": "For those who lead",
-    "isis-and-osiris-honeymoon": "For couples",
+    "isis-and-osiris-honeymoon": "For couples & honeymoons",
     "like-an-eagle": "For free spirits",
     "ancient-journey": "For seekers of knowledge",
   };

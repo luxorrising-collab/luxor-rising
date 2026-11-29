@@ -1980,14 +1980,57 @@
     font-size: 0.55rem;
     padding: 0.15rem 0.4rem;
   }
-  /* the card itself is the link */
-  .holdGrid .expGrid .expView {
-    position: absolute;
-    inset: 0;
-    z-index: 4;
-    font-size: 0;
-    color: transparent;
+  /* compact card: a round "+" in the corner and "Read more" at the foot; the
+     experience page opens only from the opened card */
+  .holdGrid .expGrid .expAddRound {
+    display: inline-flex !important;
+    top: 0.55rem;
+    right: 0.55rem;
+    width: 2.1rem;
+    height: 2.1rem;
+    font-size: 1.1rem;
   }
+  .holdGrid .expGrid .expActions {
+    display: flex;
+    margin-top: 0.15rem;
+  }
+  .holdGrid .expGrid .expActions > :not(.expReadBtn) {
+    display: none;
+  }
+  .holdGrid .expGrid .expReadBtn {
+    font-size: 0.58rem;
+    letter-spacing: 0.14em;
+    padding: 0.6rem 0.4rem 0.2rem;
+  }
+  /* opened: the card takes the whole row, with its story, the full button and the link */
+  .holdGrid .expGrid > .expOpen {
+    grid-column: 1 / -1;
+    aspect-ratio: 4 / 5;
+  }
+  .holdGrid .expGrid .expOpen .expAddRound {
+    display: none !important;
+  }
+  .holdGrid .expGrid .expOpen h4 {
+    font-size: 1.32rem;
+  }
+  .holdGrid .expGrid .expOpen .expKicker {
+    font-size: 0.62rem;
+  }
+  .holdGrid .expGrid .expOpen .expActions {
+    gap: 0.9rem;
+    align-items: center;
+    margin-top: 0.6rem;
+  }
+  .holdGrid .expGrid .expOpen .expActions > :not(.expReadBtn) {
+    display: inline-flex;
+  }
+  .holdGrid .expGrid .expOpen .expTx {
+    padding: 1rem 1rem 1.1rem;
+  }
+}
+/* the round "+" is for the compact phone cards only */
+.expAddRound {
+  display: none !important;
 }
 
 /* a small gold rule that carries the reviews into the gallery */

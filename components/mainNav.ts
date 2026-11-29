@@ -12,7 +12,14 @@ export const MAIN_NAV: NavLink[] = [
       { href: "/hurghada", label: "Hurghada", blurb: "Red Sea & day trips to Luxor" },
     ],
   },
-  { href: "/experiences", label: "Experiences" },
+  {
+    href: "/experiences",
+    label: "Experiences",
+    children: [
+      { href: "/experiences", label: "All experiences", blurb: "Private days in Luxor, Aswan & the coast" },
+      { href: "/experiences#signature", label: "Signature experiences", blurb: "Four days, each built around a feeling" },
+    ],
+  },
   { href: "/private-guide", label: "Private Guide" },
   { href: "/insiders-guide", label: "Insider's Guide" },
   { href: "/about", label: "About" },

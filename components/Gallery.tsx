@@ -5,7 +5,7 @@ import Image from "next/image";
 import styles from "./Gallery.module.css";
 import LazyClip from "./LazyClip";
 import { fillRows, fitTail, type Span } from "@/lib/gallery-fit";
-import GalleryStories from "./GalleryStories";
+import PhoneGallery from "./PhoneGallery";
 import { isPeopleVisualisation, VISUALISATION_NOTE, VISUALISATION_TAG } from "@/lib/visualisation";
 
 export type GalleryImage = {
@@ -94,9 +94,9 @@ export default function Gallery({ tiles }: { tiles: Tile[] }) {
 
   return (
     <>
-      {/* phones: full-screen stories, like the hero */}
+      {/* phones: an Instagram-style grid; a tap opens the full-screen stories */}
       <div className={styles.phone}>
-        <GalleryStories
+        <PhoneGallery
           items={photos.map((p) => ({ image: p.src, video: p.video, poster: p.poster, caption: p.caption, alt: p.alt, sound: p.sound }))}
         />
       </div>

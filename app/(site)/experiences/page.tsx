@@ -72,9 +72,12 @@ export default async function ExperiencesPage() {
     getSocialProof(),
   ]);
   const activeExperiences = allExperiences.filter(({ entry }) => entry.isActive && entry.title);
-  // "Thirty Days in the Desert" is a by-invitation enquiry product shown in the
-  // "Long experiences" section (below), so keep it out of the single-day grid.
-  const gridExperiences = activeExperiences.filter(({ slug }) => slug !== "thirty-days-in-the-desert");
+  // Thirty Days is a by-invitation enquiry product shown in "Long experiences",
+  // not in the grid.
+  const LONG = new Set(["thirty-days-in-the-desert"]);
+  // The signature experiences lead the page in their own "Featured" section.
+  const FEATURED = ["initiation-to-power","isis-and-osiris-honeymoon","like-an-eagle","ancient-journey"];
+  const gridExperiences = activeExperiences.filter(({ slug }) => !LONG.has(slug));
   // Single source of truth: the Product-prices singleton wins over the stored basePrice.
   const priceOf = (slug: string, entry: { basePrice?: number | null }) =>
     priceMap.get(slug) ?? entry.basePrice ?? 0;
@@ -159,6 +162,7 @@ export default async function ExperiencesPage() {
     ctaLabel: entry.bookingType === "enquiry" ? "Enquire →" : "View experience →",
     category: entry.category,
     location: locationOf(slug),
+    featured: FEATURED.indexOf(slug),
     // the site-wide "add to my day" basket (not for transfers or enquiry products)
     daySlug:
       isFunnel(slug, entry.bookingType) && slug !== "private-airport-pickup" && slug !== "hurghada-to-luxor-crossing"

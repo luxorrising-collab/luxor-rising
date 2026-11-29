@@ -62,6 +62,11 @@ export const SLUG_TO_TIERS: Record<string, Tier[]> = {
   "coast-road-trip-egypt": ORIG,
   "horse-ride-beach-hurghada": SIG,
   "horse-ride-luxor-west-bank": SIG,
+  // The signature experiences (2026-11): a full day or more, Signature only.
+  "initiation-to-power": SIG,
+  "isis-and-osiris-honeymoon": SIG,
+  "like-an-eagle": SIG,
+  "ancient-journey": SIG,
 };
 
 /** The day rate each tier starts from (Adventure, Original, Signature). */
@@ -86,6 +91,10 @@ export const SIGNATURE_SLUGS = new Set([
   "deir-el-shelwit",
   "felucca-sunset-sail",
   "hatshepsut-temple",
+  "initiation-to-power",
+  "isis-and-osiris-honeymoon",
+  "like-an-eagle",
+  "ancient-journey",
 ]);
 
 // Small selling-point icons for the cards — a common one on every card (insider
@@ -179,6 +188,11 @@ export const SLUG_TO_FEATURES: Record<string, Feat[]> = {
   "el-quseir-wadi-el-gemal": [INSIDER, f(FEAT.desert, "Wadi el-Gemal"), f(FEAT.temple, "Ottoman fort")],
   "private-airport-pickup": [INSIDER, f(FEAT.ticket, "Met at arrivals")],
   "giftun-island-private-boat": [INSIDER, f(FEAT.nile, "Your own boat"), f(FEAT.dawn, "Before the crowds")],
+  // the signature experiences (2026-11): why go, at a glance
+  "initiation-to-power": [INSIDER, f(FEAT.temple, "Where kings were made"), f(FEAT.crowd, "The quiet hours"), f(FEAT.guide, "Egyptologist on request")],
+  "isis-and-osiris-honeymoon": [INSIDER, f(FEAT.nile, "Sunset sail for two"), f(FEAT.temple, "Temple of Isis"), f(FEAT.night, "Dinner under the stars")],
+  "like-an-eagle": [INSIDER, f(FEAT.desert, "Open desert"), f(FEAT.nile, "Under sail"), f(FEAT.balloon, "The sky at dawn")],
+  "ancient-journey": [INSIDER, f(FEAT.temple, "Karnak as the map"), f(FEAT.crowd, "The quiet hours"), f(FEAT.guide, "Egyptologist on request")],
   "abu-dabbab-turtles-marsa-alam": [INSIDER, f(FEAT.nile, "Turtles from the shore"), f(FEAT.dawn, "At opening")],
   "hurghada-museum-souq-evening": [INSIDER, f(FEAT.night, "After dark"), f(FEAT.temple, "Museum & souq")],
   "coast-road-trip-egypt": [INSIDER, f(FEAT.ticket, "Hotel to hotel"), f(FEAT.nile, "Three stops")],
@@ -264,6 +278,11 @@ const CARD_TO_SLUG: Record<string, string> = {
   "The Tombs of the Nobles": "tombs-of-the-nobles-aswan-st-simeon",
   "The Goddess Route": "goddess-route-egypt",
   "El Quseir & Wadi el-Gemal": "el-quseir-wadi-el-gemal",
+  // the signature experiences (2026-11)
+  "Initiation to Power": "initiation-to-power",
+  "The Isis & Osiris Honeymoon": "isis-and-osiris-honeymoon",
+  "Fly Like an Eagle": "like-an-eagle",
+  "The Ancient Journey": "ancient-journey",
 };
 
 const cardClip = (dir: string, name: string, position: string) => ({
@@ -284,6 +303,10 @@ export const SLUG_TO_CLIP: Record<string, { src: string; poster: string; positio
   "hatshepsut-temple": cardClip("temple", "entering", "34% 45%"),
   "nile-dinner-cruise": cardClip("nile", "dinner", "60% 45%"),
   "camel-bedouin-breakfast": cardClip("desert", "desert-camp", "36% 45%"),
+  "initiation-to-power": cardClip("temple", "entering", "34% 45%"),
+  "isis-and-osiris-honeymoon": cardClip("sky", "couple-balloons", "38% 45%"),
+  "like-an-eagle": cardClip("sky", "balloon", "68% 45%"),
+  "ancient-journey": cardClip("temple", "reading", "50% 45%"),
 };
 
 // A custom line icon per experience, chosen to suit each one — shown on its card.
@@ -459,7 +482,7 @@ export function experienceWhere(slug: string): string {
   if (ASWAN_SLUGS.has(slug)) return "Aswan, Egypt";
   if (slug === "dendera-abydos") return "Dendera & Abydos, Egypt";
   if (slug === "hurghada-to-luxor-crossing") return "Hurghada to Luxor, Egypt";
-  if (slug === "thirty-days-in-the-desert") return "Egyptian desert";
+  if (slug === "thirty-days-in-the-desert") return "Luxor & the coast, Egypt";
   if (WEST_BANK_SLUGS.has(slug)) return "Luxor, Egypt";
   if (NILE_SLUGS.has(slug)) return "On the Nile, Luxor";
   if (DESERT_SLUGS.has(slug)) return "Luxor desert, Egypt";

@@ -1,0 +1,62 @@
+/* The phone gallery: an Instagram-style grid, edge to edge. */
+.wrap {
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  /* square cells: a row is as tall as a column is wide */
+  grid-auto-rows: calc((100vw - 4px) / 3);
+  gap: 2px;
+}
+.cell {
+  position: relative;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: var(--color-cream-deep, #efe3cc);
+  overflow: hidden;
+  cursor: pointer;
+  animation: cellIn 0.45s ease both;
+}
+.cell :global(img) {
+  object-fit: cover;
+}
+.play {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  color: #fff;
+  filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.6));
+}
+@keyframes cellIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.moreWrap {
+  display: flex;
+  justify-content: center;
+  margin-top: 1.1rem;
+}
+.more {
+  font-family: inherit;
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-gold-deep);
+  background: transparent;
+  border: 1px solid var(--color-gold-soft);
+  border-radius: 30px;
+  padding: 0.65rem 1.4rem;
+  cursor: pointer;
+}
+@media (prefers-reduced-motion: reduce) {
+  .cell {
+    animation: none;
+  }
+}

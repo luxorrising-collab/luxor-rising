@@ -28,10 +28,19 @@ const WHOLE_DAYS: Record<string, number> = {
   "abu-simbel-private-road-trip": 1,
   "el-quseir-wadi-el-gemal": 1,
   "goddess-route-egypt": 4,
+  // the signature experiences: always a whole day each
+  "initiation-to-power": 1,
+  "isis-and-osiris-honeymoon": 1,
+  "like-an-eagle": 1,
+  "ancient-journey": 1,
 };
 const NO_DAY = new Set(["private-airport-pickup", "hurghada-to-luxor-crossing"]);
 // Only on the Signature day.
 const SIGNATURE_ONLY = new Set([
+  "initiation-to-power",
+  "isis-and-osiris-honeymoon",
+  "like-an-eagle",
+  "ancient-journey",
   "private-desert-safari",
   "dendera-abydos",
   "sailing-lesson-nile",

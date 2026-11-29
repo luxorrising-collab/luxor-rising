@@ -72,6 +72,56 @@ galleryLead: >-
   Temples before the crowds, the Nile at golden hour, the desert under stars —
   delivered by our licensed local partners, curated by us.
 gallery:
+  - image: /images/experiences/real/nile-01.jpg
+    caption: "Arms open to the Nile at golden hour."
+  - image: /images/experiences/real/karnak-01.jpg
+    caption: "The avenue to Karnak's great first pylon."
+  - image: /images/experiences/real/medinet-habu-02.jpg
+    caption: "Colour still bright on columns and ceiling."
+  - image: /images/experiences/real/valley-of-the-kings-01.jpg
+    caption: "A painted tomb chamber in the Valley of the Kings."
+  - image: /images/experiences/real/hatshepsut-01.jpg
+    caption: "The terraces of Hatshepsut's temple beneath the cliffs."
+  - image: /images/experiences/real/balloons-01.jpg
+    caption: "Balloons rising over Luxor at dawn."
+  - image: /images/experiences/real/desert-car-01.jpg
+    caption: "The 4x4 waiting in the desert at sunset."
+  - image: /images/experiences/real/luxor-temple-01.jpg
+    caption: "The seated colossi of Ramesses II at Luxor Temple's pylon."
+  - image: /images/experiences/real/medinet-habu-01.jpg
+    caption: "The first pylon of Medinet Habu, with the Theban hills behind."
+  - image: /images/experiences/real/luxor-life-02.jpg
+    caption: "Sunset over the palms and minarets of Luxor."
+  - image: /images/experiences/real/colossi-01.jpg
+    caption: "The Colossi of Memnon, lit at night."
+  - image: /images/experiences/real/luxor-life-01.jpg
+    caption: "A local lunch, shared at the table."
+  - image: /images/experiences/real/karnak-02.jpg
+    caption: "Among the giant columns of the Great Hypostyle Hall."
+  - image: /images/experiences/real/luxor-life-03.jpg
+    caption: "Sunrise over the banana fields of Luxor."
+  - image: /images/experiences/real/nile-02.jpg
+    caption: "The river turning gold at sunset."
+  - image: /images/experiences/real/luxor-life-04.jpg
+    caption: "The old souq in Luxor town."
+  - image: /images/experiences/real/luxor-life-05.jpg
+    caption: "A Luxor street, mid-morning."
+  - image: /images/experiences/real/luxor-life-06.jpg
+    caption: "A shaded lane between the fields."
+  - image: /images/experiences/real/luxor-life-07.jpg
+    caption: "Morning on a quiet Luxor road."
+  - image: /images/experiences/real/luxor-life-08.jpg
+    caption: "A village street in the sun."
+  - image: /images/experiences/real/desert-car-02.jpg
+    caption: "Out in the open desert at sunset."
+  - image: /images/experiences/real/balloons-03.jpg
+    caption: "Your private car at dawn, balloons overhead."
+  - image: /images/experiences/real/desert-car-03.jpg
+    caption: "Sunset over the desert on the road home."
+  - image: /images/experiences/real/desert-car-04.jpg
+    caption: "The open desert road between the coast and Luxor."
+  - image: /images/experiences/real/balloons-02.jpg
+    caption: "Balloons fill the dawn sky above Luxor."
   - image: /images/gallery/0/image.jpg
     caption: The desert sky, far from everything
   - image: /images/gallery/1/image.jpg

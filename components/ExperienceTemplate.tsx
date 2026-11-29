@@ -22,7 +22,7 @@ const HIGHLIGHT_ICONS = ["✦", "❖", "◆", "✧"];
     tile, a second as a wide tile mid-grid), the deduplicated photos fill in. */
 function buildGalleryTiles(
   gallery: ExperienceGalleryItem[],
-  videos?: { video: string; poster: string; caption: string; alt?: string }[],
+  videos?: { video: string; poster: string; caption: string; alt?: string; lead?: boolean }[],
   real: RealClip[] = [],
 ): GalleryImage[] {
   // Our own footage leads: tall 9:16 clips mixed in among the photos (a clip, the
@@ -49,8 +49,15 @@ function buildGalleryTiles(
       sound: r.sound,
     }));
     const tiles = mixIn(photos, clips);
-    for (const v of videos ?? [])
-      tiles.push({ src: v.poster, poster: v.poster, video: v.video, alt: v.alt || v.caption, caption: v.caption, width: 1600, height: 1000, span: "wide" });
+    const film = (v: { video: string; poster: string; caption: string; alt?: string }): GalleryImage => ({ src: v.poster, poster: v.poster, video: v.video, alt: v.alt || v.caption, caption: v.caption, width: 1600, height: 1000, span: "wide" });
+    // "lead" films sit near the top (after the first few tiles, a few tiles apart);
+    // the rest follow at the end as before
+    let at = 3;
+    for (const v of (videos ?? []).filter((x) => x.lead)) {
+      tiles.splice(Math.min(at, tiles.length), 0, film(v));
+      at += 4;
+    }
+    for (const v of (videos ?? []).filter((x) => !x.lead)) tiles.push(film(v));
     return tiles;
   }
   const imgs: GalleryImage[] = gallery.map((g) => ({
@@ -126,7 +133,7 @@ export type ExperienceTemplateProps = {
   momentImage?: string;
   gallery: ExperienceGalleryItem[];
   /** Optional short "feel" video clips shown as their own tiles in the gallery. */
-  galleryVideos?: { video: string; poster: string; caption: string; alt?: string }[];
+  galleryVideos?: { video: string; poster: string; caption: string; alt?: string; lead?: boolean }[];
   /** Our own real footage for this experience (tall clips, mixed in at the front). */
   realClips?: RealClip[];
   bookEyebrow: string;
@@ -424,14 +431,59 @@ export default function ExperienceTemplate({
         </section>
       )}
 
+      {/* TESTIMONIALS — then the gallery straight after, on the same ground, as one
+          continuous part of the page (as on Design Your Day). On phones the
+          reviews play as full-screen stories. */}
+      {testimonials.length > 0 && (
+        <section style={{ background: "var(--color-paper)", paddingBottom: "clamp(1.2rem, 3vw, 2.2rem)" }}>
+          <Reveal className="wrap center">
+            <span className="eyebrow">{testimonialsEyebrow}</span>
+            <h2 className="display">{testimonialsTitle}</h2>
+            {!reviewsVerified && (
+              <p className={styles.sampleNote}>
+                Sample reviews — shown for layout only, to be replaced with real guest words.
+              </p>
+            )}
+            <TestimonialsCarousel items={testimonials} />
+          </Reveal>
+        </section>
+      )}
+
       {/* GALLERY */}
       {(gallery.length > 0 || (galleryVideos?.length ?? 0) > 0 || (realClips?.length ?? 0) > 0) && (
-        <section id="gallery">
+        <section
+          id="gallery"
+          style={
+            testimonials.length > 0
+              ? { background: "var(--color-paper)", paddingTop: "clamp(1rem, 2.5vw, 1.8rem)" }
+              : undefined
+          }
+        >
           <div className="wrap">
-            <div className="center" style={{ marginBottom: "1.8rem" }}>
-              <span className="eyebrow">A closer look</span>
-              <h2 className="display">Moments from this experience</h2>
-            </div>
+            {testimonials.length > 0 ? (
+              <div className="center" style={{ marginBottom: "1.6rem" }}>
+                <span
+                  aria-hidden
+                  style={{
+                    display: "block",
+                    width: 44,
+                    height: 1,
+                    margin: "0 auto 1.1rem",
+                    background: "var(--color-gold, #c9a063)",
+                    opacity: 0.6,
+                  }}
+                />
+                <span className="eyebrow">And the moments themselves</span>
+                <h3 className="display" style={{ fontSize: "clamp(1.7rem, 3.4vw, 2.4rem)", margin: ".35rem 0 0" }}>
+                  Moments from this experience
+                </h3>
+              </div>
+            ) : (
+              <div className="center" style={{ marginBottom: "1.8rem" }}>
+                <span className="eyebrow">A closer look</span>
+                <h2 className="display">Moments from this experience</h2>
+              </div>
+            )}
             <Gallery tiles={buildGalleryTiles(gallery, galleryVideos, realClips)} />
           </div>
         </section>
@@ -527,22 +579,6 @@ export default function ExperienceTemplate({
           </div>
         </Reveal>
       </section>
-
-      {/* TESTIMONIALS */}
-      {testimonials.length > 0 && (
-        <section style={{ background: "var(--color-paper)" }}>
-          <Reveal className="wrap center">
-            <span className="eyebrow">{testimonialsEyebrow}</span>
-            <h2 className="display">{testimonialsTitle}</h2>
-            {!reviewsVerified && (
-              <p className={styles.sampleNote}>
-                Sample reviews — shown for layout only, to be replaced with real guest words.
-              </p>
-            )}
-            <TestimonialsCarousel items={testimonials} />
-          </Reveal>
-        </section>
-      )}
 
       {/* FAQ */}
       {faq.length > 0 && (

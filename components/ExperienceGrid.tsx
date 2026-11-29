@@ -399,7 +399,8 @@ export default function ExperienceGrid({
       arrows — it lights up as the strip drifts, and a stop jumps to its card. */
   progress?: boolean;
 }) {
-  const [expanded, setExpanded] = React.useState(false);
+  // how many cards show: `initial` to start, then "Load more" adds the same again
+  const [shown, setShown] = React.useState(initial);
   const stripRef = React.useRef<HTMLDivElement>(null);
   const firstCloneRef = React.useRef<HTMLDivElement>(null);
   const nudgeRef = React.useRef<(dir: 1 | -1) => void>(() => {});
@@ -676,13 +677,13 @@ export default function ExperienceGrid({
   // Every card is rendered (crawlable); the collapsed grid hides the ones past
   // `initial` until "Show all" — hidden cards' lazy photos never download.
   const collapsible = cards.length > initial;
-  const collapsed = collapsible && !expanded;
+  const collapsed = collapsible && shown < cards.length;
 
   return (
     <>
       <div className={styles.expGrid}>
         {cards.map((e, i) => (
-          <ExpCard e={e} key={e.href || e.h} beyond={collapsed && i >= initial} />
+          <ExpCard e={e} key={e.href || e.h} beyond={collapsed && i >= shown} />
         ))}
         <Link className={`${styles.expAll} ${collapsed ? styles.expBeyond : ""}`} href="#design">
           <div className={styles.expAllIn}>
@@ -698,8 +699,12 @@ export default function ExperienceGrid({
       </div>
       {collapsible && (
         <div className={styles.expMoreWrap}>
-          <button type="button" className={styles.expMore} onClick={() => setExpanded((v) => !v)}>
-            {expanded ? "Show fewer" : "Show more experiences"}
+          <button
+            type="button"
+            className={styles.expMore}
+            onClick={() => setShown((n) => (n >= cards.length ? initial : n + initial))}
+          >
+            {shown >= cards.length ? "Show fewer" : `Load more experiences (${cards.length - shown} more)`}
           </button>
         </div>
       )}

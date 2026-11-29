@@ -1,7 +1,6 @@
 // The review carousel, filmed: each guest quote sits on a real, colour-graded clip
 // from our own days (one without speech or subtitles, matched to what the quote is
-// about), and our subtitled films are mixed in between the quotes. Daniela Hall's
-// words about her guide sit on real photos from the gallery instead.
+// about), and our subtitled films are mixed in between the quotes.
 import { REAL, type RealClip } from "./real-clips";
 
 export type ReviewMedia = { video?: string; poster?: string; film?: RealClip };
@@ -9,6 +8,11 @@ export type ReviewMedia = { video?: string; poster?: string; film?: RealClip };
 const R = REAL;
 // matched on a phrase of the quote (lower case) → the clip behind it
 const BY_QUOTE: [string, RealClip][] = [
+  // Daniela Hall, on her guide
+  ["guide was absolutely incredible", R.guideReliefs],
+  ["never have discovered", R.villagePalms],
+  ["kindness, thoughtfulness", R.medinetHall],
+  ["better guide", R.feluccaBank],
   ["arranged my whole trip", R.desertRoad],
   ["met at the airport", R.nightDrive],
   ["tranquil and powerful", R.karnakLight],
@@ -31,14 +35,6 @@ const BY_QUOTE: [string, RealClip][] = [
 // when nothing in the quote matches: a calm rotation of the day's clips
 const FALLBACK = [R.karnakLight, R.sunOverNile, R.villagePalms, R.medinetCourtyard, R.feluccaBank, R.sailingBank];
 
-// Daniela Hall: real photographs from the gallery (her guide, the temples, the table)
-const DANIELA = [
-  "/images/experiences/real/nile-01.jpg",
-  "/images/experiences/real/luxor-life-01.jpg",
-  "/images/experiences/real/medinet-habu-02.jpg",
-  "/images/experiences/real/karnak-02.jpg",
-];
-
 /** All our subtitled films, mixed in between the quotes. */
 export const REVIEW_FILMS: RealClip[] = [
   R.dawnBalloons,
@@ -54,14 +50,9 @@ export const REVIEW_FILMS: RealClip[] = [
 type Base = { quote?: string | null; author?: string | null; image?: string | null };
 
 export function withReviewClips<T extends Base>(items: T[], every = 2): (T & ReviewMedia)[] {
-  let d = 0;
   let f = 0;
   const used = new Set<string>();
   const dressed = items.map((t) => {
-    if (/daniela hall/i.test(t.author ?? "")) {
-      const image = DANIELA[d++ % DANIELA.length];
-      return { ...t, image } as T & ReviewMedia;
-    }
     const q = (t.quote ?? "").toLowerCase();
     let clip = BY_QUOTE.find(([k, c]) => q.includes(k) && !used.has(c.video))?.[1];
     if (!clip) clip = FALLBACK.find((c) => !used.has(c.video)) ?? FALLBACK[f++ % FALLBACK.length];

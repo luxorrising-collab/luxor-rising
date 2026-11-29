@@ -108,7 +108,23 @@ export const REAL_BY_EXPERIENCE: Record<string, RealClip[]> = {
   "coast-road-trip-egypt": [R.desertRoad, R.redSeaSunrise, R.hurghadaSunrise, R.valleyRoad],
   "horse-ride-beach-hurghada": [R.redSeaSunrise, R.redSeaBeach],
   "hurghada-museum-souq-evening": [R.hurghadaSunrise, R.busyStreet],
+  // the long signature products
+  "initiation-to-power": [R.keyOfLife, R.medinetReliefs, R.karnakHall, R.templeNiche, R.guideReliefs, R.karnakLight],
+  "isis-and-osiris-honeymoon": [R.terraceSunrise, R.feluccaSunset, R.sunOverNile, R.nightTerrace, R.deckSunset, R.dawnBalloons],
+  "like-an-eagle": [R.desertRoad, R.feluccaSunset, R.dawnBalloons, R.desertHills, R.sailingBank, R.hurghadaSunrise, R.bikeVillage],
+  "ancient-journey": [R.keyOfLife, R.karnakHall, R.medinetReliefs, R.karnakLight, R.medinetHall, R.templeNiche, R.karnakRuins],
 };
+
+/** The month: every real clip we have — the days, the homes, the views. */
+REAL_BY_EXPERIENCE["thirty-days-in-the-desert"] = [
+  R.terraceSunrise,
+  R.rooftopTerrace,
+  R.hurghadaSunrise,
+  R.nightTerrace,
+  ...Object.values(REAL).filter(
+    (c) => ![R.terraceSunrise, R.rooftopTerrace, R.hurghadaSunrise, R.nightTerrace].includes(c),
+  ),
+];
 
 /** Home page: one clip from each part of a day, mixed in among the photos. */
 export const REAL_HOME: RealClip[] = [R.dawnBalloons, R.karnakHall, R.feluccaSunset, R.rooftopSunset, R.keyOfLife, R.bikeVillage];

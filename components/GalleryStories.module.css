@@ -165,3 +165,83 @@
     animation: none;
   }
 }
+
+/* opened from a gallery or the reviews: over the whole page, header and all */
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  width: 100vw;
+  height: 100svh;
+  max-height: none;
+  min-height: 0;
+  margin: 0;
+}
+.overlay .top {
+  padding-top: calc(env(safe-area-inset-top, 0px) + 0.7rem);
+  padding-right: 3.4rem;
+}
+.overlay .bottom {
+  padding-bottom: calc(env(safe-area-inset-bottom, 0px) + 1.3rem);
+}
+.close {
+  position: absolute;
+  z-index: 4;
+  top: calc(env(safe-area-inset-top, 0px) + 0.55rem);
+  right: 0.7rem;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(10, 6, 3, 0.45);
+  color: #fff;
+  font-size: 1.05rem;
+  line-height: 1;
+  cursor: pointer;
+}
+/* a guest's words over the picture */
+.quoteWrap {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  padding: 4.5rem 1.6rem 5rem;
+  text-align: center;
+  background: linear-gradient(180deg, rgba(20, 13, 6, 0.4), rgba(20, 13, 6, 0.5) 45%, rgba(18, 11, 5, 0.82));
+  pointer-events: none;
+}
+.quote {
+  margin: 0;
+  max-width: 30ch;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: clamp(1.45rem, 6.4vw, 2.1rem);
+  line-height: 1.32;
+  color: #fbf3e6;
+  text-wrap: balance;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.5);
+}
+.quoteSig {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--color-gold, #c9a063);
+}
+.quoteSig span {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 400;
+  font-size: 0.95rem;
+  letter-spacing: 0;
+  text-transform: none;
+  color: rgba(251, 243, 230, 0.82);
+}

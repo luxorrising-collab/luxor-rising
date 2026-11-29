@@ -1,6 +1,7 @@
 "use client";
 
 import * as React from "react";
+import { createPortal } from "react-dom";
 import Image from "next/image";
 import styles from "./GalleryStories.module.css";
 import { isPeopleVisualisation, VISUALISATION_TAG } from "@/lib/visualisation";
@@ -13,23 +14,40 @@ export type StoryItem = {
   alt?: string;
   /** spoken and subtitled: offers sound */
   sound?: boolean;
+  /** a guest's words, set over the picture (the review stories) */
+  quote?: { text: string; signature?: string; signatureSub?: string };
+  /** a small label at the top, e.g. "Filmed on a Luxor Rising day" */
+  tag?: string;
 };
 
 const PHOTO_MS = 5000;
+const QUOTE_MS = 7000;
 const CLIP_MAX_MS = 16000;
 
 /**
- * The gallery on phones, the way Instagram stories feel: every moment fills the
- * screen like the hero, edge to edge and top to bottom. Swipe or tap the sides to
- * move; it moves on by itself while it is on screen (a photo every 5 s, a clip
- * when it ends); press and hold to pause. Clips load only when their slide is near.
+ * Full-screen stories, the way Instagram does them: every moment fills the screen
+ * edge to edge. Swipe or tap the sides to move; it moves on by itself (a photo every
+ * few seconds, a clip when it ends); press and hold to pause. Clips load only when
+ * their slide is near. With `onClose` it opens as an overlay over the page, starting
+ * at `start`, with a close button (and Esc).
  */
-export default function GalleryStories({ items, label = "Moments" }: { items: StoryItem[]; label?: string }) {
+export default function GalleryStories({
+  items,
+  label = "Moments",
+  start = 0,
+  onClose,
+}: {
+  items: StoryItem[];
+  label?: string;
+  start?: number;
+  onClose?: () => void;
+}) {
   const n = items.length;
+  const overlay = !!onClose;
   const track = React.useRef<HTMLDivElement>(null);
   const wrap = React.useRef<HTMLDivElement>(null);
-  const [idx, setIdx] = React.useState(0);
-  const [inView, setInView] = React.useState(false);
+  const [idx, setIdx] = React.useState(Math.max(0, Math.min(n - 1, start)));
+  const [inView, setInView] = React.useState(overlay);
   const [held, setHeld] = React.useState(false);
   const [sound, setSound] = React.useState(false);
   const [reduced, setReduced] = React.useState(false);
@@ -40,14 +58,36 @@ export default function GalleryStories({ items, label = "Moments" }: { items: St
     setReduced(window.matchMedia?.("(prefers-reduced-motion: reduce)").matches ?? false);
   }, []);
 
+  // as an overlay: open at the chosen moment, keep the page still, close on Esc
+  React.useEffect(() => {
+    if (!overlay) return;
+    const el = track.current;
+    if (el) el.scrollLeft = Math.max(0, Math.min(n - 1, start)) * el.clientWidth;
+    const prev = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") onClose?.();
+      else if (e.key === "ArrowRight") el?.scrollBy({ left: el.clientWidth, behavior: "smooth" });
+      else if (e.key === "ArrowLeft") el?.scrollBy({ left: -el.clientWidth, behavior: "smooth" });
+    };
+    document.addEventListener("keydown", onKey);
+    return () => {
+      document.body.style.overflow = prev;
+      document.removeEventListener("keydown", onKey);
+    };
+    // opened once per mount
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
   // on screen? (auto-advance and playback only then)
   React.useEffect(() => {
+    if (overlay) return;
     const el = wrap.current;
     if (!el) return;
     const io = new IntersectionObserver(([e]) => setInView(e.intersectionRatio >= 0.6), { threshold: [0, 0.6, 1] });
     io.observe(el);
     return () => io.disconnect();
-  }, []);
+  }, [overlay]);
 
   // which slide is showing, from the scroll position (swipes included)
   React.useEffect(() => {
@@ -72,11 +112,13 @@ export default function GalleryStories({ items, label = "Moments" }: { items: St
     (i: number) => {
       const el = track.current;
       if (!el) return;
+      // past the last moment, an overlay closes; inline stories loop
+      if (overlay && i >= n) return onClose?.();
       const to = ((i % n) + n) % n;
       el.scrollTo({ left: to * el.clientWidth, behavior: reduced ? "auto" : "smooth" });
       setIdx(to);
     },
-    [n, reduced],
+    [n, reduced, overlay, onClose],
   );
 
   // the sound goes off when the slide changes
@@ -99,15 +141,16 @@ export default function GalleryStories({ items, label = "Moments" }: { items: St
   React.useEffect(() => {
     if (!inView || held || reduced || n < 2) return;
     const item = items[idx];
-    let start = performance.now() - progress * PHOTO_MS;
+    const still = item.quote ? QUOTE_MS : PHOTO_MS;
+    const start0 = performance.now() - progress * still;
     let raf = 0;
     const tick = (now: number) => {
       const v = videos.current[idx];
       let p: number;
-      if (item.video && v && v.duration && isFinite(v.duration)) {
+      if (item.video && !item.quote && v && v.duration && isFinite(v.duration)) {
         p = Math.min(1, v.currentTime / Math.min(v.duration, CLIP_MAX_MS / 1000));
       } else {
-        p = Math.min(1, (now - start) / (item.video ? CLIP_MAX_MS : PHOTO_MS));
+        p = Math.min(1, (now - start0) / (item.video && !item.quote ? CLIP_MAX_MS : still));
       }
       setProgress(p);
       if (p >= 1) go(idx + 1);
@@ -122,8 +165,15 @@ export default function GalleryStories({ items, label = "Moments" }: { items: St
   if (!n) return null;
   const segs = n <= 24;
   const cur = items[idx];
-  return (
-    <div ref={wrap} className={styles.wrap} aria-roledescription="carousel" aria-label={label}>
+  const shell = (
+    <div
+      ref={wrap}
+      className={`${styles.wrap} ${overlay ? styles.overlay : ""}`}
+      aria-roledescription="carousel"
+      aria-label={label}
+      role={overlay ? "dialog" : undefined}
+      aria-modal={overlay || undefined}
+    >
       <div
         ref={track}
         className={styles.track}
@@ -152,16 +202,33 @@ export default function GalleryStories({ items, label = "Moments" }: { items: St
                   poster={it.poster ?? it.image}
                   muted
                   playsInline
-                  loop={false}
+                  loop={!!it.quote}
                   preload="none"
-                  onEnded={() => i === idx && go(idx + 1)}
+                  onEnded={() => i === idx && !it.quote && go(idx + 1)}
                 >
                   {near && <source src={it.video} type="video/mp4" />}
                 </video>
               ) : (
                 Math.abs(i - idx) <= 2 && (
-                  <Image className={`${styles.media} ${i === idx && !reduced ? styles.drift : ""}`} src={it.image ?? ""} alt={it.alt ?? it.caption ?? ""} fill sizes="100vw" />
+                  <Image
+                    className={`${styles.media} ${i === idx && !reduced ? styles.drift : ""}`}
+                    src={it.image ?? ""}
+                    alt={it.alt ?? it.caption ?? ""}
+                    fill
+                    sizes="100vw"
+                  />
                 )
+              )}
+              {it.quote && (
+                <div className={styles.quoteWrap}>
+                  <blockquote className={styles.quote}>&ldquo;{it.quote.text}&rdquo;</blockquote>
+                  {it.quote.signature && (
+                    <p className={styles.quoteSig}>
+                      {it.quote.signature}
+                      {it.quote.signatureSub && <span>{it.quote.signatureSub}</span>}
+                    </p>
+                  )}
+                </div>
               )}
             </figure>
           );
@@ -189,9 +256,15 @@ export default function GalleryStories({ items, label = "Moments" }: { items: St
           <span className={styles.count}>
             {idx + 1} / {n}
           </span>
-          {cur.video && <span className={styles.film}>Film</span>}
+          {cur.tag ? <span className={styles.film}>{cur.tag}</span> : cur.video && <span className={styles.film}>Film</span>}
         </div>
       </div>
+
+      {overlay && (
+        <button type="button" className={styles.close} onClick={onClose} aria-label="Close">
+          ✕
+        </button>
+      )}
 
       {/* for keyboards and screen readers (taps and swipes work on the picture itself) */}
       <button type="button" className={styles.srBtn} aria-label="Previous" onClick={() => go(idx - 1)} />
@@ -199,7 +272,7 @@ export default function GalleryStories({ items, label = "Moments" }: { items: St
 
       {/* bottom: the caption */}
       <div className={styles.bottom}>
-        {cur.caption && <p className={styles.caption}>{cur.caption}</p>}
+        {cur.caption && !cur.quote && <p className={styles.caption}>{cur.caption}</p>}
         {isPeopleVisualisation(cur.video) && <span className={styles.vis}>{VISUALISATION_TAG}</span>}
         {cur.video && cur.sound && (
           <button type="button" className={styles.sound} onClick={() => setSound((v) => !v)} aria-pressed={sound}>
@@ -209,4 +282,6 @@ export default function GalleryStories({ items, label = "Moments" }: { items: St
       </div>
     </div>
   );
+  // an overlay renders into <body>, clear of any animated (transformed) parent
+  return overlay ? createPortal(shell, document.body) : shell;
 }

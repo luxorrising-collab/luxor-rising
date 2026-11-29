@@ -1043,6 +1043,9 @@ type DayConfiguratorProps = {
   dayFlowNotes?: { h: string; p: string }[];
   /** Each experience's own opening lines (slug → text), for "Read more" in step 1. */
   expPreviews?: Record<string, string>;
+  /** Each product's full title (slug → title), the heading on step 1's big card —
+   *  the same format as the experience cards: the name above, the title below. */
+  expTitles?: Record<string, string>;
 };
 
 export default function DayConfigurator({
@@ -1069,6 +1072,7 @@ export default function DayConfigurator({
   dayFlow = [],
   dayFlowNotes = [],
   expPreviews = {},
+  expTitles = {},
 }: DayConfiguratorProps) {
   // Resolve each card's copy: CMS value where set, built-in default otherwise.
   const SIG = resolveCard(cards?.signature, DEFAULT_CARDS.signature);
@@ -2010,9 +2014,19 @@ export default function DayConfigurator({
                         </span>
                       </div>
                       <div className={styles.pkContent} key={`${e.slug}-tx`}>
-                        <span className="eyebrow">{where}</span>
-                        <h4 className={`display ${styles.pkTitle}`}>{e.name}</h4>
-                        {e.desc && <p className={styles.pkHook}>{e.desc}</p>}
+                        {(() => {
+                          const full = expTitles[e.slug!] || e.name;
+                          const named = full !== e.name;
+                          return (
+                            <>
+                              <span className="eyebrow">{named ? `${e.name} · ${where}` : where}</span>
+                              <h4 className={`display ${styles.pkTitle}`}>{full}</h4>
+                              {e.desc && e.desc.replace(/.$/, "") !== full.replace(/.$/, "") && (
+                                <p className={styles.pkHook}>{e.desc}</p>
+                              )}
+                            </>
+                          );
+                        })()}
                         {expPreviews[e.slug!] && <p className={styles.pkLead}>{expPreviews[e.slug!]}</p>}
                         {tiers.length > 0 && (
                           <ul className={styles.pkTiers} aria-label="Included in">

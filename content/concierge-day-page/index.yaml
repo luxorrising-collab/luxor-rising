@@ -305,6 +305,68 @@ experiences:
     title: "The Goddess Route"
     description: "Four days, four goddesses, one person beside you."
 gallery:
+  - image: /images/experiences/real/nile-01.jpg
+    caption: "Arms open to the Nile at golden hour."
+  - image: /images/experiences/real/karnak-01.jpg
+    caption: "The avenue to Karnak's great first pylon."
+  - image: /images/experiences/real/medinet-habu-02.jpg
+    caption: "Colour still bright on columns and ceiling."
+  - image: /images/experiences/real/valley-of-the-kings-01.jpg
+    caption: "A painted tomb chamber in the Valley of the Kings."
+  - image: /images/experiences/real/hatshepsut-01.jpg
+    caption: "The terraces of Hatshepsut's temple beneath the cliffs."
+  - image: /images/experiences/real/balloons-01.jpg
+    caption: "Balloons rising over Luxor at dawn."
+  - image: /images/experiences/real/desert-car-01.jpg
+    caption: "The 4x4 waiting in the desert at sunset."
+  - image: /images/experiences/real/luxor-temple-01.jpg
+    caption: "The seated colossi of Ramesses II at Luxor Temple's pylon."
+  - image: /images/experiences/real/medinet-habu-01.jpg
+    caption: "The first pylon of Medinet Habu, with the Theban hills behind."
+  - image: /images/experiences/real/luxor-life-02.jpg
+    caption: "Sunset over the palms and minarets of Luxor."
+  - image: /images/experiences/real/colossi-01.jpg
+    caption: "The Colossi of Memnon, lit at night."
+  - image: /images/experiences/real/luxor-life-01.jpg
+    caption: "A local lunch, shared at the table."
+  - image: /images/experiences/real/karnak-02.jpg
+    caption: "Among the giant columns of the Great Hypostyle Hall."
+  - image: /images/experiences/real/luxor-life-03.jpg
+    caption: "Sunrise over the banana fields of Luxor."
+  - image: /images/experiences/real/nile-02.jpg
+    caption: "The river turning gold at sunset."
+  - image: /images/experiences/real/luxor-life-04.jpg
+    caption: "The old souq in Luxor town."
+  - image: /images/experiences/real/luxor-life-05.jpg
+    caption: "A Luxor street, mid-morning."
+  - image: /images/experiences/real/luxor-life-06.jpg
+    caption: "A shaded lane between the fields."
+  - image: /images/experiences/real/luxor-life-07.jpg
+    caption: "Morning on a quiet Luxor road."
+  - image: /images/experiences/real/luxor-life-08.jpg
+    caption: "A village street in the sun."
+  - image: /images/experiences/real/desert-car-05.jpg
+    caption: "On the road, in your private car."
+  - image: /images/experiences/real/desert-car-06.jpg
+    caption: "The straight desert highway toward Luxor."
+  - image: /images/experiences/real/desert-car-07.jpg
+    caption: "Crossing the desert, door to door."
+  - image: /images/experiences/real/desert-car-08.jpg
+    caption: "Through the mountains of the Eastern Desert."
+  - image: /images/experiences/real/desert-car-09.jpg
+    caption: "Evening light over the desert."
+  - image: /images/experiences/real/desert-car-10.jpg
+    caption: "A pause in the desert before the sun goes down."
+  - image: /images/experiences/real/desert-car-02.jpg
+    caption: "Out in the open desert at sunset."
+  - image: /images/experiences/real/balloons-03.jpg
+    caption: "Your private car at dawn, balloons overhead."
+  - image: /images/experiences/real/desert-car-03.jpg
+    caption: "Sunset over the desert on the road home."
+  - image: /images/experiences/real/desert-car-04.jpg
+    caption: "The open desert road between the coast and Luxor."
+  - image: /images/experiences/real/balloons-02.jpg
+    caption: "Balloons fill the dawn sky above Luxor."
   - image: /images/concierge-day/gallery/0/image.jpg
     caption: Karnak, before the crowds
   - image: /images/concierge-day/gallery/1/image.jpg
@@ -504,6 +566,30 @@ cards:
     lead: "Depth, above all. Insider access and knowledge, your Egyptologist when you wish, the temples in private space and time, and moments staged to the light. Food stops and tips are settled, the Signature gift collection marks the occasion, and the day bends to you: stay longer wherever a place speaks to you. Tell us what matters, and we make it happen."
     expLede: "Every experience below is included. See as much as you wish, never rushed and always in depth, and stay more days to experience everything with time to take it in. Swap any of them freely: just tell us what matters to you."
     experiences:
+      - icon: "key"
+        name: "The Ancient Journey"
+        desc: "Luxor, read as a map of the soul — for those who come for knowledge."
+        tag: "Signature"
+        place: "Luxor"
+        slug: "ancient-journey"
+      - icon: "temple"
+        name: "Initiation to Power"
+        desc: "Walk where Egypt's kings were made, and find the kingdom within."
+        tag: "Signature"
+        place: "Luxor"
+        slug: "initiation-to-power"
+      - icon: "sail"
+        name: "The Isis & Osiris Honeymoon"
+        desc: "A love that would not let the other be lost — lived by the two of you."
+        tag: "Signature"
+        place: "Luxor"
+        slug: "isis-and-osiris-honeymoon"
+      - icon: "balloon"
+        name: "Fly Like an Eagle"
+        desc: "Open desert, open river, open sky — and the freedom within."
+        tag: "Signature"
+        place: "Luxor"
+        slug: "like-an-eagle"
       - icon: "temple"
         name: "Karnak at Dawn"
         desc: "Stand in the largest temple ever built — before anyone else arrives."

@@ -5,6 +5,11 @@ import Image from "next/image";
 import Link from "next/link";
 import styles from "./TestimonialsCarousel.module.css";
 import { withReviewClips } from "@/lib/review-clips";
+import GalleryStories, { type StoryItem } from "./GalleryStories";
+
+// Every card is our own footage, filmed on our own days in Luxor (not on the
+// reviewer's day), so the label says exactly that.
+const FILMED = "Filmed on a Luxor Rising day";
 
 export type Moment = {
   quote: string;
@@ -51,6 +56,29 @@ export default function TestimonialsCarousel({
   const items = useMemo(() => withReviewClips(quotes), [quotes]);
   const n = items.length;
   const [sound, setSound] = useState(false);
+  // a tap on the card in focus opens every review full screen, like the gallery
+  const [viewer, setViewer] = useState<number | null>(null);
+  const stories = useMemo<StoryItem[]>(
+    () =>
+      items.map((t) =>
+        t.film
+          ? { video: t.film.video, poster: t.film.poster, caption: t.film.caption, sound: t.film.sound, tag: FILMED }
+          : {
+              video: t.video,
+              poster: t.poster,
+              image: t.image ?? undefined,
+              quote: { text: t.quote, signature: t.signature ?? undefined, signatureSub: t.signatureSub ?? undefined },
+              tag: FILMED,
+            },
+      ),
+    [items],
+  );
+  const openViewer = (i: number) => (e: React.MouseEvent) => {
+    // links and buttons on the card keep their own job
+    if ((e.target as HTMLElement).closest("a, button")) return;
+    setPaused(true);
+    setViewer(i);
+  };
   const [idx, setIdx] = useState(0);
   const [paused, setPaused] = useState(false);
   // On wide screens the coverflow opens up to five cards in view.
@@ -127,9 +155,13 @@ export default function TestimonialsCarousel({
       onFocusCapture={() => setPaused(true)}
       onBlurCapture={() => setPaused(false)}
     >
+      {/* phones: the reviews as full-screen stories, like the opened gallery */}
+      <div className={styles.phoneStories}>
+        <GalleryStories items={stories} label="Guest reviews" />
+      </div>
+      <div className={styles.deskOnly}>
       <div className={styles.stage}>
         {items.map((t, i) => {
-          const stars = Math.max(1, Math.min(5, Math.round(t.rating ?? 5)));
           const isCenter = (((i - idx) % n) + n) % n === 0;
           const dist = Math.min((((i - idx) % n) + n) % n, (((idx - i) % n) + n) % n);
           if (t.film)
@@ -140,14 +172,14 @@ export default function TestimonialsCarousel({
                 style={place(i)}
                 aria-hidden={!isCenter}
                 aria-label={t.film.caption}
-                onClick={!isCenter ? () => go(i) : undefined}
+                onClick={!isCenter ? () => go(i) : openViewer(i)}
               >
                 {dist <= (wide ? 6 : 2) && (
                   <Image className={styles.img} src={t.film.poster} alt="" aria-hidden fill sizes="(max-width: 620px) 82vw, 330px" quality={70} draggable={false} />
                 )}
                 {dist <= 1 && <CardClip src={t.film.video} poster={t.film.poster} play={isCenter} sound={isCenter && sound} />}
                 <div className={styles.filmShade} aria-hidden="true" />
-                <span className={styles.filmTag}>Filmed on the day</span>
+                <span className={styles.filmTag}>{FILMED}</span>
                 <span className={styles.filmCap}>{t.film.caption}</span>
                 {isCenter && t.film.sound && (
                   <button
@@ -171,7 +203,7 @@ export default function TestimonialsCarousel({
               className={styles.slide}
               style={place(i)}
               aria-hidden={!isCenter}
-              onClick={!isCenter ? () => go(i) : undefined}
+              onClick={!isCenter ? () => go(i) : openViewer(i)}
             >
               {t.image && dist <= (wide ? 6 : 2) && (
                 <Image
@@ -187,10 +219,8 @@ export default function TestimonialsCarousel({
               )}
               {t.video && dist <= 1 && <CardClip src={t.video} poster={t.poster} play={dist === 0} />}
               <div className={styles.tint} aria-hidden="true" />
+              <span className={styles.filmTag}>{FILMED}</span>
               <div className={styles.body}>
-                <div className={styles.stars} aria-label={`${stars} out of 5`}>
-                  {"★".repeat(stars)}
-                </div>
                 <blockquote className={styles.quote}>&ldquo;{t.quote}&rdquo;</blockquote>
               </div>
               {t.signature && (
@@ -244,6 +274,19 @@ export default function TestimonialsCarousel({
             />
           ))}
         </div>
+      )}
+      </div>
+
+      {viewer !== null && (
+        <GalleryStories
+          items={stories}
+          label="Guest reviews"
+          start={viewer}
+          onClose={() => {
+            setViewer(null);
+            setPaused(false);
+          }}
+        />
       )}
 
       <Link href={reviewsHref} className={styles.foot}>

@@ -16,6 +16,8 @@ import ConsigliereSection from "@/components/ConsigliereSection";
 import HeroShow, { type HeroShowItem } from "@/components/HeroShow";
 import GiftsSectionServer from "@/components/GiftsSectionServer";
 import TestimonialsCarousel from "@/components/TestimonialsCarousel";
+import SignatureBlock, { type SignatureCard } from "@/components/SignatureBlock";
+import { TIER_FROM } from "@/lib/experience-cards";
 import ExperienceGrid from "@/components/ExperienceGrid";
 import ConciergeChat from "@/components/ConciergeChat";
 import PrincipleList from "@/components/PrincipleList";
@@ -299,6 +301,61 @@ export default async function ConciergeDayPage() {
   // The "How your day flows" slideshow is switchable in the CMS; its steps also
   // feed the "Your day, start to finish" list inside each booking card.
   const journeyCards = page?.dayJourneyShow ? withAspect(buildJourneyCards(page?.dayJourney ?? [])) : [];
+  // The signature experiences: shown once on this page, as one block of four.
+  const FOR_WHOM: Record<string, string> = {
+    "initiation-to-power": "For those who lead",
+    "isis-and-osiris-honeymoon": "For couples",
+    "like-an-eagle": "For free spirits",
+    "ancient-journey": "For seekers of knowledge",
+  };
+  const FEEL: Record<string, SignatureCard["feel"]> = {
+    "initiation-to-power": "Power",
+    "isis-and-osiris-honeymoon": "Love",
+    "like-an-eagle": "Freedom",
+    "ancient-journey": "Knowledge",
+  };
+  // "Read more" on the signature card: each product's hero text, condensed.
+  const SUMMARY: Record<string, string> = {
+    "initiation-to-power":
+      "Egypt's kings did not hold power, they embodied it, and the Egyptians believed the same power lives in everyone. Stand where it was renewed, speak the old words in stone chambers built to carry a voice, and take the principles of the kingdom home to live.",
+    "isis-and-osiris-honeymoon":
+      "Isis searched the whole land for Osiris and gathered what had been broken. Live Egypt's great love story as the two of you: the Nile turning gold, her hidden temple in the quiet, a table under the stars, and the world kept at a distance.",
+    "like-an-eagle":
+      "The Egyptians gave the sky to the falcon Horus, who saw the whole land at once, and pictured the soul as a bird, free to fly into the light. In the open desert, under sail on the Nile and over Luxor at dawn, you find the same freedom. Within.",
+    "ancient-journey":
+      "The Egyptians believed the soul could rise to the luminous state they called the akh, and Luxor was built as the map of that ascent: the living city on the side of the sunrise, eternity on the side of the sunset, the Nile between. Walk it as the soul's journey home.",
+  };
+  // The essence of each day in one or two lines, and six labels: why come, and
+  // what is taken care of (from each product's own claims and "What we take care of").
+  const ESSENCE: Record<string, string> = {
+    "initiation-to-power":
+      "Egypt's kings did not hold power, they embodied it. Stand where it was renewed, speak the old words in stone, and find the same kingdom within you.",
+    "isis-and-osiris-honeymoon":
+      "Egypt's great love story, lived by the two of you: the Nile turning gold, her hidden temple in the quiet, and a table under the stars.",
+    "like-an-eagle":
+      "The view of the falcon, who saw the whole land at once: the open desert, a full sail on the Nile, and Luxor from the air at dawn.",
+    "ancient-journey":
+      "Luxor, walked as a map of the soul's journey: the living city where the sun rises, eternity where it sets, and the river crossing between.",
+  };
+  const LABELS: Record<string, string[]> = {
+    "initiation-to-power": ["The kingdom within", "Words that create", "Your voice in the stone", "Principles to live by", "The quiet hours", "Egyptologist on request"],
+    "isis-and-osiris-honeymoon": ["Egypt's great love story", "Her hidden temple, just you two", "The Nile at golden hour", "A table under the stars", "The world kept at a distance", "Your story, captured"],
+    "like-an-eagle": ["The falcon's view", "Into the open desert", "Rise over Luxor at dawn", "Choices, not a timetable", "Horses, camels or your own feet", "Door to door"],
+    "ancient-journey": ["Luxor as a map of the soul", "Sunrise to sunset, east to west", "The knowledge behind the stone", "The crossing, by water", "Time alone where it matters", "Egyptologist on request"],
+  };
+  const signatureCards: SignatureCard[] = Object.keys(FOR_WHOM)
+    .map((slug) => experiences.find((e) => e.slug === slug))
+    .filter((e): e is NonNullable<typeof e> => !!e && !!e.entry.isActive)
+    .map(({ slug, entry }) => ({
+      slug,
+      name: entry.name || entry.title,
+      line: ESSENCE[slug] || (entry.shareLine || "").replace(/^"|"$/g, ""),
+      forWhom: FOR_WHOM[slug],
+      feel: FEEL[slug],
+      labels: LABELS[slug],
+      summary: SUMMARY[slug],
+      care: (entry.takenCareOf ?? []).map((t) => ({ title: t.title, note: t.note || undefined })),
+    }));
   const expCards = await withPreviews(buildConciergeDayCards({ cmsExperiences: page?.experiences, experiences }));
   // The same cards for the phone slideshow, in the order that sells the day:
   // Medinet Habu, Karnak, the felucca, the Valley of the Kings, then the rest.
@@ -586,10 +643,12 @@ export default async function ConciergeDayPage() {
                 ),
               )}
           </Reveal>
+          {/* the four signature experiences — their one place on this page */}
+          <SignatureBlock cards={signatureCards} from={TIER_FROM.Signature} socialProof={socialProof} />
         </div>
         {/* desktop & tablet: the grid; phones: one swipeable row, the key days first */}
         <div className={`wrap ${styles.holdGrid}`}>
-          <ExperienceGrid cards={expCards} initial={9} />
+          <ExperienceGrid cards={expCards} initial={6} />
         </div>
         <div className={styles.holdStrip}>
           <ExperienceGrid cards={stripCards} layout="strip" />
@@ -664,6 +723,7 @@ export default async function ConciergeDayPage() {
             socialProof={socialProof}
             whatsappNumber={settings?.whatsappNumber || ""}
             cards={page?.cards}
+            expTitles={Object.fromEntries(experiences.map((x) => [x.slug, String(x.entry.title ?? "").trim()]))}
             expPreviews={Object.fromEntries(
               experiences.map((x) => [x.slug, String(x.entry.hook ?? "").replace(/\s+/g, " ").trim()]),
             )}
@@ -709,7 +769,7 @@ export default async function ConciergeDayPage() {
     ),
     socialProof:
       reviews.length > 0 ? (
-        <section key="socialProof" style={{ background: "var(--color-paper)" }}>
+        <section key="socialProof" style={{ background: "var(--color-paper)", paddingBottom: "clamp(1.2rem, 3vw, 2.2rem)" }}>
           <Reveal className="wrap center">
             <span className="eyebrow">From recent guests</span>
             <h2 className="display">The day they remember most.</h2>
@@ -765,10 +825,14 @@ export default async function ConciergeDayPage() {
       </section>
     ),
     gallery: (
-      <section key="gallery">
+      // follows the reviews on the same ground, as one continuous part of the page
+      <section key="gallery" style={{ background: "var(--color-paper)", paddingTop: "clamp(1rem, 2.5vw, 1.8rem)" }}>
         <div className="wrap center" style={{ marginBottom: ".5rem" }}>
-          <span className="eyebrow">A glimpse of what waits</span>
-          <h2 className="display">Moments from a Luxor Rising day</h2>
+          <span className={styles.flowRule} aria-hidden />
+          <span className="eyebrow">And the moments themselves</span>
+          <h3 className="display" style={{ fontSize: "clamp(1.7rem, 3.4vw, 2.4rem)", margin: ".35rem 0 0" }}>
+            Moments from a Luxor Rising day
+          </h3>
         </div>
         <div className="wrap">
           <GalleryMosaic items={galleryItems} initial={8} />

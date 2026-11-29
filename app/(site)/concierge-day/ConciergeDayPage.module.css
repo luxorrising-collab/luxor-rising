@@ -1938,15 +1938,64 @@
   vertical-align: middle;
 }
 
-/* "What your day can hold": the grid on larger screens, one swipeable row on phones */
+/* "What your day can hold": the grid everywhere — secondary cards, two to a row on
+   phones (the signature experiences above are the hero). The one-row strip is kept
+   for other pages but no longer used here. */
 .holdStrip {
   display: none;
 }
+
+/* Phones: the experiences as compact secondary cards, two to a row — the image, the
+   place and the name; the whole card opens the experience. */
 @media (max-width: 560px) {
-  .holdGrid {
+  .holdGrid .expGrid {
+    grid-template-columns: 1fr 1fr;
+    gap: 0.55rem;
+  }
+  .holdGrid .expGrid > * {
+    aspect-ratio: 3 / 4;
+    min-height: 0;
+    border-radius: 10px;
+  }
+  .holdGrid .expGrid .expTx {
+    padding: 0.7rem 0.7rem 0.8rem;
+  }
+  .holdGrid .expGrid h4 {
+    font-size: 1.02rem;
+    line-height: 1.12;
+  }
+  .holdGrid .expGrid .expFeats,
+  .holdGrid .expGrid .expSub,
+  .holdGrid .expGrid .expRule,
+  .holdGrid .expGrid .expActions,
+  .holdGrid .expGrid .expTiers,
+  .holdGrid .expGrid .expNum,
+  .holdGrid .expGrid .expMultiDay {
     display: none;
   }
-  .holdStrip {
-    display: block;
+  .holdGrid .expGrid .expKicker {
+    font-size: 0.56rem;
   }
+  .holdGrid .expGrid .expTagSig {
+    font-size: 0.55rem;
+    padding: 0.15rem 0.4rem;
+  }
+  /* the card itself is the link */
+  .holdGrid .expGrid .expView {
+    position: absolute;
+    inset: 0;
+    z-index: 4;
+    font-size: 0;
+    color: transparent;
+  }
+}
+
+/* a small gold rule that carries the reviews into the gallery */
+.flowRule {
+  display: block;
+  width: 44px;
+  height: 1px;
+  margin: 0 auto 1.1rem;
+  background: var(--color-gold, #c9a063);
+  opacity: 0.6;
 }

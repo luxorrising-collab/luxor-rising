@@ -147,6 +147,15 @@ export default async function ExperienceDetailPage({ params }: { params: Promise
   // image (so first paint is unchanged / LCP-safe), then crossfades through
   // short muted desert clips (cut from the brand film) and real gallery photos.
   const g = (i: number) => `/images/experiences/${slug}/gallery/${i}/image.jpg`;
+  // Our own 16:9 footage (graded, stabilised), with a copy cropped to the phone frame.
+  const realHero = (name: string, position = "50% 50%"): HeroShowItem => ({
+    type: "video",
+    src: `/videos/real/${name}.mp4`,
+    poster: `/videos/real/${name}-poster.jpg`,
+    mobileSrc: `/videos/real/m/${name}.mp4`,
+    alt: entry.title,
+    position,
+  });
   const clip = (dir: string, name: string) => ({
     src: `/videos/${dir}/${name}.mp4`,
     poster: `/videos/${dir}/${name}-poster.jpg`,
@@ -308,11 +317,55 @@ export default async function ExperienceDetailPage({ params }: { params: Promise
     "coast-road-trip-egypt": seaHero(0, 1),
     "horse-ride-beach-hurghada": seaHero(0, 1),
     "horse-ride-luxor-west-bank": templeHero(0, 1),
+    // The long signature products: real photographs alternating with our real
+    // 16:9 footage (never two clips back to back), like the Design Your Day hero.
     "thirty-days-in-the-desert": [
-      { type: "image", src: entry.heroImage ?? "", alt: entry.title, position: "50% 50%" },
-      { type: "video", ...clip("desert", "desert-stars"), position: "46% 45%" },
-      { type: "video", ...clip("desert", "yoga"), position: "50% 40%" },
-      { type: "video", ...clip("temple", "reading"), position: "50% 50%" },
+      { type: "image", src: "/images/villas/luxor-nile-terrace.jpg", alt: entry.title, position: "50% 50%" },
+      realHero("stargazing", "60% 50%"),
+      { type: "image", src: "/images/villas/hurghada-sea-dawn.jpg", alt: entry.title, position: "50% 50%" },
+      realHero("balloon", "50% 50%"),
+      { type: "image", src: "/images/villas/retreat-terrace-sunset.jpg", alt: entry.title, position: "50% 50%" },
+      realHero("desert", "50% 50%"),
+      { type: "image", src: "/images/experiences/real/desert-car-01.jpg", alt: entry.title, position: "40% 50%" },
+      realHero("felucca", "50% 50%"),
+      { type: "image", src: "/images/villas/living-room.jpg", alt: entry.title, position: "50% 50%" },
+      realHero("coupleBalloons", "50% 50%"),
+    ],
+    "initiation-to-power": [
+      { type: "image", src: "/images/experiences/real/medinet-habu-05.jpg", alt: entry.title, position: "50% 40%" },
+      realHero("welcome", "40% 50%"),
+      { type: "image", src: "/images/experiences/real/medinet-habu-01.jpg", alt: entry.title, position: "40% 50%" },
+      realHero("table", "50% 50%"),
+      { type: "image", src: "/images/experiences/real/luxor-temple-04.jpg", alt: entry.title, position: "45% 40%" },
+      realHero("yoga", "45% 50%"),
+      { type: "image", src: "/images/experiences/real/karnak-03.jpg", alt: entry.title, position: "50% 50%" },
+    ],
+    // The honeymoon: the couple visualisations between real Nile and dawn photographs.
+    "isis-and-osiris-honeymoon": [
+      { type: "video", ...clip("desert", "couple-stars"), position: "45% 45%" },
+      { type: "video", ...clip("sky", "couple-balloons"), position: "38% 45%" },
+      { type: "image", src: "/images/experiences/real/balloons-01.jpg", alt: entry.title, position: "50% 50%" },
+      realHero("felucca", "50% 50%"),
+      { type: "image", src: "/images/articles/isis-osiris-dendera.jpg", alt: entry.title, position: "50% 50%" },
+      { type: "image", src: "/images/experiences/real/nile-03.jpg", alt: entry.title, position: "50% 50%" },
+    ],
+    "like-an-eagle": [
+      { type: "image", src: "/images/experiences/real/balloons-01.jpg", alt: entry.title, position: "50% 50%" },
+      realHero("stargazing", "60% 50%"),
+      { type: "image", src: "/images/experiences/real/nile-03.jpg", alt: entry.title, position: "50% 50%" },
+      realHero("felucca", "50% 50%"),
+      { type: "image", src: "/images/experiences/real/desert-car-02.jpg", alt: entry.title, position: "50% 55%" },
+      realHero("desert", "50% 50%"),
+      { type: "image", src: "/images/experiences/real/desert-car-09.jpg", alt: entry.title, position: "50% 50%" },
+    ],
+    "ancient-journey": [
+      { type: "image", src: "/images/experiences/real/karnak-24.jpg", alt: entry.title, position: "50% 62%" },
+      realHero("yoga", "45% 50%"),
+      { type: "image", src: "/images/experiences/real/karnak-12.jpg", alt: entry.title, position: "50% 45%" },
+      realHero("welcome", "40% 50%"),
+      { type: "image", src: "/images/experiences/real/medinet-habu-02.jpg", alt: entry.title, position: "50% 50%" },
+      realHero("table", "50% 50%"),
+      { type: "image", src: "/images/experiences/real/valley-of-the-kings-07.jpg", alt: entry.title, position: "50% 50%" },
     ],
   };
   // Hero slideshow — real photographs only (no AI "feel" clips), in the
@@ -334,12 +387,19 @@ export default async function ExperienceDetailPage({ params }: { params: Promise
       }
     }
   }
-  const heroMedia = heroPhotos;
+  const LONG_SIGNATURE = new Set([
+    "thirty-days-in-the-desert",
+    "initiation-to-power",
+    "isis-and-osiris-honeymoon",
+    "like-an-eagle",
+    "ancient-journey",
+  ]);
+  const heroMedia = LONG_SIGNATURE.has(slug) && HERO_MEDIA[slug] ? HERO_MEDIA[slug] : heroPhotos;
 
   // Short "feel" clips shown as their own tiles inside the gallery mosaic.
   const GALLERY_VIDEOS: Record<
     string,
-    { video: string; poster: string; caption: string; alt?: string }[]
+    { video: string; poster: string; caption: string; alt?: string; lead?: boolean }[]
   > = {
     // The under-the-stars and desert clips lead the gallery — no temple drive.
     "private-desert-safari": [
@@ -397,9 +457,12 @@ export default async function ExperienceDetailPage({ params }: { params: Promise
     "nubian-village-aswan-boat": nileGallery,
     "hurghada-museum-souq-evening": templeGallery,
     "coast-road-trip-egypt": templeGallery,
-    "thirty-days-in-the-desert": [
-      { video: "/videos/desert/desert-camp.mp4", poster: "/videos/desert/desert-camp-poster.jpg", caption: "Your camp in the sand, far from everything." },
-      { video: "/videos/temple/table.mp4", poster: "/videos/temple/table-poster.jpg", caption: "A table set in the wild." },
+    // The month is told in our real footage (lib/real-clips.ts), so no visualisations.
+    "thirty-days-in-the-desert": [],
+    "isis-and-osiris-honeymoon": [
+      // the couple, high in the gallery
+      { video: "/videos/sky/couple-balloons.mp4", poster: "/videos/sky/couple-balloons-poster.jpg", caption: "The two of you, as the balloons rise.", lead: true },
+      { video: "/videos/desert/couple-stars.mp4", poster: "/videos/desert/couple-stars-poster.jpg", caption: "Two of you, under the Milky Way.", lead: true },
     ],
   };
   const galleryVideos = GALLERY_VIDEOS[slug];
@@ -428,6 +491,13 @@ export default async function ExperienceDetailPage({ params }: { params: Promise
     "private-yacht-red-sea": g(2),
     "red-sea-boat-snorkelling": g(3),
   };
+  Object.assign(MOMENT_IMAGE, {
+    "thirty-days-in-the-desert": "/images/villas/retreat-terrace-sunset.jpg",
+    "initiation-to-power": "/images/experiences/real/luxor-temple-07.jpg",
+    "isis-and-osiris-honeymoon": "/images/experiences/real/nile-03.jpg",
+    "like-an-eagle": "/images/experiences/real/desert-car-10.jpg",
+    "ancient-journey": "/images/experiences/real/karnak-12.jpg",
+  });
   const momentImage = MOMENT_IMAGE[slug];
 
   const heroImageUrl = entry.heroImage ? `https://www.luxorrising.com${entry.heroImage}` : undefined;

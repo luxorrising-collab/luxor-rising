@@ -30,7 +30,7 @@ export type CmsExperienceItem = Pick<
   | "daySlug"
   | "dayName"
   | "dayLength"
-> & { category?: string; location?: string };
+> & { category?: string; location?: string; /** rank in "Featured", -1 if not featured */ featured?: number };
 
 // Single experiences are now fully managed in Keystatic and injected via
 // `cmsItems` — including The Crossing and Reality Hunting. Nothing is
@@ -39,15 +39,15 @@ const SINGLE_DAY: Item[] = [];
 
 const ENQUIRY: Item[] = [
   {
-    cat: ["desert", "signature"],
+    cat: ["desert","signature"],
     href: "/experiences/thirty-days-in-the-desert",
-    src: "/images/desert-dune-milky-way_jimmy-larry-7uvixXrQkfw-unsplash.jpg",
-    alt: "Desert dunes beneath the Milky Way at night near Luxor",
-    meta: "Desert & wild · Luxor, Egypt",
+    src: "/images/villas/luxor-nile-terrace.jpg",
+    alt: "A terrace over the Nile in Luxor, home for a month-long retreat",
+    meta: "Signature · Luxor & the coast, Egypt",
     title: "Thirty Days in the Desert",
-    hook: "Disappear for one month into one of the oldest ritual grounds on Earth, and return changed. A fully bespoke retreat for leaders and visionaries — every day built around your question, arranged end to end, connected to the world only when you choose.",
-    facts: [<><b>30 days</b></>, <><b>One</b> guest or party</>, <><b>Fully</b> bespoke</>],
-    badge: "By invitation",
+    hook: "A month in Egypt for the inner work: live in our apartments in Luxor and on the coast, venture into the desert, walk the temples at quiet hours — fully supported, connected when you choose, every day designed around why you came.",
+    facts: [<><b>Up to 30</b> days</>, <><b>Luxor</b> & the coast</>, <><b>Fully</b> supported</>],
+    badge: "Our hero journey",
     badgeVariant: "signature",
     priceLabel: "Investment",
     priceValue: "By application",
@@ -122,6 +122,15 @@ export default function ExperiencesClient({
   const visibleSingleDay = useMemo(
     () => singleDayWithCms.filter((i) => matches(i, filter, locs)),
     [singleDayWithCms, filter, locs]
+  );
+  const visibleFeatured = useMemo(
+    () =>
+      cmsItems
+        .filter((i) => (i.featured ?? -1) >= 0)
+        .sort((a, b) => (a.featured ?? 0) - (b.featured ?? 0))
+        .map((item) => ({ ...item, cat: [item.category || "signature"], loc: item.location || "luxor" }))
+        .filter((i) => matches(i, filter, locs)),
+    [cmsItems, filter, locs]
   );
   const visibleEnquiry = useMemo(() => ENQUIRY.filter((i) => matches(i, filter, locs)), [filter, locs]);
   const totalShown = visibleSingleDay.length + visibleEnquiry.length;
@@ -200,6 +209,25 @@ export default function ExperiencesClient({
         {`Showing ${totalShown} experience${totalShown === 1 ? "" : "s"}`}
       </div>
 
+      {visibleFeatured.length > 0 && (
+        <Reveal className={styles.sec}>
+          <div className={styles.secHead} id="signature" style={{ scrollMarginTop: "6rem" }}>
+            <h2>Signature experiences</h2>
+            <span className={styles.tag}>From €800 a day · private</span>
+          </div>
+          <p className={styles.secSub}>
+            Four days built around a feeling, not a list of places. Each one takes a whole private day,
+            with the best of Luxor and Aswan included, and your concierge shapes it around you. 20% secures your date, with free
+            cancellation until 48 hours before.
+          </p>
+          <div className={styles.grid}>
+            {visibleFeatured.map((item) => (
+              <ExperienceCard key={`featured-${item.title}`} {...item} />
+            ))}
+          </div>
+        </Reveal>
+      )}
+
       {visibleSingleDay.length > 0 && (
         <Reveal className={styles.sec}>
           <div className={styles.secHead}>
@@ -226,8 +254,8 @@ export default function ExperiencesClient({
             <span className={styles.tag}>By invitation</span>
           </div>
           <p className={styles.secSub}>
-            The rare, longer undertakings — measured in weeks, not hours. Nothing here is sold from
-            a cart. We speak first, then build the entire experience around one person.
+            The rare, longer undertakings — measured in weeks, not hours. Nothing here is sold
+            from a cart. We speak first, then build the whole journey around you.
           </p>
           <div className={styles.enqNote}>
             <b>Why this isn&apos;t a &quot;buy now&quot; button.</b> Anything at this scale is

@@ -67,3 +67,7 @@ next-env.d.ts
 # Private research (may contain internal costs) — never commit
 research_notes/
 reports/
+
+# Raw real photos/videos (originals, ~1 GB) and the local cutting-room log — never commit
+public/real23.11/
+.dev-cuts.json

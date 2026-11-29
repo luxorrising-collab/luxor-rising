@@ -5,7 +5,7 @@ import Image from "next/image";
 import styles from "./GalleryMosaic.module.css";
 import LazyClip from "./LazyClip";
 import { fillRows, fitTail, type Span } from "@/lib/gallery-fit";
-import GalleryStories from "./GalleryStories";
+import PhoneGallery from "./PhoneGallery";
 import { isPeopleVisualisation, VISUALISATION_NOTE, VISUALISATION_TAG } from "@/lib/visualisation";
 
 /** vertical: a tall 9:16 clip (gets a tall tile) · sound: spoken and subtitled, opens with sound */
@@ -66,9 +66,9 @@ export default function GalleryMosaic({ items }: { items: Item[]; /** kept for c
 
   return (
     <div className={styles.wrap}>
-      {/* phones: full-screen stories, like the hero — every moment, not just the first few */}
+      {/* phones: an Instagram-style grid; a tap opens the full-screen stories */}
       <div className={styles.phone}>
-        <GalleryStories items={items.map((g) => ({ image: g.image, video: g.video, poster: g.poster, caption: g.caption, sound: g.sound }))} />
+        <PhoneGallery items={items.map((g) => ({ image: g.image, video: g.video, poster: g.poster, caption: g.caption, sound: g.sound }))} />
       </div>
       <div className={styles.desk}>
       <div

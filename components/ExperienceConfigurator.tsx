@@ -76,6 +76,13 @@ type ExperienceConfiguratorProps = {
   hurghadaTransfer?: number;
   /** The signature gift included with this experience — shown in the summary. */
   giftFeatured?: GiftKey;
+  /** Check out as another product — e.g. "concierge-day-1d" for a signature day,
+   *  so the server prices it exactly like Design Your Day — with this experience
+   *  as the guest's pick. */
+  checkoutSlug?: string;
+  picks?: string[];
+  /** Where Stripe's "back" link returns to. */
+  cancelPath?: string;
 };
 
 export default function ExperienceConfigurator({
@@ -98,6 +105,9 @@ export default function ExperienceConfigurator({
   region = "Luxor",
   hurghadaTransfer = 150,
   giftFeatured,
+  checkoutSlug,
+  picks,
+  cancelPath,
 }: ExperienceConfiguratorProps) {
   const giftIcon = giftFeatured ? GIFTS.find((g) => g.key === giftFeatured)?.Icon : undefined;
   // The evocative title leads (uniqueness); the place name labels it (clarity).
@@ -174,8 +184,10 @@ export default function ExperienceConfigurator({
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-          name,
-          slug,
+          name: checkoutSlug ? `${name} · Signature day` : name,
+          slug: checkoutSlug || slug,
+          picks,
+          cancelPath,
           mode: pay,
           guests: group,
           seaTransfer: !!hurgAdd,

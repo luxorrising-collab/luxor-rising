@@ -133,6 +133,12 @@ export default async function ExperienceDetailPage({ params }: { params: Promise
   // Enquiry retreats keep their enquiry flow; the paused standalone Red Sea boats
   // would keep their own single-experience checkout.
   const isLuxorFunnel = !isEnquiry && (!isRedSea || slug === "hurghada-to-luxor-crossing");
+  // Signature days sold directly on their own page: one day, booked right here
+  // (charged as a one-day Signature day, so the price, the payment rules, the
+  // concierge brief and the emails are exactly Design Your Day's).
+  const DIRECT_SIGNATURE = new Set(["initiation-to-power"]);
+  const directSig = DIRECT_SIGNATURE.has(slug);
+  const funnel = isLuxorFunnel && !directSig;
   // A short, clean label for the funnel copy ("Make X part of your day") — trim
   // any "— subtitle" so long product names read naturally.
   const shortName = (entry.name || entry.title).split(/\s[—–-]\s/)[0].trim();
@@ -595,8 +601,8 @@ export default async function ExperienceDetailPage({ params }: { params: Promise
     <>
       <JsonLd data={JSON_LD} />
       <Nav
-        ctaHref={isLuxorFunnel ? "/concierge-day" : "#book"}
-        ctaLabel={isLuxorFunnel ? "Design your day" : isEnquiry ? "Enquire" : "Reserve"}
+        ctaHref={funnel ? "/concierge-day" : "#book"}
+        ctaLabel={funnel ? "Design your day" : isEnquiry ? "Enquire" : "Reserve"}
       />
 
       <ExperienceTemplate
@@ -607,13 +613,13 @@ export default async function ExperienceDetailPage({ params }: { params: Promise
         heroEyebrow={entry.heroEyebrow}
         heroImage={entry.heroImage ?? ""}
         heroMedia={heroMedia}
-        hidePrice={isLuxorFunnel}
+        hidePrice={funnel}
         heroPrice={
           isLuxorFunnel
             ? {
-                label: "Included in a private day from",
+                label: directSig ? "Your private day, from" : "Included in a private day from",
                 amount: experienceFrom(slug).price,
-                note: "· transfer included",
+                note: directSig ? "· everything included" : "· transfer included",
               }
             : undefined
         }
@@ -626,8 +632,8 @@ export default async function ExperienceDetailPage({ params }: { params: Promise
               }
             : undefined
         }
-        heroCtaLabel={isLuxorFunnel ? "Design your day →" : undefined}
-        heroCtaHref={isLuxorFunnel ? "/concierge-day" : "#book"}
+        heroCtaLabel={directSig ? "Reserve this day →" : funnel ? "Design your day →" : undefined}
+        heroCtaHref={funnel ? "/concierge-day" : "#book"}
         addToDay={isLuxorFunnel ? { slug, name: shortName } : undefined}
         viewItem={{ id: slug, name: shortName, price: isLuxorFunnel ? experienceFrom(slug).price : basePrice }}
         glanceLead={entry.glanceLead}
@@ -646,17 +652,19 @@ export default async function ExperienceDetailPage({ params }: { params: Promise
         }))}
         galleryVideos={galleryVideos}
         realClips={REAL_BY_EXPERIENCE[slug]}
-        bookEyebrow={isLuxorFunnel ? "Design your day" : entry.bookEyebrow}
-        bookTitle={isLuxorFunnel ? `Make ${shortName} part of your day` : entry.bookTitle}
+        bookEyebrow={directSig ? "Reserve" : funnel ? "Design your day" : entry.bookEyebrow}
+        bookTitle={directSig ? `Reserve ${shortName}` : funnel ? `Make ${shortName} part of your day` : entry.bookTitle}
         bookLead={
-          isLuxorFunnel
+          directSig
+            ? "One private day, everything included. Choose your date and how many of you are coming, and your concierge takes it from there."
+            : funnel
             ? `Make ${shortName} part of your day. Choose what you'd love to see, and your concierge plans the rest — the order, the timing, the car and every detail, arranged end to end. You see the price as you build.`
             : entry.bookLead
         }
-        bookNote={isLuxorFunnel ? undefined : entry.bookNote || undefined}
-        preBook={isLuxorFunnel ? <DayHoldSlideshow cards={stripCards} /> : undefined}
+        bookNote={funnel || directSig ? undefined : entry.bookNote || undefined}
+        preBook={funnel ? <DayHoldSlideshow cards={stripCards} /> : undefined}
         postContent={
-          isLuxorFunnel ? (
+          funnel ? (
             <TakenCareOfSection
               title={`Everything about ${shortName}, handled`}
               items={entry.takenCareOf.map((t) => ({ title: t.title, note: t.note || undefined }))}
@@ -664,7 +672,31 @@ export default async function ExperienceDetailPage({ params }: { params: Promise
           ) : undefined
         }
         configurator={
-          isLuxorFunnel ? (
+          directSig ? (
+            <ExperienceConfigurator
+              name={entry.name || entry.title}
+              slug={slug}
+              basePrice={pricingRules?.dayRate ?? 800}
+              maxGuests={4}
+              groupSupplement={(pricingRules?.groupSupplement ?? []).map((t) => ({
+                minGuests: t.minGuests ?? 0,
+                extraPerGuest: t.extraPerDay ?? 0,
+              }))}
+              depositPercent={pricingRules?.depositPercent ?? 20}
+              glanceIncludes={entry.glanceIncludes}
+              includeItems={entry.takenCareOf.map((t) => ({ title: t.title, note: t.note || undefined }))}
+              feelText={entry.glanceIncludes}
+              socialProof={socialProof}
+              image={entry.heroImage || undefined}
+              title={entry.title || undefined}
+              region="Luxor or on the coast"
+              hurghadaTransfer={0}
+              giftFeatured={resolveGift(entry.signatureGift, entry.category)}
+              checkoutSlug="concierge-day-1d"
+              picks={[slug]}
+              cancelPath={`/experiences/${slug}#book`}
+            />
+          ) : funnel ? (
             <DesignYourDayCta price={experienceFrom(slug).price} />
           ) : isEnquiry ? (
             <div className="wrap-narrow" style={{ paddingTop: "1.5rem" }}>
@@ -717,7 +749,7 @@ export default async function ExperienceDetailPage({ params }: { params: Promise
         valueStackRows={entry.valueStackRows.map((r) => ({ label: r.label, price: r.price }))}
         valueStackTotal={entry.valueStackTotal}
         showAssembledTotal={showAssembledTotal}
-        basePrice={basePrice}
+        basePrice={directSig ? (pricingRules?.dayRate ?? 800) : basePrice}
         priceNote={entry.priceNote}
         pricePerPerson={entry.pricePerPerson || undefined}
         faq={entry.faq.map((f) => ({ q: f.question, a: f.answer }))}

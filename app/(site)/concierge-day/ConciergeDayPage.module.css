@@ -1921,6 +1921,26 @@
   position: relative;
   z-index: 3;
 }
+/* "Book alone · from €165" / "Reserve as a Signature day" — the card's own way in */
+.expBook {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.62rem 0.95rem;
+  border-radius: 2px;
+  background: var(--color-gold);
+  color: var(--color-ink);
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background 0.2s, color 0.2s;
+}
+.expBook:hover {
+  background: #fff;
+  color: var(--color-ink);
+}
 .expActions .expReadBtn {
   margin-top: 0;
 }
@@ -2041,4 +2061,52 @@
   margin: 0 auto 1.1rem;
   background: var(--color-gold, #c9a063);
   opacity: 0.6;
+}
+
+/* ── Two ways in: a whole day, or one experience on its own ── */
+.anchor {
+  display: block;
+  position: relative;
+  top: -5rem;
+  visibility: hidden;
+}
+
+/* The card's two ways in, side by side and the same size: book it, or add it
+   to the day; "Read more" on its own line under them. */
+.expActions {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: stretch;
+  gap: 0.5rem;
+}
+.expActions > .expBook,
+.expActions > button:not(.expReadBtn) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  padding: 0.55rem 0.6rem;
+  border-radius: 2px;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  line-height: 1.25;
+  text-align: center;
+  white-space: normal;
+}
+.expActions > button:not(.expReadBtn) {
+  border: 1px solid rgba(229, 212, 170, 0.75);
+}
+.expActions > .expReadBtn {
+  grid-column: 1 / -1;
+  justify-self: start;
+}
+/* phones: one swipeable row of hero cards, Medinet Habu first */
+@media (max-width: 560px) {
+  .holdGrid {
+    display: none;
+  }
+  .holdStrip {
+    display: block;
+  }
 }

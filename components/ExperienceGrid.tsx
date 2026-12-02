@@ -46,6 +46,8 @@ export type ExperienceCardData = {
   tiers?: string[];
   /** Selling-point chips (icon + short label) shown on the card face. */
   features?: { icon: React.ReactNode; label: string }[];
+  /** Book it: alone (with its price) or straight into a day. */
+  book?: { label: string; href: string };
 };
 
 /**
@@ -347,6 +349,11 @@ function ExpCard({
           )}
         </div>
         <div className={styles.expActions}>
+          {e.book && (
+            <Link className={styles.expBook} href={e.book.href} prefetch={false} tabIndex={clone ? -1 : undefined}>
+              {e.book.label}
+            </Link>
+          )}
           {/* Add to the visitor's day: in the text area, never over the labels or the clip. */}
           {e.slug && (
             <AddToDay slug={e.slug} name={e.place || e.h} variant="pill" tabIndex={clone ? -1 : undefined} />

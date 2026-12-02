@@ -8,7 +8,12 @@ import { SiteFooter as FullFooter } from "@/components/FooterServer";
 import { FOOTER_COLUMNS } from "@/components/mainNav";
 import Reveal from "@/components/Reveal";
 import Faq from "@/components/Faq";
-import DayConfigurator, { type ExpSupplementTier } from "@/components/DayConfigurator";
+import type { ExpSupplementTier } from "@/components/DayConfigurator";
+import DepthChooser from "@/components/DepthChooser";
+import { buildDepths } from "@/lib/reserve-depths";
+import { reserveHref, singleFrom } from "@/lib/single-experience";
+import { dayTotal, lightTotal, LIGHT_DAY_RATE, ORIGINAL_DAY_RATE } from "@/lib/pricing-math";
+import { experienceFrom } from "@/lib/experience-cards";
 import JsonLd from "@/components/JsonLd";
 import GalleryMosaic from "@/components/GalleryMosaic";
 import ValueStack from "@/components/ValueStack";
@@ -356,7 +361,32 @@ export default async function ConciergeDayPage() {
       summary: SUMMARY[slug],
       care: (entry.takenCareOf ?? []).map((t) => ({ title: t.title, note: t.note || undefined })),
     }));
-  const expCards = await withPreviews(buildConciergeDayCards({ cmsExperiences: page?.experiences, experiences }));
+  const singleRules = {
+    lightDayRate: pricingRules?.lightDayRate ?? undefined,
+    groupSupplement: (pricingRules?.groupSupplement ?? []).map((t) => ({
+      minGuests: t.minGuests ?? 0,
+      extraPerDay: t.extraPerDay ?? 0,
+    })),
+  };
+  // The 1-day price for two guests on each depth, for the booking posters.
+  const gs = singleRules.groupSupplement;
+  const forTwo = {
+    adventure: lightTotal(1, 2, pricingRules?.lightDayRate ?? LIGHT_DAY_RATE),
+    original: dayTotal(1, 2, ORIGINAL_DAY_RATE, [], gs),
+    signature: dayTotal(1, 2, pricingRules?.dayRate ?? 800, [], gs),
+  };
+  const bookFor = (slug: string) => {
+    const from = singleFrom(slug, singleRules);
+    const href = reserveHref(slug);
+    if (from != null) return { href, label: `Book alone · from €${from}` };
+    const tier = experienceFrom(slug).tier;
+    return { href, label: `Reserve as ${tier === "Signature" ? "a" : "an"} ${tier} day →` };
+  };
+  // The four whole Signature days have their own block above: not repeated here.
+  const sigSlugs = new Set(Object.keys(FOR_WHOM));
+  const expCards = (await withPreviews(buildConciergeDayCards({ cmsExperiences: page?.experiences, experiences })))
+    .filter((c) => !c.slug || !sigSlugs.has(c.slug))
+    .map((c) => (c.slug ? { ...c, book: bookFor(c.slug) } : c));
   // The same cards for the phone slideshow, in the order that sells the day:
   // Medinet Habu, Karnak, the felucca, the Valley of the Kings, then the rest.
   const STRIP_FIRST = [
@@ -612,7 +642,7 @@ export default async function ConciergeDayPage() {
     // "What your day feels like" + "What your day can hold" merged into one:
     // the rewritten feel copy, then the experiences themselves as the proof of it.
     dream: (
-      <section key="dream" style={{ background: "var(--color-paper)", paddingBottom: "clamp(1.6rem, 3vw, 2.6rem)" }}>
+      <section key="dream" id="experiences" style={{ background: "var(--color-paper)", paddingBottom: "clamp(1.6rem, 3vw, 2.6rem)", scrollMarginTop: "4.5rem" }}>
         <div className="wrap">
           <Reveal className="center">
             <span className="eyebrow">{page?.dreamEyebrow}</span>
@@ -647,6 +677,7 @@ export default async function ConciergeDayPage() {
           <SignatureBlock cards={signatureCards} from={TIER_FROM.Signature} socialProof={socialProof} />
         </div>
         {/* desktop & tablet: the grid; phones: one swipeable row, the key days first */}
+        <span id="single" className={styles.anchor} aria-hidden />
         <div className={`wrap ${styles.holdGrid}`}>
           <ExperienceGrid cards={expCards} initial={6} />
         </div>
@@ -692,47 +723,15 @@ export default async function ConciergeDayPage() {
     // Merged into the "dream" / "What your day feels like" position above.
     experiences: null,
     builder: (
-      <section key="builder" id="design" style={{ background: "var(--color-paper)", paddingBottom: 0, scrollMarginTop: "4.5rem" }}>
+      <section key="builder" id="design" style={{ background: "var(--color-paper)", scrollMarginTop: "4.5rem" }}>
         {/* "Design your day" links land exactly here, even as the page above settles */}
         <HashLanding id="design" />
         <div className="wrap">
-          <div className="center" style={{ marginBottom: "2.2rem" }}>
-            <span className="eyebrow">Design your day</span>
-            <h2 className="display">Shape it, see the price, claim it.</h2>
-            <p className="lead" style={{ marginTop: ".6rem" }}>
-              A minute to build. The more days you spend with us, the more we include — and the
-              better the value.
-            </p>
-          </div>
-          <DayConfigurator
-            dayRate={pricingRules?.dayRate ?? 800}
-            volumeDiscount={(pricingRules?.volumeDiscount ?? []).map((t) => ({
-              minDays: t.minDays ?? 0,
-              discountPercent: t.discountPercent ?? 0,
-            }))}
-            groupSupplement={(pricingRules?.groupSupplement ?? []).map((t) => ({
-              minGuests: t.minGuests ?? 0,
-              extraPerDay: t.extraPerDay ?? 0,
-            }))}
-            depositPercent={pricingRules?.depositPercent ?? 20}
-            lightDayRate={pricingRules?.lightDayRate ?? 330}
-            images={builderImages}
-            priceTable={alaCartePrices}
-            brandTable={alaCarteBrands}
-            supplementTable={alaCarteSupplements}
+          <DepthChooser
+            depths={buildDepths(page, pricingRules)}
+            forTwo={forTwo}
             socialProof={socialProof}
-            whatsappNumber={settings?.whatsappNumber || ""}
-            cards={page?.cards}
-            expTitles={Object.fromEntries(experiences.map((x) => [x.slug, String(x.entry.title ?? "").trim()]))}
-            expPreviews={Object.fromEntries(
-              experiences.map((x) => [x.slug, String(x.entry.hook ?? "").replace(/\s+/g, " ").trim()]),
-            )}
-            dayFlow={(page?.dayJourney ?? [])
-              .filter((d) => d.time)
-              .map((d) => ({ h: d.time, sub: d.subtitle || undefined, p: d.label || undefined }))}
-            dayFlowNotes={(page?.dayFlowNotes ?? [])
-              .filter((n) => n.h)
-              .map((n) => ({ h: n.h, p: n.p }))}
+            depositPercent={pricingRules?.depositPercent ?? 20}
           />
         </div>
       </section>

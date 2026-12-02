@@ -228,6 +228,7 @@ export default async function MedinetHabuPage() {
         }}
         heroCtaLabel="Design your day →"
         heroCtaHref="/concierge-day"
+        heroReserve={{ label: "Reserve this experience →", href: "/concierge-day/reserve?single=medinet-habu" }}
         addToDay={{ slug: "medinet-habu", name: "Medinet Habu" }}
         viewItem={{ id: SLUG, name: "Medinet Habu", price: experienceFrom(SLUG).price }}
         heroImage={entry.heroImage ?? ""}
@@ -247,7 +248,7 @@ export default async function MedinetHabuPage() {
         bookTitle="Make Medinet Habu part of your day"
         bookLead="Make Medinet Habu part of your day. Choose what you'd love to see, and your concierge plans the rest — the order, the timing, the car and every detail, arranged end to end. You see the price as you build."
         bookNote={undefined}
-        configurator={<DesignYourDayCta />}
+        configurator={<DesignYourDayCta slug="medinet-habu" name="Medinet Habu" image="/images/experiences/medinet-habu-hero.jpg" />}
         valueStackRows={entry.valueStackRows.map((r) => ({ label: r.label, price: r.price }))}
         valueStackTotal={entry.valueStackTotal}
         showAssembledTotal={showAssembledTotal}

@@ -1,4 +1,4 @@
-import { resolvePicks, picksLine } from "@/lib/day-names";
+import { getDayCatalogue, resolvePicks, picksLine } from "@/lib/day-names";
 import Stripe from "stripe";
 import { getSupabaseAdmin } from "@/lib/supabase/server";
 import {
@@ -9,6 +9,7 @@ import {
 } from "@/lib/email";
 import { SITE_URL } from "@/lib/email-template";
 import { getEurRates } from "@/lib/fx";
+import { summarizeOrder } from "@/lib/order-summary";
 
 // Stripe SDK + raw-body signature verification need the Node runtime.
 export const runtime = "nodejs";
@@ -103,7 +104,17 @@ export async function POST(req: Request) {
   const preferences = md.preferences || "";
   // The guest's picks, resolved to the same canonical names as on the site.
   const picks = await resolvePicks((md.picks || "").split(",").filter(Boolean));
-  const experiences = picks.map((p) => p.name);
+  // The order, summed up once for every email: a day or one experience on its
+  // own, the depth, the days, the whole Signature days, each experience marked.
+  const order = summarizeOrder({
+    slug: md.slug || "",
+    productName,
+    picks,
+    single: md.single === "1",
+    singleDepth: md.single_depth || undefined,
+    names: Object.fromEntries(Object.values(await getDayCatalogue()).map((x) => [x.slug, x.name])),
+  });
+  const experiences = order.experiences.length ? order.experiences : picks.map((p) => p.name);
   const payMode = md.mode === "deposit" || md.mode === "local" ? md.mode : "full";
   const amountCents = session.amount_total ?? null;
   const fullTotalCents = md.full_total_cents ? parseInt(md.full_total_cents, 10) || null : null;
@@ -156,7 +167,7 @@ export async function POST(req: Request) {
     currency: session.currency || "eur",
     pay_mode: payMode,
     payment_status: "paid",
-    notes: [preferences, experiences.length ? `Your experiences: ${picksLine(picks)}` : ""].filter(Boolean).join("\n") || null,
+    notes: [`Order: ${order.title}`, preferences, picks.length ? `Your experiences: ${picksLine(picks)}` : ""].filter(Boolean).join("\n") || null,
     stripe_customer_id: stripeCustomerId,
     stripe_payment_method_id: paymentMethodId,
     balance_cents: balanceCents ?? 0,
@@ -194,6 +205,8 @@ export async function POST(req: Request) {
       : `${SITE_URL}/experiences/${md.slug}`
     : undefined;
   const conciergeDays = conciergeMatch ? parseInt(conciergeMatch[2], 10) || undefined : undefined;
+  // a single experience carries its own depth (Adventure / Original / Signature)
+  const orderTier = tier ?? order.tier;
 
   // Emails are best-effort — never fail the webhook over them.
   const amountEur = amountCents != null ? Math.round(amountCents / 100) : undefined;
@@ -214,7 +227,7 @@ export async function POST(req: Request) {
       payMode,
       preferences: preferences || undefined,
       experiences,
-      tier,
+      tier: orderTier,
       // Tell the guest the balance auto-charges only when we actually scheduled it.
       balanceAutoCharge: scheduleBalance,
       fx,
@@ -234,7 +247,8 @@ export async function POST(req: Request) {
     balanceEur,
     fx,
     days: conciergeDays,
-    tier,
+    tier: orderTier,
+    order,
   });
 
   // Owner notification — so the master accounts hear about every order.
@@ -253,6 +267,7 @@ export async function POST(req: Request) {
     customerPhone: phone ?? undefined,
     preferences: preferences || undefined,
     experiences,
+    order,
   });
 
   return new Response("ok", { status: 200 });

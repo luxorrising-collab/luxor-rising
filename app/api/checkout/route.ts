@@ -32,6 +32,8 @@ type Body = {
   date?: string;
   cancelPath?: string;
   preferences?: string;
+  single?: boolean; // one experience booked alone from Design Your Day
+  singleDepth?: string; // the depth it is booked at: Adventure / Original / Signature
 };
 
 export async function POST(req: Request) {
@@ -52,7 +54,8 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: "Bad request." }, { status: 400 });
   }
 
-  const { name, slug, guests, date, cancelPath, preferences, photo, hurg, seaTransfer } = body;
+  const { name, slug, guests, date, cancelPath, preferences, photo, hurg, seaTransfer, single, singleDepth } = body;
+  const depthOk = singleDepth === "Adventure" || singleDepth === "Original" || singleDepth === "Signature" ? singleDepth : undefined;
   const mode: PayMode = isPayMode(body.mode) ? body.mode : "full";
   // The guest's picks ("add to my day"), validated against the canonical list.
   const picks = await resolvePicks((body as { picks?: unknown }).picks);
@@ -64,7 +67,7 @@ export async function POST(req: Request) {
   // Authoritative price: recomputed on the server from the product + chosen
   // options. The browser's amount is never trusted — this is what prevents a
   // tampered request from paying less than the real price.
-  const quote = await quoteBooking({ slug, guests: guests ?? 1, photo: !!photo, hurg: !!hurg, seaTransfer: !!seaTransfer });
+  const quote = await quoteBooking({ slug, guests: guests ?? 1, photo: !!photo, hurg: !!hurg, seaTransfer: !!seaTransfer, single: !!single, singleDepth: depthOk });
   if (!quote) {
     return NextResponse.json(
       { error: "That option isn't available to book online. Please send us an enquiry." },
@@ -175,6 +178,10 @@ export async function POST(req: Request) {
         preferences: (preferences || "").slice(0, 480),
         // the picks as slugs (the webhook resolves the same canonical names)
         picks: picks.map((p) => p.slug).join(",").slice(0, 490),
+        // one experience booked on its own, and its depth (the order emails
+        // read the booking from these, with the slug and the picks)
+        single: single ? "1" : "",
+        single_depth: single ? (depthOk ?? "") : "",
       },
       // {CHECKOUT_SESSION_ID} is substituted by Stripe on redirect — it lets the
       // confirmation page retrieve the real, paid amount server-side for analytics.

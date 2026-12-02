@@ -152,6 +152,10 @@ export type ExperienceTemplateProps = {
   /** Override the primary hero CTA (label + target). */
   heroCtaLabel?: string;
   heroCtaHref?: string;
+  /** A second hero action beside the main one (e.g. reserve this experience on its own). */
+  heroReserve?: { label: string; href: string };
+  /** Put "Add to my day" before heroReserve (whole days: Reserve · Add · Design). */
+  heroAddFirst?: boolean;
   /** Show "+ Add to my day" (the site-wide basket) in place of "Why it matters". */
   addToDay?: { slug: string; name: string };
   /** view_item for analytics and dynamic remarketing (id = the feed row's ID). */
@@ -233,6 +237,8 @@ export default function ExperienceTemplate({
   heroLabels,
   heroCtaLabel,
   heroCtaHref = "#book",
+  heroReserve,
+  heroAddFirst = false,
   addToDay,
   viewItem,
   postContent,
@@ -335,11 +341,21 @@ export default function ExperienceTemplate({
             <Link href={heroCtaHref} className="btn btn-primary btn-lg">
               {heroCtaLabel ?? (isEnquiry ? "Request an invitation →" : "Reserve this experience →")}
             </Link>
+            {!heroAddFirst && heroReserve && (
+              <Link href={heroReserve.href} className="btn btn-ghost btn-lg">
+                {heroReserve.label}
+              </Link>
+            )}
             {addToDay ? (
               <AddToDay slug={addToDay.slug} name={addToDay.name} variant="hero" />
             ) : (
               <Link href="#content" className="btn btn-ghost btn-lg">
                 Why it matters
+              </Link>
+            )}
+            {heroAddFirst && heroReserve && (
+              <Link href={heroReserve.href} className="btn btn-ghost btn-lg">
+                {heroReserve.label}
               </Link>
             )}
           </div>

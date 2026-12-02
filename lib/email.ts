@@ -1,3 +1,5 @@
+import { TIER_LABEL, type OrderSummary } from "@/lib/order-summary";
+import { isSiteVisit } from "@/lib/single-experience";
 import { Resend } from "resend";
 import { esc, renderEmail, SITE_URL, type SummaryRow } from "./email-template";
 import {
@@ -207,11 +209,29 @@ export async function sendEnquiryEmails(enq: EnquiryEmail): Promise<void> {
   }
 }
 
-/**
- * Notify the owner inbox(es) of a new paid booking. Reply goes to the guest.
- * Best-effort — never throws (must not fail the webhook).
- */
-export async function sendOrderNotification(o: {
+// The order in rows: what kind of booking, the depth and the days.
+function orderRows(order?: OrderSummary): SummaryRow[] {
+  if (!order || order.kind === "product") return [];
+  const rows: SummaryRow[] = [
+    { label: "Booking", value: order.kind === "single" ? (order.wholeAlone ? "One experience on its own · a whole day" : "One experience on its own") : "Design Your Day" },
+  ];
+  if (order.tier) rows.push({ label: "Depth", value: TIER_LABEL[order.tier] });
+  if (order.kind === "day" && order.days) rows.push({ label: "Days", value: String(order.days) });
+  return rows;
+}
+// The whole Signature days in the order, each with what it already holds.
+function wholeDaySections(order?: OrderSummary): { title: string; items: string[] }[] {
+  if (!order?.wholeDays.length) return [];
+  return [
+    {
+      title: order.wholeDays.length > 1 ? "Whole Signature days" : "Whole Signature day",
+      items: order.wholeDays.map((w) => (w.holds.length ? `${w.name} — holds ${w.holds.join(", ")}` : w.name)),
+    },
+  ];
+}
+
+/** A paid booking, as the owners' notification reads it. */
+export type OrderNotification = {
   productName: string;
   tripDate?: string;
   guests?: number;
@@ -226,13 +246,16 @@ export async function sendOrderNotification(o: {
   customerPhone?: string;
   preferences?: string;
   experiences?: string[];
-}): Promise<void> {
-  const resend = client();
-  if (!resend) return;
-  const c = await serviceConfig();
+  /** The order, summed up (what, depth, days, whole days, each experience marked). */
+  order?: OrderSummary;
+};
 
+/** The owners' notification itself (subject, HTML, text) — also used to preview it. */
+export function buildOrderNotification(o: OrderNotification): { subject: string; html: string; text: string } {
   const isDeposit = hasBalance(o.payMode);
-  const rows: SummaryRow[] = [{ label: "Experience", value: o.productName }];
+  const title = o.order?.title || o.productName;
+  const rows: SummaryRow[] = [{ label: "Booked", value: title }];
+  rows.push(...orderRows(o.order));
   if (o.tripDate) rows.push({ label: "Date", value: o.tripDate });
   if (o.guests) rows.push({ label: "Guests", value: String(o.guests) });
   if (o.totalEur != null) rows.push({ label: "Total", value: `€${o.totalEur}` });
@@ -249,23 +272,30 @@ export async function sendOrderNotification(o: {
   });
 
   const ownerSections = [
+    ...wholeDaySections(o.order),
     ...(o.experiences?.length ? [{ title: "Their experiences", items: o.experiences }] : []),
     ...(choiceItems(o.preferences).length ? [{ title: "Their choices", items: choiceItems(o.preferences) }] : []),
   ];
   const sections = ownerSections.length ? ownerSections : undefined;
 
   const html = renderEmail({
-    preheader: `New booking — ${o.productName}${o.tripDate ? ` · ${o.tripDate}` : ""}`,
+    preheader: `New booking — ${title}${o.tripDate ? ` · ${o.tripDate}` : ""}`,
     eyebrow: "New booking",
-    heading: `New booking — ${o.productName}`,
-    intro: ["A new booking was paid on the website. Reply to reach the guest."],
+    heading: `New booking — ${title}`,
+    intro: [
+      "A new booking was paid on the website. Reply to reach the guest. Ahmed has his brief, and the guest has their confirmation.",
+      ...(o.order?.kind === "single" && o.order.wholeAlone
+        ? ["A whole day booked on its own: collected at the guest's hotel, the transfer included."]
+        : []),
+    ],
     summary: { title: "Order", rows },
     sections,
     signoff: ["— Luxor Rising"],
   });
 
   const text = [
-    `New booking — ${o.productName}`,
+    `New booking — ${title}`,
+    ...orderRows(o.order).map((r) => `${r.label}: ${r.value}`),
     o.tripDate ? `Date: ${o.tripDate}` : "",
     o.guests ? `Guests: ${o.guests}` : "",
     o.totalEur != null ? `Total: €${o.totalEur}` : "",
@@ -274,18 +304,32 @@ export async function sendOrderNotification(o: {
       ? `${balanceLabel(o.payMode, o.balanceAutoCharge, o.tripDate)}: ${balanceValue(o.payMode, o.balanceEur, o.fx)}`
       : "",
     `Guest: ${[o.customerName, o.customerEmail, o.customerPhone].filter(Boolean).join(" · ")}`,
+    ...wholeDaySections(o.order).map((s) => `\n${s.title}:\n${s.items.map((x) => `· ${x}`).join("\n")}`),
     o.experiences?.length ? `\nTheir experiences:\n${o.experiences.map((x) => `· ${x}`).join("\n")}` : "",
     o.preferences ? `\nTheir choices:\n${o.preferences}` : "",
   ]
     .filter(Boolean)
     .join("\n");
 
+  const subject = `New booking — ${title}${o.tripDate ? ` · ${o.tripDate}` : ""}${o.totalEur != null ? ` · €${o.totalEur}` : ""}`;
+  return { subject, html, text };
+}
+
+/**
+ * Notify the owner inbox(es) of a new paid booking. Reply goes to the guest.
+ * Best-effort — never throws (must not fail the webhook).
+ */
+export async function sendOrderNotification(o: OrderNotification): Promise<void> {
+  const resend = client();
+  if (!resend) return;
+  const c = await serviceConfig();
+  const { subject, html, text } = buildOrderNotification(o);
   try {
     await resend.emails.send({
       from: c.from,
       to: c.owners,
       replyTo: o.customerEmail || c.replyTo,
-      subject: `New booking — ${o.productName}${o.tripDate ? ` · ${o.tripDate}` : ""}`,
+      subject,
       text,
       html,
     });
@@ -453,8 +497,40 @@ const INCLUDED_ADVENTURE: string[] = [
   `Free cancellation until ${FREE_CANCEL_HOURS} hours before`,
 ];
 
+// Original: fully hosted, every entry; an Egyptologist and insider access on
+// request, arranged locally; tips paid locally (the Original day card).
+const INCLUDED_ORIGINAL: string[] = [
+  "Private to your group — never shared with strangers",
+  "Fully hosted by your concierge, with private moments along the way",
+  "Every entry ticket for the sites you visit, arranged for you",
+  "Insider access and a licensed Egyptologist on request — arranged locally by your concierge",
+  "Hotel or villa pickup and drop-off",
+  "Your concierge reachable all day, so you never have a decision to make",
+  "Tips handled by your concierge, paid locally",
+  `Free cancellation until ${FREE_CANCEL_HOURS} hours before`,
+];
+
+// Signature: insider access, your Egyptologist when you wish, private space and
+// time, tips settled (the Signature day card).
+const INCLUDED_SIGNATURE: string[] = [
+  "Private to your group — never shared with strangers",
+  "Insider access, and your licensed Egyptologist whenever you wish",
+  "Every entry ticket, permit and reservation arranged for you",
+  "Private space and time in the temples, timed for the quiet and the light",
+  "Hotel or villa pickup and drop-off",
+  "Your concierge reachable all day, so you never have a decision to make",
+  "Tips settled — nothing to carry",
+  `Free cancellation until ${FREE_CANCEL_HOURS} hours before`,
+];
+
 const includedFor = (tier?: string): string[] =>
-  tier === "adventure" ? INCLUDED_ADVENTURE : INCLUDED;
+  tier === "adventure"
+    ? INCLUDED_ADVENTURE
+    : tier === "original"
+      ? INCLUDED_ORIGINAL
+      : tier === "signature"
+        ? INCLUDED_SIGNATURE
+        : INCLUDED;
 
 // Turn the "1 days · 2 guests · Journey: … · Evening: …" preferences string into
 // clean bullet items, dropping the day/guest counts already shown in the summary.
@@ -791,7 +867,38 @@ export type AhmedBrief = {
   tier?: "signature" | "original" | "adventure"; // which Design-Your-Day package
   notes?: string; // any extra concierge notes
   sample?: boolean; // a clearly-labelled sample (not a real booking)
+  order?: OrderSummary; // the order, summed up (single experience, whole days…)
 };
+
+// One experience on its own, at its depth: what Ahmed delivers, in the words of
+// the checkout (the single-experience panel), kept to what applies to one place.
+function singleIncluded(order: OrderSummary): string[] {
+  const s = order.single;
+  if (!s) return [];
+  const site = isSiteVisit(s.slug);
+  const tier = order.tier ?? "adventure";
+  return [
+    order.wholeAlone
+      ? "A whole private day: collected at the guest's hotel, door to door, the transfer included — the car stays all day"
+      : "Collected in Luxor, from the hotel or Nile boat, and driven back",
+    "You beside the guests, start to finish",
+    site ? `The entry to ${s.name}, included — at the quiet hour` : `Everything for ${s.name}, arranged and included`,
+    ...(tier === "adventure"
+      ? ["At the guests' own pace", "NOTE: tips and anything more are chosen on the day and paid locally by the guest — not included"]
+      : tier === "original"
+        ? [
+            "Fully hosted, with private moments",
+            ...(site ? ["Insider access & a licensed Egyptologist on request — arranged locally, paid by the guest"] : []),
+            "Tips: paid locally by the guest",
+          ]
+        : [
+            ...(site
+              ? ["Insider access, and a licensed Egyptologist whenever the guest wishes", "Private space and time, timed for the quiet and the best light"]
+              : ["Private, for the group alone, timed for the best light"]),
+            "Tips settled — the guest carries nothing",
+          ]),
+  ];
+}
 
 const TRANSFER_RE = /transfer|transport|airport|hurghada|shuttle|drive|pick[\s-]?up from/i;
 
@@ -829,7 +936,10 @@ function originalIncluded(hasTransfer: boolean, guests?: number): string[] {
     "Every great temple & tomb of both banks — the order agreed with the guest",
     `All monument entry tickets for ${g} — nothing paid locally`,
     "A private felucca on the Nile and a trip into the desert",
-    "Your own licensed Egyptologist at the sites",
+    "Insider access & a licensed Egyptologist on request — arranged locally, paid by the guest",
+    "Local food stops and private moments along the way",
+    "A gift from you, the concierge, for the guest",
+    "Tips: paid locally by the guest",
     hasTransfer ? "Hurghada / Marsa Alam door-to-door transfer — the car stays all day" : "",
     "Private, air-conditioned transfers throughout",
     "Every reservation, timing & fast-track entry, arranged in advance",
@@ -857,7 +967,7 @@ function conciergeIncluded(days: number, hasTransfer: boolean, guests?: number):
   const g = guests ? `${guests} guest${guests > 1 ? "s" : ""}` : "the guests";
   return [
     "A full meal plus up to three hand-picked local food & coffee stops each day — where locals actually eat",
-    "Your own licensed Egyptologist — every day",
+    "Your own licensed Egyptologist — every day, whenever the guest wishes",
     `All monument entry tickets for ${g}`,
     hasTransfer ? "Hurghada hotel pickup & private desert crossing" : "",
     days >= 4
@@ -866,6 +976,8 @@ function conciergeIncluded(days: number, hasTransfer: boolean, guests?: number):
     "Every reservation, timing & fast-track entry, arranged in advance",
     "The day photographed on the guest's own phone — from the first moment",
     "No hassle — nobody follows, sells, or asks for a tip; the guards know us",
+    "Tips settled — the guest carries nothing",
+    "Private space and time in the temples, timed for the quiet and the light",
     "Concierge reachable on WhatsApp all day",
   ].filter(Boolean);
 }
@@ -878,31 +990,36 @@ function conciergeIncluded(days: number, hasTransfer: boolean, guests?: number):
  */
 export function buildAhmedBrief(b: AhmedBrief): { subject: string; html: string; text: string } {
   const ordered = b.ordered && b.ordered.length ? b.ordered : choiceItems(b.preferences);
-  const transferItems = ordered.filter((i) => TRANSFER_RE.test(i));
+  const stayRaw = ordered.find((i) => /^staying:/i.test(i))?.replace(/^staying:\s*/i, "");
+  const stayingIn = stayRaw && !/not sure/i.test(stayRaw) ? stayRaw : undefined;
+  const transferItems = ordered.filter((i) => TRANSFER_RE.test(i) && !/^staying:/i.test(i));
   const isDeposit = b.payMode === "deposit";
 
   const rows: SummaryRow[] = [{ label: "Experience", value: b.productName }];
   if (b.tripDate) rows.push({ label: "Start date", value: `${b.tripDate}${b.time ? ` · ${b.time}` : ""}` });
   if (b.guests) rows.push({ label: "Guests", value: String(b.guests) });
-  rows.push({ label: "Pickup / base", value: b.pickup || "To be confirmed by concierge" });
+  rows.push({ label: "Pickup / base", value: b.pickup || (stayingIn ? `${stayingIn} — confirm the exact pickup with the guest` : "To be confirmed by concierge") });
   if (transferItems.length) rows.push({ label: "Transfer", value: transferItems.join(" · ") });
   rows.push({ label: "Client", value: b.clientName });
   if (b.clientPhone) rows.push({ label: "Call the client", value: b.clientPhone });
   if (b.clientEmail) rows.push({ label: "Email", value: b.clientEmail });
   if (b.productUrl) rows.push({ label: "Product page", value: b.productUrl });
 
+  const isSingle = b.order?.kind === "single";
   const tier = b.tier ?? "signature";
-  const isConcierge = (b.days ?? 0) >= 1;
+  const isConcierge = !isSingle && (b.days ?? 0) >= 1;
   const isSignature = isConcierge && tier === "signature";
   // The full temple/activity menu is a Signature thing (the guest shapes the
   // order over the days). Original is a fixed full-sightseeing day; Adventure is
   // the must-sees of Luxor and a Nile sail, the rest paid locally.
   const signatureMultiDay = isSignature && (b.days ?? 0) >= 2;
-  const hasTransfer = transferItems.length > 0;
+  const hasTransfer = transferItems.length > 0 || /hurghada|marsa alam|el gouna|safaga|soma bay|makadi|sahl hasheesh|coast/i.test(stayingIn ?? "");
   const firstTemple = b.preferences?.match(/first temple:\s*([^)]+)\)/i)?.[1]?.trim();
 
   // One line that frames the journey for Ahmed, tailored to the package.
-  const introJourneyLine = isSignature
+  const introJourneyLine = isSingle
+    ? `This is one experience on its own: ${b.order?.single?.name ?? b.productName}, at the ${TIER_LABEL[tier]} depth${b.order?.wholeAlone ? " — a whole day, collected at the guest's hotel" : ""}. Everything below is paid for and must be delivered in full; the product page is your reference.`
+    : isSignature
     ? `This is a ${b.days}-day Signature journey. Everything below is paid for by the guest and must be delivered in full — the exact temples, activities and their order you shape together with the guest, and that's yours to run.`
     : tier === "original"
       ? `This is a ${b.days}-day Original sightseeing journey. Everything below is included and paid for — the great temples & tombs, a felucca and the desert, with all entries; shape the order together with the guest.`
@@ -911,13 +1028,23 @@ export function buildAhmedBrief(b: AhmedBrief): { subject: string; html: string;
         : "Here's your run sheet for the day.";
 
   const sections: { title: string; items: string[]; check?: boolean; small?: boolean }[] = [];
+  // the whole Signature days: each delivered as on its own page
+  if (b.order?.wholeDays.length)
+    sections.push({
+      title: b.order.wholeDays.length > 1 ? "Whole Signature days — each as on its page" : "Whole Signature day — as on its page",
+      items: b.order.wholeDays.map(
+        (w) => `${w.name}${w.holds.length ? ` (holds ${w.holds.join(", ")})` : ""} — ${SITE_URL}/experiences/${w.slug}`,
+      ),
+    });
   if (ordered.length)
     sections.push({
       title: isSignature ? "What the client has chosen so far" : "What the client ordered",
       items: ordered,
       check: true,
     });
-  if (isSignature) {
+  if (isSingle && b.order) {
+    sections.push({ title: "Included — paid for, and to be delivered in full", items: singleIncluded(b.order), check: true, small: true });
+  } else if (isSignature) {
     sections.push({
       title: "How the journey works",
       items: [
@@ -1002,21 +1129,26 @@ export function buildAhmedBrief(b: AhmedBrief): { subject: string; html: string;
       ? "Hello Ahmed! This is a sample so you can see what a Luxor Rising booking will look like — there is nothing to deliver here, it isn't a real booking. The real ones will arrive the same way."
       : "",
     "Great news — another guest to look after, and they're in the very best hands with you! Give them a warm call to say hello and confirm the pickup point and time.",
-    isConcierge ? `\n${introJourneyLine}` : "",
+    isConcierge || isSingle ? `\n${introJourneyLine}` : "",
     "",
     `Experience: ${b.productName}`,
     b.productUrl ? `Product page: ${b.productUrl}` : "",
     b.tripDate ? `Start date: ${b.tripDate}${b.time ? ` · ${b.time}` : ""}` : "",
     b.guests ? `Guests: ${b.guests}` : "",
-    `Pickup / base: ${b.pickup || "To be confirmed by concierge"}`,
+    `Pickup / base: ${b.pickup || (stayingIn ? `${stayingIn} — confirm the exact pickup with the guest` : "To be confirmed by concierge")}`,
     transferItems.length ? `Transfer: ${transferItems.join(" · ")}` : "",
     `Client: ${b.clientName}`,
     b.clientPhone ? `Call the client: ${b.clientPhone}` : "",
     b.clientEmail ? `Email: ${b.clientEmail}` : "",
     "",
+    ...(b.order?.wholeDays.length
+      ? ["", "Whole Signature days — each as on its page:", ...b.order.wholeDays.map((w) => `· ${w.name}${w.holds.length ? ` (holds ${w.holds.join(", ")})` : ""} — ${SITE_URL}/experiences/${w.slug}`)]
+      : []),
     ordered.length ? (isSignature ? "What the client has chosen so far:" : "What the client ordered:") : "",
     ...ordered.map((i) => `· ${i}`),
-    ...(isSignature
+    ...(isSingle && b.order
+      ? ["", "Included — paid for, and to be delivered in full:", ...singleIncluded(b.order).map((i) => `· ${i}`)]
+      : isSignature
       ? [
           "",
           "How the journey works:",

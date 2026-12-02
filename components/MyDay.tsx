@@ -3,7 +3,9 @@
 import { useEffect, useState, useSyncExternalStore } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { onDayPickAdded, useMyDay, dayLength, setDayNames, type DayPick, type DaySegment } from "@/lib/my-day";
+import { singleTier } from "@/lib/single-experience";
 import styles from "./MyDay.module.css";
 
 const daysLabel = (d: number) => `about ${d} day${d > 1 ? "s" : ""}`;
@@ -169,8 +171,10 @@ export function MyDayCount() {
 }
 
 /** "Added to your day" confirmation, with the running total and the way on. */
-export function MyDayToast({ designHref = "/concierge-day#design" }: { designHref?: string }) {
+export function MyDayToast({ designHref = "/concierge-day/reserve" }: { designHref?: string }) {
   const { picks, days, segments } = useMyDay();
+  // Inside the reservation the picks are chosen on the page itself: no toast.
+  const inReserve = usePathname()?.startsWith("/concierge-day/reserve");
   const [last, setLast] = useState<DayPick | null>(null);
   useEffect(() => {
     let t = 0;
@@ -184,7 +188,7 @@ export function MyDayToast({ designHref = "/concierge-day#design" }: { designHre
       window.clearTimeout(t);
     };
   }, []);
-  if (!last) return null;
+  if (!last || inReserve) return null;
   return (
     <div className={styles.toast} role="status" aria-live="polite">
       <span className={styles.toastTick} aria-hidden>
@@ -208,7 +212,7 @@ export function MyDayToast({ designHref = "/concierge-day#design" }: { designHre
         View
       </button>
       <Link href={designHref} className={styles.toastGo} onClick={() => setLast(null)}>
-        Design your day →
+        Reserve your day →
       </Link>
     </div>
   );
@@ -327,7 +331,18 @@ export function MyDayDrawer({
                     onClick={close}
                   >
                     <span className={styles.drawerThumb}>
-                      <Image src={`/images/cards/thumb/${p.slug}.jpg`} alt="" fill unoptimized loading="lazy" />
+                      <Image
+                        src={`/images/cards/thumb/${p.slug}.jpg`}
+                        alt=""
+                        fill
+                        unoptimized
+                        loading="lazy"
+                        // a missing thumbnail falls back to the card tile, never a blank square
+                        onError={(e) => {
+                          const img = e.currentTarget;
+                          if (!img.src.includes("/cards/tile/")) img.src = `/images/cards/tile/${p.slug}.jpg`;
+                        }}
+                      />
                     </span>
                     <span className={styles.drawerText}>
                       <span className={styles.drawerName}>
@@ -337,6 +352,11 @@ export function MyDayDrawer({
                       {lines[p.slug] && <span className={styles.drawerLine}>{lines[p.slug]}</span>}
                     </span>
                   </Link>
+                  {singleTier(p.slug) && (
+                    <Link href={`/concierge-day/reserve?single=${p.slug}`} className={styles.drawerSolo} onClick={close}>
+                      Reserve alone
+                    </Link>
+                  )}
                   <button
                     type="button"
                     className={styles.drawerRemove}
@@ -356,10 +376,19 @@ export function MyDayDrawer({
               <Link href={designHref} className={styles.drawerAlt} onClick={close}>
                 Design your day in full
               </Link>
-              {/* to the start of the checkout: "Shape it, see the price, claim it." */}
-              <Link href={designHref} className="btn btn-primary" onClick={close}>
-                Reserve your day in 60 seconds →
+              {/* straight into the reservation, one step at a time */}
+              <Link href="/concierge-day/reserve" className="btn btn-primary" onClick={close}>
+                Reserve your day →
               </Link>
+              {picks.length === 1 && singleTier(picks[0].slug) && (
+                <Link
+                  href={`/concierge-day/reserve?single=${picks[0].slug}`}
+                  className={styles.drawerAlt}
+                  onClick={close}
+                >
+                  Reserve {picks[0].name} on its own
+                </Link>
+              )}
               <p className={styles.drawerAssure}>
                 20% to reserve · refundable until 48 hours before your trip
               </p>

@@ -2,7 +2,6 @@
 
 import Link from "next/link";
 import { useCallback, useRef, useState, type ReactNode } from "react";
-import { useMyDay } from "@/lib/my-day";
 import styles from "./SignatureBlock.module.css";
 
 export type SignatureFeel = "Power" | "Love" | "Freedom" | "Knowledge";
@@ -98,7 +97,6 @@ export default function SignatureBlock({
   id?: string;
 }) {
   const [active, setActive] = useState(0);
-  const myDay = useMyDay();
   const [open, setOpen] = useState(false);
   const touch = useRef<number | null>(null);
   const n = cards.length;
@@ -110,7 +108,7 @@ export default function SignatureBlock({
     <div className={styles.block} id={id}>
       <div className={styles.head}>
         <span className="eyebrow">Signature experiences</span>
-        <h3 className={styles.title}>Days built around a feeling</h3>
+        <h3 className={styles.title}>Whole days built around a feeling</h3>
       </div>
 
       <div className={styles.feels} role="tablist" aria-label="Choose a feeling">
@@ -182,14 +180,10 @@ export default function SignatureBlock({
             </ul>
           ) : null}
           <div className={styles.foot}>
-            <button
-              type="button"
-              className={`btn btn-primary btn-lg ${myDay.has(c.slug) ? styles.addOn : ""}`}
-              aria-pressed={myDay.has(c.slug)}
-              onClick={() => myDay.toggle({ slug: c.slug, name: c.name })}
-            >
-              {myDay.has(c.slug) ? "✓ In your day" : "+ Add to my day"}
-            </button>
+            {/* Signature days are not sold alone: straight into the reservation */}
+            <Link href={`/concierge-day/reserve?depth=signature&pick=${c.slug}`} className="btn btn-primary btn-lg">
+              Reserve this day →
+            </Link>
             <Link href={`/experiences/${c.slug}`} className="btn btn-ghost btn-lg">
               Discover the day →
             </Link>
@@ -269,6 +263,10 @@ export default function SignatureBlock({
       <p className={styles.reassure}>
         Each one takes a whole private day, with the best of Luxor and Aswan included. 20% secures your date.
       </p>
+      {/* the other two ways in, under the whole days */}
+      <div className={styles.orWays}>
+        <h3 className={styles.orTitle}>Or design your day in detail, and pick single experiences</h3>
+      </div>
     </div>
   );
 }

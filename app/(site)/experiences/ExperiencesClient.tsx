@@ -75,6 +75,7 @@ const LOCATIONS = [
 // flagship) leads, then temples, river, desert.
 const CAT_ORDER: Record<string, number> = { signature: 0, temple: 1, sky: 2, desert: 3 };
 const catRank = (it: Item) => Math.min(...it.cat.map((c) => CAT_ORDER[c] ?? 99));
+const isFeatured = (it: Item) => ((it as { featured?: number }).featured ?? -1) >= 0;
 
 function matches(item: Item, filter: string, locs: Set<string>) {
   const catOk = filter === "all" || item.cat.includes(filter);
@@ -115,7 +116,9 @@ export default function ExperiencesClient({
           loc: item.location || "luxor",
         })),
         ...SINGLE_DAY,
-      ].sort((a, b) => catRank(a) - catRank(b)),
+      ]
+        // The featured Signature days lead in their own section above; here they come last.
+        .sort((a, b) => Number(isFeatured(a)) - Number(isFeatured(b)) || catRank(a) - catRank(b)),
     [cmsItems]
   );
 

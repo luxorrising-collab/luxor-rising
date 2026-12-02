@@ -12,6 +12,7 @@ import {
   type GroupSupplementTier,
   type ExpSupplementTier,
 } from "@/lib/pricing-math";
+import { singleTotal } from "@/lib/single-experience";
 
 // Authoritative, SERVER-SIDE price for a booking. The checkout route charges
 // this — never a figure sent by the browser — so the price cannot be tampered
@@ -24,6 +25,10 @@ export type QuoteInput = {
   photo?: boolean; // concierge photographer add-on
   hurg?: boolean; // Hurghada ⇄ Luxor crossing add-on
   seaTransfer?: boolean; // end-to-end concierge transfer (Marsa Alam / Hurghada), Design-Your-Day only
+  /** Book this experience alone: half the day price of the lowest day that includes it. */
+  single?: boolean;
+  /** The depth a single experience is booked at (defaults to the lowest). */
+  singleDepth?: "Adventure" | "Original" | "Signature";
 };
 
 export type Quote = {
@@ -111,6 +116,24 @@ export async function quoteBooking(input: QuoteInput): Promise<Quote | null> {
   // ── Single experience: read the live catalogue entry ──
   const entry = await reader.collections.experiences.read(input.slug);
   if (!entry || !entry.isActive || entry.bookingType === "enquiry") return null;
+
+  // Booked alone from Design Your Day: half the 1-day price of the depth chosen.
+  if (input.single) {
+    const groupSupplement: GroupSupplementTier[] = (pricingRules?.groupSupplement ?? []).map((t) => ({
+      minGuests: t.minGuests ?? 0,
+      extraPerDay: t.extraPerDay ?? 0,
+    }));
+    const half = singleTotal(input.slug, input.guests, {
+      lightDayRate: pricingRules?.lightDayRate ?? LIGHT_DAY_RATE,
+      dayRate: pricingRules?.dayRate ?? 800,
+      groupSupplement,
+    }, input.singleDepth);
+    if (half == null) return null;
+    let total = half;
+    if (input.photo) total += PHOTO_PRO;
+    if (input.seaTransfer) total += priceMap.get(SEA_TRANSFER_SLUG) ?? SEA_TRANSFER_FALLBACK;
+    return { totalCents: Math.round(total) * 100, depositPercent };
+  }
 
   const base = priceMap.get(input.slug) ?? entry.basePrice ?? 0;
   if (base <= 0) return null; // no sellable price → not bookable via Stripe

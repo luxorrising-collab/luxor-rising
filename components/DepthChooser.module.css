@@ -1,0 +1,300 @@
+/* The three depths as cards: the photograph in its own 4:3 frame, fading
+   into the dark ground where the name, one sentence and three promises sit,
+   the price and one square button at the foot. Signature sits a little
+   forward, framed in gold. */
+.wrap {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.head {
+  text-align: center;
+  max-width: 640px;
+  margin: 0 auto 2.4rem;
+}
+.head :global(.lead) {
+  margin-top: 0.6rem;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(0.9rem, 2vw, 1.4rem);
+  align-items: stretch;
+}
+.card {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  border: 1px solid rgba(229, 212, 170, 0.25);
+  border-radius: 6px;
+  overflow: hidden;
+  background: #140d07;
+  color: #f3e7cf;
+  text-decoration: none;
+  box-shadow: 0 26px 56px -34px rgba(42, 28, 16, 0.75);
+  transition:
+    border-color 0.25s,
+    box-shadow 0.3s,
+    transform 0.3s;
+}
+.card:hover {
+  border-color: var(--color-gold);
+  transform: translateY(-4px);
+  box-shadow: 0 36px 70px -34px rgba(42, 28, 16, 0.8);
+}
+.card:focus-visible {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 3px;
+}
+/* the photograph keeps its frame whatever its format */
+.media {
+  position: relative;
+  display: block;
+  flex: none;
+  aspect-ratio: 4 / 3;
+  max-width: 100%;
+  overflow: hidden;
+}
+.img {
+  object-fit: cover;
+  object-position: 50% 45%;
+  transition: transform 1.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.card:hover .img {
+  transform: scale(1.05);
+}
+/* light at the top for the badge, clear in the middle, melting into the
+   card at the foot so the title can sit on the seam */
+.shade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(20, 13, 7, 0.35) 0,
+    rgba(20, 13, 7, 0) 28%,
+    rgba(20, 13, 7, 0) 55%,
+    rgba(20, 13, 7, 0.7) 82%,
+    #140d07 100%
+  );
+}
+.top {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 1rem 1rem 0;
+}
+.badge {
+  padding: 0.34rem 0.62rem;
+  border-radius: 2px;
+  background: rgba(255, 255, 255, 0.94);
+  color: var(--color-ink);
+  font-size: 0.58rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+.body {
+  /* every title starts at the same height, on the seam of the photograph,
+     and every button sits on the same line at the foot */
+  position: relative;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  margin-top: -2.6rem;
+  padding: 0 1.35rem 1.25rem;
+}
+.kicker {
+  font-size: 0.62rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: var(--color-gold-soft);
+  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.6);
+}
+.title {
+  margin-top: 0.15rem;
+  font-family: var(--font-display);
+  font-size: clamp(2.4rem, 3.6vw, 3rem);
+  font-weight: 500;
+  line-height: 1;
+  color: #fff;
+  text-shadow: 0 2px 22px rgba(0, 0, 0, 0.45);
+}
+.essence {
+  margin-top: 0.55rem;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.04rem;
+  line-height: 1.42;
+  color: #f3e7cf;
+}
+/* what the depth holds, each line with the live picker's icon */
+.sells {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin: 0.95rem 0 1.1rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid rgba(229, 212, 170, 0.22);
+}
+.plus {
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--color-gold-soft);
+}
+.sell {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  font-size: 0.86rem;
+  line-height: 1.4;
+  color: rgba(243, 231, 207, 0.94);
+}
+.ico {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 1.15rem;
+  margin-top: 0.05rem;
+  color: var(--color-gold-soft);
+}
+.ico svg {
+  width: 1.1rem;
+  height: 1.1rem;
+}
+.foot {
+  display: flex;
+  flex-direction: column;
+  margin-top: auto;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(229, 212, 170, 0.22);
+}
+.price {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin-bottom: 0.9rem;
+}
+.price b {
+  font-family: var(--font-display);
+  font-size: 2.3rem;
+  font-weight: 600;
+  line-height: 1;
+  color: #fff;
+}
+.price span {
+  font-size: 0.76rem;
+  line-height: 1.35;
+  color: rgba(243, 231, 207, 0.78);
+}
+.cta {
+  display: block;
+  text-align: center;
+  padding: 0.95rem 1rem;
+  border-radius: 2px;
+  border: 1px solid #fff;
+  background: #fff;
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-ink);
+  transition:
+    background 0.2s,
+    color 0.2s,
+    border-color 0.2s;
+}
+.cta::after {
+  content: " →";
+}
+.card:hover .cta {
+  background: var(--color-gold);
+  border-color: var(--color-gold);
+}
+.micro {
+  margin-top: 0.55rem;
+  text-align: center;
+  font-size: 0.72rem;
+  color: rgba(243, 231, 207, 0.7);
+}
+
+/* Signature — framed in gold, a step forward */
+.sig {
+  border-color: var(--color-gold);
+  box-shadow: 0 34px 70px -32px rgba(42, 28, 16, 0.85);
+}
+.sig .badge {
+  background: var(--color-gold);
+}
+.sig .cta {
+  background: var(--color-gold);
+  border-color: var(--color-gold);
+}
+.sig:hover .cta {
+  background: #fff;
+  border-color: #fff;
+}
+@media (min-width: 861px) {
+  .sig {
+    transform: translateY(-10px);
+  }
+  .sig:hover {
+    transform: translateY(-14px);
+  }
+}
+
+.trust {
+  list-style: none;
+  margin: 2rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem 1.6rem;
+  font-size: 0.8rem;
+  color: var(--color-muted);
+}
+.trust b {
+  color: var(--color-gold-deep);
+  letter-spacing: 0.06em;
+}
+.alt {
+  text-align: center;
+  margin: 1rem 0 0;
+  font-size: 0.88rem;
+  color: var(--color-muted);
+}
+.alt a {
+  color: var(--color-gold-deep);
+}
+@media (max-width: 860px) {
+  .cards {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 540px;
+    margin: 0 auto;
+  }
+  .card {
+    min-height: 0;
+  }
+  .media {
+    aspect-ratio: 3 / 2;
+  }
+}
+@media (max-width: 420px) {
+  .body {
+    padding: 0 1.1rem 1.1rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .card,
+  .img {
+    transition: none;
+  }
+}

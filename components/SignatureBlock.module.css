@@ -839,3 +839,19 @@
       linear-gradient(180deg, rgba(14, 9, 3, 0) 24%, rgba(14, 9, 3, 0.74) 46%, rgba(14, 9, 3, 0.97) 100%);
   }
 }
+
+/* "Or design your day in detail…" — the other ways in, under the whole days */
+.orWays {
+  margin: clamp(2.2rem, 5vw, 3.2rem) auto 0;
+  text-align: center;
+}
+.orTitle {
+  margin: 0 auto;
+  max-width: 24ch;
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: clamp(1.6rem, 3.2vw, 2.2rem);
+  line-height: 1.12;
+  color: var(--color-ink);
+  text-wrap: balance;
+}

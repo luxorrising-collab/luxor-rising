@@ -59,6 +59,11 @@ const PER_DAY = 4;
 const FULL_AT = 3;
 
 /** "A full day" / "4 days" for experiences that are a day or more on their own. */
+/** How many whole days a product takes on its own (0 when it shares a day). */
+export function wholeDayCount(slug: string): number {
+  return WHOLE_DAYS[slug] ?? 0;
+}
+
 export function dayLength(slug: string): string | undefined {
   const d = WHOLE_DAYS[slug];
   if (!d) return undefined;

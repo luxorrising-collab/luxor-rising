@@ -374,7 +374,7 @@ const IC = {
 } as const;
 
 // Pick a symbol for any inclusion line by what it names.
-const iconFor = (t: string): ReactNode => {
+export const iconFor = (t: string): ReactNode => {
   const s = t.toLowerCase();
   if (/transfer|door-to-door|coast|\bcar\b|collected/.test(s)) return IC.car;
   if (/egyptologist/.test(s)) return IC.guide;

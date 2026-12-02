@@ -13,6 +13,9 @@ import styles from "./SaveDayPrompt.module.css";
 // email (?day=slug,slug), then opens the drawer to show it.
 
 const STORE = "lr-save-day";
+// Medinet Habu sets the scene, like the hero on the product pages — the
+// pre-sized tile (under a dark scrim, so the small file is plenty).
+const HERO = "/images/cards/tile/medinet-habu.jpg";
 const MIN_PICKS = 4; // "more than three"
 const QUIET_DAYS = 3; // after a dismissal, don't ask again for this long
 
@@ -46,6 +49,15 @@ export default function SaveDayPrompt() {
   useEffect(() => {
     picksRef.current = picks.length;
   }, [picks.length]);
+
+  // Warm the card's photograph as soon as there is a day to save, so the
+  // card opens whole instead of painting its background in late.
+  const hasPicks = picks.length > 0;
+  useEffect(() => {
+    if (!hasPicks) return;
+    const img = new window.Image();
+    img.src = HERO;
+  }, [hasPicks]);
 
   // Restore a day from the email link, once.
   useEffect(() => {
@@ -137,21 +149,21 @@ export default function SaveDayPrompt() {
   }
 
   const shown = picks.slice(0, 5);
-  // Medinet Habu sets the scene, like the hero on the product pages.
-  const hero = "/images/experiences/medinet-habu-hero.jpg";
   return (
     <div className={styles.wrap} role="dialog" aria-modal="true" aria-labelledby="save-day-h">
       <button type="button" className={styles.shade} aria-label="Close" onClick={() => setOpen(false)} />
       <div className={styles.box}>
         <span
           className={styles.bg}
-          style={{ backgroundImage: `url(${hero})` }}
+          style={{ backgroundImage: `url(${HERO})` }}
           aria-hidden
         />
         <span className={styles.scrim} aria-hidden />
         <button type="button" className={styles.close} aria-label="Close" onClick={() => setOpen(false)}>
           ×
         </button>
+        {/* only this layer scrolls (on short screens); the photo and the frame stay put */}
+        <div className={styles.inner}>
         {status === "sent" ? (
           <div className={styles.done}>
             <span className={styles.tick} aria-hidden>
@@ -246,6 +258,7 @@ export default function SaveDayPrompt() {
             </p>
           </form>
         )}
+        </div>
       </div>
     </div>
   );

@@ -1,0 +1,179 @@
+/* The depths side by side, on paper: a label column, a column per depth, the
+   chosen one lit in gold. On phones each promise reads on its own line, with
+   the depths beneath it, so nothing scrolls sideways. */
+.wrap {
+  --lbl: minmax(0, 0.95fr);
+  margin-top: 0.9rem;
+  border: 1px solid var(--color-cream-deep);
+  border-radius: 4px;
+  background: #fff;
+  /* clip, not hidden: the column heads stay sticky against the page */
+  overflow: clip;
+}
+.head,
+.row {
+  display: grid;
+  grid-template-columns: var(--lbl) minmax(0, 1.6fr);
+  align-items: stretch;
+}
+.head {
+  position: sticky;
+  top: var(--cmp-top, 0px);
+  z-index: 1;
+  background: #fff;
+  border-bottom: 1px solid var(--color-cream-deep);
+}
+.corner {
+  align-self: center;
+  padding: 0.7rem 0.9rem;
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+}
+.cols,
+.cells {
+  display: grid;
+}
+.colBtn {
+  all: unset;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.15rem;
+  width: 100%;
+  height: 100%;
+  padding: 0.7rem 0.3rem;
+  text-align: center;
+  cursor: pointer;
+  border-left: 1px solid var(--color-line, #eee4d2);
+  transition: background 0.2s;
+}
+.colBtn:hover {
+  background: var(--color-paper, #faf6ee);
+}
+.colBtn:focus-visible {
+  outline: 2px solid var(--color-gold);
+  outline-offset: -2px;
+}
+.colBtn b {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 600;
+  line-height: 1.05;
+  color: var(--color-ink);
+}
+.colBtn small {
+  font-size: 0.66rem;
+  color: var(--color-muted);
+}
+.colOn {
+  background: linear-gradient(180deg, #1d150d, #120c07);
+}
+.colOn:hover {
+  background: linear-gradient(180deg, #241a10, #160f08);
+}
+.colOn b {
+  color: #fff;
+}
+.colOn small {
+  color: var(--color-gold-soft);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+.group + .group {
+  border-top: 1px solid var(--color-cream-deep);
+}
+.groupBtn {
+  all: unset;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  width: 100%;
+  padding: 0.85rem 0.9rem;
+  cursor: pointer;
+  background: var(--color-paper, #faf6ee);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-ink);
+}
+.groupBtn:focus-visible {
+  outline: 2px solid var(--color-gold);
+  outline-offset: -2px;
+}
+.fold {
+  flex: none;
+  font-size: 0.64rem;
+  letter-spacing: 0.08em;
+  color: var(--color-gold-deep);
+}
+
+.row {
+  border-top: 1px solid var(--color-line, #eee4d2);
+}
+.rowLabel {
+  padding: 0.7rem 0.9rem;
+  font-size: 0.8rem;
+  line-height: 1.4;
+  color: var(--color-espresso);
+}
+.cell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.6rem 0.45rem;
+  border-left: 1px solid var(--color-line, #eee4d2);
+  text-align: center;
+  font-size: 0.74rem;
+  line-height: 1.35;
+  color: var(--color-muted);
+}
+.cellOn {
+  background: rgba(201, 160, 99, 0.12);
+  color: var(--color-ink);
+}
+.yes {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--color-gold-deep);
+}
+.yesTxt {
+  color: var(--color-espresso);
+}
+.no {
+  color: #c9bba3;
+}
+
+@media (max-width: 600px) {
+  /* the promise on its own line, the three depths beneath it */
+  .head,
+  .row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .corner {
+    display: none;
+  }
+  .rowLabel {
+    padding: 0.7rem 0.8rem 0.35rem;
+    font-weight: 600;
+    color: var(--color-ink);
+  }
+  .cell {
+    padding: 0.35rem 0.4rem 0.7rem;
+    border-left: 0;
+    font-size: 0.72rem;
+  }
+  .cell + .cell {
+    border-left: 1px dashed var(--color-line, #eee4d2);
+  }
+  .colBtn b {
+    font-size: 1rem;
+  }
+}

@@ -143,55 +143,9 @@ const ORIGINAL_INCLUDED = [
   "Your concierge end to end — driver, planner, translator & fixer, all day",
   "In any order you like, at the quiet hour for each — just tell your concierge",
 ];
-// The three days side by side (Adventure, Original, Signature): the heart of
-// each day first, then every line of the Signature day's "Your day, start to
-// finish" and "Also included", marked for all three. Adventure is the must-sees
-// of Luxor; Original and Signature the best of Luxor; Signature adds depth,
-// insider access and private time in the temples. "✓" included, "–" not.
-export type CompareRow = { group: string } | [string, string, string, string];
-export const COMPARE_ROWS: CompareRow[] = [
-  { group: "The heart of each day" },
-  ["The depth of the day", "The must-sees, at your pace", "Luxor without compromise, in depth", "As deep as Luxor goes"],
-  [
-    "What you see",
-    "The must-sees of Luxor, included",
-    "The best of Luxor · the must-sees of Aswan",
-    "The best of Luxor & its hidden gems · the best of Aswan & Hurghada",
-  ],
-  [
-    "Temples & tombs",
-    "Karnak, Luxor Temple, the Valley of the Kings, Hatshepsut, Medinet Habu & Deir el-Shelwit",
-    "All the great temples & tombs of both banks",
-    "All of them, with insider access — and off the beaten path",
-  ],
-  ["Time in the temples", "At the quiet hour", "At the quiet hour, with private moments", "Private space & time — as private as it gets"],
-  { group: "Also included" },
-  ["Door-to-door transfer from the coast — the car stays with you", "✓", "✓", "✓"],
-  ["Airport pickup at Hurghada or Marsa Alam, up to 24 h before", "✓", "✓", "✓"],
-  ["Every monument entry ticket", "The must-sees", "✓", "✓"],
-  ["Your own licensed Egyptologist", "Request locally", "On request, arranged locally", "✓ When you wish"],
-  ["Insider access & knowledge — the doors most never reach", "Request locally", "On request, arranged locally", "✓"],
-  ["A quiet space, not only a quiet hour — as private as Luxor allows", "–", "Private moments", "✓"],
-  ["Moments staged to the light — a proposal, an anniversary", "Request locally", "Request locally", "✓"],
-  ["Signature-only experiences", "–", "–", "✓"],
-  ["Fully hosted — local food & coffee stops", "Paid locally", "✓", "✓"],
-  ["Tips", "Handled by your concierge, paid locally", "Handled by your concierge, paid locally", "Settled — nothing to carry"],
-  ["Your day photographed, on your phone", "✓", "✓", "✓"],
-  ["Your concierge end to end — planner, translator & fixer", "✓", "✓", "✓"],
-  ["A gift to keep", "A small gift", "A gift from your concierge", "The Signature gift collection"],
-  ["Made for the occasion — a honeymoon, a birthday, a milestone", "On request", "On request", "✓"],
-  ["Anything else you wish for — just tell us", "Arranged locally, paid locally", "Arranged locally, paid locally", "✓ We make it happen"],
-  ["Flexible rescheduling — we do our best to move your day", "✓", "✓", "✓"],
-  ["The first two hours, or we refund the rest", "✓", "✓", "✓"],
-  { group: "Your day, start to finish" },
-  ["From the day you book — your concierge on WhatsApp", "✓", "✓", "✓"],
-  ["Pickup at your hotel — Hurghada or Marsa Alam", "✓", "✓", "✓"],
-  ["The road to Luxor — a private car, at your pace", "✓", "✓", "✓"],
-  ["Temples and tombs — each at its quietest hour", "The must-sees", "✓", "✓ + your Egyptologist, if you wish"],
-  ["An unhurried day — food stops, a slow afternoon or the desert", "A food stop · the rest on request", "Local food stops · the desert", "✓"],
-  ["A flexible schedule — stay longer when a place speaks to you", "Within the day's plan", "Within the day's plan", "✓"],
-  ["Home, door to door", "✓", "✓", "✓"],
-];
+import { COMPARE_ROWS, type CompareRow } from "@/lib/compare-rows";
+export { COMPARE_ROWS, type CompareRow };
+
 const ORIGINAL_MORE = [
   "The premium tombs — Nefertari, Seti I (KV17) and Tutankhamun — are special tickets, added on request",
   "Want the balloon, signature gifts and insider access? That's the Signature day above",
@@ -252,148 +206,8 @@ const REALITY_POINTS = [
   "Honest local advice — we take no cut of your deal",
 ];
 
-// ── Line icons for the brochure, so every included line carries a symbol ──
-const bic = (children: ReactNode) => (
-  <svg
-    viewBox="0 0 24 24"
-    fill="none"
-    stroke="currentColor"
-    strokeWidth={1.4}
-    strokeLinecap="round"
-    strokeLinejoin="round"
-    className={styles.expIco}
-    aria-hidden
-  >
-    {children}
-  </svg>
-);
-const IC = {
-  car: bic(
-    <>
-      <path d="M3 13l1.8-4.6A2 2 0 0 1 6.7 7h10.6a2 2 0 0 1 1.9 1.4L21 13" />
-      <path d="M3 13h18v4H3z" />
-      <circle cx="7" cy="18.5" r="1.3" />
-      <circle cx="17" cy="18.5" r="1.3" />
-    </>,
-  ),
-  guide: bic(
-    <>
-      <circle cx="12" cy="8" r="3.1" />
-      <path d="M5.5 20a6.5 6.5 0 0 1 13 0" />
-    </>,
-  ),
-  key: bic(
-    <>
-      <circle cx="8" cy="12" r="3" />
-      <path d="M11 12h10M17 12v3M20.5 12v2" />
-    </>,
-  ),
-  ticket: bic(
-    <>
-      <path d="M3 8a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2 2 2 0 0 0 0 4 2 2 0 0 1-2 2H5a2 2 0 0 1-2-2 2 2 0 0 0 0-4z" />
-      <path d="M14 6v12" strokeDasharray="2 2" />
-    </>,
-  ),
-  sail: bic(
-    <>
-      <path d="M4 19h16l-2 2.2H6z" />
-      <path d="M12 19V3.5" />
-      <path d="M12 5 5 17h7z" />
-    </>,
-  ),
-  desert: bic(
-    <>
-      <path d="M3 18c3-4 7-4 10 0" />
-      <path d="M10 18c3-3 8-3 11 0" />
-      <circle cx="7" cy="7" r="2.3" />
-    </>,
-  ),
-  balloon: bic(
-    <>
-      <ellipse cx="12" cy="9" rx="5.4" ry="6" />
-      <path d="M9.6 14 11 18M14.4 14 13 18" />
-      <path d="M10.4 18h3.2l-.4 2.3h-2.4z" />
-    </>,
-  ),
-  food: bic(
-    <>
-      <path d="M5 8h11a3 3 0 0 1 0 6h-1" />
-      <path d="M5 8v6a3 3 0 0 0 3 3h4a3 3 0 0 0 3-3V8" />
-      <path d="M8 3v2M11.5 3v2" />
-    </>,
-  ),
-  tips: bic(
-    <>
-      <ellipse cx="12" cy="7" rx="7" ry="3" />
-      <path d="M5 7v10c0 1.7 3.1 3 7 3s7-1.3 7-3V7" />
-      <path d="M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3" />
-    </>,
-  ),
-  camera: bic(
-    <>
-      <rect x="3" y="7" width="18" height="13" rx="2" />
-      <circle cx="12" cy="13.5" r="3.1" />
-      <path d="M8.5 7 10 5h4l1.5 2" />
-    </>,
-  ),
-  gift: bic(
-    <>
-      <rect x="4" y="9" width="16" height="11" rx="1" />
-      <path d="M4 13h16M12 9v11" />
-      <path d="M12 9S9.5 4.5 7.7 6.2 12 9 12 9z M12 9s2.5-4.5 4.3-2.8S12 9 12 9z" />
-    </>,
-  ),
-  shield: bic(
-    <>
-      <path d="M12 3l7 3v5c0 4.4-3 7.4-7 8.9C8 18.4 5 15.4 5 11V6z" />
-      <path d="M9 12l2 2 4-4" />
-    </>,
-  ),
-  chat: bic(
-    <>
-      <path d="M4 5h16v11H9l-5 4z" />
-      <path d="M8 9.5h8M8 12.5h5" />
-    </>,
-  ),
-  temple: bic(
-    <>
-      <path d="M4 10 12 5l8 5" />
-      <path d="M5 10h14" />
-      <path d="M7 10v8M11 10v8M13 10v8M17 10v8" />
-      <path d="M4 20h16" />
-    </>,
-  ),
-  doc: bic(
-    <>
-      <path d="M7 3h7l4 4v14H7z" />
-      <path d="M14 3v4h4" />
-      <path d="M9.5 12h6M9.5 15h6M9.5 18h3.5" />
-    </>,
-  ),
-  check: bic(<path d="M5 12l4 4 10-10" />),
-} as const;
-
-// Pick a symbol for any inclusion line by what it names.
-export const iconFor = (t: string): ReactNode => {
-  const s = t.toLowerCase();
-  if (/transfer|door-to-door|coast|\bcar\b|collected/.test(s)) return IC.car;
-  if (/egyptologist/.test(s)) return IC.guide;
-  if (/insider access|\bdoors\b|contacts|introduction/.test(s)) return IC.key;
-  if (/entry|entries|ticket/.test(s)) return IC.ticket;
-  if (/felucca|nile/.test(s)) return IC.sail;
-  if (/desert|sahara|dune/.test(s)) return IC.desert;
-  if (/balloon/.test(s)) return IC.balloon;
-  if (/food|coffee|meal|table|eat/.test(s)) return IC.food;
-  if (/\btip|baksheesh/.test(s)) return IC.tips;
-  if (/photograph|photo/.test(s)) return IC.camera;
-  if (/gift/.test(s)) return IC.gift;
-  if (/money back|cancellation|refund|verify|bribe|cut of|straight|honest/.test(s)) return IC.shield;
-  if (/whatsapp|concierge|planner|fixer|sorted|arrange|hiccup/.test(s)) return IC.chat;
-  if (/temple|tomb|valley|karnak|hatshepsut|medinet|site|order you like/.test(s)) return IC.temple;
-  if (/lawyer|paperwork|notary|legal|\bdeal|business|property|\bland\b|opportunit|discretion/.test(s))
-    return IC.doc;
-  return IC.check;
-};
+import { IC, iconFor } from "@/lib/brochure-icons";
+export { iconFor };
 
 // The experiences shown in each day's brochure (icon + name + a line).
 const SIGNATURE_EXPS = [
@@ -1581,7 +1395,7 @@ export default function DayConfigurator({
     trackBeginCheckout({
       value: total,
       currency: "EUR",
-      items: [{ item_id: slug, item_name: name, price: total, quantity: group }],
+      items: [{ item_id: slug, item_name: name, price: total, quantity: 1 }],
     });
     setError("");
     setLoading(true);

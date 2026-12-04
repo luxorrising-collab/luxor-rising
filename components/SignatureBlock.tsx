@@ -3,8 +3,9 @@
 import Link from "next/link";
 import { useCallback, useRef, useState, type ReactNode } from "react";
 import styles from "./SignatureBlock.module.css";
+import { SignatureSections, type SignatureTier, type SignatureFlowStep, type SignatureFlowNote } from "./SignatureIncluded";
 
-export type SignatureFeel = "Power" | "Love" | "Freedom" | "Knowledge";
+export type SignatureFeel = "Power" | "Love" | "Freedom" | "Knowledge" | "Return";
 
 export type SignatureCard = {
   slug: string;
@@ -28,7 +29,7 @@ const ico = (children: ReactNode) => (
     {children}
   </svg>
 );
-/** A line icon for each feeling: a crown, a heart, wings, an eye. */
+/** A line icon for each feeling: a crown, a heart, wings, an eye, the sun coming back. */
 const FEEL_ICON: Record<SignatureFeel, ReactNode> = {
   Power: ico(
     <>
@@ -49,6 +50,13 @@ const FEEL_ICON: Record<SignatureFeel, ReactNode> = {
       <circle cx="12" cy="12" r="2.6" />
     </>,
   ),
+  Return: ico(
+    <>
+      <path d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3" />
+      <path d="M4.5 3.5v3.7h3.7" />
+      <circle cx="12" cy="12" r="2.2" />
+    </>,
+  ),
 };
 
 /** An icon for each "What we take care of" item, picked from its words. */
@@ -56,6 +64,7 @@ const CARE_ICONS: [RegExp, ReactNode][] = [
   [/voice/i, ico(<path d="M4 10v4M8 7v10M12 4v16M16 7v10M20 10v4" />)],
   [/principle|ma'at|balance/i, ico(<><path d="M12 4v16M7 20h10M5 8h14" /><path d="M5 8l-2.5 6a3 3 0 0 0 5 0L5 8ZM19 8l-2.5 6a3 3 0 0 0 5 0L19 8Z" /></>)],
   [/falcon|eagle|freedom/i, ico(<><path d="M12 15c-2-3.6-5.2-6-9.5-6.5 1.6 3.6 4.4 6.6 9.5 8.5 5.1-1.9 7.9-4.9 9.5-8.5-4.3.5-7.5 2.9-9.5 6.5Z" /><path d="M12 17v3.5" /></>)],
+  [/home|return|seat|centre/i, ico(<><path d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3" /><path d="M4.5 3.5v3.7h3.7" /><circle cx="12" cy="12" r="2.2" /></>)],
   [/map|soul/i, ico(<><circle cx="12" cy="12" r="8.5" /><path d="m15.5 8.5-2 5-5 2 2-5 5-2Z" /></>)],
   [/rise over|balloon/i, ico(<><path d="M12 3a6 6 0 0 1 6 6c0 4-6 8-6 8s-6-4-6-8a6 6 0 0 1 6-6Z" /><path d="M10.5 20h3M11 17l-.6 3M13 17l.6 3" /></>)],
   [/sunrise|sunset|dawn|golden/i, ico(<><circle cx="12" cy="13" r="3.4" /><path d="M12 4.5v2M4.5 13H2.5M21.5 13h-2M6 7 4.7 5.7M18 7l1.3-1.3M3 20h18" /></>)],
@@ -79,19 +88,26 @@ const SPARK = ico(<path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 
 const careIcon = (title: string) => CARE_ICONS.find(([re]) => re.test(title))?.[1] ?? SPARK;
 
 /**
- * The four signature experiences, shown once on the page and one at a time, as a
+ * The signature experiences, shown once on the page and one at a time, as a
  * single premium hero card in the style of the experience cards below it. A row
- * of feelings — Power, Love, Freedom, Knowledge — chooses the card (no autoplay:
+ * of feelings — Power, Love, Freedom, Knowledge, Return — chooses the card (no autoplay:
  * the guest decides). Phones get the tall image; swipe or tap a feeling.
  */
 export default function SignatureBlock({
   cards,
   from,
   socialProof,
+  tier,
+  flow,
+  flowNotes,
   id = "signature",
 }: {
   cards: SignatureCard[];
   from: number;
+  /** what every Signature day includes, as on the product page and the checkout */
+  tier?: SignatureTier;
+  flow?: SignatureFlowStep[];
+  flowNotes?: SignatureFlowNote[];
   /** e.g. "4.9 · 33+ private days arranged" (Site settings) */
   socialProof?: string;
   id?: string;
@@ -257,6 +273,10 @@ export default function SignatureBlock({
               </ul>
             </div>
           ) : null}
+          {/* the rest of the day, as on its page and in the checkout: each section folded */}
+          <div className={styles.moreGroups}>
+            <SignatureSections card={tier} flow={flow} flowNotes={flowNotes} />
+          </div>
         </div>
       </div>
 

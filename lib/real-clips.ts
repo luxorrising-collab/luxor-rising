@@ -113,6 +113,7 @@ export const REAL_BY_EXPERIENCE: Record<string, RealClip[]> = {
   "isis-and-osiris-honeymoon": [R.terraceSunrise, R.feluccaSunset, R.sunOverNile, R.nightTerrace, R.deckSunset, R.dawnBalloons],
   "like-an-eagle": [R.desertRoad, R.feluccaSunset, R.dawnBalloons, R.desertHills, R.sailingBank, R.hurghadaSunrise, R.bikeVillage],
   "ancient-journey": [R.keyOfLife, R.karnakHall, R.medinetReliefs, R.karnakLight, R.medinetHall, R.templeNiche, R.karnakRuins],
+  "the-return": [R.terraceSunrise, R.medinetCourtyard, R.medinetReliefs, R.sunOverNile, R.feluccaSunset, R.medinetHall],
 };
 
 /** The month: every real clip we have — the days, the homes, the views. */

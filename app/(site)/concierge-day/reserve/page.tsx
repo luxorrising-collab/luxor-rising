@@ -17,7 +17,7 @@ export const metadata: Metadata = {
 };
 
 const SLUG_RE = /^[a-z0-9-]{2,80}$/;
-const FEATURED_DAYS = new Set(["ancient-journey", "initiation-to-power", "isis-and-osiris-honeymoon", "like-an-eagle"]);
+const FEATURED_DAYS = new Set(["ancient-journey", "initiation-to-power", "isis-and-osiris-honeymoon", "like-an-eagle", "the-return"]);
 
 export default async function ReservePage({
   searchParams,

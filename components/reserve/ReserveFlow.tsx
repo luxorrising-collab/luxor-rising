@@ -29,7 +29,15 @@ import { iconFor, COMPARE_ROWS, type CompareRow } from "@/components/DayConfigur
 import DepthCompare from "./DepthCompare";
 import { SIGNATURE_DAYS, SIGNATURE_DAY_HOLDS } from "@/lib/signature-days";
 import { GIFTS, giftsForDays } from "@/components/GiftMarks";
-import { trackBeginCheckout } from "@/lib/analytics";
+import {
+  trackAddPaymentInfo,
+  trackBeginCheckout,
+  trackCheckoutCancel,
+  trackCheckoutError,
+  trackCheckoutStep,
+  type AnalyticsItem,
+  type CheckoutContext,
+} from "@/lib/analytics";
 import type { DepthKey, ReserveDepth } from "@/lib/reserve-depths";
 import o from "@/components/DayConfigurator.module.css";
 import s from "./ReserveFlow.module.css";
@@ -102,12 +110,11 @@ const SINGLE_STAYS = STAYS.filter((x) => ["hotel", "boat", "unsure"].includes(x.
 const OCCASIONS = ["Just because", "Honeymoon", "Anniversary", "Birthday", "A proposal", "Something else"];
 const GUESTS = ["Just me", "Two of us", "Three of us", "Four of us"];
 
-type StepKey = "depth" | "exp" | "guests" | "picks" | "date" | "touches" | "review";
+type StepKey = "depth" | "exp" | "guests" | "date" | "touches" | "review";
 const STEP_LABEL: Record<StepKey, string> = {
   depth: "Your day",
   exp: "Your experience",
   guests: "Who's coming",
-  picks: "What you'd love",
   date: "Your date",
   touches: "Finishing touches",
   review: "Your day, designed",
@@ -186,6 +193,8 @@ export default function ReserveFlow({
   const days = Math.max(daysSel, minDays);
   const [guests, setGuests] = useState(initial.guests ?? 2);
   const [feelOpen, setFeelOpen] = useState(false);
+  // the other experiences, folded into the selection on the first page
+  const [addOpen, setAddOpen] = useState(false);
   const [date, setDate] = useState("");
   const [dateErr, setDateErr] = useState(false);
   const [stay, setStay] = useState<StayKey | "">("");
@@ -214,7 +223,7 @@ export default function ReserveFlow({
   const sigLocked = sigForced;
   const steps: StepKey[] = single
     ? ["exp", "guests", "date", "touches", "review"]
-    : ["depth", "guests", "picks", "date", "touches", "review"];
+    : ["depth", "guests", "date", "touches", "review"];
   // A depth chosen on the page, or a card's pick, opens on "who's coming".
   const [rawIdx, setStepIdx] = useState(!initial.single && (initial.depth || initial.pick) ? 1 : 0);
   // the furthest step reached: every step up to it stays open in the rail
@@ -356,6 +365,60 @@ export default function ReserveFlow({
     </div>
   ) : null;
 
+  // ── what the order is called, for Stripe and for analytics ──
+  const orderName = single
+    ? `${single.name} · on its own · ${d.title}`
+    : `${days}-day ${d.title}${featuredList.length ? ` · ${featuredList.map((x) => x.name).join(" & ")}` : ""}`;
+  const orderSlug = single ? single.slug : `${SLUG_PREFIX[depth]}-${days}d`;
+  // GA4 items: the order itself carries the value (one item, as on the purchase);
+  // the experiences in the day ride along at 0 so reports show what was in it.
+  const checkoutCtx = (): CheckoutContext => {
+    const items: AnalyticsItem[] = [
+      {
+        item_id: orderSlug,
+        item_name: orderName,
+        item_variant: d.title,
+        item_category: single ? "single-experience" : "concierge-day",
+        price: total,
+        quantity: 1,
+      },
+      ...(single ? [] : tripPicks).map((p) => ({
+        item_id: p.slug,
+        item_name: p.name,
+        item_variant: d.title,
+        item_category: "experience",
+        price: 0,
+        quantity: 1,
+      })),
+    ];
+    return { kind: single ? "single" : "day", depth: d.title, days: single ? 1 : days, guests, value: total, items };
+  };
+
+  // ── analytics: the checkout opens once, then each step as it is seen ──
+  // Waits for the basket and the single/day decision, so the first event
+  // already knows what is being reserved.
+  const ready = hydrated && lone !== undefined;
+  const began = useRef(false);
+  useEffect(() => {
+    if (!ready) return;
+    const c = checkoutCtx();
+    if (!began.current) {
+      began.current = true;
+      const u = new URL(window.location.href);
+      if (u.searchParams.get("checkout") === "cancelled") {
+        // back from Stripe without paying: not a new checkout
+        trackCheckoutCancel({ kind: c.kind });
+        u.searchParams.delete("checkout");
+        window.history.replaceState(window.history.state, "", u.pathname + u.search + u.hash);
+      } else {
+        trackBeginCheckout({ value: c.value, currency: "EUR", items: c.items });
+      }
+    }
+    trackCheckoutStep({ ...c, step: step === "exp" ? "experience" : step === "touches" ? "extras" : step, stepNumber: shownIdx + 1 });
+    // fires per step shown (and when a day becomes a single, or back)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [ready, step, !!single]);
+
   async function reserve() {
     if (loading) return;
     if (!date) {
@@ -370,10 +433,8 @@ export default function ReserveFlow({
       setError("Please agree to the Terms and Cancellation Policy to continue.");
       return;
     }
-    const name = single
-      ? `${single.name} · on its own · ${d.title}`
-      : `${days}-day ${d.title}${featuredList.length ? ` · ${featuredList.map((x) => x.name).join(" & ")}` : ""}`;
-    const slug = single ? single.slug : `${SLUG_PREFIX[depth]}-${days}d`;
+    const name = orderName;
+    const slug = orderSlug;
     const preferences = [
       // " · " separates the choices, so a stay of several places reads with " / "
       stayInfo ? `Staying: ${stayInfo.label.replace(/ · /g, " / ")}` : "",
@@ -385,7 +446,7 @@ export default function ReserveFlow({
     ]
       .filter(Boolean)
       .join(" · ");
-    trackBeginCheckout({ value: total, currency: "EUR", items: [{ item_id: slug, item_name: name, price: total, quantity: guests }] });
+    trackAddPaymentInfo({ ...checkoutCtx(), paymentType: pay });
     setError("");
     setLoading(true);
     try {
@@ -402,7 +463,8 @@ export default function ReserveFlow({
           photo,
           seaTransfer: false,
           date,
-          cancelPath: "/concierge-day/reserve",
+          // back from Stripe: the same reservation, marked for analytics
+          cancelPath: `/concierge-day/reserve?${single ? `single=${single.slug}&depth=${depth}&` : ""}guests=${guests}&checkout=cancelled`,
           preferences,
           picks: single ? [single.slug] : tripPicks.map((p) => p.slug),
         }),
@@ -412,8 +474,10 @@ export default function ReserveFlow({
         window.location.assign(data.url as string);
         return;
       }
+      trackCheckoutError({ reason: String(data.error || `http ${res.status}`), kind: single ? "single" : "day" });
       setError(data.error || "We couldn't open secure checkout just now. Please try again.");
     } catch {
+      trackCheckoutError({ reason: "network", kind: single ? "single" : "day" });
       setError("We couldn't reach checkout. Please check your connection and try again.");
     }
     setLoading(false);
@@ -447,7 +511,6 @@ export default function ReserveFlow({
       </>
     ),
     guests: <>Private: only your group, never shared with strangers.</>,
-    picks: <>Nothing is fixed. Change anything with your concierge on WhatsApp, up to the day.</>,
     date: <>Every date from tomorrow is open. Your concierge confirms within 24 hours.</>,
     touches: <>Your concierge reads this personally and plans the day around it.</>,
     review: <>Secure payment by Stripe. Your card details never reach us.</>,
@@ -536,7 +599,13 @@ export default function ReserveFlow({
               ? `${tripPicks.length} experience${tripPicks.length > 1 ? "s" : ""}`
               : "Shaped with your concierge"}
           </b>
-          <button type="button" onClick={() => go(steps.indexOf("picks"))}>
+          <button
+            type="button"
+            onClick={() => {
+              setAddOpen(true);
+              go(steps.indexOf(entryStep));
+            }}
+          >
             {picks.length > 0 ? "Change" : "Add"}
           </button>
         </li>
@@ -766,11 +835,90 @@ export default function ReserveFlow({
     return n.length > 1 ? `${n.slice(0, -1).join(", ")} and ${n[n.length - 1]}` : (n[0] ?? "");
   })();
   const asked = initial.depth && initial.depth !== "signature" ? depths.find((x) => x.key === initial.depth)?.title : null;
-  const selection = !single && picks.length > 0 && (
+  // The other experiences, folded into the selection: each card with what it
+  // holds, one tap to add or take out. With nothing chosen, the concierge
+  // chooses; with a whole Signature day, anything more is a preference.
+  const chooser = !single && (
+    <details className={s.add} open={addOpen} onToggle={(e) => setAddOpen((e.currentTarget as HTMLDetailsElement).open)}>
+      <summary className={s.addSum}>
+        <span className={s.addTx}>
+          <b>{featured ? "Anything else you would love?" : picks.length ? "Add another experience" : "Or choose what speaks to you"}</b>
+          <span>
+            {featured
+              ? `The places that suit ${featured.name} are already part of it. Add a preference if you wish; it is optional.`
+              : `${gridExps.length} experiences, each with what it holds. Optional: your concierge can choose for you.`}
+          </span>
+        </span>
+        <span className={s.addFold} aria-hidden />
+      </summary>
+      {!featured && picks.length > 0 && (
+        <button type="button" className={`${s.addon} ${s.leave}`} onClick={() => myDay.clear()}>
+          <span className={s.box} aria-hidden />
+          <span>
+            <b>Leave it to my concierge instead</b>
+            <span>Show me the best of Luxor, Aswan and beyond, and host me properly.</span>
+          </span>
+          <em>Choose</em>
+        </button>
+      )}
+      <div className={`${s.cards} ${featured ? s.cardsTint : ""}`}>
+        {gridExps.map((e) => {
+          const on = myDay.has(e.slug);
+          const ok = inDepth(e);
+          return (
+            <div key={e.slug} className={`${s.card} ${on ? s.cardOn : ""}`}>
+              <Image src={e.img} alt="" fill sizes="(max-width: 600px) 100vw, (max-width: 1100px) 50vw, 340px" className={s.cardImg} />
+              <span className={s.cardShade} aria-hidden />
+              <span className={`${s.chip} ${ok ? "" : s.chipUp}`}>
+                {ok ? (e.wholeDay ? "A whole day · included" : "Included") : `In ${e.low}`}
+              </span>
+              {on && <span className={s.cardMark}>✓ In your day</span>}
+              <div className={s.cardTx}>
+                <span className={s.kicker}>{e.name}</span>
+                <h3 className={`${s.cardTitle} ${e.features?.length ? s.cardTitleSm : ""}`}>{e.title || e.name}</h3>
+                {e.features && e.features.length > 0 && (
+                  <ul className={s.cardFeats}>
+                    {e.features.slice(0, 3).map((ft) => (
+                      <li key={ft.label}>
+                        <span aria-hidden>{ft.icon}</span>
+                        {ft.label}
+                      </li>
+                    ))}
+                  </ul>
+                )}
+                <button
+                  type="button"
+                  aria-pressed={on}
+                  className={on ? s.sqGhost : s.sqGold}
+                  onClick={() => (on ? removePick(e.slug) : myDay.add({ slug: e.slug, name: e.name }))}
+                >
+                  {on ? "✓ In your day" : "+ Add to my day"}
+                </button>
+              </div>
+            </div>
+          );
+        })}
+      </div>
+    </details>
+  );
+  const selection = !single && (
     <div className={s.sel}>
       <span className={s.label}>
-        Your selection · {picks.length} {picks.length === 1 ? "experience" : "experiences"}
+        Your selection ·{" "}
+        {picks.length === 0 ? "left to your concierge" : `${picks.length} ${picks.length === 1 ? "experience" : "experiences"}`}
       </span>
+      {picks.length === 0 && (
+        <div className={`${s.addon} ${s.leave} ${s.addonOn}`}>
+          <span className={s.box} aria-hidden>
+            ✓
+          </span>
+          <span>
+            <b>Left to your concierge</b>
+            <span>The best of Luxor, Aswan and beyond, chosen around you, and your day properly hosted.</span>
+          </span>
+          <em>Chosen</em>
+        </div>
+      )}
       {featuredCard}
       {rowPicks.length > 0 && (
         <ul className={s.selList}>
@@ -813,6 +961,27 @@ export default function ReserveFlow({
             : `${sigOnlyNames} ${sigOnlyPicks.length > 1 ? "are" : "is"} Signature only, so your trip is Signature.`}
           {asked && ` Remove ${sigOnlyPicks.length > 1 ? "them" : "it"} to keep your ${asked} day.`}
         </p>
+      )}
+      {chooser}
+      {/* on the depth page: what a pick asks of the day (the guests page says it under the days) */}
+      {entryStep === "depth" && needDepth && (
+        <div className={s.nudge}>
+          <span>
+            {above.map((p) => p.name).join(", ")} {above.length === 1 ? "is" : "are"} part of the{" "}
+            {depths.find((x) => x.key === needDepth)?.title} day.
+          </span>
+          <button type="button" className={s.sqGold} onClick={() => setDepth(needDepth)}>
+            Switch to {depths.find((x) => x.key === needDepth)?.title} · {euro(dayPrice(needDepth))}
+          </button>
+        </div>
+      )}
+      {entryStep === "depth" && !hasFeaturedPick && plan.days > days && (
+        <div className={s.nudge}>
+          <span>Your picks fill {plan.days} days at an easy pace.</span>
+          <button type="button" className={s.sqGhost} onClick={() => setDays(Math.min(5, plan.days))}>
+            Make it {Math.min(5, plan.days)} days · {euro(dayPrice(depth, Math.min(5, plan.days)))}
+          </button>
+        </div>
       )}
     </div>
   );
@@ -989,7 +1158,7 @@ export default function ReserveFlow({
         <p className={s.lead}>
           Three depths of the same private day, door to door. Choose one; you can change it until you pay.
         </p>
-        {selection}
+        {entryStep === "depth" && selection}
         {depthCards(
           sigForced ? (["signature"] as DepthKey[]) : depths.map((t) => t.key),
           (k) => dayPrice(k),
@@ -1126,10 +1295,10 @@ export default function ReserveFlow({
     // 2 · who's coming, and for how long — square buttons
     guests: (
       <>
-        <span className={s.eyebrow}>{featured && !(entryStep === "guests" && selection) ? `${wholeDays > 1 ? "Your days" : "Your day"} · ${featuredNames}` : "Who’s coming"}</span>
+        <span className={s.eyebrow}>{featured && entryStep !== "guests" ? `${wholeDays > 1 ? "Your days" : "Your day"} · ${featuredNames}` : "Who’s coming"}</span>
         <h1 className={s.h}>Who&apos;s coming{single ? "?" : ", and for how long?"}</h1>
         <p className={s.lead}>The price is for your whole group, not per person.</p>
-        {entryStep === "guests" && selection ? selection : featuredCard}
+        {entryStep === "guests" && selection}
         <span className={s.label}>Who&apos;s coming</span>
         <div className={s.sqRow}>
           {GUESTS.map((g, i) => (
@@ -1186,114 +1355,8 @@ export default function ReserveFlow({
               Longer? <Link href="/private-guide">Plan a longer journey with us →</Link>
             </p>
             {dayBar}
-            {asideNote}
+            {entryStep !== "guests" && asideNote}
           </>
-        )}
-      </>
-    ),
-
-    // 3 · what they'd love — hero cards, poetic titles first
-    picks: (
-      <>
-        <span className={s.eyebrow}>What you&apos;d love</span>
-        <h1 className={s.h}>{featured ? "Anything else you would love?" : "What would you love to experience?"}</h1>
-        <p className={s.lead}>
-          {featured
-            ? `The places that suit ${featured.name} are already part of the journey: your concierge chooses them around it. Add anything you would love as a preference. It is optional, so you can simply continue.`
-            : d.expLede || "Tap what speaks to you; your concierge shapes the day around it."}
-        </p>
-        {featured ? (
-          featuredCard
-        ) : (
-          /* the default: the concierge chooses, and hosts the day properly */
-          <button
-            type="button"
-            aria-pressed={picks.length === 0}
-            className={`${s.addon} ${s.leave} ${picks.length === 0 ? s.addonOn : ""}`}
-            onClick={() => picks.length > 0 && myDay.clear()}
-          >
-            <span className={s.box} aria-hidden>
-              {picks.length === 0 ? "✓" : ""}
-            </span>
-            <span>
-              <b>Leave it to my concierge</b>
-              <span>Show me the best of Luxor, Aswan and beyond, and host me properly.</span>
-            </span>
-            <em>{picks.length === 0 ? "Chosen" : "Choose"}</em>
-          </button>
-        )}
-        <span className={s.label}>{featured ? "Optional · add a preference" : "Or choose what speaks to you"}</span>
-        <div className={`${s.cards} ${featured ? s.cardsTint : ""}`}>
-          {gridExps.map((e) => {
-            const on = myDay.has(e.slug);
-            const ok = inDepth(e);
-            return (
-              <div key={e.slug} className={`${s.card} ${on ? s.cardOn : ""}`}>
-                <Image src={e.img} alt="" fill sizes="(max-width: 600px) 100vw, (max-width: 1100px) 50vw, 340px" className={s.cardImg} />
-                <span className={s.cardShade} aria-hidden />
-                <span className={`${s.chip} ${ok ? "" : s.chipUp}`}>
-                  {ok ? (e.wholeDay ? "A whole day · included" : "Included") : `In ${e.low}`}
-                </span>
-                {on && <span className={s.cardMark}>✓ In your day</span>}
-                <div className={s.cardTx}>
-                  <span className={s.kicker}>{e.name}</span>
-                  <h3 className={s.cardTitle}>{e.title || e.name}</h3>
-                  <button
-                    type="button"
-                    aria-pressed={on}
-                    className={on ? s.sqGhost : s.sqGold}
-                    onClick={() => (on ? removePick(e.slug) : myDay.add({ slug: e.slug, name: e.name }))}
-                  >
-                    {on ? "✓ In your day" : "+ Add to my day"}
-                  </button>
-                </div>
-              </div>
-            );
-          })}
-        </div>
-        {/* the picks ride along at the bottom while the cards scroll */}
-        {(picks.length > 0 || needDepth || plan.days > days) && (
-          <div className={s.tray}>
-            {picks.length > 0 && (
-              <div className={s.trayRow}>
-                <span className={s.label}>
-                  Your day · {picks.length} {picks.length === 1 ? "experience" : "experiences"}
-                </span>
-                <ul className={s.pills}>
-                  {picks.map((p) => {
-                    const e = expBySlug.get(p.slug)!;
-                    return (
-                      <li key={p.slug} className={inDepth(e) ? "" : s.pillUp}>
-                        {p.name}
-                        <button type="button" aria-label={`Remove ${p.name}`} onClick={() => removePick(p.slug)}>
-                          ×
-                        </button>
-                      </li>
-                    );
-                  })}
-                </ul>
-              </div>
-            )}
-            {needDepth && (
-              <div className={s.nudge}>
-                <span>
-                  {above.map((p) => p.name).join(", ")} {above.length === 1 ? "is" : "are"} part of the{" "}
-                  {depths.find((x) => x.key === needDepth)?.title} day.
-                </span>
-                <button type="button" className={s.sqGold} onClick={() => setDepth(needDepth)}>
-                  Switch to {depths.find((x) => x.key === needDepth)?.title} · {euro(dayPrice(needDepth))}
-                </button>
-              </div>
-            )}
-            {plan.days > days && (
-              <div className={s.nudge}>
-                <span>Your picks fill {plan.days} days at an easy pace.</span>
-                <button type="button" className={s.sqGhost} onClick={() => setDays(Math.min(5, plan.days))}>
-                  Make it {Math.min(5, plan.days)} days · {euro(dayPrice(depth, Math.min(5, plan.days)))}
-                </button>
-              </div>
-            )}
-          </div>
         )}
       </>
     ),
@@ -1336,15 +1399,6 @@ export default function ReserveFlow({
             </button>
           ))}
         </div>
-        {single && !wholeAlone && (
-          <p className={s.note}>
-            Staying on the coast?{" "}
-            <button type="button" className={s.linkBtn} onClick={() => toDay(single)}>
-              Make it a whole day
-            </button>
-            , door to door from your hotel, transfer included.
-          </p>
-        )}
         {date && !stay && <p className={s.note}>Not decided yet? Simply continue: your concierge confirms the pickup with you.</p>}
       </>
     ),

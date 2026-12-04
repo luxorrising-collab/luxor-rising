@@ -76,7 +76,7 @@ export default async function ExperiencesPage() {
   // not in the grid.
   const LONG = new Set(["thirty-days-in-the-desert"]);
   // The signature experiences lead the page in their own "Featured" section.
-  const FEATURED = ["initiation-to-power","isis-and-osiris-honeymoon","like-an-eagle","ancient-journey"];
+  const FEATURED = ["initiation-to-power","isis-and-osiris-honeymoon","like-an-eagle","ancient-journey","the-return"];
   const gridExperiences = activeExperiences.filter(({ slug }) => !LONG.has(slug));
   // Single source of truth: the Product-prices singleton wins over the stored basePrice.
   const priceOf = (slug: string, entry: { basePrice?: number | null }) =>

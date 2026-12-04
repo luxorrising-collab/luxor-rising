@@ -373,17 +373,19 @@
 @media (max-width: 680px) {
   .feels {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 0.35rem;
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(0, 1fr);
+    gap: 0.3rem;
     margin-bottom: 0.9rem;
   }
   .feel {
     flex-direction: column;
     gap: 0.3rem;
-    padding: 0.6rem 0.2rem 0.55rem;
+    padding: 0.6rem 0.15rem 0.55rem;
     border-radius: 10px;
-    font-size: 0.56rem;
-    letter-spacing: 0.05em;
+    font-size: 0.52rem;
+    letter-spacing: 0.04em;
+    min-width: 0;
   }
   .feelIco {
     width: 20px;
@@ -540,6 +542,11 @@
   padding-top: clamp(1.4rem, 2.6vw, 2.2rem);
   padding-bottom: clamp(1.6rem, 3vw, 2.6rem);
   border-top: 1px solid rgba(229, 212, 170, 0.18);
+}
+/* the rest of the day, full width under the story and the care list */
+.moreGroups {
+  grid-column: 1 / -1;
+  margin-top: clamp(1.4rem, 2.6vw, 2rem);
 }
 .moreEyebrow {
   display: block;

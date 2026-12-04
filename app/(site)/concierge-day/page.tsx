@@ -306,18 +306,20 @@ export default async function ConciergeDayPage() {
   // The "How your day flows" slideshow is switchable in the CMS; its steps also
   // feed the "Your day, start to finish" list inside each booking card.
   const journeyCards = page?.dayJourneyShow ? withAspect(buildJourneyCards(page?.dayJourney ?? [])) : [];
-  // The signature experiences: shown once on this page, as one block of four.
+  // The signature experiences: shown once on this page, as one block.
   const FOR_WHOM: Record<string, string> = {
     "initiation-to-power": "For those who lead",
     "isis-and-osiris-honeymoon": "For couples & honeymoons",
     "like-an-eagle": "For free spirits",
     "ancient-journey": "For seekers of knowledge",
+    "the-return": "For a homecoming",
   };
   const FEEL: Record<string, SignatureCard["feel"]> = {
     "initiation-to-power": "Power",
     "isis-and-osiris-honeymoon": "Love",
     "like-an-eagle": "Freedom",
     "ancient-journey": "Knowledge",
+    "the-return": "Return",
   };
   // "Read more" on the signature card: each product's hero text, condensed.
   const SUMMARY: Record<string, string> = {
@@ -329,6 +331,8 @@ export default async function ConciergeDayPage() {
       "The Egyptians gave the sky to the falcon Horus, who saw the whole land at once, and pictured the soul as a bird, free to fly into the light. In the open desert, under sail on the Nile and over Luxor at dawn, you find the same freedom. Within.",
     "ancient-journey":
       "The Egyptians believed the soul could rise to the luminous state they called the akh, and Luxor was built as the map of that ascent: the living city on the side of the sunrise, eternity on the side of the sunset, the Nile between. Walk it as the soul's journey home.",
+    "the-return":
+      "For many people, arriving in Luxor feels like coming home. The Egyptians built this city around returns: the first land rising from the water, the soul flying back by night, the sun coming back every morning. A slow day to come back to your centre after a hard season, and take your own seat again.",
   };
   // The essence of each day in one or two lines, and six labels: why come, and
   // what is taken care of (from each product's own claims and "What we take care of").
@@ -341,12 +345,15 @@ export default async function ConciergeDayPage() {
       "The view of the falcon, who saw the whole land at once: the open desert, a full sail on the Nile, and Luxor from the air at dawn.",
     "ancient-journey":
       "Luxor, walked as a map of the soul's journey: the living city where the sun rises, eternity where it sets, and the river crossing between.",
+    "the-return":
+      "For many, arriving in Luxor feels like coming home. A slow day back to your centre: where the world began, the painted tombs, and the Nile at golden hour.",
   };
   const LABELS: Record<string, string[]> = {
     "initiation-to-power": ["The kingdom within", "Words that create", "Your voice in the stone", "Principles to live by", "The quiet hours", "Egyptologist on request"],
     "isis-and-osiris-honeymoon": ["Egypt's great love story", "Her hidden temple, just you two", "The Nile at golden hour", "A table under the stars", "The world kept at a distance", "Your story, captured"],
     "like-an-eagle": ["The falcon's view", "Into the open desert", "Rise over Luxor at dawn", "Choices, not a timetable", "Horses, camels or your own feet", "Door to door"],
     "ancient-journey": ["Luxor as a map of the soul", "Sunrise to sunset, east to west", "The knowledge behind the stone", "The crossing, by water", "Time alone where it matters", "Egyptologist on request"],
+    "the-return": ["Coming home to Luxor", "Where the world began", "Back to your centre", "The Nile at golden hour", "Time to sit, not just to see", "Egyptologist on request"],
   };
   const signatureCards: SignatureCard[] = Object.keys(FOR_WHOM)
     .map((slug) => experiences.find((e) => e.slug === slug))
@@ -382,7 +389,7 @@ export default async function ConciergeDayPage() {
     const tier = experienceFrom(slug).tier;
     return { href, label: `Reserve as ${tier === "Signature" ? "a" : "an"} ${tier} day →` };
   };
-  // The four whole Signature days have their own block above: not repeated here.
+  // The whole Signature days have their own block above: not repeated here.
   const sigSlugs = new Set(Object.keys(FOR_WHOM));
   const expCards = (await withPreviews(buildConciergeDayCards({ cmsExperiences: page?.experiences, experiences })))
     .filter((c) => !c.slug || !sigSlugs.has(c.slug))
@@ -674,7 +681,18 @@ export default async function ConciergeDayPage() {
               )}
           </Reveal>
           {/* the four signature experiences — their one place on this page */}
-          <SignatureBlock cards={signatureCards} from={TIER_FROM.Signature} socialProof={socialProof} />
+          <SignatureBlock
+            cards={signatureCards}
+            from={TIER_FROM.Signature}
+            socialProof={socialProof}
+            tier={{
+              included: [...(page?.cards?.signature?.included ?? [])],
+              caveatsLabel: page?.cards?.signature?.caveatsLabel || undefined,
+              caveats: [...(page?.cards?.signature?.caveats ?? [])],
+            }}
+            flow={(page?.dayJourney ?? []).map((d) => ({ time: d.time, subtitle: d.subtitle || undefined, label: d.label || undefined }))}
+            flowNotes={(page?.dayFlowNotes ?? []).map((n) => ({ h: n.h, p: n.p || undefined }))}
+          />
         </div>
         {/* desktop & tablet: the grid; phones: one swipeable row, the key days first */}
         <span id="single" className={styles.anchor} aria-hidden />

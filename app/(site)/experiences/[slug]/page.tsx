@@ -12,6 +12,8 @@ import ExperienceConfigurator from "@/components/ExperienceConfigurator";
 import ExperienceTemplate from "@/components/ExperienceTemplate";
 import DayHoldSlideshow from "@/components/DayHoldSlideshow";
 import DesignYourDayCta from "@/components/DesignYourDayCta";
+import SignatureDayInside from "@/components/SignatureDayInside";
+import { SIGNATURE_DAYS } from "@/lib/signature-days";
 import TakenCareOfSection from "@/components/TakenCareOfSection";
 import type { HeroShowItem } from "@/components/HeroShow";
 import EnquiryForm from "@/components/EnquiryForm";
@@ -156,6 +158,9 @@ export default async function ExperienceDetailPage({ params }: { params: Promise
         experiences,
       }).filter((c) => c.href !== dydExpHref(slug))
     : [];
+
+  // A featured Signature day: one booking block, what it includes beside the price.
+  const signatureDay = funnel && SIGNATURE_DAYS.has(slug);
 
   // Cinematic hero slideshow, per product. Starts on the product's own hero
   // image (so first paint is unchanged / LCP-safe), then crossfades through
@@ -354,11 +359,18 @@ export default async function ExperienceDetailPage({ params }: { params: Promise
       realHero("yoga", "45% 50%"),
       { type: "image", src: "/images/experiences/real/karnak-03.jpg", alt: entry.title, position: "50% 50%" },
     ],
-    // The honeymoon: the couple visualisations between real Nile and dawn photographs.
+    // The honeymoon: Isis herself opens it (a slow, AI-made portrait with a real
+    // Luxor plate behind her; phones play a tall cut centred on her), then real
+    // Nile and dawn photographs. The couple clips live in the gallery.
     "isis-and-osiris-honeymoon": [
-      // phones show a ~27%-wide slice: centred on the couple
-      { type: "video", ...clip("desert", "couple-stars"), position: "30% 45%" },
-      { type: "video", ...clip("sky", "couple-balloons"), position: "38% 45%" },
+      {
+        type: "video",
+        src: "/videos/goddess/isis-tear.mp4",
+        poster: "/videos/goddess/isis-tear-poster.jpg",
+        mobileSrc: "/videos/goddess/isis-tear-m.mp4",
+        alt: "Isis, the goddess who would not let love be lost",
+        position: "72% 50%",
+      },
       { type: "image", src: "/images/experiences/real/balloons-01.jpg", alt: entry.title, position: "50% 50%" },
       realHero("felucca", "50% 50%"),
       { type: "image", src: "/images/articles/isis-osiris-dendera.jpg", alt: entry.title, position: "50% 50%" },
@@ -373,6 +385,16 @@ export default async function ExperienceDetailPage({ params }: { params: Promise
       { type: "image", src: "/images/experiences/real/desert-car-02.jpg", alt: entry.title, position: "50% 55%" },
       realHero("desert", "50% 50%"),
       { type: "image", src: "/images/experiences/real/desert-car-09.jpg", alt: entry.title, position: "50% 50%" },
+    ],
+    // The return: a woman alone in the light at Karnak, then the drive in (the
+    // arrival), the city at sunset, the felucca, Medinet Habu and the river.
+    "the-return": [
+      { type: "image", src: "/images/experiences/the-return/hero.jpg", alt: "A woman alone in the morning light, in a temple corridor in Luxor", position: "48% 64%" },
+      { type: "video", ...clip("temple", "driven"), alt: entry.title, position: "64% 45%" },
+      { type: "image", src: "/images/experiences/real/luxor-life-02.jpg", alt: entry.title, position: "50% 50%" },
+      realHero("felucca", "50% 50%"),
+      { type: "image", src: "/images/experiences/real/medinet-habu-05.jpg", alt: entry.title, position: "50% 40%" },
+      { type: "image", src: "/images/experiences/real/nile-02.jpg", alt: entry.title, position: "50% 50%" },
     ],
     "ancient-journey": [
       { type: "image", src: "/images/experiences/real/karnak-24.jpg", alt: entry.title, position: "50% 62%" },
@@ -409,6 +431,7 @@ export default async function ExperienceDetailPage({ params }: { params: Promise
     "isis-and-osiris-honeymoon",
     "like-an-eagle",
     "ancient-journey",
+    "the-return",
   ]);
   const heroMedia = LONG_SIGNATURE.has(slug) && HERO_MEDIA[slug] ? HERO_MEDIA[slug] : heroPhotos;
 
@@ -513,6 +536,7 @@ export default async function ExperienceDetailPage({ params }: { params: Promise
     "isis-and-osiris-honeymoon": "/images/experiences/real/nile-03.jpg",
     "like-an-eagle": "/images/experiences/real/desert-car-10.jpg",
     "ancient-journey": "/images/experiences/real/karnak-12.jpg",
+    "the-return": "/images/experiences/real/luxor-life-03.jpg",
   });
   const momentImage = MOMENT_IMAGE[slug];
 
@@ -669,7 +693,7 @@ export default async function ExperienceDetailPage({ params }: { params: Promise
         galleryVideos={galleryVideos}
         realClips={REAL_BY_EXPERIENCE[slug]}
         bookEyebrow={funnel ? "Reserve" : entry.bookEyebrow}
-        bookTitle={funnel ? `Reserve ${shortName}` : entry.bookTitle}
+        bookTitle={signatureDay ? "" : funnel ? `Reserve ${shortName}` : entry.bookTitle}
         bookLead={
           wholeDay
             ? "A whole private day. Every price is for your whole group, and the date and the details take a minute in the checkout."
@@ -680,9 +704,33 @@ export default async function ExperienceDetailPage({ params }: { params: Promise
             : entry.bookLead
         }
         bookNote={funnel ? undefined : entry.bookNote || undefined}
-        preBook={funnel ? <DayHoldSlideshow cards={stripCards} /> : undefined}
+        preBook={
+          signatureDay ? (
+            <SignatureDayInside
+              name={shortName}
+              special={entry.takenCareOf.map((t) => ({ label: t.title, note: t.note || undefined }))}
+              card={{
+                lead: conciergePage?.cards?.signature?.lead || undefined,
+                included: [...(conciergePage?.cards?.signature?.included ?? [])],
+                caveatsLabel: conciergePage?.cards?.signature?.caveatsLabel || undefined,
+                caveats: [...(conciergePage?.cards?.signature?.caveats ?? [])],
+                note: conciergePage?.cards?.signature?.note || undefined,
+              }}
+              flow={(conciergePage?.dayJourney ?? []).map((d) => ({
+                time: d.time,
+                subtitle: d.subtitle || undefined,
+                label: d.label || undefined,
+              }))}
+              flowNotes={(conciergePage?.dayFlowNotes ?? []).map((n) => ({ h: n.h, p: n.p || undefined }))}
+              aside={<DesignYourDayCta slug={slug} name={shortName} image={`/images/cards/${slug}.jpg`} variant="aside" />}
+            />
+          ) : funnel ? (
+            <DayHoldSlideshow cards={stripCards} />
+          ) : undefined
+        }
         postContent={
-          funnel ? (
+          // a Signature day already lists all of it in its booking block
+          funnel && !signatureDay ? (
             <TakenCareOfSection
               title={`Everything about ${shortName}, handled`}
               items={entry.takenCareOf.map((t) => ({ title: t.title, note: t.note || undefined }))}
@@ -690,7 +738,7 @@ export default async function ExperienceDetailPage({ params }: { params: Promise
           ) : undefined
         }
         configurator={
-          funnel ? (
+          signatureDay ? null : funnel ? (
             <DesignYourDayCta slug={slug} name={shortName} image={entry.heroImage || undefined} />
           ) : isEnquiry ? (
             <div className="wrap-narrow" style={{ paddingTop: "1.5rem" }}>

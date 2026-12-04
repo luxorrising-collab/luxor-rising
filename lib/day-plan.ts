@@ -33,6 +33,7 @@ const WHOLE_DAYS: Record<string, number> = {
   "isis-and-osiris-honeymoon": 1,
   "like-an-eagle": 1,
   "ancient-journey": 1,
+  "the-return": 1,
 };
 const NO_DAY = new Set(["private-airport-pickup", "hurghada-to-luxor-crossing"]);
 // Only on the Signature day.
@@ -41,6 +42,7 @@ const SIGNATURE_ONLY = new Set([
   "isis-and-osiris-honeymoon",
   "like-an-eagle",
   "ancient-journey",
+  "the-return",
   "private-desert-safari",
   "dendera-abydos",
   "sailing-lesson-nile",

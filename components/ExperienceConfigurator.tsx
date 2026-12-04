@@ -177,7 +177,7 @@ export default function ExperienceConfigurator({
     trackBeginCheckout({
       value: total,
       currency: "EUR",
-      items: [{ item_id: slug, item_name: name, price: total, quantity: group }],
+      items: [{ item_id: slug, item_name: name, price: total, quantity: 1 }],
     });
     try {
       const res = await fetch("/api/checkout", {

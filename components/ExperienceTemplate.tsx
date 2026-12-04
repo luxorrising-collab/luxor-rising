@@ -527,9 +527,12 @@ export default function ExperienceTemplate({
           // above (its own padding gives the breathing room), so drop the
           // paper gap on top.
           ...(preBook ? { paddingTop: 0 } : {}),
+          // a booking block that is the whole section (a Signature day): no paper below it
+          ...(preBook && !bookTitle && !configurator ? { paddingBottom: 0 } : {}),
         }}
       >
         {preBook}
+        {(bookTitle || configurator) && (
         <div className="wrap">
           <div className="center" style={{ marginTop: "clamp(2.5rem, 5vw, 4rem)", marginBottom: ".3rem" }}>
             <span className="eyebrow">{bookEyebrow}</span>
@@ -545,6 +548,7 @@ export default function ExperienceTemplate({
           </div>
           {configurator}
         </div>
+        )}
       </section>
 
       {postContent}

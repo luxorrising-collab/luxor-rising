@@ -67,6 +67,7 @@ export const SLUG_TO_TIERS: Record<string, Tier[]> = {
   "isis-and-osiris-honeymoon": SIG,
   "like-an-eagle": SIG,
   "ancient-journey": SIG,
+  "the-return": SIG,
 };
 
 /** The day rate each tier starts from (Adventure, Original, Signature). */
@@ -95,6 +96,7 @@ export const SIGNATURE_SLUGS = new Set([
   "isis-and-osiris-honeymoon",
   "like-an-eagle",
   "ancient-journey",
+  "the-return",
 ]);
 
 // Small selling-point icons for the cards — a common one on every card (insider
@@ -193,6 +195,7 @@ export const SLUG_TO_FEATURES: Record<string, Feat[]> = {
   "isis-and-osiris-honeymoon": [INSIDER, f(FEAT.nile, "Sunset sail for two"), f(FEAT.temple, "Temple of Isis"), f(FEAT.night, "Dinner under the stars")],
   "like-an-eagle": [INSIDER, f(FEAT.desert, "Open desert"), f(FEAT.nile, "Under sail"), f(FEAT.balloon, "The sky at dawn")],
   "ancient-journey": [INSIDER, f(FEAT.temple, "Karnak as the map"), f(FEAT.crowd, "The quiet hours"), f(FEAT.guide, "Egyptologist on request")],
+  "the-return": [INSIDER, f(FEAT.temple, "Where the world began"), f(FEAT.crowd, "The quiet hours"), f(FEAT.nile, "The Nile at golden hour")],
   "abu-dabbab-turtles-marsa-alam": [INSIDER, f(FEAT.nile, "Turtles from the shore"), f(FEAT.dawn, "At opening")],
   "hurghada-museum-souq-evening": [INSIDER, f(FEAT.night, "After dark"), f(FEAT.temple, "Museum & souq")],
   "coast-road-trip-egypt": [INSIDER, f(FEAT.ticket, "Hotel to hotel"), f(FEAT.nile, "Three stops")],
@@ -284,6 +287,7 @@ const CARD_TO_SLUG: Record<string, string> = {
   "The Isis & Osiris Honeymoon": "isis-and-osiris-honeymoon",
   "Fly Like an Eagle": "like-an-eagle",
   "The Ancient Journey": "ancient-journey",
+  "The Return": "the-return",
 };
 
 const cardClip = (dir: string, name: string, position: string) => ({
@@ -305,9 +309,10 @@ export const SLUG_TO_CLIP: Record<string, { src: string; poster: string; positio
   "nile-dinner-cruise": cardClip("nile", "dinner", "60% 45%"),
   "camel-bedouin-breakfast": cardClip("desert", "desert-camp", "36% 45%"),
   "initiation-to-power": cardClip("temple", "entering", "34% 45%"),
-  "isis-and-osiris-honeymoon": cardClip("sky", "couple-balloons", "38% 45%"),
+  "isis-and-osiris-honeymoon": cardClip("goddess", "isis-tear", "84% 45%"),
   "like-an-eagle": cardClip("sky", "balloon", "68% 45%"),
   "ancient-journey": cardClip("temple", "reading", "50% 45%"),
+  "the-return": cardClip("temple", "driven", "66% 45%"),
 };
 
 // A custom line icon per experience, chosen to suit each one — shown on its card.

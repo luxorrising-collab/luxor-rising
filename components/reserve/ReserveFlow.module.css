@@ -1894,3 +1894,98 @@
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+/* the other experiences, folded into the selection on the first page */
+.add {
+  margin-top: 0.9rem;
+  border: 1px solid var(--color-gold);
+  border-radius: 4px;
+  background: #fff;
+}
+.add[open] {
+  padding-bottom: 1rem;
+}
+.addSum {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.9rem 1.1rem;
+  cursor: pointer;
+  list-style: none;
+}
+.addSum::-webkit-details-marker {
+  display: none;
+}
+.addTx {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  font-size: 0.84rem;
+  line-height: 1.45;
+  color: var(--color-muted);
+}
+.addTx b {
+  font-size: 0.96rem;
+  font-weight: 600;
+  color: var(--color-ink);
+}
+.addFold {
+  flex: none;
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-gold-deep);
+  white-space: nowrap;
+}
+.addFold::after {
+  content: "Show +";
+}
+.add[open] .addFold::after {
+  content: "Hide −";
+}
+.add > .addon,
+.add > .cards {
+  margin: 0 1rem;
+  width: auto;
+}
+.add > .addon {
+  margin-bottom: 0.9rem;
+}
+.add + .nudge {
+  margin-top: 0.9rem;
+}
+.cardTitleSm {
+  -webkit-line-clamp: 3;
+  margin-bottom: 0.5rem;
+}
+/* what each experience holds: its card's own chips */
+.cardFeats {
+  list-style: none;
+  margin: 0 0 0.8rem;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.22rem;
+  font-size: 0.7rem;
+  line-height: 1.3;
+  color: rgba(243, 231, 207, 0.92);
+}
+.cardFeats li {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.cardFeats li > span {
+  display: inline-flex;
+  width: 14px;
+  height: 14px;
+  flex: none;
+  color: var(--color-gold-soft);
+}
+.cardFeats li > span svg {
+  width: 100%;
+  height: 100%;
+}

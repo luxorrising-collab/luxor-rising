@@ -15,6 +15,9 @@ export type AnalyticsItem = {
   item_name: string;
   price?: number;
   quantity?: number;
+  /** the depth (Adventure / Original / Signature) */
+  item_variant?: string;
+  item_category?: string;
 };
 
 function dl(obj: Record<string, unknown>) {
@@ -70,7 +73,7 @@ export function trackCartChange(p: { action: "add" | "remove"; item: AnalyticsIt
   }
 }
 
-/** Fired when the visitor commits to pay (Reserve click / checkout opens). */
+/** Fired once when the checkout opens (GA4's begin_checkout, Meta's InitiateCheckout). */
 export function trackBeginCheckout(p: {
   value: number;
   currency?: string;
@@ -176,4 +179,61 @@ export function trackLead(p: { form: string; topic?: string; value?: number }) {
   dl({ event: "generate_lead", form: p.form, topic: p.topic ?? "", value, currency });
   window.gtag?.("event", "generate_lead", { form: p.form, topic: p.topic ?? "", value, currency });
   window.fbq?.("track", "Lead", { content_name: p.form, value, currency });
+}
+
+// ── The reservation checkout, step by step ──
+// begin_checkout (checkout opens) → checkout_step (each step seen) →
+// add_payment_info (the pay button, with the way to pay) → purchase (Stripe-
+// verified, on /booking-confirmed). checkout_cancel when the guest comes back
+// from Stripe without paying; checkout_error when checkout could not open.
+// Custom parameters (step_name, step_number, depth, days, guests, kind,
+// payment_type) need registering as custom dimensions in GA4 to show in reports.
+
+export type CheckoutContext = {
+  /** "day" | "single" */
+  kind: string;
+  depth: string;
+  days: number;
+  guests: number;
+  value: number;
+  items: AnalyticsItem[];
+};
+
+function ctxParams(c: CheckoutContext) {
+  return { checkout_kind: c.kind, depth: c.depth, days: c.days, guests: c.guests, currency: "EUR", value: c.value };
+}
+
+/** A step of the reservation checkout was shown. */
+export function trackCheckoutStep(c: CheckoutContext & { step: string; stepNumber: number }) {
+  const params = { step_name: c.step, step_number: c.stepNumber, ...ctxParams(c) };
+  dl({ ecommerce: null });
+  dl({ event: "checkout_step", ...params, ecommerce: { currency: "EUR", value: c.value, items: c.items } });
+  window.gtag?.("event", "checkout_step", { ...params, items: adsItems(c.items) });
+}
+
+/** The guest pressed pay: GA4's add_payment_info (payment_type = full / deposit / local) and Meta's AddPaymentInfo. */
+export function trackAddPaymentInfo(c: CheckoutContext & { paymentType: string }) {
+  const params = { payment_type: c.paymentType, ...ctxParams(c) };
+  dl({ ecommerce: null });
+  dl({ event: "add_payment_info", ...params, ecommerce: { currency: "EUR", value: c.value, payment_type: c.paymentType, items: c.items } });
+  window.gtag?.("event", "add_payment_info", { ...params, items: adsItems(c.items) });
+  window.fbq?.("track", "AddPaymentInfo", {
+    value: c.value,
+    currency: "EUR",
+    content_type: "product",
+    content_ids: contentIds(c.items),
+  });
+}
+
+/** Back from Stripe without paying (the checkout's cancel link). */
+export function trackCheckoutCancel(p: { kind?: string } = {}) {
+  dl({ event: "checkout_cancel", checkout_kind: p.kind ?? "" });
+  window.gtag?.("event", "checkout_cancel", { checkout_kind: p.kind ?? "" });
+}
+
+/** Secure checkout could not open (server refused or the network failed). */
+export function trackCheckoutError(p: { reason: string; kind?: string }) {
+  const reason = p.reason.slice(0, 100);
+  dl({ event: "checkout_error", error_reason: reason, checkout_kind: p.kind ?? "" });
+  window.gtag?.("event", "checkout_error", { error_reason: reason, checkout_kind: p.kind ?? "" });
 }

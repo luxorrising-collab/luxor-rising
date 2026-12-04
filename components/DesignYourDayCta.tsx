@@ -23,10 +23,14 @@ export default async function DesignYourDayCta({
   slug,
   name,
   image,
+  variant = "panel",
 }: {
   slug?: string;
   name?: string;
   image?: string;
+  /** "aside": the same buttons and price as a card beside a Signature day's
+   *  "what is included", so the page has one booking block, not two. */
+  variant?: "panel" | "aside";
 }) {
   const rules = await reader.singletons.pricingRules.read();
   const supp = (rules?.groupSupplement ?? []).map((t) => ({ minGuests: t.minGuests ?? 0, extraPerDay: t.extraPerDay ?? 0 }));
@@ -70,6 +74,33 @@ export default async function DesignYourDayCta({
     </Link>
   );
   const add = slug && <AddToDay key="add" slug={slug} name={what} variant="hero" />;
+
+  if (variant === "aside" && slug) {
+    return (
+      <aside className={`${b.aside} ${image ? b.asideHasImg : ""}`}>
+        {image && (
+          <div className={b.asideImg}>
+            <Image src={image} alt="" fill unoptimized className={b.heroImg} />
+            <span className={b.heroShade} aria-hidden />
+            <span className={b.asideCap}>
+              <span className={b.k}>{nDays > 1 ? `${nDays} ${tier} days` : `A whole ${tier} day`}</span>
+              <b>{what}</b>
+            </span>
+          </div>
+        )}
+        {!image && <span className={b.k}>{nDays > 1 ? `${nDays} ${tier} days` : `A whole ${tier} day`}</span>}
+        <p className={b.asidePrice}>
+          <span>{nDays > 1 ? `All ${nDays} days` : "The whole day"}</span>
+          <b>{eur(one)}</b> for one · <b>{eur(two)}</b> for two
+        </p>
+        <span className={b.asideNote}>For your whole group · transfer from the coast included</span>
+        <div className={b.asideBtns}>{[reserve, add, design]}</div>
+        <span className={b.asideNote}>
+          {eur(Math.round((two * dep) / 100))} today reserves it for two · Free cancellation until 48 hours before
+        </span>
+      </aside>
+    );
+  }
 
   return (
     <div className={b.hero}>

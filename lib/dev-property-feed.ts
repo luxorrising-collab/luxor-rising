@@ -8,11 +8,14 @@
 // Explorer does, gradeOf(statsOf(...))), plus EVERY home in Luxor and Aswan,
 // where we show all we find. The other ~2,750 homes are never in the catalogue.
 //
-// Images: never an agency photo. Each card is drawn on OUR OWN photo of the
-// place (public/dev-property/feed-bg, resized from Luxor Rising camera photos).
+// Images: the card's numbers sit on one of the home's own listing photos, softly
+// blurred and tinted, using only photos checked to carry no agency logo (or cut
+// so the logo strip is left out: scripts/build-feed-home-tiles.mjs). Homes
+// without checked photos sit on OUR OWN photo of the place, blurred the same way.
 
 import { loadAll } from "@/lib/dev-property-load";
-import { BANDS, PROPERTY_BASE, areaName, gradeOf, listingSlug, listingTitle, rankAll, regionOf, statsOf, type Listing } from "@/lib/dev-property";
+import { BANDS, PROPERTY_BASE, areaName, gradeOf, keyNumbersOf, listingSlug, listingTitle, rankAll, regionOf, statsOf, type KeyNumber, type Listing } from "@/lib/dev-property";
+import CARD_TILES from "@/lib/dev-property-card-tiles.json";
 
 /** Canonical host with www (the apex redirects; Meta rejects redirecting links). */
 export const FEED_SITE = "https://www.luxorrising.com";
@@ -20,7 +23,7 @@ export const FEED_SITE = "https://www.luxorrising.com";
 export const FEED_PROPERTY_BASE = PROPERTY_BASE;
 const UTM = "utm_source=meta&utm_medium=catalog&utm_campaign=homes";
 /** Bump when the card design changes, so Meta re-downloads every image. */
-export const PROPERTY_CARD_VERSION = 2;
+export const PROPERTY_CARD_VERSION = 5;
 export const MIN_SCORE = 80;
 
 /** Our own photos per place (no agency photos, no Google Maps), 2–3 each so
@@ -37,6 +40,16 @@ export const PLACE_BGS: Record<string, string[]> = {
   "Soma Bay": RESORT,
   "Marsa Alam": BG("sea", "sea-2", "resort-3"),
 };
+/** The card says "Not enough data" rather than print a number we can't stand behind:
+ *  no comparables, no rent data (investment and return lean on it), or a rent or return of 0.0 %. */
+function cardKeys(l: Listing): (KeyNumber & { missing: boolean })[] {
+  const noRent = !l.shortLet || !(l.shortLet.netYield[1] > 0);
+  return keyNumbersOf(l).map((x) => ({
+    ...x,
+    missing: x.v === "–" || (noRent && (x.k === "Investment" || x.k === "Net rent" || x.k === "Return")) || ((x.k === "Net rent" || x.k === "Return") && /^−?0\.0 %$/.test(x.v)),
+  }));
+}
+const TILES = CARD_TILES as Record<string, { tiles: string[]; credit: string }>;
 /** The first photo of each place (index and area images). */
 export const PLACE_BG: Record<string, string> = Object.fromEntries(Object.entries(PLACE_BGS).map(([k, v]) => [k, v[0]]));
 /** A steady pick per home (same id, same photo), spread across the place's photos. */
@@ -65,6 +78,12 @@ export type PropertyCard = {
   score: number;
   band: string;
   bg: string;
+  /** The blurred background: the home's own photo (checked, no agency logo) or ours of the place. */
+  photo: string;
+  rank: number;
+  total: number;
+  /** The four key numbers of the listing page's summary column; missing = shown as "Not enough data". */
+  keys: (KeyNumber & { missing: boolean })[];
 };
 
 export type PropertyFeedItem = {
@@ -164,6 +183,10 @@ export async function getPropertyFeed(): Promise<PropertyFeedItem[]> {
         score: g.overall,
         band: g.band,
         bg: bgFor(place, l.id),
+        photo: TILES[l.id]?.tiles[0] ?? bgFor(place, l.id).replace("/feed-bg/", "/card-tiles/bg-"),
+        rank,
+        total: ranked.length,
+        keys: cardKeys(l),
       },
     });
   }

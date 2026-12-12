@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import JsonLd from "@/components/JsonLd";
-import { airportOf, areaName, gradeOf, idFromSlug, investOf, pctYear, listingHref, listingSlug, listingTitle, locationOf, projectionOf, PROPERTY_BASE, rankAll, regionOf, selectionOf, statsOf, type Listing } from "@/lib/dev-property";
+import { airportOf, areaName, gradeOf, idFromSlug, keyNumbersOf, listingHref, listingSlug, listingTitle, locationOf, projectionOf, PROPERTY_BASE, rankAll, regionOf, selectionOf, statsOf, type Listing } from "@/lib/dev-property";
 import { SHORTLIST_NOTE } from "@/lib/dev-property-content";
 import ValueSlider from "../ValueSlider";
 import PriceHistory from "../PriceHistory";
@@ -108,16 +108,9 @@ export default async function ListingPage({ params }: { params: Promise<{ slug: 
   const air = airportOf(l, near);
   const loc = locationOf(l, near);
   const proj = projectionOf(l, 10);
-  const iv = investOf(l);
-  const netY = l.shortLet?.netYield[1] ?? null;
   // The master summary: four numbers, each with a 5-pip meter (0–100 mapped to pips).
   const pips = (v: number | null) => (v == null ? 0 : Math.max(0, Math.min(5, Math.round(v / 20))));
-  const summaryTiles: { k: string; v: string; sub: string; score: number | null; tone: "good" | "mid" | "warn" }[] = [
-    { k: "Investment", v: `${iv.value}`, sub: "/100, est.", score: iv.value, tone: iv.value >= 70 ? "good" : iv.value >= 45 ? "mid" : "warn" },
-    { k: "Price vs area", v: l.delta == null ? "–" : `${l.delta < 0 ? "−" : "+"}${Math.round(Math.abs(l.delta) * 100)} %`, sub: l.delta == null ? "no comparables" : l.delta <= 0 ? "below the middle" : "above the middle", score: l.delta == null ? null : Math.max(0, Math.min(100, 50 - l.delta * 150)), tone: l.delta == null ? "mid" : l.delta < -0.05 ? "good" : l.delta > 0.1 ? "warn" : "mid" },
-    { k: "Net rent", v: netY == null ? "–" : `${(Math.max(0, netY) * 100).toFixed(1)} %`, sub: "a year, est.", score: netY == null ? null : Math.max(0, Math.min(100, (netY / 0.07) * 100)), tone: netY == null ? "mid" : netY >= 0.04 ? "good" : netY >= 0.02 ? "mid" : "warn" },
-    { k: "Return", v: iv.perYear == null ? "–" : pctYear(iv.perYear).replace(" a year", ""), sub: "a year over 10 yrs, est.", score: iv.perYear == null ? null : Math.max(0, Math.min(100, ((iv.perYear + 0.02) / 0.1) * 100)), tone: iv.perYear == null ? "mid" : iv.perYear >= 0.05 ? "good" : iv.perYear >= 0.02 ? "mid" : "warn" },
-  ];
+  const summaryTiles = keyNumbersOf(l);
 
   const facts: [string, string | null][] = [
     ["Type", cap(l.type)],

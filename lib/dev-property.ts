@@ -579,6 +579,20 @@ export function investOf(l: Listing): { value: number; perYear: number | null; p
 }
 export const pctYear = (v: number | null) => (v == null ? "–" : `${v < 0 ? "−" : ""}${Math.abs(v * 100).toFixed(1)} % a year`);
 
+/** The four key numbers in the listing's dark summary column (and on its Meta card):
+ *  each with a 0–100 reading for its meter and a tone. Investment and return are estimates. */
+export type KeyNumber = { k: string; v: string; sub: string; score: number | null; tone: "good" | "mid" | "warn" };
+export function keyNumbersOf(l: Listing): KeyNumber[] {
+  const iv = investOf(l);
+  const netY = l.shortLet?.netYield[1] ?? null;
+  return [
+    { k: "Investment", v: `${iv.value}`, sub: "/100, est.", score: iv.value, tone: iv.value >= 70 ? "good" : iv.value >= 45 ? "mid" : "warn" },
+    { k: "Price vs area", v: l.delta == null ? "–" : `${l.delta < 0 ? "−" : "+"}${Math.round(Math.abs(l.delta) * 100)} %`, sub: l.delta == null ? "no comparables" : l.delta <= 0 ? "below the middle" : "above the middle", score: l.delta == null ? null : Math.max(0, Math.min(100, 50 - l.delta * 150)), tone: l.delta == null ? "mid" : l.delta < -0.05 ? "good" : l.delta > 0.1 ? "warn" : "mid" },
+    { k: "Net rent", v: netY == null ? "–" : `${(Math.max(0, netY) * 100).toFixed(1)} %`, sub: "a year, est.", score: netY == null ? null : Math.max(0, Math.min(100, (netY / 0.07) * 100)), tone: netY == null ? "mid" : netY >= 0.04 ? "good" : netY >= 0.02 ? "mid" : "warn" },
+    { k: "Return", v: iv.perYear == null ? "–" : pctYear(iv.perYear).replace(" a year", ""), sub: "a year over 10 yrs, est.", score: iv.perYear == null ? null : Math.max(0, Math.min(100, ((iv.perYear + 0.02) / 0.1) * 100)), tone: iv.perYear == null ? "mid" : iv.perYear >= 0.05 ? "good" : iv.perYear >= 0.02 ? "mid" : "warn" },
+  ];
+}
+
 export function statsOf(l: Listing, near?: Nearby | null, hasPhotos = false): Stat[] {
   const beachM = near?.beach?.m ?? l.distanceToBeachM;
   const y = l.shortLet?.netYield[1];

@@ -23,7 +23,7 @@ export const FEED_SITE = "https://www.luxorrising.com";
 export const FEED_PROPERTY_BASE = PROPERTY_BASE;
 const UTM = "utm_source=meta&utm_medium=catalog&utm_campaign=homes";
 /** Bump when the card design changes, so Meta re-downloads every image. */
-export const PROPERTY_CARD_VERSION = 5;
+export const PROPERTY_CARD_VERSION = 6;
 export const MIN_SCORE = 80;
 
 /** Our own photos per place (no agency photos, no Google Maps), 2–3 each so
@@ -40,14 +40,25 @@ export const PLACE_BGS: Record<string, string[]> = {
   "Soma Bay": RESORT,
   "Marsa Alam": BG("sea", "sea-2", "resort-3"),
 };
+/** A card slot: one of the listing's key numbers, or (plain) a price tile with no meter. */
+export type CardKey = KeyNumber & { missing: boolean; plain?: boolean };
 /** The card says "Not enough data" rather than print a number we can't stand behind:
- *  no comparables, no rent data (investment and return lean on it), or a rent or return of 0.0 %. */
-function cardKeys(l: Listing): (KeyNumber & { missing: boolean })[] {
+ *  no comparables, no rent data (investment and rent lean on it), or a rent or
+ *  return of 0.0 %. Return without rent data is the price-growth figure the page
+ *  prints. Slots that would read "Not enough data" show the price, then the price
+ *  per m², instead; only if those are missing too does the slot say so. */
+function cardKeys(l: Listing): CardKey[] {
   const noRent = !l.shortLet || !(l.shortLet.netYield[1] > 0);
-  return keyNumbersOf(l).map((x) => ({
+  const zero = (v: string) => /^−?0\.0 %$/.test(v);
+  const keys: CardKey[] = keyNumbersOf(l).map((x) => ({
     ...x,
-    missing: x.v === "–" || (noRent && (x.k === "Investment" || x.k === "Net rent" || x.k === "Return")) || ((x.k === "Net rent" || x.k === "Return") && /^−?0\.0 %$/.test(x.v)),
+    missing: x.v === "–" || (noRent && (x.k === "Investment" || x.k === "Net rent")) || ((x.k === "Net rent" || x.k === "Return") && zero(x.v)),
   }));
+  const spare: CardKey[] = [];
+  const money = (v: number) => `€ ${Math.round(v).toLocaleString("en-GB")}`;
+  if (l.priceEur) spare.push({ k: "Price", v: money(l.priceEur), sub: "", score: null, tone: "mid", missing: false, plain: true });
+  if (l.eurM2) spare.push({ k: "Price per m²", v: money(l.eurM2), sub: "", score: null, tone: "mid", missing: false, plain: true });
+  return keys.map((x) => (x.missing && spare.length ? spare.shift()! : x));
 }
 const TILES = CARD_TILES as Record<string, { tiles: string[]; credit: string }>;
 /** The first photo of each place (index and area images). */
@@ -83,7 +94,7 @@ export type PropertyCard = {
   rank: number;
   total: number;
   /** The four key numbers of the listing page's summary column; missing = shown as "Not enough data". */
-  keys: (KeyNumber & { missing: boolean })[];
+  keys: CardKey[];
 };
 
 export type PropertyFeedItem = {

@@ -95,14 +95,19 @@ export async function GET(req: Request, { params }: { params: Promise<{ id: stri
                   ) : (
                     <div style={{ display: "flex", alignItems: "baseline", marginTop: 4 }}>
                       <div style={{ display: "flex", fontFamily: "Cormorant", fontSize: 78, lineHeight: 1.05, color: TONE[x.tone] }}>{x.v}</div>
-                      <div style={{ display: "flex", marginLeft: 14, color: MUTED, fontSize: 30 }}>{UNIT[x.k] ?? ""}</div>
+                      {!x.plain && <div style={{ display: "flex", marginLeft: 14, color: MUTED, fontSize: 30 }}>{UNIT[x.k] ?? ""}</div>}
                     </div>
                   )}
+                  {x.plain ? (
+                    // a thin gold rule where the meter would be, so the grid stays aligned
+                    <div style={{ display: "flex", marginTop: 17, height: 2, width: "100%", backgroundColor: "rgba(201,160,99,0.45)" }} />
+                  ) : (
                   <div style={{ display: "flex", marginTop: 10 }}>
                     {Array.from({ length: 10 }, (_, i) => (
                       <div key={i} style={{ display: "flex", flex: 1, height: 16, marginRight: i < 9 ? 5 : 0, borderRadius: 2, backgroundColor: i < steps && x.score != null ? tierColour(x.score) : x.missing ? "rgba(243,231,207,0.1)" : "rgba(243,231,207,0.16)" }} />
                     ))}
                   </div>
+                  )}
                 </div>
               );
             })}

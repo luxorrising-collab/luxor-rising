@@ -2,6 +2,7 @@ import { isRedSeaStandalone } from "./red-sea";
 import { reader } from "@/lib/keystatic-reader";
 import { getFinalPriceMap } from "@/lib/pricing";
 import { SLUG_TO_TIERS, experienceWhere, experienceFrom } from "@/lib/experience-cards";
+import { getPropertyFeed, cardVersion as homeCardVersion, priceBand as homePriceBand } from "@/lib/dev-property-feed";
 
 // Marketing product feeds, generated live from the current Keystatic content:
 //  - Meta: a product-catalogue feed (CSV) for Advantage+ Catalog / dynamic ads.
@@ -195,13 +196,20 @@ const esc = (v: unknown) => {
   return /[",\n\r]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
 };
 
-/** Meta product-catalogue feed (CSV). */
+/** Meta product-catalogue feed (CSV): the experiences and, since the property
+ *  launch, the homes for sale, in one catalogue. Product sets split them:
+ *    custom_label_2 = "experience" | "home"   (the main split)
+ *    product_type   = "Experiences > {category}" | "Homes for sale > {place}"
+ *  Experiences keep custom_label_0 (price band) and _1 (region) as before, so
+ *  existing sets still match; homes use the same two slots for their own price
+ *  band and place, plus _3 = Value Score band and _4 = feed set
+ *  (score-80plus / all-in-place). Home ids carry a "home-" prefix. */
 export async function buildMetaCsv(): Promise<string> {
-  const products = await getFeedProducts();
+  const [products, homes] = await Promise.all([getFeedProducts(), getPropertyFeed().catch(() => [])]);
   const cols = [
     "id", "title", "description", "availability", "condition",
     "price", "link", "image_link", "brand", "product_type",
-    "custom_label_0", "custom_label_1",
+    "custom_label_0", "custom_label_1", "custom_label_2", "custom_label_3", "custom_label_4",
   ];
   const rows = [cols.join(",")];
   for (const p of products) {
@@ -212,8 +220,22 @@ export async function buildMetaCsv(): Promise<string> {
     rows.push(
       [
         p.id, p.title, p.description, "in stock", "new",
-        `${p.price}.00 EUR`, p.link, imageLink, BRAND, p.category,
-        priceBand(p.price), p.region,
+        `${p.price}.00 EUR`, p.link, imageLink, BRAND, `Experiences > ${p.category}`,
+        priceBand(p.price), p.region, "experience", TIER_LABEL(p.price).toLowerCase(), "",
+      ].map(esc).join(","),
+    );
+  }
+  for (const h of homes) {
+    rows.push(
+      [
+        `home-${h.id}`, h.name, h.description, "in stock",
+        // off-plan and newly finished homes are new; the rest are resales
+        h.yearBuilt && h.yearBuilt >= new Date().getFullYear() ? "new" : "used",
+        `${h.price}.00 EUR`,
+        h.url, // already carries utm_campaign=homes
+        `${SITE}/api/feed-card-home/${encodeURIComponent(h.id)}?v=${homeCardVersion(h.card)}`,
+        BRAND, `Homes for sale > ${h.place}`,
+        homePriceBand(h.price), h.place, "home", h.band.toLowerCase(), h.set,
       ].map(esc).join(","),
     );
   }

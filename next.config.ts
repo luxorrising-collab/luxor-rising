@@ -14,8 +14,10 @@ const nextConfig: NextConfig = {
   // path like `content/experiences/${slug}/index.mdoc` isn't traceable.
   // Without this, those functions ship with no content/ files at all, so
   // every entry 404s in production despite working locally.
+  // The property search (lib/dev-property-load.ts) reads its listing JSON the
+  // same way, by a runtime path, so those files are included too.
   outputFileTracingIncludes: {
-    "/*": ["./content/**"],
+    "/*": ["./content/**", "./lib/dev-property-*.json"],
   },
   // Next 16 only serves quality values declared here; hero photos use 90 for
   // crisp full-bleed rendering, everything else stays on the default 75.
@@ -26,6 +28,13 @@ const nextConfig: NextConfig = {
   images: {
     qualities: [75, 90],
     deviceSizes: [640, 750, 828, 1080, 1200, 1280, 1440, 1680, 1920, 2048, 2560, 2880, 3840],
+  },
+  // The property section moved from its local prototype path to /property.
+  async redirects() {
+    return [
+      { source: "/dev/property", destination: "/property", permanent: true },
+      { source: "/dev/property/:path*", destination: "/property/:path*", permanent: true },
+    ];
   },
   async headers() {
     const dev = process.env.NODE_ENV === "development";
@@ -49,7 +58,7 @@ const nextConfig: NextConfig = {
       // googleadservices — those MUST be allowed or the ad-attribution hits are
       // blocked (and your Ads clicks won't reconcile with GA4).
       `connect-src 'self'${dev ? " ws:" : ""} https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://*.g.doubleclick.net https://*.doubleclick.net https://www.google.com https://www.googleadservices.com https://pagead2.googlesyndication.com https://connect.facebook.net https://*.facebook.com https://api.github.com https://github.com https://raw.githubusercontent.com`,
-      "frame-src 'self' https://www.googletagmanager.com https://*.doubleclick.net https://*.facebook.com",
+      "frame-src 'self' https://www.googletagmanager.com https://*.doubleclick.net https://*.facebook.com https://www.google.com https://maps.google.com", // Google Maps embeds on /property listing pages
       "worker-src 'self' blob:",
       "manifest-src 'self'",
       "upgrade-insecure-requests",

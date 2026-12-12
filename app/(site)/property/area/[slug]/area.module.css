@@ -1,0 +1,104 @@
+/* All-in-one place page: the parts the property CSS does not have. */
+.heroCta { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1.1rem; }
+
+/* the on-page section nav: sticky chips under the site header */
+.chips { position: sticky; top: var(--nav-h, 64px); z-index: 30; background: rgba(250, 245, 236, .94); backdrop-filter: blur(8px); border-bottom: 1px solid var(--color-line); }
+.chipsIn { display: flex; gap: .45rem; overflow-x: auto; scrollbar-width: none; padding: .6rem max(16px, 4vw); max-width: 1240px; margin: 0 auto; }
+.chipsIn::-webkit-scrollbar { display: none; }
+.chip { flex: none; padding: .38rem .85rem; border: 1px solid var(--color-line); border-radius: 999px; font-size: .78rem; letter-spacing: .04em; color: var(--color-espresso); text-decoration: none; background: var(--color-paper); transition: .2s; }
+.chip:hover { border-color: var(--color-gold); color: var(--color-ink); background: var(--color-cream); }
+
+.anchor { scroll-margin-top: calc(var(--nav-h, 64px) + 3.4rem); min-width: 0; }
+.anchor + .anchor { margin-top: clamp(2.6rem, 5vw, 4rem); }
+.h2 { font-family: var(--font-display, "Cormorant Garamond", serif); font-size: clamp(1.7rem, 3.2vw, 2.4rem); font-weight: 500; line-height: 1.12; color: var(--color-ink); margin: .2rem 0 .9rem; text-wrap: balance; }
+.lead { max-width: 78ch; color: var(--color-espresso); line-height: 1.65; margin-bottom: 1.1rem; }
+.block { margin-top: 1.4rem; }
+.facts { margin-bottom: 1.2rem; }
+
+.expGrid { margin-top: 1.2rem; }
+.ctaRow { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.4rem; margin-top: 1.6rem; }
+
+/* market numbers: one strip, dark like the property hero facts */
+.market { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1px; background: rgba(201, 160, 99, .35); border: 1px solid rgba(201, 160, 99, .35); border-radius: 8px; overflow: hidden; margin: .4rem 0 .2rem; }
+.market div { background: #1c130a; padding: .85rem .95rem; }
+.market dt { font-size: .62rem; letter-spacing: .16em; text-transform: uppercase; color: var(--color-gold-soft, #d9bf8c); }
+.market dd { font-family: var(--font-display, "Cormorant Garamond", serif); font-size: 1.45rem; color: #f3e7cf; margin-top: .2rem; }
+
+.homes { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
+.home { display: grid; gap: .35rem; min-width: 0; }
+.homeAct { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
+
+.split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.2rem; align-items: stretch; }
+.pitch { display: grid; align-content: start; gap: .6rem; }
+.pitchT { font-family: var(--font-display, "Cormorant Garamond", serif); font-size: 1.35rem; line-height: 1.2; color: var(--color-ink); }
+.pitchLede { color: var(--color-espresso); font-size: .92rem; }
+.pitchList { list-style: none; display: grid; gap: .4rem; font-size: .86rem; color: var(--color-espresso); margin-bottom: .4rem; }
+.pitchList b { color: var(--color-ink); font-weight: 500; }
+
+.life { border-radius: 6px; overflow: hidden; }
+.everyday { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: .9rem 1.2rem; }
+.everyday div { border-top: 1px solid var(--color-gold, #c9a063); padding-top: .55rem; }
+.everyday dt { font-size: .66rem; letter-spacing: .16em; text-transform: uppercase; color: var(--color-gold-deep); }
+.everyday dd { font-size: .9rem; color: var(--color-espresso); margin-top: .25rem; }
+
+@media (max-width: 860px) {
+  .split { grid-template-columns: minmax(0, 1fr); }
+  .homes { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* the scenario tooltip can run past the panel on phones */
+.clip { overflow-x: clip; }
+
+/* "<Place> in short": the summary paragraph under the overview heading */
+.inShort { max-width: 78ch; font-size: 1.02rem; line-height: 1.65; color: var(--color-espresso); border-left: 3px solid var(--color-gold, #c9a063); padding: .2rem 0 .2rem 1rem; margin: 0 0 1.3rem; }
+.inShort b { color: var(--color-ink); font-weight: 600; }
+
+/* top-ranked homes in the place: compact rows */
+.topH { font-family: var(--font-display, "Cormorant Garamond", serif); font-size: clamp(1.35rem, 2.4vw, 1.7rem); font-weight: 500; line-height: 1.2; color: var(--color-ink); margin-bottom: .35rem; }
+.topList { list-style: none; display: grid; gap: .5rem; margin: .9rem 0 1rem; padding: 0; }
+.topRow { display: grid; grid-template-columns: 1.6rem minmax(0, 1fr) auto; align-items: center; gap: .6rem; padding: .5rem .6rem; border: 1px solid var(--color-line); border-radius: 4px; background: var(--color-paper, #fffdf8); min-width: 0; transition: border-color .2s; }
+.topRow:hover { border-color: var(--color-gold, #c9a063); }
+.topN { font-family: var(--font-display, "Cormorant Garamond", serif); font-size: 1.25rem; color: var(--color-gold-deep, #9a7438); text-align: center; }
+.topMain { display: grid; grid-template-columns: 88px minmax(0, 1fr) auto auto; align-items: center; gap: .8rem; color: inherit; text-decoration: none; min-width: 0; }
+.topImg { width: 88px; height: 66px; object-fit: cover; border-radius: 3px; background: var(--color-cream, #f3ead9); display: block; }
+.topImgNone { display: grid; place-items: center; font-size: .62rem; letter-spacing: .08em; text-transform: uppercase; color: var(--color-muted); }
+.topTxt { display: grid; gap: .1rem; min-width: 0; }
+.topTxt b { font-weight: 500; font-size: .92rem; color: var(--color-ink); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.topTxt small { font-size: .74rem; color: var(--color-muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.topGrade { display: flex; }
+.topP { text-align: right; font-weight: 600; font-size: .95rem; color: var(--color-ink); white-space: nowrap; }
+.topP small { display: block; font-weight: 400; font-size: .74rem; color: var(--color-muted); }
+.topAct { display: flex; align-items: center; gap: .45rem; }
+.thin { display: grid; gap: .7rem; justify-items: start; margin: .4rem 0 1rem; padding: 1rem 1.1rem; border: 1px dashed var(--color-gold, #c9a063); border-radius: 4px; background: var(--color-cream, #f6efe2); }
+.thin p { max-width: 70ch; font-size: .9rem; line-height: 1.6; color: var(--color-espresso); }
+.thin b { color: var(--color-ink); }
+
+/* FAQ sources and the "who wrote this" note */
+.faqSrc { font-size: .76rem; color: var(--color-muted); margin-top: .35rem !important; }
+.about { margin-top: 2rem; padding-top: 1.2rem; border-top: 1px solid var(--color-line); }
+.about p { max-width: 78ch; font-size: .88rem; line-height: 1.6; color: var(--color-espresso); margin-top: .4rem; }
+
+@media (max-width: 760px) {
+  .topRow { grid-template-columns: minmax(0, 1fr); gap: .5rem; }
+  .topN { display: none; }
+  .topMain { grid-template-columns: 72px auto minmax(0, 1fr); grid-template-areas: "img txt txt" "img grade price"; gap: .35rem .7rem; }
+  .topImg { grid-area: img; width: 72px; height: 58px; }
+  .topTxt { grid-area: txt; }
+  .topGrade { grid-area: grade; }
+  .topP { grid-area: price; align-self: center; }
+  .topImg { align-self: start; }
+  .topAct { justify-content: flex-end; }
+}
+
+/* the compare heart is styled for the dark listing card; on the light rows give it ink */
+.topAct > button[aria-pressed="false"] { color: var(--color-espresso, #4a3826); border-color: var(--color-gold, #c9a063); }
+.topAct > button[aria-pressed="false"] > span:first-child { color: var(--color-gold-deep, #9a7438); }
+.topAct > button:focus-visible { outline: 2px solid var(--color-gold-deep, #9a7438); outline-offset: 2px; }
+
+/* shortlist: five homes on phones, the rest behind "Show more" */
+.topMoreBtn { display: none; }
+@media (max-width: 640px) {
+  .topMore:not([data-open]) .topList > li:nth-child(n + 6) { display: none; }
+  .topMoreBtn { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 44px; margin-top: .8rem; font: inherit; font-size: .74rem; letter-spacing: .08em; text-transform: uppercase; border: 1px solid var(--color-ink); border-radius: 2px; background: transparent; color: var(--color-ink); cursor: pointer; }
+  .topMoreBtn:hover, .topMoreBtn:focus-visible { background: var(--color-ink); color: #e9d3a8; }
+}

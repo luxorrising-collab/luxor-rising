@@ -10,10 +10,6 @@ import type { DestinationGuide, Src } from "@/lib/destination-guide";
 import styles from "./DestinationTemplate.module.css";
 import d from "./destination/destination.module.css";
 
-// Local prototype only: a quiet link to the property analysis of the area.
-// A link, never data: the property pages are not part of the live site.
-const PROPERTY_DEV = process.env.NODE_ENV !== "production";
-
 export type DestinationCard = {
   image: string;
   meta: string;
@@ -387,11 +383,9 @@ export default function DestinationTemplate({ data, guide }: { data: Destination
               ))}
             </ul>
           </details>
-          {PROPERTY_DEV && (
-            <Link href={guide.propertyHref} className={d.propLink}>
-              Property in this area →
-            </Link>
-          )}
+          <Link href={guide.propertyHref} className={d.propLink}>
+            Property in this area →
+          </Link>
         </div>
       )}
 

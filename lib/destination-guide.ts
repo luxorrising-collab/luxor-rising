@@ -178,7 +178,7 @@ export const DESTINATION_GUIDE: Record<string, DestinationGuide> = {
       { question: "Where should I stay in Luxor?", answer: "By the temples on the Corniche if you want Luxor Temple, the souq and the ferry on foot; across the river among the villages if you want quiet evenings and an early start at the tombs." },
       { question: "How far is Luxor airport from the town?", answer: "Luxor International Airport (LXR) is about 6 km east of the town, a short drive by car." },
     ],
-    propertyHref: "/dev/property/area/luxor",
+    propertyHref: "/property/area/luxor",
   },
   hurghada: {
     name: "Hurghada",
@@ -297,6 +297,6 @@ export const DESTINATION_GUIDE: Record<string, DestinationGuide> = {
       { question: "How far is Hurghada airport from the town?", answer: "Hurghada International Airport (HRG) is about 5 km south-west of El Dahar, the old centre, a short drive to most hotels." },
       { question: "Which part of Hurghada should I stay in?", answer: "Sakkala and El Mamsha for restaurants and the town on foot; El Gouna for a lagoon town with its own marina; Sahl Hasheesh, Makadi Bay or Soma Bay for a quieter resort beach." },
     ],
-    propertyHref: "/dev/property/area/hurghada",
+    propertyHref: "/property/area/hurghada",
   },
 };

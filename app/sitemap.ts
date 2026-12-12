@@ -1,6 +1,8 @@
 import { articleTags } from "@/lib/article-tags";
 import type { MetadataRoute } from "next";
 import { reader } from "@/lib/keystatic-reader";
+import { loadAll } from "@/lib/dev-property-load";
+import { PROPERTY_BASE, listingHref } from "@/lib/dev-property";
 
 // Keep in sync with metadataBase in app/(site)/layout.tsx. Update when the real
 // domain is connected.
@@ -81,6 +83,18 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       changeFrequency: "monthly",
       priority: 0.7,
     });
+  }
+
+  // The property search: the index, every place page and every listing
+  // (homes an agency asked us to remove are already left out by the loader).
+  const property = await loadAll();
+  const updated = property.updatedAt ? new Date(property.updatedAt) : now;
+  urls.push({ url: BASE + PROPERTY_BASE, lastModified: updated, changeFrequency: "daily", priority: 0.8 });
+  for (const a of Object.values(property.areas)) {
+    urls.push({ url: `${BASE}${PROPERTY_BASE}/area/${a.slug}`, lastModified: updated, changeFrequency: "weekly", priority: 0.7 });
+  }
+  for (const l of property.listings) {
+    urls.push({ url: BASE + listingHref(l), lastModified: updated, changeFrequency: "weekly", priority: 0.5 });
   }
 
   return urls;

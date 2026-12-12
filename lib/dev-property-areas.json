@@ -1,0 +1,1021 @@
+{
+  "El Gouna": {
+    "slug": "el-gouna",
+    "lat": 27.396,
+    "lng": 33.678,
+    "character": "Privately developed lagoon town about 25 km north of Hurghada, built around canals, islands and marinas.",
+    "highlights": [
+      "Abu Tig Marina and Downtown with restaurants and bars",
+      "Lagoon-front villas and apartments, many with canal access",
+      "Several beaches incl. Zeytuna and Mangroovy (kitesurfing)",
+      "Own hospital, international school, campus of TU Berlin",
+      "Golf course and private town management (security, utilities)"
+    ],
+    "buyers": "Holiday homes and rental investors; Cairo residents with second homes plus Europeans; a growing year-round expat community.",
+    "downsides": [
+      "Prices and service charges well above Hurghada city",
+      "Isolated from Hurghada: most shopping and the airport need a car or shuttle",
+      "Resale and rental depend on El Gouna's own management rules and fees"
+    ],
+    "airportKm": 27,
+    "airportMin": 34,
+    "marinaKm": 24.9,
+    "photos": [
+      {
+        "file": "/dev-property/areas/el-gouna/1.jpg",
+        "author": "Marc Ryckaert",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:El_Gouna_Downtown_R17.jpg",
+        "nearby": false
+      },
+      {
+        "file": "/dev-property/areas/el-gouna/2.jpg",
+        "author": "Marc Ryckaert",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:El_Gouna_R22.jpg",
+        "nearby": false
+      },
+      {
+        "file": "/dev-property/areas/el-gouna/3.jpg",
+        "author": "Marc Ryckaert",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:El_Gouna_R38.jpg",
+        "nearby": false
+      },
+      {
+        "file": "/dev-property/areas/el-gouna/4.jpg",
+        "author": "Marc Ryckaert",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:El_Gouna_R11.jpg",
+        "nearby": false
+      }
+    ]
+  },
+  "Al Ahyaa": {
+    "slug": "al-ahyaa",
+    "lat": 27.305,
+    "lng": 33.725,
+    "character": "Fast-growing coastal strip north of Hurghada city on the road to El Gouna, dominated by new apartment compounds.",
+    "highlights": [
+      "Large compounds with pools, many with their own beach section",
+      "Public beach areas along the coast",
+      "Malls and supermarkets in north Hurghada a short drive south",
+      "Lower entry prices than the city centre"
+    ],
+    "buyers": "Budget holiday buyers and rental investors, many from Eastern Europe, Germany and Scandinavia; some year-round residents.",
+    "downsides": [
+      "Large parts still under construction; dust and building noise",
+      "Few shops, restaurants or services within walking distance in many pockets",
+      "Long distance to the airport (around 25 min) and to the city's nightlife"
+    ],
+    "airportKm": 15.9,
+    "airportMin": 24,
+    "marinaKm": 14.6,
+    "photos": [
+      {
+        "file": "/dev-property/areas/al-ahyaa/1.jpg",
+        "author": "Marc Ryckaert",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Hurghada_TTC_Sunny_Beach_Resort_R02.jpg",
+        "nearby": false
+      },
+      {
+        "file": "/dev-property/areas/al-ahyaa/2.jpg",
+        "author": "Sergey A.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:20251008_Hurgada_view_from_automobile_02_(37651).jpg",
+        "nearby": false
+      },
+      {
+        "file": "/dev-property/areas/al-ahyaa/3.jpg",
+        "author": "Mohamed Ouda",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Hurghada_NIOF.jpg",
+        "nearby": false
+      },
+      {
+        "file": "/dev-property/areas/al-ahyaa/4.jpg",
+        "author": "Sergey A.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:20251008_Hurgada_view_from_automobile_02_(70310).jpg",
+        "nearby": false
+      }
+    ]
+  },
+  "El Helal": {
+    "slug": "el-helal",
+    "lat": 27.267,
+    "lng": 33.8,
+    "character": "Residential district on the northern edge of Dahar, close to the sea, mixing local housing and newer resort-style blocks.",
+    "highlights": [
+      "Beachfront compounds and kite-surf spots on the northern coast",
+      "Near Hurghada's old town markets and Dahar services",
+      "Local shops and cafés used by residents"
+    ],
+    "buyers": "Value-focused buyers wanting to be near town; Egyptians and long-stay Europeans.",
+    "downsides": [
+      "Mixed quality of streets and buildings",
+      "Some unfinished plots and construction nearby",
+      "Fewer tourist-oriented restaurants than Sekalla or the south"
+    ],
+    "airportKm": 9.9,
+    "airportMin": 18,
+    "marinaKm": 6.2,
+    "photos": [
+      {
+        "file": "/dev-property/areas/el-helal/1.jpg",
+        "author": "Alx R",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Egypt,_Hurghada,_view_from_air_-_panoramio.jpg",
+        "nearby": false
+      },
+      {
+        "file": "/dev-property/areas/el-helal/2.jpg",
+        "author": "Blueshade",
+        "license": "CC BY-SA 1.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/1.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Bazaar_Street,_El_Dahar,_Hurghada,_Egypt,_Oct_2004.jpg",
+        "nearby": true
+      }
+    ]
+  },
+  "Dahar": {
+    "slug": "dahar",
+    "lat": 27.256,
+    "lng": 33.82,
+    "character": "Hurghada's old town: a busy, mostly Egyptian district with markets, mosques and the central bus station.",
+    "highlights": [
+      "Traditional souq, fish market and local food stalls",
+      "Hurghada Grand Mosque (El Mina Mosque) and the Coptic church",
+      "Low prices for everyday goods and services",
+      "Public beaches along the corniche"
+    ],
+    "buyers": "Egyptian families and budget long-term residents; some investors looking for low entry prices.",
+    "downsides": [
+      "Dense, noisy and congested streets",
+      "Little resort-style infrastructure and few sandy private beaches",
+      "Older building stock with variable upkeep"
+    ],
+    "airportKm": 8.9,
+    "airportMin": 17,
+    "marinaKm": 3.9,
+    "photos": [
+      {
+        "file": "/dev-property/areas/dahar/1.jpg",
+        "author": "Blueshade",
+        "license": "CC BY-SA 1.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/1.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Bazaar_Street,_El_Dahar,_Hurghada,_Egypt,_Oct_2004.jpg",
+        "nearby": false
+      },
+      {
+        "file": "/dev-property/areas/dahar/2.jpg",
+        "author": "Blueshade",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Hurghada,_main_street_of_the_bazaar_in_El_Dahar_at_night,_during_Ramadan,_Egypt,_Oct_2004.jpg",
+        "nearby": false
+      },
+      {
+        "file": "/dev-property/areas/dahar/3.jpg",
+        "author": "1089hruskapetr",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Dahar_centrum_,_m%C3%ADstn%C3%AD_%C4%8D%C3%A1stHurghady_-_panoramio.jpg",
+        "nearby": false
+      },
+      {
+        "file": "/dev-property/areas/dahar/4.jpg",
+        "author": "Marc Ryckaert",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Hurghada_Aerial_View_R02.jpg",
+        "nearby": false
+      }
+    ]
+  },
+  "Hadaba": {
+    "slug": "hadaba",
+    "lat": 27.21,
+    "lng": 33.838,
+    "character": "Hillside residential area between Sekalla and Sheraton Road, overlooking the sea and the marina.",
+    "highlights": [
+      "Sea views from higher ground",
+      "Short taxi ride to Hurghada Marina and the Sekalla restaurant area",
+      "Mix of villas, older hotels and apartment buildings",
+      "Small public and hotel beaches along the cliff edge"
+    ],
+    "buyers": "Year-round residents and long-stay Europeans who want city access; some holiday letting.",
+    "downsides": [
+      "Hilly streets and some steep access roads",
+      "Beach access is limited in places because of the cliff",
+      "Older buildings mixed with unfinished projects"
+    ],
+    "airportKm": 5.2,
+    "airportMin": 14,
+    "marinaKm": 2.3,
+    "photos": [
+      {
+        "file": "/dev-property/areas/hadaba/1.jpg",
+        "author": "Danbotix",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Granada_Beach_Hurghada.jpg",
+        "nearby": false
+      },
+      {
+        "file": "/dev-property/areas/hadaba/2.jpg",
+        "author": "Vojtasekd",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Hurghada,_Sheraton_Street.jpg",
+        "nearby": false
+      },
+      {
+        "file": "/dev-property/areas/hadaba/3.jpg",
+        "author": "Maris Teteris",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Hurghada_-_panoramio_(6).jpg",
+        "nearby": false
+      },
+      {
+        "file": "/dev-property/areas/hadaba/4.jpg",
+        "author": "Alkhimov Maxim",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%B8%D0%B4_%D0%BD%D0%B0_%D0%BF%D0%BB%D1%8F%D0%B6_%D0%91%D0%B5%D0%BB%D0%BB%D0%B0_%D0%92%D0%B8%D1%81%D1%82%D1%8B_%D1%81_%D0%BF%D1%80%D0%B8%D1%81%D1%82%D0%B0%D0%BD%D0%B8_-_panoramio.jpg",
+        "nearby": false
+      }
+    ]
+  },
+  "Sekalla": {
+    "slug": "sekalla",
+    "lat": 27.222,
+    "lng": 33.841,
+    "character": "Central tourist district of Hurghada around the marina, with the densest mix of hotels, shops and restaurants.",
+    "highlights": [
+      "Hurghada Marina promenade with cafés, bars and yachts",
+      "Sekalla Square, shops, bazaars and pharmacies within walking distance",
+      "Departure point for many boat and diving trips",
+      "Hospitals and clinics nearby"
+    ],
+    "buyers": "Year-round residents who want to live without a car; holiday buyers and short-let investors.",
+    "downsides": [
+      "Traffic and noise, especially in the evening",
+      "Limited sandy beaches; many are hotel or paid beaches",
+      "Older buildings next to new ones; parking is tight"
+    ],
+    "airportKm": 6.4,
+    "airportMin": 15,
+    "marinaKm": 1,
+    "photos": [
+      {
+        "file": "/dev-property/areas/sekalla/1.jpg",
+        "author": "Vojtasekd",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Hurghada,_Marina.jpg",
+        "nearby": false
+      },
+      {
+        "file": "/dev-property/areas/sekalla/2.jpg",
+        "author": "E v Schoonhoven",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Nieuwe_jachthaven_Hurghada_-_panoramio.jpg",
+        "nearby": false
+      },
+      {
+        "file": "/dev-property/areas/sekalla/3.jpg",
+        "author": "Maris Teteris",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Skats_uz_jauno_jahtu_ostu_saulriet%C4%81_-_panoramio.jpg",
+        "nearby": false
+      },
+      {
+        "file": "/dev-property/areas/sekalla/4.jpg",
+        "author": "Величко Андрей",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D1%8C_%D0%A1%D0%B0%D0%BA%D0%B0%D0%BB%D0%BB%D0%B0.jpg",
+        "nearby": false
+      }
+    ]
+  },
+  "El Mamsha": {
+    "slug": "el-mamsha",
+    "lat": 27.18,
+    "lng": 33.828,
+    "character": "Area around the long pedestrian promenade (El Mamsha El Seyahi) in south Hurghada, lined with hotels, shops and restaurants.",
+    "highlights": [
+      "Several kilometres of walkable promenade with cafés and bars",
+      "Many beach hotels and paid beach clubs",
+      "Close to the airport (around 10 min)",
+      "Supermarkets and malls nearby on Sheraton and Village roads"
+    ],
+    "buyers": "Holiday buyers and short-let investors; Europeans who want walkable leisure.",
+    "downsides": [
+      "Busy and touristy; nightlife noise in some stretches",
+      "Direct beach access usually means a hotel or paid beach"
+    ],
+    "airportKm": 2.8,
+    "airportMin": 10,
+    "marinaKm": 5.8,
+    "photos": [
+      {
+        "file": "/dev-property/areas/el-mamsha/1.jpg",
+        "author": "Figure",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Hurghada,_Qesm_Hurghada,_Red_Sea_Governorate,_Egypt_-_panoramio_(74).jpg",
+        "nearby": false
+      },
+      {
+        "file": "/dev-property/areas/el-mamsha/2.jpg",
+        "author": "Janek A",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Hurghada_-_panoramio_-_Janek_A_(1).jpg",
+        "nearby": false
+      },
+      {
+        "file": "/dev-property/areas/el-mamsha/3.jpg",
+        "author": "lienyuan lee",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Hurghada_%E8%83%A1%E7%88%BE%E5%8A%A0%E9%81%94_-_panoramio_(2).jpg",
+        "nearby": false
+      },
+      {
+        "file": "/dev-property/areas/el-mamsha/4.jpg",
+        "author": "Alexander Berezhnoy",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Hurgada_(_Egypt_)._-_panoramio_-_Alexander_Berezhnoy_(31).jpg",
+        "nearby": false
+      }
+    ]
+  },
+  "El Kawther": {
+    "slug": "el-kawther",
+    "lat": 27.19,
+    "lng": 33.826,
+    "character": "Established residential district in south-central Hurghada, between Sheraton Road and the airport road.",
+    "highlights": [
+      "Supermarkets, pharmacies, clinics and everyday shops",
+      "Short drive to the Mamsha promenade and beaches",
+      "Close to the airport",
+      "Mix of older apartment blocks and smaller newer compounds"
+    ],
+    "buyers": "Year-round residents, Egyptian families and long-stay Europeans on a budget.",
+    "downsides": [
+      "Most buildings are not beachfront; beach needs a short drive or walk",
+      "Traffic on the main roads at peak times",
+      "Uneven building quality and pavement"
+    ],
+    "airportKm": 2.9,
+    "airportMin": 10,
+    "marinaKm": 4.9,
+    "photos": [
+      {
+        "file": "/dev-property/areas/el-kawther/1.jpg",
+        "author": "Janek A",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Esplanada_Mall_-_panoramio.jpg",
+        "nearby": false
+      },
+      {
+        "file": "/dev-property/areas/el-kawther/2.jpg",
+        "author": "Ad Meskens",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Hurghada_beach_01.JPG",
+        "nearby": false
+      },
+      {
+        "file": "/dev-property/areas/el-kawther/3.jpg",
+        "author": "Sergey A.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:20251008_Hurgada_view_from_automobile_02_(52911).jpg",
+        "nearby": false
+      },
+      {
+        "file": "/dev-property/areas/el-kawther/4.jpg",
+        "author": "anagh",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Hurghada_au_cr%C3%A9puscule,_Noel_2008_-_panoramio.jpg",
+        "nearby": false
+      }
+    ]
+  },
+  "Intercontinental": {
+    "slug": "intercontinental",
+    "lat": 27.153,
+    "lng": 33.824,
+    "character": "Southern resort zone named after the former InterContinental hotel, between the Mamsha area and Village Road.",
+    "highlights": [
+      "Beach hotels and compounds with sea access",
+      "Close to the airport",
+      "Restaurants and shops on the main hotel road",
+      "Small marina near the former Continental hotel"
+    ],
+    "buyers": "Holiday buyers and rental investors; Europeans and Russians.",
+    "downsides": [
+      "Mostly resort-based; fewer local services in walking distance",
+      "Main road traffic during the season"
+    ],
+    "airportKm": 3.7,
+    "airportMin": 12,
+    "marinaKm": 8.8,
+    "photos": [
+      {
+        "file": "/dev-property/areas/intercontinental/1.jpg",
+        "author": "adam79",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Hurghada_-_Safaga_Road_-_panoramio_-_adam79.jpg",
+        "nearby": false
+      },
+      {
+        "file": "/dev-property/areas/intercontinental/2.jpg",
+        "author": "adam79",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Hurghada_-_Safaga_Road_-_panoramio.jpg",
+        "nearby": false
+      },
+      {
+        "file": "/dev-property/areas/intercontinental/3.jpg",
+        "author": "brunobarbato",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Hurgada_Mar_Rosso_Egitto_-_panoramio.jpg",
+        "nearby": false
+      }
+    ]
+  },
+  "Village Road": {
+    "slug": "village-road",
+    "lat": 27.115,
+    "lng": 33.823,
+    "character": "Southern Hurghada hotel strip along Village Road, with malls and many resort hotels between the road and the sea.",
+    "highlights": [
+      "Senzo Mall and other shopping centres nearby",
+      "Many beach resorts and a kite-surf area on the coast",
+      "Restaurants and bars along the road",
+      "Road towards Sahl Hasheesh and Makadi"
+    ],
+    "buyers": "Holiday buyers and rental investors; some year-round residents.",
+    "downsides": [
+      "Heavy traffic and noise on Village Road itself",
+      "Further from the marina and old town (around 13 km)",
+      "Many properties sit inland of the hotels, without direct beach access"
+    ],
+    "airportKm": 7.4,
+    "airportMin": 16,
+    "marinaKm": 13,
+    "photos": [
+      {
+        "file": "/dev-property/areas/village-road/1.jpg",
+        "author": "Paweł Sikora Sikorr",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Hurghada_VillageRoad.JPG",
+        "nearby": false
+      },
+      {
+        "file": "/dev-property/areas/village-road/2.jpg",
+        "author": "Almondox",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Senzo_Mall_(by_night)_-_Hurghada_-_panoramio.jpg",
+        "nearby": false
+      },
+      {
+        "file": "/dev-property/areas/village-road/3.jpg",
+        "author": "Alx R",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Egypt,_Hurghada,_near_Ali_Baba_Palace_(shops)_-_panoramio.jpg",
+        "nearby": false
+      },
+      {
+        "file": "/dev-property/areas/village-road/4.jpg",
+        "author": "Pavel Špindler",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Hurg%C3%A1da_-_hotel_Alibaba,_Rud%C3%A9_mo%C5%99e_-_panoramio_(2).jpg",
+        "nearby": false
+      }
+    ]
+  },
+  "Mubarak / Arabia": {
+    "slug": "mubarak-arabia",
+    "lat": 27.242,
+    "lng": 33.84,
+    "character": "Northern part of central Hurghada near the corniche, between Dahar and Sekalla, named after the Arabia beach area and the Mubarak housing districts.",
+    "highlights": [
+      "Close to Hurghada Marina and the corniche",
+      "Public beaches and beach clubs along the northern coast",
+      "Hurghada City Center mall and local markets nearby",
+      "Many mid-range apartment buildings and compounds"
+    ],
+    "buyers": "Year-round residents and holiday buyers looking for city access at moderate prices; Egyptians and Europeans.",
+    "downsides": [
+      "Busy, built-up area with traffic",
+      "Mixed building quality",
+      "Few private sandy beaches"
+    ],
+    "airportKm": 8.1,
+    "airportMin": 17,
+    "marinaKm": 1.5,
+    "photos": [
+      {
+        "file": "/dev-property/areas/mubarak-arabia/1.jpg",
+        "author": "michiel1972",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Beach_-_panoramio_(25).jpg",
+        "nearby": false
+      },
+      {
+        "file": "/dev-property/areas/mubarak-arabia/2.jpg",
+        "author": "anagh",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Vue_sur_la_petite_ile-plage_de_l%27Arabia_Beach_,_Noel_2008_-_panoramio.jpg",
+        "nearby": false
+      },
+      {
+        "file": "/dev-property/areas/mubarak-arabia/3.jpg",
+        "author": "Tanya Dedyukhina",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Hurgada_-_panoramio_(1).jpg",
+        "nearby": false
+      },
+      {
+        "file": "/dev-property/areas/mubarak-arabia/4.jpg",
+        "author": "Michael Botros",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Hurghada_corniche.jpg",
+        "nearby": false
+      }
+    ]
+  },
+  "Magawish": {
+    "slug": "magawish",
+    "lat": 27.135,
+    "lng": 33.822,
+    "character": "Southern district around the Magawish resorts, between Village Road and Sahl Hasheesh, with newer compounds and large hotels.",
+    "highlights": [
+      "Large beach resorts and some compounds with beach access",
+      "Malls on Village Road within a short drive",
+      "View towards Magawish Island",
+      "Quieter than central Hurghada"
+    ],
+    "buyers": "Holiday buyers and rental investors, often off-plan; Europeans and Egyptians.",
+    "downsides": [
+      "Many projects are off-plan or under construction",
+      "Car needed for most shopping and the city centre",
+      "Around 11 km to the marina"
+    ],
+    "airportKm": 5.3,
+    "airportMin": 14,
+    "marinaKm": 10.8,
+    "photos": [
+      {
+        "file": "/dev-property/areas/magawish/1.jpg",
+        "author": "Андрей Бобровский",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:%D0%95%D0%B3%D0%B8%D0%BF%D0%B5%D1%82_-_panoramio_-_%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B9_%D0%91%D0%BE%D0%B1%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_(2).jpg",
+        "nearby": false
+      },
+      {
+        "file": "/dev-property/areas/magawish/2.jpg",
+        "author": "Ivan Z.",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Hurghada_Red_Sea_-_panoramio.jpg",
+        "nearby": false
+      },
+      {
+        "file": "/dev-property/areas/magawish/3.jpg",
+        "author": "Hipatius",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:The_beach_of_a_touristic_village_-_Hurghada_-_Red_Sea.jpg",
+        "nearby": false
+      },
+      {
+        "file": "/dev-property/areas/magawish/4.jpg",
+        "author": "Maurizio Ceol",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:La_in_mezzo_al_mar...lingua_di_sabbia_nel_Mar_rosso_-_panoramio.jpg",
+        "nearby": false
+      }
+    ]
+  },
+  "Sahl Hasheesh": {
+    "slug": "sahl-hasheesh",
+    "lat": 27.05,
+    "lng": 33.885,
+    "character": "Master-planned bay about 20 km south of Hurghada with resort hotels, villas and an Italian-style old town quarter.",
+    "highlights": [
+      "Long bay with sandy beaches and coral reef",
+      "Promenade and the Old Town plaza with cafés",
+      "Gated, low-density layout with landscaped streets",
+      "Around 20–25 min to the airport"
+    ],
+    "buyers": "Holiday homes and rental investors; Europeans and wealthier Egyptians.",
+    "downsides": [
+      "Few everyday shops and services; a car is needed",
+      "Service charges higher than in the city",
+      "Parts of the masterplan are still unbuilt, with construction around"
+    ],
+    "airportKm": 16.6,
+    "airportMin": 24,
+    "marinaKm": 20.3,
+    "photos": [
+      {
+        "file": "/dev-property/areas/sahl-hasheesh/1.jpg",
+        "author": "Marc Ryckaert",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Sahl_Hasheesh_R03.jpg",
+        "nearby": false
+      },
+      {
+        "file": "/dev-property/areas/sahl-hasheesh/2.jpg",
+        "author": "Marc Ryckaert",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Sahl_Hasheesh_R09.jpg",
+        "nearby": false
+      },
+      {
+        "file": "/dev-property/areas/sahl-hasheesh/3.jpg",
+        "author": "wprag4s0",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Sahl_Hasheesh,_Qesm_Hurghada,_Red_Sea_Governorate,_Egypt_-_panoramio_-_wprag4s0_(1).jpg",
+        "nearby": false
+      },
+      {
+        "file": "/dev-property/areas/sahl-hasheesh/4.jpg",
+        "author": "wprag4s0",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Sahl_Hasheesh,_Qesm_Hurghada,_Red_Sea_Governorate,_Egypt_-_panoramio.jpg",
+        "nearby": false
+      }
+    ]
+  },
+  "Makadi Bay": {
+    "slug": "makadi-bay",
+    "lat": 26.99,
+    "lng": 33.9,
+    "character": "Resort bay about 30 km south of Hurghada, mainly all-inclusive hotels plus the Makadi Heights hillside development.",
+    "highlights": [
+      "Sheltered bay with house reefs good for snorkelling",
+      "Makadi Heights: villas and apartments with sea views",
+      "Hotel restaurants and a small shopping area",
+      "Quiet, low-traffic setting"
+    ],
+    "buyers": "Holiday homes and retirees wanting quiet; mainly Europeans.",
+    "downsides": [
+      "Limited shops, healthcare and restaurants outside hotels",
+      "Around 30 min to the airport and Hurghada",
+      "Makadi Heights is on the hill; beach access usually needs a shuttle or car"
+    ],
+    "airportKm": 23.2,
+    "airportMin": 30,
+    "marinaKm": 27.2,
+    "photos": [
+      {
+        "file": "/dev-property/areas/makadi-bay/1.jpg",
+        "author": "Giacomo1970 at de.wikipedia",
+        "license": "CC BY-SA 3.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Makadi_Bay,_Egypt.jpg",
+        "nearby": false
+      },
+      {
+        "file": "/dev-property/areas/makadi-bay/2.jpg",
+        "author": "kallerna",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Tip_of_Makadi_Bay_with_cruising_boat.jpg",
+        "nearby": false
+      },
+      {
+        "file": "/dev-property/areas/makadi-bay/3.jpg",
+        "author": "Dirgela",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Red_sea_coast,_Makadi_bay.jpg",
+        "nearby": false
+      },
+      {
+        "file": "/dev-property/areas/makadi-bay/4.jpg",
+        "author": "kallerna",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Makadi_Bay_from_sea.jpg",
+        "nearby": false
+      }
+    ]
+  },
+  "Soma Bay": {
+    "slug": "soma-bay",
+    "lat": 26.852,
+    "lng": 33.985,
+    "character": "Peninsula resort area about 45 km south of Hurghada with golf, spa hotels and a small marina.",
+    "highlights": [
+      "Golf course and spa hotels",
+      "Kitesurfing and diving centres",
+      "Marina (Abu Soma)",
+      "Wadi Jebal and other villa and apartment projects with sea views"
+    ],
+    "buyers": "Holiday homes for buyers prioritising quiet, golf and water sports; Europeans and wealthy Egyptians.",
+    "downsides": [
+      "Far from Hurghada (around 45 min to the airport)",
+      "Very few shops or services outside the resorts",
+      "Rental demand depends on the resort season"
+    ],
+    "airportKm": 40.7,
+    "airportMin": 46,
+    "marinaKm": 44.2,
+    "photos": [
+      {
+        "file": "/dev-property/areas/soma-bay/1.jpg",
+        "author": "Simplex2",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Landungspier_Soma_Bay.JPG",
+        "nearby": false
+      },
+      {
+        "file": "/dev-property/areas/soma-bay/2.jpg",
+        "author": "dronepicr",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Palms_in_Soma_Bay,_Egypt_(51223271433).jpg",
+        "nearby": false
+      },
+      {
+        "file": "/dev-property/areas/soma-bay/3.jpg",
+        "author": "dronepicr",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Beach_of_Soma_Bay,_Egypt_(51223045581).jpg",
+        "nearby": false
+      },
+      {
+        "file": "/dev-property/areas/soma-bay/4.jpg",
+        "author": "dronepicr",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Pier_in_the_Red_Sea_of_Soma_Bay,_Egypt_(51223828649).jpg",
+        "nearby": false
+      }
+    ]
+  },
+  "Hurghada": {
+    "slug": "hurghada",
+    "lat": 27.2226,
+    "lng": 33.8307,
+    "character": "Red Sea city of roughly 250,000 people, stretching about 40 km along the coast between El Gouna and Sahl Hasheesh.",
+    "highlights": [
+      "International airport (HRG) a short drive from most districts",
+      "Marina, promenades, malls and old-town markets",
+      "Diving and boat trips to offshore islands and reefs",
+      "Year-round sunshine and warm sea"
+    ],
+    "buyers": "Mix of holiday buyers, rental investors and year-round residents from Egypt, Europe and the former Soviet countries.",
+    "downsides": [
+      "Quality and finish vary widely between buildings and developers",
+      "Ongoing construction in many districts",
+      "Beachfront access often means a hotel or paid beach"
+    ],
+    "airportKm": 5.8,
+    "airportMin": 14,
+    "marinaKm": 1.8,
+    "photos": [
+      {
+        "file": "/dev-property/areas/hurghada/1.jpg",
+        "author": "Marc Ryckaert",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Hurghada_Hotels_R02.jpg",
+        "nearby": false
+      },
+      {
+        "file": "/dev-property/areas/hurghada/2.jpg",
+        "author": "Hatem Moushir",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Hurghada_Coast_by_Hatem_Moushir_3.JPG",
+        "nearby": false
+      },
+      {
+        "file": "/dev-property/areas/hurghada/3.jpg",
+        "author": "Hatem Moushir",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Hurghada_Coast_by_Hatem_Moushir_2.JPG",
+        "nearby": false
+      },
+      {
+        "file": "/dev-property/areas/hurghada/4.jpg",
+        "author": "Edal Anton Lefterov",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Hurgada-aerial.jpg",
+        "nearby": false
+      }
+    ]
+  },
+  "Marsa Alam": {
+    "slug": "marsa-alam",
+    "lat": 25.535,
+    "lng": 34.632,
+    "character": "The quiet south of Egypt's Red Sea coast, about 3½ hours' drive south of Hurghada, built around Port Ghalib's marina and reef bays such as Abu Dabbab.",
+    "highlights": [
+      "Marsa Alam Airport (RMF) about 6 km from Port Ghalib",
+      "Reef bays with turtles and seagrass, such as Abu Dabbab",
+      "Port Ghalib marina with cafés, dive boats and a promenade",
+      "Far less built-up than Hurghada"
+    ],
+    "buyers": "Divers and buyers who want a quiet sea home; most homes for sale are in Port Ghalib's marina compounds, many still being built.",
+    "downsides": [
+      "Few shops, doctors and schools outside Port Ghalib",
+      "Many homes are off-plan: check the developer's delivery record",
+      "A thin holiday-let market: AirROI tracks only 38 lets, booked on 17 % of nights"
+    ],
+    "airportKm": 6,
+    "airportMin": 13,
+    "marinaKm": 0.5,
+    "photos": [
+      {
+        "file": "/dev-property/areas/marsa-alam/1.jpg",
+        "author": "Roland Unger",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:MarsaAlamCoast1.jpg",
+        "nearby": false
+      },
+      {
+        "file": "/dev-property/areas/marsa-alam/2.jpg",
+        "author": "Marc Ryckaert (MJJR)",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Marsa_Alam_R02.jpg",
+        "nearby": false
+      },
+      {
+        "file": "/dev-property/areas/marsa-alam/3.jpg",
+        "author": "Kora27",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Sonnenuntergang_in_Marsa_Alam_2H1A2137WI.jpg",
+        "nearby": false
+      },
+      {
+        "file": "/dev-property/areas/marsa-alam/4.jpg",
+        "author": "Marc Ryckaert (MJJR)",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Marsa_Alam_R05.jpg",
+        "nearby": false
+      }
+    ]
+  },
+  "Luxor": {
+    "slug": "luxor",
+    "lat": 25.6995,
+    "lng": 32.639,
+    "character": "Ancient Thebes on the Nile, a UNESCO World Heritage site since 1979: Karnak and Luxor Temple in town, the royal tombs and temple-villages across the river.",
+    "highlights": [
+      "Karnak, Luxor Temple and the Valley of the Kings within about 20 minutes",
+      "Nile-side villages with gardens, domed houses and views of the Theban hills",
+      "Luxor Airport (LXR) about 8 km from the Corniche",
+      "Balloon flights at dawn and feluccas at sunset"
+    ],
+    "buyers": "Holiday-home and guest-house buyers, many from the UK and Europe; 232 of Luxor's 281 holiday lets on AirROI sit in the village of Al Baairat across the river.",
+    "downsides": [
+      "Summer highs of 41–42 °C in July and August",
+      "General ownership rules: no resale for five years, no farmland",
+      "Few homes listed online and no price index, so prices are hard to compare"
+    ],
+    "airportKm": 8,
+    "airportMin": 16,
+    "marinaKm": 0.3,
+    "photos": [
+      {
+        "file": "/dev-property/areas/luxor/1.jpg",
+        "author": "Marc Ryckaert",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Sunset_on_the_Nile_R01.jpg",
+        "nearby": false
+      },
+      {
+        "file": "/dev-property/areas/luxor/2.jpg",
+        "author": "Vyacheslav Argenberg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Luxor,_Egypt,_Luxor_Corniche.jpg",
+        "nearby": false
+      },
+      {
+        "file": "/dev-property/areas/luxor/3.jpg",
+        "author": "Diego Delso",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:El_Nilo_a_su_paso_por_Luxor,_Egipto,_2022-03-31,_DD_014-06_HDR.jpg",
+        "nearby": false
+      },
+      {
+        "file": "/dev-property/areas/luxor/4.jpg",
+        "author": "Vyacheslav Argenberg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Luxor_Temple_at_night,_Luxor,_Egypt.jpg",
+        "nearby": false
+      }
+    ]
+  },
+  "Aswan": {
+    "slug": "aswan",
+    "lat": 24.0889,
+    "lng": 32.8998,
+    "character": "Egypt's southern Nile town at the First Cataract: granite islands, Nubian villages, feluccas and a dry, sunny winter.",
+    "highlights": [
+      "Elephantine Island and Nubian villages a short boat ride away",
+      "Philae temple and the High Dam close by",
+      "Aswan Airport (ASW) about 16 km from the Corniche",
+      "The Old Cataract Hotel, built in 1899"
+    ],
+    "buyers": "A small market: very few homes are listed online for foreign buyers, and the 49 holiday lets AirROI tracks are booked on 24 % of nights.",
+    "downsides": [
+      "Summer highs of 41–42 °C",
+      "General ownership rules: no resale for five years, no farmland",
+      "Too few listings online to score prices fairly"
+    ],
+    "airportKm": 16,
+    "airportMin": 27,
+    "marinaKm": 0.3,
+    "photos": [
+      {
+        "file": "/dev-property/areas/aswan/1.jpg",
+        "author": "Vyacheslav Argenberg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Nile_River,_Feluccas,_Aswan,_Egypt.jpg",
+        "nearby": false
+      },
+      {
+        "file": "/dev-property/areas/aswan/2.jpg",
+        "author": "Marc Ryckaert (MJJR)",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Aswan_Nile_R05.jpg",
+        "nearby": false
+      },
+      {
+        "file": "/dev-property/areas/aswan/3.jpg",
+        "author": "Marc Ryckaert (MJJR)",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Aswan_Elephantine_Island_R03.jpg",
+        "nearby": false
+      },
+      {
+        "file": "/dev-property/areas/aswan/4.jpg",
+        "author": "Marc Ryckaert",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Aswan_Corniche_R01.jpg",
+        "nearby": false
+      }
+    ]
+  }
+}

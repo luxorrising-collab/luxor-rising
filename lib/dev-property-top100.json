@@ -1,0 +1,1802 @@
+[
+ {
+  "id": "apits-ap4362396",
+  "area": "El Gouna",
+  "compound": "Athena Resort",
+  "type": "apartment",
+  "bedrooms": 2,
+  "sizeM2": 130,
+  "priceEur": 109375,
+  "lat": 27.335093,
+  "lng": 33.691141,
+  "sources": [
+   {
+    "name": "A Place in the Sun",
+    "url": "https://www.aplaceinthesun.com/property/details/ap4362396/2-bed-apartment-for-sale-in-hurghada-red-sea-riviera-sinai-egypt"
+   }
+  ]
+ },
+ {
+  "id": "ho-2261804",
+  "area": "Mubarak / Arabia",
+  "compound": null,
+  "type": "villa",
+  "bedrooms": 4,
+  "sizeM2": 660,
+  "priceEur": 453000,
+  "lat": null,
+  "lng": null,
+  "sources": [
+   {
+    "name": "HomesOverseas.ru",
+    "url": "https://www.homesoverseas.ru/objects/2261804"
+   },
+   {
+    "name": "ROI Real Estate",
+    "url": "https://www.roi-realestate.co/property/sale/mubarak-7-hurghada/sea-view-villa-for-sale-in-mubarak-7/15094"
+   }
+  ]
+ },
+ {
+  "id": "rm-173216201",
+  "area": "Makadi Bay",
+  "compound": "Makadi Heights",
+  "type": "apartment",
+  "bedrooms": 3,
+  "sizeM2": 70,
+  "priceEur": 64747,
+  "lat": 26.96442,
+  "lng": 33.88377,
+  "sources": [
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/173216201"
+   }
+  ]
+ },
+ {
+  "id": "ka-3565737626",
+  "area": "Al Ahyaa",
+  "compound": "Oasis Resort",
+  "type": "apartment",
+  "bedrooms": null,
+  "sizeM2": 129,
+  "priceEur": 110000,
+  "lat": null,
+  "lng": null,
+  "sources": [
+   {
+    "name": "Kleinanzeigen",
+    "url": "https://www.kleinanzeigen.de/s-anzeige/129-m2-apartment-hurghada-100m-zum-strand-pool-gruener-vertrag/3565737626-275-2047"
+   }
+  ]
+ },
+ {
+  "id": "roi-7385",
+  "area": "Soma Bay",
+  "compound": "Wadi Jebal",
+  "type": "villa",
+  "bedrooms": 2,
+  "sizeM2": 148,
+  "priceEur": 370690,
+  "lat": null,
+  "lng": null,
+  "sources": [
+   {
+    "name": "ROI Real Estate",
+    "url": "https://www.roi-realestate.co/property/sale/soma-bay/furnished-lodge-for-sale-in-wadi-jebal-soma-bay/7385"
+   }
+  ]
+ },
+ {
+  "id": "beachfront-13686",
+  "area": "Al Ahyaa",
+  "compound": "Lavanda Beach Resort",
+  "type": "apartment",
+  "bedrooms": 1,
+  "sizeM2": 85,
+  "priceEur": 64976,
+  "lat": 27.2578957,
+  "lng": 33.8116067,
+  "sources": [
+   {
+    "name": ".beachfront Real Estate",
+    "url": "https://www.beachfront-realestate.com/en/property/13686/lavanda-beach-resort-hurghada-ready-to-move-1-bedroom-apartment-with-pool-sea-view-8500-m"
+   }
+  ]
+ },
+ {
+  "id": "apits-ap4358953",
+  "area": "Magawish",
+  "compound": "Clan Residence",
+  "type": "apartment",
+  "bedrooms": 1,
+  "sizeM2": 68,
+  "priceEur": 37425,
+  "lat": 0,
+  "lng": 0,
+  "sources": [
+   {
+    "name": "A Place in the Sun",
+    "url": "https://www.aplaceinthesun.com/property/details/ap4358953/1-bed-apartment-for-sale-in-hurghada-red-sea-riviera-sinai-egypt"
+   }
+  ]
+ },
+ {
+  "id": "apits-ap4358286",
+  "area": "Magawish",
+  "compound": "Project Clan Residence",
+  "type": "studio",
+  "bedrooms": 0,
+  "sizeM2": 58,
+  "priceEur": 32625,
+  "lat": 0,
+  "lng": 0,
+  "sources": [
+   {
+    "name": "A Place in the Sun",
+    "url": "https://www.aplaceinthesun.com/property/details/ap4358286/studio-for-sale-in-hurghada-red-sea-riviera-sinai-egypt"
+   }
+  ]
+ },
+ {
+  "id": "apits-ap4357642",
+  "area": "El Helal",
+  "compound": "Premier Beachfront",
+  "type": "studio",
+  "bedrooms": 0,
+  "sizeM2": 64,
+  "priceEur": 54044,
+  "lat": 27.271414,
+  "lng": 33.790197,
+  "sources": [
+   {
+    "name": "A Place in the Sun",
+    "url": "https://www.aplaceinthesun.com/property/details/ap4357642/studio-premier-beachfront-el-helal-unit-516"
+   }
+  ]
+ },
+ {
+  "id": "apits-ap4353012",
+  "area": "Al Ahyaa",
+  "compound": "Aqua Orgwan",
+  "type": "apartment",
+  "bedrooms": 1,
+  "sizeM2": 45,
+  "priceEur": 27882,
+  "lat": 27.327764,
+  "lng": 33.691916,
+  "sources": [
+   {
+    "name": "A Place in the Sun",
+    "url": "https://www.aplaceinthesun.com/property/details/ap4353012/1-bed-apartment-for-sale-in-hurghada-red-sea-riviera-sinai-egypt"
+   },
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/90408180"
+   }
+  ]
+ },
+ {
+  "id": "ih-20692",
+  "area": "Mubarak / Arabia",
+  "compound": null,
+  "type": "apartment",
+  "bedrooms": 3,
+  "sizeM2": 126,
+  "priceEur": 75085,
+  "lat": null,
+  "lng": null,
+  "sources": [
+   {
+    "name": "Ideal Home Red Sea",
+    "url": "https://www.idealhomeredsea.com/property/arabia/arc-301-sea-view-apartment-hurghada-cleopatra-ssle/20692"
+   }
+  ]
+ },
+ {
+  "id": "ih-20629",
+  "area": "Intercontinental",
+  "compound": null,
+  "type": "apartment",
+  "bedrooms": 1,
+  "sizeM2": 82,
+  "priceEur": 40102,
+  "lat": null,
+  "lng": null,
+  "sources": [
+   {
+    "name": "Ideal Home Red Sea",
+    "url": "https://www.idealhomeredsea.com/property/intercontinental-area/intc-109-hurghada-apartments-for-sale-interconty/20629"
+   }
+  ]
+ },
+ {
+  "id": "ih-15250",
+  "area": "Mubarak / Arabia",
+  "compound": "Cleopatra",
+  "type": "apartment",
+  "bedrooms": 1,
+  "sizeM2": 45,
+  "priceEur": 29863,
+  "lat": null,
+  "lng": null,
+  "sources": [
+   {
+    "name": "Ideal Home Red Sea",
+    "url": "https://www.idealhomeredsea.com/property/arabia/arc-106-empty-1bd-cleopatra-arabia-front-of-hilton/15250"
+   }
+  ]
+ },
+ {
+  "id": "ih-14994",
+  "area": "Al Ahyaa",
+  "compound": "Tiba Resort",
+  "type": "studio",
+  "bedrooms": 0,
+  "sizeM2": 36,
+  "priceEur": 22000,
+  "lat": null,
+  "lng": null,
+  "sources": [
+   {
+    "name": "Ideal Home Red Sea",
+    "url": "https://www.idealhomeredsea.com/property/el-ahyaa/tra-005-furnished-studio-in-tiba-resort-hurghada/14994"
+   }
+  ]
+ },
+ {
+  "id": "rm-94175829",
+  "area": "El Gouna",
+  "compound": null,
+  "type": "apartment",
+  "bedrooms": 2,
+  "sizeM2": 95,
+  "priceEur": 65511,
+  "lat": 27.32254,
+  "lng": 33.70088,
+  "sources": [
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/94175829"
+   }
+  ]
+ },
+ {
+  "id": "rm-96241992",
+  "area": "Al Ahyaa",
+  "compound": null,
+  "type": "apartment",
+  "bedrooms": 1,
+  "sizeM2": 85,
+  "priceEur": 58479,
+  "lat": 27.20817,
+  "lng": 33.80156,
+  "sources": [
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/96241992"
+   }
+  ]
+ },
+ {
+  "id": "rm-174726893",
+  "area": "El Gouna",
+  "compound": "Oasis Resort",
+  "type": "apartment",
+  "bedrooms": 2,
+  "sizeM2": 109,
+  "priceEur": 74713,
+  "lat": 27.29996,
+  "lng": 33.73676,
+  "sources": [
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/174726893"
+   }
+  ]
+ },
+ {
+  "id": "rm-174898190",
+  "area": "El Gouna",
+  "compound": null,
+  "type": "apartment",
+  "bedrooms": 2,
+  "sizeM2": 98,
+  "priceEur": 71264,
+  "lat": 27.32787,
+  "lng": 33.69358,
+  "sources": [
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/174898190"
+   }
+  ]
+ },
+ {
+  "id": "idealhome-18419",
+  "area": "Village Road",
+  "compound": null,
+  "type": "studio",
+  "bedrooms": 0,
+  "sizeM2": 55,
+  "priceEur": 50000,
+  "lat": null,
+  "lng": null,
+  "sources": [
+   {
+    "name": "Ideal Home Red Sea",
+    "url": "https://www.idealhomeredsea.com/property/old-sheraton/dmd-003-furnished-studio-sea-view-diamond-hurghada/18419"
+   }
+  ]
+ },
+ {
+  "id": "regal-5354",
+  "area": "Sahl Hasheesh",
+  "compound": null,
+  "type": "apartment",
+  "bedrooms": 1,
+  "sizeM2": 102,
+  "priceEur": 90000,
+  "lat": null,
+  "lng": null,
+  "sources": [
+   {
+    "name": "Regal Estate Hurghada",
+    "url": "https://www.regal-estate-hurghada.com/properties/sahl-hasheesh/spacious-1bedroom-apartment-with-pool-and-seaview-/5354"
+   }
+  ]
+ },
+ {
+  "id": "roi-10000",
+  "area": "Al Ahyaa",
+  "compound": null,
+  "type": "apartment",
+  "bedrooms": 2,
+  "sizeM2": 86,
+  "priceEur": 57167,
+  "lat": null,
+  "lng": null,
+  "sources": [
+   {
+    "name": "ROI Real Estate",
+    "url": "https://www.roi-realestate.co/property/sale/al-ahyaa-hurghada/pool-view-apartment-for-sale-in-aqua-palms/10000"
+   }
+  ]
+ },
+ {
+  "id": "roi-9980",
+  "area": "Sahl Hasheesh",
+  "compound": "Azzurra",
+  "type": "villa",
+  "bedrooms": 3,
+  "sizeM2": 530,
+  "priceEur": 648464,
+  "lat": null,
+  "lng": null,
+  "sources": [
+   {
+    "name": "ROI Real Estate",
+    "url": "https://www.roi-realestate.co/property/sale/sahl-hasheesh/luxury-single-storey-sea-view-villa-in-azzurra/9980"
+   }
+  ]
+ },
+ {
+  "id": "apits-ap4353015",
+  "area": "El Helal",
+  "compound": "Premier Beachfront",
+  "type": "apartment",
+  "bedrooms": 3,
+  "sizeM2": 230,
+  "priceEur": 225539,
+  "lat": 27.271414,
+  "lng": 33.790197,
+  "sources": [
+   {
+    "name": "A Place in the Sun",
+    "url": "https://www.aplaceinthesun.com/property/details/ap4353015/3-bedroom-premier-beachfront-el-helal-unit-434"
+   }
+  ]
+ },
+ {
+  "id": "ih-20597",
+  "area": "Al Ahyaa",
+  "compound": "Oasis Resort",
+  "type": "apartment",
+  "bedrooms": 2,
+  "sizeM2": 129,
+  "priceEur": 85324,
+  "lat": null,
+  "lng": null,
+  "sources": [
+   {
+    "name": "Ideal Home Red Sea",
+    "url": "https://www.idealhomeredsea.com/property/el-ahyaa/ahc-218-apartment-for-sale-in-hurghada-oasis-resor/20597"
+   }
+  ]
+ },
+ {
+  "id": "roi-13033",
+  "area": "Al Ahyaa",
+  "compound": "Aqua Infinity",
+  "type": "apartment",
+  "bedrooms": 1,
+  "sizeM2": 68,
+  "priceEur": 49500,
+  "lat": null,
+  "lng": null,
+  "sources": [
+   {
+    "name": "ROI Real Estate",
+    "url": "https://www.roi-realestate.co/property/sale/al-ahyaa-hurghada/apartment-with-pool-view-in-aqua-infinity-resort/13033"
+   }
+  ]
+ },
+ {
+  "id": "ih-20570",
+  "area": "Al Ahyaa",
+  "compound": "Turtles Beach",
+  "type": "apartment",
+  "bedrooms": 1,
+  "sizeM2": 55,
+  "priceEur": 42662,
+  "lat": null,
+  "lng": null,
+  "sources": [
+   {
+    "name": "Ideal Home Red Sea",
+    "url": "https://www.idealhomeredsea.com/property/el-ahyaa/ah-116-sea-view-apartment-for-sale-hurghada-ahyaa/20570"
+   }
+  ]
+ },
+ {
+  "id": "ih-20724",
+  "area": "Mubarak / Arabia",
+  "compound": null,
+  "type": "apartment",
+  "bedrooms": 3,
+  "sizeM2": 96,
+  "priceEur": 54608,
+  "lat": null,
+  "lng": null,
+  "sources": [
+   {
+    "name": "Ideal Home Red Sea",
+    "url": "https://www.idealhomeredsea.com/property/arabia/arc-302-hurghada-arabia-apartment-sale-with-pool/20724"
+   }
+  ]
+ },
+ {
+  "id": "ih-15106",
+  "area": "Al Ahyaa",
+  "compound": null,
+  "type": "apartment",
+  "bedrooms": 1,
+  "sizeM2": 45,
+  "priceEur": 29863,
+  "lat": null,
+  "lng": null,
+  "sources": [
+   {
+    "name": "Ideal Home Red Sea",
+    "url": "https://www.idealhomeredsea.com/property/el-ahyaa/ah-112-hurghada-al-ahyaa-apartment-for-sale/15106"
+   }
+  ]
+ },
+ {
+  "id": "ih-15296",
+  "area": "Hadaba",
+  "compound": null,
+  "type": "apartment",
+  "bedrooms": 1,
+  "sizeM2": 55,
+  "priceEur": 29000,
+  "lat": null,
+  "lng": null,
+  "sources": [
+   {
+    "name": "Ideal Home Red Sea",
+    "url": "https://www.idealhomeredsea.com/property/sakala-hadaba/shr-113-furnished-1bd-apartment-le-pacha-street/15296"
+   }
+  ]
+ },
+ {
+  "id": "ho-2257709",
+  "area": "Al Ahyaa",
+  "compound": "Aqua Palms",
+  "type": "apartment",
+  "bedrooms": 3,
+  "sizeM2": 89,
+  "priceEur": 58000,
+  "lat": null,
+  "lng": null,
+  "sources": [
+   {
+    "name": "HomesOverseas.ru",
+    "url": "https://www.homesoverseas.ru/objects/2257709"
+   },
+   {
+    "name": "ROI Real Estate",
+    "url": "https://www.roi-realestate.co/property/sale/al-ahyaa-hurghada/apartment-for-sale-in-aqua-palms-resort/9937"
+   }
+  ]
+ },
+ {
+  "id": "rm-95298717",
+  "area": "Al Ahyaa",
+  "compound": null,
+  "type": "apartment",
+  "bedrooms": 2,
+  "sizeM2": 138,
+  "priceEur": 95172,
+  "lat": 27.2977,
+  "lng": 33.75238,
+  "sources": [
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/95298717"
+   }
+  ]
+ },
+ {
+  "id": "idealhome-20666",
+  "area": "Village Road",
+  "compound": null,
+  "type": "apartment",
+  "bedrooms": 1,
+  "sizeM2": 80,
+  "priceEur": 73276,
+  "lat": null,
+  "lng": null,
+  "sources": [
+   {
+    "name": "Ideal Home Red Sea",
+    "url": "https://www.idealhomeredsea.com/property/old-sheraton/had-153-sea-view-apartment-hurghada-old-sheraton/20666"
+   }
+  ]
+ },
+ {
+  "id": "roi-7592",
+  "area": "Hadaba",
+  "compound": null,
+  "type": "apartment",
+  "bedrooms": 3,
+  "sizeM2": 136,
+  "priceEur": 64846,
+  "lat": null,
+  "lng": null,
+  "sources": [
+   {
+    "name": "ROI Real Estate",
+    "url": "https://www.roi-realestate.co/property/sale/el-hadaba-hurghada/three-bedroom-apartment-for-sale-in-hadaba/7592"
+   }
+  ]
+ },
+ {
+  "id": "apits-ap4363429",
+  "area": "El Mamsha",
+  "compound": "Grand Rock Resort",
+  "type": "apartment",
+  "bedrooms": 1,
+  "sizeM2": 70,
+  "priceEur": 66019,
+  "lat": 27.172094,
+  "lng": 33.823734,
+  "sources": [
+   {
+    "name": "A Place in the Sun",
+    "url": "https://www.aplaceinthesun.com/property/details/ap4363429/1-bed-apartment-for-sale-in-mamsha-el-seyahi-hurghada-egypt"
+   }
+  ]
+ },
+ {
+  "id": "ih-13905",
+  "area": "Sahl Hasheesh",
+  "compound": null,
+  "type": "studio",
+  "bedrooms": 0,
+  "sizeM2": 50,
+  "priceEur": 50000,
+  "lat": null,
+  "lng": null,
+  "sources": [
+   {
+    "name": "Ideal Home Red Sea",
+    "url": "https://www.idealhomeredsea.com/property/sahl-hasheesh/panorama-view-sahl-hasheesh/13905"
+   },
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/90966363"
+   }
+  ]
+ },
+ {
+  "id": "rm-94176027",
+  "area": "El Gouna",
+  "compound": null,
+  "type": "studio",
+  "bedrooms": 0,
+  "sizeM2": 29,
+  "priceEur": 22983,
+  "lat": 27.32231,
+  "lng": 33.70127,
+  "sources": [
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/94176027"
+   }
+  ]
+ },
+ {
+  "id": "ih-20649",
+  "area": "Al Ahyaa",
+  "compound": null,
+  "type": "studio",
+  "bedrooms": 0,
+  "sizeM2": 40,
+  "priceEur": 25597,
+  "lat": null,
+  "lng": null,
+  "sources": [
+   {
+    "name": "Ideal Home Red Sea",
+    "url": "https://www.idealhomeredsea.com/property/el-ahyaa/ah-003-roof-top-apartment-for-sale-in-hurghada/20649"
+   }
+  ]
+ },
+ {
+  "id": "ih-20610",
+  "area": "Al Ahyaa",
+  "compound": "Aqua Infinity",
+  "type": "apartment",
+  "bedrooms": 2,
+  "sizeM2": 80,
+  "priceEur": 51195,
+  "lat": null,
+  "lng": null,
+  "sources": [
+   {
+    "name": "Ideal Home Red Sea",
+    "url": "https://www.idealhomeredsea.com/property/el-ahyaa/ahc-219-aqua-infinity-hurghada-apartments-for-sale/20610"
+   }
+  ]
+ },
+ {
+  "id": "homesoverseas-2229944",
+  "area": "Makadi Bay",
+  "compound": "Makadi Heights",
+  "type": "apartment",
+  "bedrooms": 2,
+  "sizeM2": 57,
+  "priceEur": 58000,
+  "lat": null,
+  "lng": null,
+  "sources": [
+   {
+    "name": "HomesOverseas.ru",
+    "url": "https://www.homesoverseas.ru/objects/2229944"
+   },
+   {
+    "name": "ROI Real Estate",
+    "url": "https://www.roi-realestate.co/property/sale/makadi-bay/ground-floor-garden-apartment-for-sale-in-makadi/15074"
+   }
+  ]
+ },
+ {
+  "id": "idealhome-18470",
+  "area": "Village Road",
+  "compound": null,
+  "type": "apartment",
+  "bedrooms": 2,
+  "sizeM2": 115,
+  "priceEur": 110000,
+  "lat": null,
+  "lng": null,
+  "sources": [
+   {
+    "name": "Ideal Home Red Sea",
+    "url": "https://www.idealhomeredsea.com/property/old-sheraton/dmd-200-furnished-2bd-diamond-resort-hurghada/18470"
+   }
+  ]
+ },
+ {
+  "id": "roi-15077",
+  "area": "Al Ahyaa",
+  "compound": null,
+  "type": "apartment",
+  "bedrooms": 2,
+  "sizeM2": 78,
+  "priceEur": 58621,
+  "lat": null,
+  "lng": null,
+  "sources": [
+   {
+    "name": "ROI Real Estate",
+    "url": "https://www.roi-realestate.co/property/sale/al-ahyaa-hurghada/pool-view-apartment-in-aqua-palms-hurghada/15077"
+   }
+  ]
+ },
+ {
+  "id": "roi-15084",
+  "area": "Sahl Hasheesh",
+  "compound": null,
+  "type": "apartment",
+  "bedrooms": 2,
+  "sizeM2": 126,
+  "priceEur": 127986,
+  "lat": null,
+  "lng": null,
+  "sources": [
+   {
+    "name": "ROI Real Estate",
+    "url": "https://www.roi-realestate.co/property/sale/sahl-hasheesh/ground-floor-apartment-with-private-pool/15084"
+   }
+  ]
+ },
+ {
+  "id": "ih-20569",
+  "area": "El Kawther",
+  "compound": "Desert Pearl",
+  "type": "apartment",
+  "bedrooms": 1,
+  "sizeM2": 75,
+  "priceEur": 40000,
+  "lat": null,
+  "lng": null,
+  "sources": [
+   {
+    "name": "Ideal Home Red Sea",
+    "url": "https://www.idealhomeredsea.com/property/el-kawther/kac-165-apartment-desert-pearl-hurghada-for-sale/20569"
+   },
+   {
+    "name": "HomesOverseas.ru",
+    "url": "https://www.homesoverseas.ru/objects/2256836"
+   },
+   {
+    "name": "ROI Real Estate",
+    "url": "https://www.roi-realestate.co/property/sale/el-kawther-hurghada/apartment-for-sale-in-el-kawther-hurghada/9837"
+   }
+  ]
+ },
+ {
+  "id": "beachfront-13657",
+  "area": "Al Ahyaa",
+  "compound": "Lavanda Beach Resort",
+  "type": "apartment",
+  "bedrooms": 2,
+  "sizeM2": 102,
+  "priceEur": 86227,
+  "lat": 27.2578957,
+  "lng": 33.8116067,
+  "sources": [
+   {
+    "name": ".beachfront Real Estate",
+    "url": "https://www.beachfront-realestate.com/en/property/13657/lavanda-beach-resort-hurghada-ready-to-move-2-bedroom-apartment-with-pool-sea-view-10200-m"
+   }
+  ]
+ },
+ {
+  "id": "roi-15082",
+  "area": "Village Road",
+  "compound": "Hurghada Marina",
+  "type": "apartment",
+  "bedrooms": 1,
+  "sizeM2": 48,
+  "priceEur": 46552,
+  "lat": null,
+  "lng": null,
+  "sources": [
+   {
+    "name": "ROI Real Estate",
+    "url": "https://www.roi-realestate.co/property/sale/sheraton-hurghada/renovated-apartment-with-direct-red-sea-el-mina/15082"
+   }
+  ]
+ },
+ {
+  "id": "apits-ap4365128",
+  "area": "Al Ahyaa",
+  "compound": "Capital Resort",
+  "type": "apartment",
+  "bedrooms": 1,
+  "sizeM2": 56,
+  "priceEur": 38028,
+  "lat": 27.324417,
+  "lng": 33.702864,
+  "sources": [
+   {
+    "name": "A Place in the Sun",
+    "url": "https://www.aplaceinthesun.com/property/details/ap4365128/1-bed-apartment-for-sale-in-al-ahyaa-hurghada-egypt"
+   },
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/171914261"
+   },
+   {
+    "name": "A Place in the Sun",
+    "url": "https://www.aplaceinthesun.com/property/details/ap4365057/1-bed-apartment-for-sale-in-al-ahyaa-hurghada-egypt"
+   },
+   {
+    "name": "A Place in the Sun",
+    "url": "https://www.aplaceinthesun.com/property/details/ap4365042/1-bed-apartment-for-sale-in-al-ahyaa-hurghada-egypt"
+   }
+  ]
+ },
+ {
+  "id": "apits-ap4365084",
+  "area": "Al Ahyaa",
+  "compound": "Capital Resort",
+  "type": "apartment",
+  "bedrooms": 1,
+  "sizeM2": 56,
+  "priceEur": 33804,
+  "lat": 27.324417,
+  "lng": 33.702864,
+  "sources": [
+   {
+    "name": "A Place in the Sun",
+    "url": "https://www.aplaceinthesun.com/property/details/ap4365084/1-bed-apartment-for-sale-in-al-ahyaa-hurghada-egypt"
+   },
+   {
+    "name": "A Place in the Sun",
+    "url": "https://www.aplaceinthesun.com/property/details/ap4365079/1-bed-apartment-for-sale-in-al-ahyaa-hurghada-egypt"
+   },
+   {
+    "name": "A Place in the Sun",
+    "url": "https://www.aplaceinthesun.com/property/details/ap4365072/1-bed-apartment-for-sale-in-al-ahyaa-hurghada-egypt"
+   },
+   {
+    "name": "A Place in the Sun",
+    "url": "https://www.aplaceinthesun.com/property/details/ap4365027/1-bed-apartment-for-sale-in-al-ahyaa-hurghada-egypt"
+   },
+   {
+    "name": "A Place in the Sun",
+    "url": "https://www.aplaceinthesun.com/property/details/ap4363672/1-bed-apartment-for-sale-in-al-ahyaa-hurghada-egypt"
+   }
+  ]
+ },
+ {
+  "id": "apits-ap4365081",
+  "area": "Al Ahyaa",
+  "compound": "Capital Resort",
+  "type": "apartment",
+  "bedrooms": 2,
+  "sizeM2": 94,
+  "priceEur": 63837,
+  "lat": 27.324417,
+  "lng": 33.702864,
+  "sources": [
+   {
+    "name": "A Place in the Sun",
+    "url": "https://www.aplaceinthesun.com/property/details/ap4365081/2-bed-apartment-for-sale-in-al-ahyaa-hurghada-egypt"
+   },
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/88563096"
+   }
+  ]
+ },
+ {
+  "id": "apits-ap4365080",
+  "area": "Al Ahyaa",
+  "compound": "Capital Resort",
+  "type": "studio",
+  "bedrooms": 0,
+  "sizeM2": 39,
+  "priceEur": 25749,
+  "lat": 27.324417,
+  "lng": 33.702864,
+  "sources": [
+   {
+    "name": "A Place in the Sun",
+    "url": "https://www.aplaceinthesun.com/property/details/ap4365080/studio-for-sale-in-al-ahyaa-hurghada-egypt"
+   }
+  ]
+ },
+ {
+  "id": "apits-ap4359018",
+  "area": "Magawish",
+  "compound": null,
+  "type": "apartment",
+  "bedrooms": 1,
+  "sizeM2": 65,
+  "priceEur": 35600,
+  "lat": 0,
+  "lng": 0,
+  "sources": [
+   {
+    "name": "A Place in the Sun",
+    "url": "https://www.aplaceinthesun.com/property/details/ap4359018/1-bed-apartment-for-sale-in-hurghada-red-sea-riviera-sinai-egypt"
+   }
+  ]
+ },
+ {
+  "id": "apits-ap4358963",
+  "area": "El Gouna",
+  "compound": "La Gouna Resort",
+  "type": "apartment",
+  "bedrooms": 2,
+  "sizeM2": 90,
+  "priceEur": 64855,
+  "lat": 0,
+  "lng": 0,
+  "sources": [
+   {
+    "name": "A Place in the Sun",
+    "url": "https://www.aplaceinthesun.com/property/details/ap4358963/2-bed-apartment-for-sale-in-hurghada-red-sea-riviera-sinai-egypt"
+   }
+  ]
+ },
+ {
+  "id": "apits-ap4353778",
+  "area": "Sahl Hasheesh",
+  "compound": null,
+  "type": "apartment",
+  "bedrooms": 1,
+  "sizeM2": 96,
+  "priceEur": 85753,
+  "lat": 27.08565,
+  "lng": 33.827593,
+  "sources": [
+   {
+    "name": "A Place in the Sun",
+    "url": "https://www.aplaceinthesun.com/property/details/ap4353778/the-sahl-gate-one-bedroom-apartment-a1-206"
+   },
+   {
+    "name": "A Place in the Sun",
+    "url": "https://www.aplaceinthesun.com/property/details/ap4330626/the-sahl-gate-one-bedroom-apartment-a1-106"
+   }
+  ]
+ },
+ {
+  "id": "apits-ap4332665",
+  "area": "Sahl Hasheesh",
+  "compound": null,
+  "type": "studio",
+  "bedrooms": 0,
+  "sizeM2": 44,
+  "priceEur": 39303,
+  "lat": 27.08565,
+  "lng": 33.827593,
+  "sources": [
+   {
+    "name": "A Place in the Sun",
+    "url": "https://www.aplaceinthesun.com/property/details/ap4332665/the-sahl-gate-studio-a1-g03"
+   }
+  ]
+ },
+ {
+  "id": "apits-ap4331965",
+  "area": "El Gouna",
+  "compound": "La Gouna Resort",
+  "type": "studio",
+  "bedrooms": 0,
+  "sizeM2": 47,
+  "priceEur": 33942,
+  "lat": 27.305367,
+  "lng": 33.722021,
+  "sources": [
+   {
+    "name": "A Place in the Sun",
+    "url": "https://www.aplaceinthesun.com/property/details/ap4331965/la-gouna-studio-ag13"
+   }
+  ]
+ },
+ {
+  "id": "apits-ap4331964",
+  "area": "El Gouna",
+  "compound": "La Gouna Resort",
+  "type": "studio",
+  "bedrooms": 0,
+  "sizeM2": 50,
+  "priceEur": 35116,
+  "lat": 27.305367,
+  "lng": 33.722021,
+  "sources": [
+   {
+    "name": "A Place in the Sun",
+    "url": "https://www.aplaceinthesun.com/property/details/ap4331964/la-gouna-studio-ag12"
+   },
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/91715325"
+   },
+   {
+    "name": "A Place in the Sun",
+    "url": "https://www.aplaceinthesun.com/property/details/ap4331961/la-gouna-studio-ag17"
+   }
+  ]
+ },
+ {
+  "id": "apits-ap4331963",
+  "area": "El Gouna",
+  "compound": "La Gouna Resort",
+  "type": "studio",
+  "bedrooms": 0,
+  "sizeM2": 50,
+  "priceEur": 33942,
+  "lat": 27.305367,
+  "lng": 33.722021,
+  "sources": [
+   {
+    "name": "A Place in the Sun",
+    "url": "https://www.aplaceinthesun.com/property/details/ap4331963/la-gouna-studio-ag15"
+   }
+  ]
+ },
+ {
+  "id": "apits-ap4330620",
+  "area": "Sahl Hasheesh",
+  "compound": null,
+  "type": "apartment",
+  "bedrooms": 1,
+  "sizeM2": 81,
+  "priceEur": 72366,
+  "lat": 27.08565,
+  "lng": 33.827593,
+  "sources": [
+   {
+    "name": "A Place in the Sun",
+    "url": "https://www.aplaceinthesun.com/property/details/ap4330620/the-sahl-gate-one-bedroom-apartment-a1-g06"
+   }
+  ]
+ },
+ {
+  "id": "apits-ap4330618",
+  "area": "Sahl Hasheesh",
+  "compound": null,
+  "type": "apartment",
+  "bedrooms": 2,
+  "sizeM2": 99,
+  "priceEur": 92513,
+  "lat": 27.08565,
+  "lng": 33.827593,
+  "sources": [
+   {
+    "name": "A Place in the Sun",
+    "url": "https://www.aplaceinthesun.com/property/details/ap4330618/the-sahl-gate-2-bedroom-apartment-a1-101"
+   },
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/171914174"
+   }
+  ]
+ },
+ {
+  "id": "ih-17404",
+  "area": "El Kawther",
+  "compound": "Solider",
+  "type": "other",
+  "bedrooms": 2,
+  "sizeM2": 120,
+  "priceEur": 56034,
+  "lat": null,
+  "lng": null,
+  "sources": [
+   {
+    "name": "Ideal Home Red Sea",
+    "url": "https://www.idealhomeredsea.com/property/el-kawther/kac-252-apartment-2bd-solider-kawther-hurghada/17404"
+   }
+  ]
+ },
+ {
+  "id": "ih-18439",
+  "area": "Al Ahyaa",
+  "compound": null,
+  "type": "apartment",
+  "bedrooms": 1,
+  "sizeM2": 41,
+  "priceEur": 28448,
+  "lat": null,
+  "lng": null,
+  "sources": [
+   {
+    "name": "Ideal Home Red Sea",
+    "url": "https://www.idealhomeredsea.com/property/el-ahyaa/tpz-100-furnished-1bd-tiba-plaza-ahia-hurghada/18439"
+   }
+  ]
+ },
+ {
+  "id": "ih-20659",
+  "area": "Mubarak / Arabia",
+  "compound": null,
+  "type": "apartment",
+  "bedrooms": 1,
+  "sizeM2": 65,
+  "priceEur": 43000,
+  "lat": null,
+  "lng": null,
+  "sources": [
+   {
+    "name": "Ideal Home Red Sea",
+    "url": "https://www.idealhomeredsea.com/property/arabia/ar-118-sea-view-apartment-hurghada-for-sale/20659"
+   }
+  ]
+ },
+ {
+  "id": "ih-13832",
+  "area": "Al Ahyaa",
+  "compound": null,
+  "type": "apartment",
+  "bedrooms": 1,
+  "sizeM2": 51,
+  "priceEur": 31000,
+  "lat": null,
+  "lng": null,
+  "sources": [
+   {
+    "name": "Ideal Home Red Sea",
+    "url": "https://www.idealhomeredsea.com/property/el-ahyaa/tra-100-apartment-al-ahyaa-hurghada-with-pool/13832"
+   }
+  ]
+ },
+ {
+  "id": "ih-20628",
+  "area": "Al Ahyaa",
+  "compound": "Turtles Beach",
+  "type": "apartment",
+  "bedrooms": 2,
+  "sizeM2": 90,
+  "priceEur": 59727,
+  "lat": null,
+  "lng": null,
+  "sources": [
+   {
+    "name": "Ideal Home Red Sea",
+    "url": "https://www.idealhomeredsea.com/property/el-ahyaa/ahc-220-apartment-in-hurghada-complex-with-pool/20628"
+   }
+  ]
+ },
+ {
+  "id": "ih-19502",
+  "area": "Mubarak / Arabia",
+  "compound": "Cleopatra",
+  "type": "apartment",
+  "bedrooms": 1,
+  "sizeM2": 55,
+  "priceEur": 34483,
+  "lat": null,
+  "lng": null,
+  "sources": [
+   {
+    "name": "Ideal Home Red Sea",
+    "url": "https://www.idealhomeredsea.com/property/arabia/arc-112-apartment-in-hurghada-arabia-cleopatra/19502"
+   }
+  ]
+ },
+ {
+  "id": "ih-16360",
+  "area": "Intercontinental",
+  "compound": "Lotos",
+  "type": "apartment",
+  "bedrooms": 3,
+  "sizeM2": 98,
+  "priceEur": 43500,
+  "lat": null,
+  "lng": null,
+  "sources": [
+   {
+    "name": "Ideal Home Red Sea",
+    "url": "https://www.idealhomeredsea.com/property/intercontinental-area/intc-300-furnished-3bd-lotos-breeze-interconty/16360"
+   }
+  ]
+ },
+ {
+  "id": "ih-20554",
+  "area": "Makadi Bay",
+  "compound": "Makadi Heights",
+  "type": "apartment",
+  "bedrooms": 2,
+  "sizeM2": 62,
+  "priceEur": 58020,
+  "lat": null,
+  "lng": null,
+  "sources": [
+   {
+    "name": "Ideal Home Red Sea",
+    "url": "https://www.idealhomeredsea.com/property/makadi-bay/mak-226-apartment-with-dome-makadi-heights/20554"
+   }
+  ]
+ },
+ {
+  "id": "ih-12511",
+  "area": "Makadi Bay",
+  "compound": "Makadi Heights",
+  "type": "apartment",
+  "bedrooms": 2,
+  "sizeM2": 70,
+  "priceEur": 64846,
+  "lat": null,
+  "lng": null,
+  "sources": [
+   {
+    "name": "Ideal Home Red Sea",
+    "url": "https://www.idealhomeredsea.com/property/makadi-bay/makadi-bay-property-for-sale-in-makadi-heights/12511"
+   }
+  ]
+ },
+ {
+  "id": "ih-12720",
+  "area": "Al Ahyaa",
+  "compound": "Tiba Resort",
+  "type": "studio",
+  "bedrooms": 0,
+  "sizeM2": 34,
+  "priceEur": 21331,
+  "lat": null,
+  "lng": null,
+  "sources": [
+   {
+    "name": "Ideal Home Red Sea",
+    "url": "https://www.idealhomeredsea.com/property/el-ahyaa/tra-002-furnished-studio-pool-view-tiba-resort/12720"
+   },
+   {
+    "name": "Ideal Home Red Sea",
+    "url": "https://www.idealhomeredsea.com/property/el-ahyaa/tra-004-tiba-resort-studio-pool-view-furnished/14991"
+   },
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/170155751"
+   }
+  ]
+ },
+ {
+  "id": "ih-15353",
+  "area": "El Kawther",
+  "compound": null,
+  "type": "penthouse",
+  "bedrooms": 4,
+  "sizeM2": 260,
+  "priceEur": 115000,
+  "lat": null,
+  "lng": null,
+  "sources": [
+   {
+    "name": "Ideal Home Red Sea",
+    "url": "https://www.idealhomeredsea.com/property/el-kawther/pkac-400-penthouse-old-kawther-nile-building/15353"
+   }
+  ]
+ },
+ {
+  "id": "prian-4262329",
+  "area": "El Helal",
+  "compound": "Gloria",
+  "type": "studio",
+  "bedrooms": 0,
+  "sizeM2": 40,
+  "priceEur": 38000,
+  "lat": null,
+  "lng": null,
+  "sources": [
+   {
+    "name": "Prian.ru",
+    "url": "https://prian.ru/price/egypt-32208-4262329.html"
+   }
+  ]
+ },
+ {
+  "id": "prian-4271959",
+  "area": "Mubarak / Arabia",
+  "compound": null,
+  "type": "apartment",
+  "bedrooms": 2,
+  "sizeM2": 95,
+  "priceEur": 59254,
+  "lat": null,
+  "lng": null,
+  "sources": [
+   {
+    "name": "Prian.ru",
+    "url": "https://prian.ru/price/egypt-19571-4271959.html"
+   }
+  ]
+ },
+ {
+  "id": "rm-90225378",
+  "area": "Al Ahyaa",
+  "compound": null,
+  "type": "apartment",
+  "bedrooms": 3,
+  "sizeM2": 150,
+  "priceEur": 92874,
+  "lat": 27.20817,
+  "lng": 33.80156,
+  "sources": [
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/90225378"
+   }
+  ]
+ },
+ {
+  "id": "rm-90226404",
+  "area": "Al Ahyaa",
+  "compound": null,
+  "type": "apartment",
+  "bedrooms": 3,
+  "sizeM2": 112,
+  "priceEur": 75862,
+  "lat": 27.20817,
+  "lng": 33.80156,
+  "sources": [
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/90226404"
+   }
+  ]
+ },
+ {
+  "id": "rm-90495645",
+  "area": "Al Ahyaa",
+  "compound": null,
+  "type": "apartment",
+  "bedrooms": 1,
+  "sizeM2": 60,
+  "priceEur": 39310,
+  "lat": 27.30258,
+  "lng": 33.74618,
+  "sources": [
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/90495645"
+   }
+  ]
+ },
+ {
+  "id": "rm-91750803",
+  "area": "El Gouna",
+  "compound": null,
+  "type": "apartment",
+  "bedrooms": 1,
+  "sizeM2": 50,
+  "priceEur": 36092,
+  "lat": 27.33594,
+  "lng": 33.69057,
+  "sources": [
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/91750803"
+   },
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/174080987"
+   }
+  ]
+ },
+ {
+  "id": "rm-94124385",
+  "area": "Sahl Hasheesh",
+  "compound": null,
+  "type": "apartment",
+  "bedrooms": 2,
+  "sizeM2": 112,
+  "priceEur": 95092,
+  "lat": 27.02355,
+  "lng": 33.88541,
+  "sources": [
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/94124385"
+   }
+  ]
+ },
+ {
+  "id": "rm-94387431",
+  "area": "Sahl Hasheesh",
+  "compound": "Sunset",
+  "type": "apartment",
+  "bedrooms": 1,
+  "sizeM2": 66,
+  "priceEur": 53989,
+  "lat": 27.0821,
+  "lng": 33.85013,
+  "sources": [
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/94387431"
+   },
+   {
+    "name": "HomesOverseas.ru",
+    "url": "https://www.homesoverseas.ru/objects/2213693"
+   }
+  ]
+ },
+ {
+  "id": "rm-94607403",
+  "area": "Sahl Hasheesh",
+  "compound": null,
+  "type": "apartment",
+  "bedrooms": 2,
+  "sizeM2": 116,
+  "priceEur": 109103,
+  "lat": 27.04182,
+  "lng": 33.87245,
+  "sources": [
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/94607403"
+   }
+  ]
+ },
+ {
+  "id": "rm-94691505",
+  "area": "Magawish",
+  "compound": null,
+  "type": "apartment",
+  "bedrooms": 1,
+  "sizeM2": 60,
+  "priceEur": 34397,
+  "lat": 27.21407,
+  "lng": 33.83924,
+  "sources": [
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/94691505"
+   }
+  ]
+ },
+ {
+  "id": "rm-95317629",
+  "area": "Sahl Hasheesh",
+  "compound": null,
+  "type": "apartment",
+  "bedrooms": 2,
+  "sizeM2": 112,
+  "priceEur": 102874,
+  "lat": 27.05206,
+  "lng": 33.89845,
+  "sources": [
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/95317629"
+   }
+  ]
+ },
+ {
+  "id": "rm-95940798",
+  "area": "El Gouna",
+  "compound": "Oasis Resort",
+  "type": "apartment",
+  "bedrooms": 2,
+  "sizeM2": 90,
+  "priceEur": 63218,
+  "lat": 27.3,
+  "lng": 33.73671,
+  "sources": [
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/95940798"
+   }
+  ]
+ },
+ {
+  "id": "rm-96089772",
+  "area": "Sekalla",
+  "compound": null,
+  "type": "apartment",
+  "bedrooms": 3,
+  "sizeM2": 143,
+  "priceEur": 93736,
+  "lat": 27.20817,
+  "lng": 33.80156,
+  "sources": [
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/96089772"
+   }
+  ]
+ },
+ {
+  "id": "rm-161037326",
+  "area": "El Gouna",
+  "compound": null,
+  "type": "apartment",
+  "bedrooms": 4,
+  "sizeM2": 128,
+  "priceEur": 83333,
+  "lat": 27.32234,
+  "lng": 33.70092,
+  "sources": [
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/161037326"
+   }
+  ]
+ },
+ {
+  "id": "rm-167941748",
+  "area": "Al Ahyaa",
+  "compound": null,
+  "type": "studio",
+  "bedrooms": 0,
+  "sizeM2": 27,
+  "priceEur": 16086,
+  "lat": 27.29672,
+  "lng": 33.74279,
+  "sources": [
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/167941748"
+   }
+  ]
+ },
+ {
+  "id": "rm-171914231",
+  "area": "El Gouna",
+  "compound": "LA GOUNA Resort",
+  "type": "studio",
+  "bedrooms": 0,
+  "sizeM2": 47,
+  "priceEur": 31494,
+  "lat": 27.305525,
+  "lng": 33.722021,
+  "sources": [
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/171914231"
+   }
+  ]
+ },
+ {
+  "id": "rmx-8755945",
+  "area": "Sahl Hasheesh",
+  "compound": null,
+  "type": "apartment",
+  "bedrooms": 2,
+  "sizeM2": 98,
+  "priceEur": 112593,
+  "lat": null,
+  "lng": null,
+  "sources": [
+   {
+    "name": "RealityMIX.cz",
+    "url": "https://realitymix.cz/detail/red-sea-governorate/rezidence-andalous-vas-kousek-raje-v-prestizni-lokalite-sahl-hasheesh-8755945.html"
+   }
+  ]
+ },
+ {
+  "id": "ka-3585118365",
+  "area": "Intercontinental",
+  "compound": null,
+  "type": "apartment",
+  "bedrooms": 2,
+  "sizeM2": 105,
+  "priceEur": 48000,
+  "lat": null,
+  "lng": null,
+  "sources": [
+   {
+    "name": "Kleinanzeigen",
+    "url": "https://www.kleinanzeigen.de/s-anzeige/aegypten-hurghada-intercontinental-bezirk-/3585118365-275-2229"
+   }
+  ]
+ },
+ {
+  "id": "beachfront-13688",
+  "area": "Al Ahyaa",
+  "compound": "Lavanda Beach Resort",
+  "type": "apartment",
+  "bedrooms": 1,
+  "sizeM2": 72,
+  "priceEur": 61513,
+  "lat": 27.308974,
+  "lng": 33.719197,
+  "sources": [
+   {
+    "name": ".beachfront Real Estate",
+    "url": "https://www.beachfront-realestate.com/en/property/13688/lavanda-beach-resort-hurghada-ready-to-move-1-bedroom-apartment-with-sea-view-7200-m"
+   }
+  ]
+ },
+ {
+  "id": "homesoverseas-2256928",
+  "area": "Al Ahyaa",
+  "compound": "Aqua Infinity",
+  "type": "apartment",
+  "bedrooms": 1,
+  "sizeM2": 65,
+  "priceEur": 41500,
+  "lat": null,
+  "lng": null,
+  "sources": [
+   {
+    "name": "HomesOverseas.ru",
+    "url": "https://www.homesoverseas.ru/objects/2256928"
+   },
+   {
+    "name": "ROI Real Estate",
+    "url": "https://www.roi-realestate.co/property/sale/al-ahyaa-hurghada/one-bed-pool-view-apartment-at-aqua-infinity-resor/9860"
+   }
+  ]
+ },
+ {
+  "id": "homesoverseas-2194885",
+  "area": "Sahl Hasheesh",
+  "compound": null,
+  "type": "apartment",
+  "bedrooms": 1,
+  "sizeM2": 92,
+  "priceEur": 83912,
+  "lat": null,
+  "lng": null,
+  "sources": [
+   {
+    "name": "HomesOverseas.ru",
+    "url": "https://www.homesoverseas.ru/objects/2194885"
+   }
+  ]
+ },
+ {
+  "id": "homesoverseas-2218706",
+  "area": "Sahl Hasheesh",
+  "compound": null,
+  "type": "apartment",
+  "bedrooms": 2,
+  "sizeM2": 107,
+  "priceEur": 93411,
+  "lat": null,
+  "lng": null,
+  "sources": [
+   {
+    "name": "HomesOverseas.ru",
+    "url": "https://www.homesoverseas.ru/objects/2218706"
+   }
+  ]
+ },
+ {
+  "id": "homesoverseas-2218079",
+  "area": "Makadi Bay",
+  "compound": null,
+  "type": "duplex",
+  "bedrooms": 2,
+  "sizeM2": 112,
+  "priceEur": 100000,
+  "lat": null,
+  "lng": null,
+  "sources": [
+   {
+    "name": "HomesOverseas.ru",
+    "url": "https://www.homesoverseas.ru/objects/2218079"
+   }
+  ]
+ },
+ {
+  "id": "apits-ap4359924",
+  "area": "Magawish",
+  "compound": null,
+  "type": "studio",
+  "bedrooms": 0,
+  "sizeM2": 56,
+  "priceEur": 32960,
+  "lat": 0,
+  "lng": 0,
+  "sources": [
+   {
+    "name": "A Place in the Sun",
+    "url": "https://www.aplaceinthesun.com/property/details/ap4359924/studio-for-sale-in-hurghada-red-sea-riviera-sinai-egypt"
+   }
+  ]
+ },
+ {
+  "id": "apits-ap4330602",
+  "area": "El Gouna",
+  "compound": "La Gouna Resort",
+  "type": "studio",
+  "bedrooms": 0,
+  "sizeM2": 45,
+  "priceEur": 33617,
+  "lat": 27.305367,
+  "lng": 33.722021,
+  "sources": [
+   {
+    "name": "A Place in the Sun",
+    "url": "https://www.aplaceinthesun.com/property/details/ap4330602/la-gouna-studio-ag04"
+   }
+  ]
+ },
+ {
+  "id": "apits-ap4330575",
+  "area": "El Gouna",
+  "compound": "Imperial Resort",
+  "type": "apartment",
+  "bedrooms": 3,
+  "sizeM2": 130,
+  "priceEur": 97867,
+  "lat": 27.328212,
+  "lng": 33.693445,
+  "sources": [
+   {
+    "name": "A Place in the Sun",
+    "url": "https://www.aplaceinthesun.com/property/details/ap4330575/3-bed-apartment-for-sale-in-hurghada-red-sea-riviera-sinai-egypt"
+   },
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/95732502"
+   }
+  ]
+ },
+ {
+  "id": "ih-20665",
+  "area": "Intercontinental",
+  "compound": null,
+  "type": "apartment",
+  "bedrooms": 1,
+  "sizeM2": 75,
+  "priceEur": 38000,
+  "lat": null,
+  "lng": null,
+  "sources": [
+   {
+    "name": "Ideal Home Red Sea",
+    "url": "https://www.idealhomeredsea.com/property/intercontinental-area/intc-111-hurghada-interconty-property-for-sale/20665"
+   }
+  ]
+ },
+ {
+  "id": "ih-20572",
+  "area": "Al Ahyaa",
+  "compound": null,
+  "type": "studio",
+  "bedrooms": 0,
+  "sizeM2": 68,
+  "priceEur": 47782,
+  "lat": null,
+  "lng": null,
+  "sources": [
+   {
+    "name": "Ideal Home Red Sea",
+    "url": "https://www.idealhomeredsea.com/property/el-ahyaa/tvi-007-two-studios-for-sale-tiba-view-hurghada/20572"
+   }
+  ]
+ },
+ {
+  "id": "ih-20581",
+  "area": "Intercontinental",
+  "compound": null,
+  "type": "apartment",
+  "bedrooms": 2,
+  "sizeM2": 118,
+  "priceEur": 63140,
+  "lat": null,
+  "lng": null,
+  "sources": [
+   {
+    "name": "Ideal Home Red Sea",
+    "url": "https://www.idealhomeredsea.com/property/intercontinental-area/intc-209-apartment-for-sale-hurghada-interconty/20581"
+   }
+  ]
+ },
+ {
+  "id": "ho-2217781",
+  "area": "Magawish",
+  "compound": null,
+  "type": "studio",
+  "bedrooms": 0,
+  "sizeM2": 29,
+  "priceEur": 17056,
+  "lat": null,
+  "lng": null,
+  "sources": [
+   {
+    "name": "HomesOverseas.ru",
+    "url": "https://www.homesoverseas.ru/objects/2217781"
+   }
+  ]
+ },
+ {
+  "id": "prian-4262351",
+  "area": "Magawish",
+  "compound": "Clan Residence",
+  "type": "studio",
+  "bedrooms": 0,
+  "sizeM2": 58,
+  "priceEur": 34500,
+  "lat": null,
+  "lng": null,
+  "sources": [
+   {
+    "name": "Prian.ru",
+    "url": "https://prian.ru/price/egypt-32208-4262351.html"
+   }
+  ]
+ }
+]

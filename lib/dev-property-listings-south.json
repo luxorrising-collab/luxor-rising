@@ -1,0 +1,3871 @@
+[
+ {
+  "id": "rm-94425162",
+  "sources": [
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/94425162"
+   }
+  ],
+  "type": "studio",
+  "district": "Luxor East Resort, Luxor",
+  "compound": "Luxor East Resort",
+  "developer": null,
+  "bedrooms": 0,
+  "bathrooms": 1,
+  "sizeM2": 45,
+  "price": 25000,
+  "currency": "GBP",
+  "floor": null,
+  "floorsTotal": null,
+  "view": null,
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": "furnished",
+  "status": "ready",
+  "deliveryYear": 2027,
+  "paymentPlan": null,
+  "maintenanceFee": null,
+  "features": [
+   "garden",
+   "security",
+   "balcony",
+   "roof terrace",
+   "terrace",
+   "restaurant"
+  ],
+  "listedDate": "2026-10-17",
+  "lat": 25.62723,
+  "lng": 32.58906,
+  "language": "en",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "rm-164232713",
+  "sources": [
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/164232713"
+   }
+  ],
+  "type": "apartment",
+  "district": "Luxor East Resort, Luxor",
+  "compound": "Luxor East Resort",
+  "developer": null,
+  "bedrooms": 3,
+  "bathrooms": 2,
+  "sizeM2": 113,
+  "price": 109000,
+  "currency": "GBP",
+  "floor": null,
+  "floorsTotal": null,
+  "view": "mountain",
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": "unfurnished",
+  "status": "under construction",
+  "deliveryYear": 2027,
+  "paymentPlan": null,
+  "maintenanceFee": null,
+  "features": [
+   "garden",
+   "security",
+   "balcony",
+   "roof terrace",
+   "terrace",
+   "restaurant"
+  ],
+  "listedDate": "2025-07-07",
+  "lat": 25.62723,
+  "lng": 32.58906,
+  "language": "en",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "rm-156509816",
+  "sources": [
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/156509816"
+   }
+  ],
+  "type": "apartment",
+  "district": "Luxor East Resort, Luxor",
+  "compound": "Luxor East Resort",
+  "developer": null,
+  "bedrooms": 3,
+  "bathrooms": 2,
+  "sizeM2": 113,
+  "price": 89000,
+  "currency": "GBP",
+  "floor": null,
+  "floorsTotal": null,
+  "view": "nile",
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": "unfurnished",
+  "status": null,
+  "deliveryYear": null,
+  "paymentPlan": {
+   "downPct": 50,
+   "years": null
+  },
+  "maintenanceFee": null,
+  "features": [
+   "garden",
+   "security",
+   "balcony",
+   "roof terrace",
+   "terrace",
+   "restaurant"
+  ],
+  "listedDate": "2025-01-06",
+  "lat": 25.62723,
+  "lng": 32.58906,
+  "language": "en",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "rm-148243532",
+  "sources": [
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/148243532"
+   }
+  ],
+  "type": "apartment",
+  "district": "Luxor East Resort, Luxor",
+  "compound": "Luxor East Resort",
+  "developer": null,
+  "bedrooms": 3,
+  "bathrooms": 2,
+  "sizeM2": 113,
+  "price": 83000,
+  "currency": "GBP",
+  "floor": null,
+  "floorsTotal": null,
+  "view": "nile",
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": "unfurnished",
+  "status": null,
+  "deliveryYear": null,
+  "paymentPlan": null,
+  "maintenanceFee": null,
+  "features": [
+   "garden",
+   "security",
+   "balcony",
+   "roof terrace",
+   "terrace",
+   "restaurant"
+  ],
+  "listedDate": "2024-05-22",
+  "lat": 25.62723,
+  "lng": 32.58906,
+  "language": "en",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "rm-148241873",
+  "sources": [
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/148241873"
+   }
+  ],
+  "type": "apartment",
+  "district": "Luxor East Resort, Luxor",
+  "compound": "Luxor East Resort",
+  "developer": null,
+  "bedrooms": 3,
+  "bathrooms": 2,
+  "sizeM2": 113,
+  "price": 82000,
+  "currency": "GBP",
+  "floor": null,
+  "floorsTotal": null,
+  "view": "nile",
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": null,
+  "status": null,
+  "deliveryYear": null,
+  "paymentPlan": null,
+  "maintenanceFee": null,
+  "features": [
+   "garden",
+   "security",
+   "balcony",
+   "roof terrace",
+   "terrace",
+   "restaurant"
+  ],
+  "listedDate": "2024-05-22",
+  "lat": 25.62723,
+  "lng": 32.58906,
+  "language": "en",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "rm-154910426",
+  "sources": [
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/154910426"
+   }
+  ],
+  "type": "apartment",
+  "district": "Luxor East Resort, Luxor",
+  "compound": "Luxor East Resort",
+  "developer": null,
+  "bedrooms": 2,
+  "bathrooms": 2,
+  "sizeM2": 80,
+  "price": 49000,
+  "currency": "GBP",
+  "floor": null,
+  "floorsTotal": null,
+  "view": "nile",
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": "furnished",
+  "status": "ready",
+  "deliveryYear": null,
+  "paymentPlan": null,
+  "maintenanceFee": null,
+  "features": [
+   "garden",
+   "security",
+   "balcony",
+   "roof terrace",
+   "terrace",
+   "restaurant"
+  ],
+  "listedDate": "2024-11-13",
+  "lat": 25.62723,
+  "lng": 32.58906,
+  "language": "en",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "rm-170981945",
+  "sources": [
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/170981945"
+   }
+  ],
+  "type": "apartment",
+  "district": "Luxor East Resort, Luxor",
+  "compound": "Luxor East Resort",
+  "developer": null,
+  "bedrooms": 2,
+  "bathrooms": 2,
+  "sizeM2": 80,
+  "price": 44000,
+  "currency": "GBP",
+  "floor": null,
+  "floorsTotal": null,
+  "view": "nile",
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": "furnished",
+  "status": "ready",
+  "deliveryYear": null,
+  "paymentPlan": null,
+  "maintenanceFee": null,
+  "features": [
+   "garden",
+   "security",
+   "balcony",
+   "roof terrace",
+   "terrace",
+   "restaurant"
+  ],
+  "listedDate": "2026-01-14",
+  "lat": 25.62723,
+  "lng": 32.58906,
+  "language": "en",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "rm-93627474",
+  "sources": [
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/93627474"
+   }
+  ],
+  "type": "studio",
+  "district": "Luxor East Resort, Luxor",
+  "compound": "Luxor East Resort",
+  "developer": null,
+  "bedrooms": 0,
+  "bathrooms": 1,
+  "sizeM2": 45,
+  "price": 32500,
+  "currency": "GBP",
+  "floor": null,
+  "floorsTotal": null,
+  "view": "nile",
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": null,
+  "status": null,
+  "deliveryYear": null,
+  "paymentPlan": {
+   "downPct": 50,
+   "years": null
+  },
+  "maintenanceFee": null,
+  "features": [
+   "garden",
+   "security",
+   "balcony",
+   "roof terrace",
+   "terrace",
+   "restaurant"
+  ],
+  "listedDate": "2026-09-27",
+  "lat": 25.62723,
+  "lng": 32.58906,
+  "language": "en",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "rm-93627477",
+  "sources": [
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/93627477"
+   }
+  ],
+  "type": "apartment",
+  "district": "Luxor East Resort, Luxor",
+  "compound": "Luxor East Resort",
+  "developer": null,
+  "bedrooms": 1,
+  "bathrooms": 1,
+  "sizeM2": 45,
+  "price": 32500,
+  "currency": "GBP",
+  "floor": null,
+  "floorsTotal": null,
+  "view": "nile",
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": null,
+  "status": null,
+  "deliveryYear": null,
+  "paymentPlan": {
+   "downPct": 50,
+   "years": null
+  },
+  "maintenanceFee": null,
+  "features": [
+   "garden",
+   "security",
+   "balcony",
+   "roof terrace",
+   "terrace",
+   "restaurant"
+  ],
+  "listedDate": "2026-09-27",
+  "lat": 25.62723,
+  "lng": 32.58906,
+  "language": "en",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "rm-93627483",
+  "sources": [
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/93627483"
+   }
+  ],
+  "type": "studio",
+  "district": "Luxor East Resort, Luxor",
+  "compound": "Luxor East Resort",
+  "developer": null,
+  "bedrooms": 0,
+  "bathrooms": 1,
+  "sizeM2": 45,
+  "price": 32500,
+  "currency": "GBP",
+  "floor": null,
+  "floorsTotal": null,
+  "view": "nile",
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": null,
+  "status": null,
+  "deliveryYear": null,
+  "paymentPlan": {
+   "downPct": 50,
+   "years": null
+  },
+  "maintenanceFee": null,
+  "features": [
+   "garden",
+   "security",
+   "balcony",
+   "roof terrace",
+   "terrace",
+   "restaurant"
+  ],
+  "listedDate": "2026-09-27",
+  "lat": 25.62723,
+  "lng": 32.58906,
+  "language": "en",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "rm-93627471",
+  "sources": [
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/93627471"
+   }
+  ],
+  "type": "studio",
+  "district": "Luxor East Resort, Luxor",
+  "compound": "Luxor East Resort",
+  "developer": null,
+  "bedrooms": 0,
+  "bathrooms": 1,
+  "sizeM2": 45,
+  "price": 28000,
+  "currency": "GBP",
+  "floor": null,
+  "floorsTotal": null,
+  "view": null,
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": "furnished",
+  "status": "ready",
+  "deliveryYear": 2027,
+  "paymentPlan": null,
+  "maintenanceFee": null,
+  "features": [
+   "garden",
+   "security",
+   "balcony",
+   "roof terrace",
+   "terrace",
+   "restaurant"
+  ],
+  "listedDate": "2026-09-27",
+  "lat": 25.62723,
+  "lng": 32.58906,
+  "language": "en",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "rm-89376189",
+  "sources": [
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/89376189"
+   }
+  ],
+  "type": "duplex",
+  "district": "Port Ghalib, Marsa Alam",
+  "compound": "Port Ghalib Marina",
+  "developer": null,
+  "bedrooms": 2,
+  "bathrooms": 2,
+  "sizeM2": 132,
+  "price": 159100,
+  "currency": "GBP",
+  "floor": null,
+  "floorsTotal": null,
+  "view": "sea",
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": null,
+  "status": "off-plan",
+  "deliveryYear": 2027,
+  "paymentPlan": {
+   "downPct": 15,
+   "years": 20
+  },
+  "maintenanceFee": null,
+  "features": [
+   "garden",
+   "gym",
+   "spa",
+   "security",
+   "parking",
+   "balcony",
+   "restaurant",
+   "beach access"
+  ],
+  "listedDate": "2026-06-05",
+  "lat": 25.53178,
+  "lng": 34.62733,
+  "language": "en",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "rm-89109693",
+  "sources": [
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/89109693"
+   }
+  ],
+  "type": "villa",
+  "district": "Port Ghalib, Marsa Alam",
+  "compound": "Marina Promenade",
+  "developer": null,
+  "bedrooms": 3,
+  "bathrooms": 4,
+  "sizeM2": 165,
+  "price": 149100,
+  "currency": "GBP",
+  "floor": null,
+  "floorsTotal": null,
+  "view": null,
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": null,
+  "status": null,
+  "deliveryYear": null,
+  "paymentPlan": {
+   "downPct": null,
+   "years": 20
+  },
+  "maintenanceFee": null,
+  "features": [
+   "garden",
+   "gym",
+   "spa",
+   "security",
+   "roof terrace",
+   "restaurant",
+   "beach access"
+  ],
+  "listedDate": "2026-05-30",
+  "lat": 25.53724,
+  "lng": 34.63696,
+  "language": "en",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "rm-96061446",
+  "sources": [
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/96061446"
+   }
+  ],
+  "type": "villa",
+  "district": "Port Ghalib, Marsa Alam",
+  "compound": null,
+  "developer": null,
+  "bedrooms": 3,
+  "bathrooms": 4,
+  "sizeM2": 165,
+  "price": 141100,
+  "currency": "GBP",
+  "floor": null,
+  "floorsTotal": null,
+  "view": null,
+  "distanceToBeachM": 350,
+  "beach": null,
+  "pool": true,
+  "furnished": null,
+  "status": "off-plan",
+  "deliveryYear": 2028,
+  "paymentPlan": {
+   "downPct": null,
+   "years": 20
+  },
+  "maintenanceFee": null,
+  "features": [
+   "garden",
+   "gym",
+   "spa",
+   "security",
+   "roof terrace",
+   "terrace",
+   "restaurant",
+   "beach access"
+  ],
+  "listedDate": "2026-12-02",
+  "lat": 25.5372,
+  "lng": 34.6369,
+  "language": "en",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "rm-89109180",
+  "sources": [
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/89109180"
+   }
+  ],
+  "type": "villa",
+  "district": "Port Ghalib, Marsa Alam",
+  "compound": "Marina Promenade",
+  "developer": null,
+  "bedrooms": 2,
+  "bathrooms": 3,
+  "sizeM2": 132,
+  "price": 120500,
+  "currency": "GBP",
+  "floor": null,
+  "floorsTotal": null,
+  "view": null,
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": null,
+  "status": null,
+  "deliveryYear": null,
+  "paymentPlan": null,
+  "maintenanceFee": null,
+  "features": [
+   "garden",
+   "gym",
+   "spa",
+   "security",
+   "roof terrace",
+   "terrace",
+   "restaurant",
+   "beach access"
+  ],
+  "listedDate": "2026-05-30",
+  "lat": 25.53724,
+  "lng": 34.63668,
+  "language": "en",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "rm-92637213",
+  "sources": [
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/92637213"
+   }
+  ],
+  "type": "penthouse",
+  "district": "Port Ghalib, Marsa Alam",
+  "compound": null,
+  "developer": null,
+  "bedrooms": 2,
+  "bathrooms": 2,
+  "sizeM2": 82,
+  "price": 102900,
+  "currency": "GBP",
+  "floor": null,
+  "floorsTotal": null,
+  "view": null,
+  "distanceToBeachM": 350,
+  "beach": null,
+  "pool": true,
+  "furnished": null,
+  "status": "off-plan",
+  "deliveryYear": null,
+  "paymentPlan": {
+   "downPct": null,
+   "years": 20
+  },
+  "maintenanceFee": null,
+  "features": [
+   "garden",
+   "gym",
+   "spa",
+   "security",
+   "roof terrace",
+   "restaurant",
+   "beach access"
+  ],
+  "listedDate": "2026-09-02",
+  "lat": 25.537,
+  "lng": 34.63694,
+  "language": "en",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "rm-172716977",
+  "sources": [
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/172716977"
+   }
+  ],
+  "type": "duplex",
+  "district": "Port Ghalib, Marsa Alam",
+  "compound": null,
+  "developer": null,
+  "bedrooms": 2,
+  "bathrooms": 2,
+  "sizeM2": 140,
+  "price": 101000,
+  "currency": "GBP",
+  "floor": null,
+  "floorsTotal": null,
+  "view": "sea",
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": null,
+  "status": "off-plan",
+  "deliveryYear": null,
+  "paymentPlan": {
+   "downPct": null,
+   "years": 20
+  },
+  "maintenanceFee": null,
+  "features": [
+   "garden",
+   "spa",
+   "security",
+   "terrace",
+   "restaurant",
+   "beach access"
+  ],
+  "listedDate": "2026-02-28",
+  "lat": 25.53998,
+  "lng": 34.62638,
+  "language": "en",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "rm-92639994",
+  "sources": [
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/92639994"
+   }
+  ],
+  "type": "penthouse",
+  "district": "Port Ghalib, Marsa Alam",
+  "compound": null,
+  "developer": null,
+  "bedrooms": 2,
+  "bathrooms": 1,
+  "sizeM2": 76,
+  "price": 95250,
+  "currency": "GBP",
+  "floor": null,
+  "floorsTotal": null,
+  "view": null,
+  "distanceToBeachM": 350,
+  "beach": null,
+  "pool": true,
+  "furnished": null,
+  "status": "off-plan",
+  "deliveryYear": null,
+  "paymentPlan": {
+   "downPct": null,
+   "years": 20
+  },
+  "maintenanceFee": null,
+  "features": [
+   "garden",
+   "gym",
+   "spa",
+   "security",
+   "roof terrace",
+   "restaurant",
+   "beach access"
+  ],
+  "listedDate": "2026-09-02",
+  "lat": 25.53725,
+  "lng": 34.63696,
+  "language": "en",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "rm-171914495",
+  "sources": [
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/171914495"
+   }
+  ],
+  "type": "duplex",
+  "district": "Port Ghalib, Marsa Alam",
+  "compound": null,
+  "developer": null,
+  "bedrooms": 2,
+  "bathrooms": 2,
+  "sizeM2": 131,
+  "price": 92700,
+  "currency": "GBP",
+  "floor": null,
+  "floorsTotal": null,
+  "view": "sea",
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": null,
+  "status": "off-plan",
+  "deliveryYear": null,
+  "paymentPlan": {
+   "downPct": null,
+   "years": 20
+  },
+  "maintenanceFee": null,
+  "features": [
+   "garden",
+   "gym",
+   "spa",
+   "security",
+   "parking",
+   "restaurant",
+   "beach access"
+  ],
+  "listedDate": "2026-02-05",
+  "lat": 25.53735,
+  "lng": 34.6366,
+  "language": "en",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "rm-92504433",
+  "sources": [
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/92504433"
+   }
+  ],
+  "type": "duplex",
+  "district": "Port Ghalib, Marsa Alam",
+  "compound": null,
+  "developer": null,
+  "bedrooms": 2,
+  "bathrooms": 2,
+  "sizeM2": 131,
+  "price": 92700,
+  "currency": "GBP",
+  "floor": null,
+  "floorsTotal": null,
+  "view": null,
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": null,
+  "status": "off-plan",
+  "deliveryYear": null,
+  "paymentPlan": {
+   "downPct": null,
+   "years": 20
+  },
+  "maintenanceFee": null,
+  "features": [
+   "garden",
+   "spa",
+   "security",
+   "restaurant",
+   "beach access"
+  ],
+  "listedDate": "2026-08-28",
+  "lat": 25.53987,
+  "lng": 34.62634,
+  "language": "en",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "rm-89298525",
+  "sources": [
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/89298525"
+   }
+  ],
+  "type": "duplex",
+  "district": "Port Ghalib, Marsa Alam",
+  "compound": "Port Ghalib Marina",
+  "developer": null,
+  "bedrooms": 2,
+  "bathrooms": 2,
+  "sizeM2": 132,
+  "price": 91440,
+  "currency": "GBP",
+  "floor": null,
+  "floorsTotal": null,
+  "view": "sea",
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": null,
+  "status": "off-plan",
+  "deliveryYear": 2027,
+  "paymentPlan": {
+   "downPct": 15,
+   "years": 20
+  },
+  "maintenanceFee": null,
+  "features": [
+   "garden",
+   "gym",
+   "spa",
+   "security",
+   "parking",
+   "restaurant",
+   "beach access"
+  ],
+  "listedDate": "2026-06-04",
+  "lat": 25.53396,
+  "lng": 34.62735,
+  "language": "en",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "rm-88838589",
+  "sources": [
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/88838589"
+   }
+  ],
+  "type": "duplex",
+  "district": "Port Ghalib, Marsa Alam",
+  "compound": "Port Ghalib Marina",
+  "developer": null,
+  "bedrooms": 2,
+  "bathrooms": 2,
+  "sizeM2": 132,
+  "price": 91440,
+  "currency": "GBP",
+  "floor": null,
+  "floorsTotal": null,
+  "view": "sea",
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": null,
+  "status": "ready",
+  "deliveryYear": null,
+  "paymentPlan": null,
+  "maintenanceFee": null,
+  "features": [
+   "garden",
+   "gym",
+   "spa",
+   "security",
+   "parking",
+   "restaurant",
+   "beach access"
+  ],
+  "listedDate": "2026-05-22",
+  "lat": 25.53257,
+  "lng": 34.62745,
+  "language": "en",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "rm-172475474",
+  "sources": [
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/172475474"
+   }
+  ],
+  "type": "duplex",
+  "district": "Port Ghalib, Marsa Alam",
+  "compound": "Port Ghalib Marina",
+  "developer": null,
+  "bedrooms": 2,
+  "bathrooms": 2,
+  "sizeM2": 132,
+  "price": 91440,
+  "currency": "GBP",
+  "floor": null,
+  "floorsTotal": null,
+  "view": "sea",
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": null,
+  "status": "off-plan",
+  "deliveryYear": 2027,
+  "paymentPlan": {
+   "downPct": null,
+   "years": 20
+  },
+  "maintenanceFee": null,
+  "features": [
+   "garden",
+   "gym",
+   "spa",
+   "security",
+   "parking",
+   "restaurant",
+   "beach access"
+  ],
+  "listedDate": "2026-02-21",
+  "lat": 25.53379,
+  "lng": 34.62673,
+  "language": "en",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "rm-172720307",
+  "sources": [
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/172720307"
+   }
+  ],
+  "type": "duplex",
+  "district": "Port Ghalib, Marsa Alam",
+  "compound": null,
+  "developer": null,
+  "bedrooms": 2,
+  "bathrooms": 2,
+  "sizeM2": 124,
+  "price": 90000,
+  "currency": "GBP",
+  "floor": null,
+  "floorsTotal": null,
+  "view": "sea",
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": null,
+  "status": "off-plan",
+  "deliveryYear": null,
+  "paymentPlan": {
+   "downPct": null,
+   "years": 20
+  },
+  "maintenanceFee": null,
+  "features": [
+   "garden",
+   "spa",
+   "security",
+   "balcony",
+   "restaurant",
+   "beach access"
+  ],
+  "listedDate": "2026-02-28",
+  "lat": 25.53977,
+  "lng": 34.62658,
+  "language": "en",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "rm-172513676",
+  "sources": [
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/172513676"
+   }
+  ],
+  "type": "apartment",
+  "district": "Port Ghalib, Marsa Alam",
+  "compound": null,
+  "developer": null,
+  "bedrooms": 2,
+  "bathrooms": 1,
+  "sizeM2": 176,
+  "price": 84350,
+  "currency": "GBP",
+  "floor": null,
+  "floorsTotal": null,
+  "view": "pool",
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": null,
+  "status": "off-plan",
+  "deliveryYear": null,
+  "paymentPlan": {
+   "downPct": null,
+   "years": 20
+  },
+  "maintenanceFee": null,
+  "features": [
+   "garden",
+   "spa",
+   "security",
+   "roof terrace",
+   "terrace",
+   "restaurant",
+   "beach access"
+  ],
+  "listedDate": "2026-02-23",
+  "lat": 25.53983,
+  "lng": 34.62651,
+  "language": "en",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "rm-88696344",
+  "sources": [
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/88696344"
+   }
+  ],
+  "type": "apartment",
+  "district": "Port Ghalib, Marsa Alam",
+  "compound": null,
+  "developer": null,
+  "bedrooms": 1,
+  "bathrooms": 1,
+  "sizeM2": 176,
+  "price": 84350,
+  "currency": "GBP",
+  "floor": null,
+  "floorsTotal": null,
+  "view": "sea",
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": null,
+  "status": "off-plan",
+  "deliveryYear": null,
+  "paymentPlan": {
+   "downPct": null,
+   "years": 20
+  },
+  "maintenanceFee": null,
+  "features": [
+   "garden",
+   "spa",
+   "security",
+   "restaurant",
+   "beach access"
+  ],
+  "listedDate": "2026-05-19",
+  "lat": 25.53988,
+  "lng": 34.6267,
+  "language": "en",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "rm-89373489",
+  "sources": [
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/89373489"
+   }
+  ],
+  "type": "apartment",
+  "district": "Port Ghalib, Marsa Alam",
+  "compound": "Marina View",
+  "developer": null,
+  "bedrooms": 1,
+  "bathrooms": 1,
+  "sizeM2": 65,
+  "price": 68209,
+  "currency": "GBP",
+  "floor": null,
+  "floorsTotal": null,
+  "view": "sea",
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": null,
+  "status": "off-plan",
+  "deliveryYear": 2027,
+  "paymentPlan": {
+   "downPct": 15,
+   "years": 20
+  },
+  "maintenanceFee": null,
+  "features": [
+   "garden",
+   "gym",
+   "spa",
+   "security",
+   "parking",
+   "balcony",
+   "restaurant",
+   "beach access"
+  ],
+  "listedDate": "2026-06-05",
+  "lat": 25.53262,
+  "lng": 34.62777,
+  "language": "en",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "rm-172476770",
+  "sources": [
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/172476770"
+   }
+  ],
+  "type": "apartment",
+  "district": "Port Ghalib, Marsa Alam",
+  "compound": "Port Ghalib Marina",
+  "developer": null,
+  "bedrooms": 2,
+  "bathrooms": 1,
+  "sizeM2": 97,
+  "price": 67305,
+  "currency": "GBP",
+  "floor": null,
+  "floorsTotal": null,
+  "view": "sea",
+  "distanceToBeachM": 97,
+  "beach": null,
+  "pool": true,
+  "furnished": null,
+  "status": "off-plan",
+  "deliveryYear": 2027,
+  "paymentPlan": {
+   "downPct": null,
+   "years": 20
+  },
+  "maintenanceFee": null,
+  "features": [
+   "garden",
+   "gym",
+   "spa",
+   "security",
+   "parking",
+   "restaurant",
+   "beach access"
+  ],
+  "listedDate": "2026-02-21",
+  "lat": 25.53373,
+  "lng": 34.6272,
+  "language": "en",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "rm-171914489",
+  "sources": [
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/171914489"
+   }
+  ],
+  "type": "apartment",
+  "district": "Port Ghalib, Marsa Alam",
+  "compound": "Port Ghalib Marina",
+  "developer": null,
+  "bedrooms": 1,
+  "bathrooms": 1,
+  "sizeM2": 63,
+  "price": 66650,
+  "currency": "GBP",
+  "floor": null,
+  "floorsTotal": null,
+  "view": null,
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": null,
+  "status": "off-plan",
+  "deliveryYear": null,
+  "paymentPlan": {
+   "downPct": null,
+   "years": 20
+  },
+  "maintenanceFee": null,
+  "features": [
+   "garden",
+   "gym",
+   "spa",
+   "security",
+   "parking",
+   "restaurant",
+   "beach access"
+  ],
+  "listedDate": "2026-02-05",
+  "lat": 25.53371,
+  "lng": 34.62711,
+  "language": "en",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "rm-172474706",
+  "sources": [
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/172474706"
+   }
+  ],
+  "type": "apartment",
+  "district": "Port Ghalib, Marsa Alam",
+  "compound": "Port Ghalib Marina",
+  "developer": null,
+  "bedrooms": 1,
+  "bathrooms": 1,
+  "sizeM2": 65,
+  "price": 64500,
+  "currency": "GBP",
+  "floor": null,
+  "floorsTotal": null,
+  "view": "sea",
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": null,
+  "status": "off-plan",
+  "deliveryYear": 2027,
+  "paymentPlan": {
+   "downPct": null,
+   "years": 2
+  },
+  "maintenanceFee": null,
+  "features": [
+   "garden",
+   "gym",
+   "spa",
+   "security",
+   "parking",
+   "restaurant",
+   "beach access"
+  ],
+  "listedDate": "2026-02-21",
+  "lat": 25.53375,
+  "lng": 34.62703,
+  "language": "en",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "rm-172511564",
+  "sources": [
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/172511564"
+   }
+  ],
+  "type": "apartment",
+  "district": "Port Ghalib, Marsa Alam",
+  "compound": null,
+  "developer": null,
+  "bedrooms": 1,
+  "bathrooms": 1,
+  "sizeM2": 75,
+  "price": 59300,
+  "currency": "GBP",
+  "floor": null,
+  "floorsTotal": null,
+  "view": "pool",
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": null,
+  "status": "off-plan",
+  "deliveryYear": null,
+  "paymentPlan": {
+   "downPct": null,
+   "years": 20
+  },
+  "maintenanceFee": null,
+  "features": [
+   "garden",
+   "spa",
+   "security",
+   "restaurant",
+   "beach access"
+  ],
+  "listedDate": "2026-02-23",
+  "lat": 25.53991,
+  "lng": 34.62638,
+  "language": "en",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "rm-92589939",
+  "sources": [
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/92589939"
+   }
+  ],
+  "type": "studio",
+  "district": "Port Ghalib, Marsa Alam",
+  "compound": null,
+  "developer": null,
+  "bedrooms": 0,
+  "bathrooms": 1,
+  "sizeM2": 42,
+  "price": 59100,
+  "currency": "GBP",
+  "floor": null,
+  "floorsTotal": null,
+  "view": null,
+  "distanceToBeachM": 350,
+  "beach": null,
+  "pool": true,
+  "furnished": null,
+  "status": "off-plan",
+  "deliveryYear": null,
+  "paymentPlan": {
+   "downPct": null,
+   "years": 20
+  },
+  "maintenanceFee": null,
+  "features": [
+   "garden",
+   "gym",
+   "spa",
+   "security",
+   "roof terrace",
+   "restaurant",
+   "beach access"
+  ],
+  "listedDate": "2026-09-01",
+  "lat": 25.53706,
+  "lng": 34.63692,
+  "language": "en",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "rm-173628431",
+  "sources": [
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/173628431"
+   }
+  ],
+  "type": "apartment",
+  "district": "Port Ghalib, Marsa Alam",
+  "compound": "Port Ghalib Marina",
+  "developer": null,
+  "bedrooms": 1,
+  "bathrooms": 1,
+  "sizeM2": 62,
+  "price": 45150,
+  "currency": "GBP",
+  "floor": null,
+  "floorsTotal": null,
+  "view": "sea",
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": null,
+  "status": "off-plan",
+  "deliveryYear": 2027,
+  "paymentPlan": {
+   "downPct": null,
+   "years": 2
+  },
+  "maintenanceFee": null,
+  "features": [
+   "garden",
+   "gym",
+   "spa",
+   "security",
+   "parking",
+   "restaurant",
+   "beach access"
+  ],
+  "listedDate": "2026-03-24",
+  "lat": 25.53325,
+  "lng": 34.62655,
+  "language": "en",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "rm-173892263",
+  "sources": [
+   {
+    "name": "Rightmove Overseas",
+    "url": "https://www.rightmove.co.uk/properties/173892263"
+   }
+  ],
+  "type": "apartment",
+  "district": "Port Ghalib, Marsa Alam",
+  "compound": "Port Ghalib Marina",
+  "developer": null,
+  "bedrooms": 1,
+  "bathrooms": 1,
+  "sizeM2": 65,
+  "price": 45150,
+  "currency": "GBP",
+  "floor": null,
+  "floorsTotal": null,
+  "view": "sea",
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": null,
+  "status": "off-plan",
+  "deliveryYear": 2027,
+  "paymentPlan": {
+   "downPct": null,
+   "years": 2
+  },
+  "maintenanceFee": null,
+  "features": [
+   "garden",
+   "gym",
+   "spa",
+   "security",
+   "parking",
+   "restaurant",
+   "beach access"
+  ],
+  "listedDate": "2026-03-30",
+  "lat": 25.53348,
+  "lng": 34.62681,
+  "language": "en",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "prian-4274660",
+  "sources": [
+   {
+    "name": "Prian.ru",
+    "url": "https://prian.ru/price/egypt-34262-4274660.html"
+   }
+  ],
+  "type": "apartment",
+  "district": "Port Ghalib, Marsa Alam",
+  "compound": "Corallo Residence",
+  "developer": null,
+  "bedrooms": 2,
+  "bathrooms": null,
+  "sizeM2": 89,
+  "price": 64080,
+  "currency": "EUR",
+  "floor": null,
+  "floorsTotal": null,
+  "view": null,
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": "unfurnished",
+  "status": "off-plan",
+  "deliveryYear": 2028,
+  "paymentPlan": {
+   "downPct": 15,
+   "years": 2
+  },
+  "maintenanceFee": null,
+  "features": [
+   "elevator",
+   "gym",
+   "spa",
+   "security",
+   "balcony",
+   "terrace",
+   "restaurant"
+  ],
+  "listedDate": null,
+  "lat": null,
+  "lng": null,
+  "language": "ru",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "prian-4270163",
+  "sources": [
+   {
+    "name": "Prian.ru",
+    "url": "https://prian.ru/price/egypt-34262-4270163.html"
+   }
+  ],
+  "type": "studio",
+  "district": "Port Ghalib, Marsa Alam",
+  "compound": "Corallo Residence",
+  "developer": null,
+  "bedrooms": 0,
+  "bathrooms": null,
+  "sizeM2": 42,
+  "price": 30600,
+  "currency": "EUR",
+  "floor": null,
+  "floorsTotal": null,
+  "view": null,
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": null,
+  "status": "off-plan",
+  "deliveryYear": 2028,
+  "paymentPlan": {
+   "downPct": null,
+   "years": 2
+  },
+  "maintenanceFee": null,
+  "features": [
+   "garden",
+   "restaurant"
+  ],
+  "listedDate": null,
+  "lat": null,
+  "lng": null,
+  "language": "ru",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "prian-3993674",
+  "sources": [
+   {
+    "name": "Prian.ru",
+    "url": "https://prian.ru/price/egypt-31631-3993674.html"
+   }
+  ],
+  "type": "apartment",
+  "district": "Marsa Alam",
+  "compound": null,
+  "developer": null,
+  "bedrooms": 1,
+  "bathrooms": null,
+  "sizeM2": 65,
+  "price": 132000,
+  "currency": "EUR",
+  "floor": null,
+  "floorsTotal": null,
+  "view": "sea",
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": "furnished",
+  "status": "off-plan",
+  "deliveryYear": null,
+  "paymentPlan": null,
+  "maintenanceFee": null,
+  "features": [
+   "gym",
+   "spa",
+   "security",
+   "parking",
+   "balcony",
+   "terrace",
+   "restaurant"
+  ],
+  "listedDate": null,
+  "lat": null,
+  "lng": null,
+  "language": "ru",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "prian-3987229",
+  "sources": [
+   {
+    "name": "Prian.ru",
+    "url": "https://prian.ru/price/egypt-31631-3987229.html"
+   }
+  ],
+  "type": "villa",
+  "district": "Marsa Alam",
+  "compound": null,
+  "developer": null,
+  "bedrooms": 3,
+  "bathrooms": null,
+  "sizeM2": 161,
+  "price": 495000,
+  "currency": "EUR",
+  "floor": null,
+  "floorsTotal": null,
+  "view": "sea",
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": "furnished",
+  "status": "off-plan",
+  "deliveryYear": null,
+  "paymentPlan": {
+   "downPct": 35,
+   "years": 3
+  },
+  "maintenanceFee": null,
+  "features": [
+   "garden",
+   "gym",
+   "spa",
+   "security",
+   "parking",
+   "balcony",
+   "terrace",
+   "restaurant"
+  ],
+  "listedDate": null,
+  "lat": null,
+  "lng": null,
+  "language": "ru",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "prian-3979632",
+  "sources": [
+   {
+    "name": "Prian.ru",
+    "url": "https://prian.ru/price/egypt-31631-3979632.html"
+   }
+  ],
+  "type": "apartment",
+  "district": "Marsa Alam",
+  "compound": null,
+  "developer": null,
+  "bedrooms": 2,
+  "bathrooms": null,
+  "sizeM2": 93,
+  "price": 110000,
+  "currency": "EUR",
+  "floor": null,
+  "floorsTotal": null,
+  "view": "sea",
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": "unfurnished",
+  "status": "off-plan",
+  "deliveryYear": 2025,
+  "paymentPlan": null,
+  "maintenanceFee": null,
+  "features": [
+   "elevator",
+   "spa",
+   "security",
+   "parking",
+   "balcony",
+   "terrace"
+  ],
+  "listedDate": null,
+  "lat": null,
+  "lng": null,
+  "language": "ru",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "prian-3974351",
+  "sources": [
+   {
+    "name": "Prian.ru",
+    "url": "https://prian.ru/price/egypt-31631-3974351.html"
+   }
+  ],
+  "type": "apartment",
+  "district": "Marsa Alam",
+  "compound": "Naama Bay",
+  "developer": null,
+  "bedrooms": 2,
+  "bathrooms": null,
+  "sizeM2": 118,
+  "price": 163800,
+  "currency": "EUR",
+  "floor": null,
+  "floorsTotal": null,
+  "view": "pool",
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": null,
+  "status": "off-plan",
+  "deliveryYear": null,
+  "paymentPlan": {
+   "downPct": 35,
+   "years": 3
+  },
+  "maintenanceFee": null,
+  "features": [
+   "elevator",
+   "garden",
+   "gym",
+   "spa",
+   "security",
+   "parking",
+   "balcony",
+   "restaurant"
+  ],
+  "listedDate": null,
+  "lat": null,
+  "lng": null,
+  "language": "ru",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "prian-3974323",
+  "sources": [
+   {
+    "name": "Prian.ru",
+    "url": "https://prian.ru/price/egypt-31631-3974323.html"
+   }
+  ],
+  "type": "apartment",
+  "district": "Marsa Alam",
+  "compound": null,
+  "developer": null,
+  "bedrooms": 2,
+  "bathrooms": null,
+  "sizeM2": 92,
+  "price": 178000,
+  "currency": "EUR",
+  "floor": null,
+  "floorsTotal": null,
+  "view": "sea",
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": null,
+  "status": "off-plan",
+  "deliveryYear": null,
+  "paymentPlan": null,
+  "maintenanceFee": null,
+  "features": [
+   "garden",
+   "gym",
+   "spa",
+   "terrace",
+   "restaurant"
+  ],
+  "listedDate": null,
+  "lat": null,
+  "lng": null,
+  "language": "ru",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "prian-4262353",
+  "sources": [
+   {
+    "name": "Prian.ru",
+    "url": "https://prian.ru/price/egypt-32208-4262353.html"
+   }
+  ],
+  "type": "apartment",
+  "district": "Marsa Alam",
+  "compound": null,
+  "developer": null,
+  "bedrooms": 1,
+  "bathrooms": null,
+  "sizeM2": 37,
+  "price": 31000,
+  "currency": "EUR",
+  "floor": null,
+  "floorsTotal": null,
+  "view": "sea",
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": null,
+  "status": "off-plan",
+  "deliveryYear": null,
+  "paymentPlan": null,
+  "maintenanceFee": null,
+  "features": [
+   "gym",
+   "spa",
+   "security",
+   "balcony",
+   "terrace",
+   "restaurant"
+  ],
+  "listedDate": null,
+  "lat": null,
+  "lng": null,
+  "language": "ru",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "prian-4277799",
+  "sources": [
+   {
+    "name": "Prian.ru",
+    "url": "https://prian.ru/price/egypt-34262-4277799.html"
+   }
+  ],
+  "type": "studio",
+  "district": "Marsa Alam",
+  "compound": "Scandic Resort",
+  "developer": null,
+  "bedrooms": 1,
+  "bathrooms": null,
+  "sizeM2": 60,
+  "price": 77200,
+  "currency": "EUR",
+  "floor": null,
+  "floorsTotal": null,
+  "view": null,
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": "unfurnished",
+  "status": "off-plan",
+  "deliveryYear": null,
+  "paymentPlan": {
+   "downPct": null,
+   "years": 3
+  },
+  "maintenanceFee": null,
+  "features": [
+   "elevator",
+   "gym",
+   "security",
+   "balcony",
+   "terrace",
+   "restaurant",
+   "beach access"
+  ],
+  "listedDate": null,
+  "lat": null,
+  "lng": null,
+  "language": "ru",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "prian-4277793",
+  "sources": [
+   {
+    "name": "Prian.ru",
+    "url": "https://prian.ru/price/egypt-34262-4277793.html"
+   }
+  ],
+  "type": "apartment",
+  "district": "Marsa Alam",
+  "compound": "Gouna Resort",
+  "developer": null,
+  "bedrooms": 1,
+  "bathrooms": null,
+  "sizeM2": 50,
+  "price": 31025,
+  "currency": "EUR",
+  "floor": null,
+  "floorsTotal": null,
+  "view": "sea",
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": "unfurnished",
+  "status": "off-plan",
+  "deliveryYear": 2029,
+  "paymentPlan": {
+   "downPct": null,
+   "years": 4
+  },
+  "maintenanceFee": null,
+  "features": [
+   "elevator",
+   "garden",
+   "gym",
+   "spa",
+   "security",
+   "balcony",
+   "terrace",
+   "restaurant"
+  ],
+  "listedDate": null,
+  "lat": null,
+  "lng": null,
+  "language": "ru",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "prian-4277791",
+  "sources": [
+   {
+    "name": "Prian.ru",
+    "url": "https://prian.ru/price/egypt-34262-4277791.html"
+   }
+  ],
+  "type": "apartment",
+  "district": "Marsa Alam",
+  "compound": null,
+  "developer": null,
+  "bedrooms": 1,
+  "bathrooms": null,
+  "sizeM2": 87,
+  "price": 62400,
+  "currency": "EUR",
+  "floor": null,
+  "floorsTotal": null,
+  "view": null,
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": "unfurnished",
+  "status": "off-plan",
+  "deliveryYear": null,
+  "paymentPlan": {
+   "downPct": null,
+   "years": 7
+  },
+  "maintenanceFee": null,
+  "features": [
+   "garden",
+   "gym",
+   "spa",
+   "security",
+   "balcony",
+   "terrace",
+   "restaurant"
+  ],
+  "listedDate": null,
+  "lat": null,
+  "lng": null,
+  "language": "ru",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "prian-4277788",
+  "sources": [
+   {
+    "name": "Prian.ru",
+    "url": "https://prian.ru/price/egypt-34262-4277788.html"
+   }
+  ],
+  "type": "apartment",
+  "district": "Marsa Alam",
+  "compound": "Beach Resort",
+  "developer": null,
+  "bedrooms": 1,
+  "bathrooms": null,
+  "sizeM2": 56,
+  "price": 47770,
+  "currency": "EUR",
+  "floor": null,
+  "floorsTotal": null,
+  "view": "sea",
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": "unfurnished",
+  "status": "off-plan",
+  "deliveryYear": null,
+  "paymentPlan": {
+   "downPct": null,
+   "years": 2
+  },
+  "maintenanceFee": null,
+  "features": [
+   "elevator",
+   "gym",
+   "spa",
+   "security",
+   "balcony",
+   "terrace",
+   "restaurant",
+   "beach access"
+  ],
+  "listedDate": null,
+  "lat": null,
+  "lng": null,
+  "language": "ru",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "prian-4277783",
+  "sources": [
+   {
+    "name": "Prian.ru",
+    "url": "https://prian.ru/price/egypt-34262-4277783.html"
+   }
+  ],
+  "type": "apartment",
+  "district": "Marsa Alam",
+  "compound": null,
+  "developer": null,
+  "bedrooms": 1,
+  "bathrooms": null,
+  "sizeM2": 57,
+  "price": 72240,
+  "currency": "EUR",
+  "floor": null,
+  "floorsTotal": null,
+  "view": null,
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": "unfurnished",
+  "status": "off-plan",
+  "deliveryYear": null,
+  "paymentPlan": {
+   "downPct": null,
+   "years": 2
+  },
+  "maintenanceFee": null,
+  "features": [
+   "elevator",
+   "gym",
+   "spa",
+   "security",
+   "balcony",
+   "terrace",
+   "restaurant",
+   "beach access"
+  ],
+  "listedDate": null,
+  "lat": null,
+  "lng": null,
+  "language": "ru",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "prian-4277782",
+  "sources": [
+   {
+    "name": "Prian.ru",
+    "url": "https://prian.ru/price/egypt-34262-4277782.html"
+   }
+  ],
+  "type": "apartment",
+  "district": "Marsa Alam",
+  "compound": "Heights Resort",
+  "developer": null,
+  "bedrooms": 1,
+  "bathrooms": null,
+  "sizeM2": 69,
+  "price": 54485,
+  "currency": "EUR",
+  "floor": null,
+  "floorsTotal": null,
+  "view": null,
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": null,
+  "status": "off-plan",
+  "deliveryYear": 2028,
+  "paymentPlan": null,
+  "maintenanceFee": null,
+  "features": [
+   "elevator",
+   "garden",
+   "spa",
+   "security",
+   "balcony",
+   "terrace",
+   "restaurant"
+  ],
+  "listedDate": null,
+  "lat": null,
+  "lng": null,
+  "language": "ru",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "prian-4277777",
+  "sources": [
+   {
+    "name": "Prian.ru",
+    "url": "https://prian.ru/price/egypt-28731-4277777.html"
+   }
+  ],
+  "type": "apartment",
+  "district": "Marsa Alam",
+  "compound": null,
+  "developer": null,
+  "bedrooms": null,
+  "bathrooms": null,
+  "sizeM2": 38,
+  "price": 48254,
+  "currency": "EUR",
+  "floor": null,
+  "floorsTotal": null,
+  "view": "sea",
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": "unfurnished",
+  "status": null,
+  "deliveryYear": null,
+  "paymentPlan": null,
+  "maintenanceFee": null,
+  "features": [
+   "elevator",
+   "spa",
+   "security",
+   "balcony",
+   "terrace",
+   "restaurant"
+  ],
+  "listedDate": null,
+  "lat": null,
+  "lng": null,
+  "language": "ru",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "prian-4277779",
+  "sources": [
+   {
+    "name": "Prian.ru",
+    "url": "https://prian.ru/price/egypt-34262-4277779.html"
+   }
+  ],
+  "type": "apartment",
+  "district": "Marsa Alam",
+  "compound": null,
+  "developer": null,
+  "bedrooms": 2,
+  "bathrooms": null,
+  "sizeM2": 70,
+  "price": 74720,
+  "currency": "EUR",
+  "floor": null,
+  "floorsTotal": null,
+  "view": null,
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": "unfurnished",
+  "status": "off-plan",
+  "deliveryYear": null,
+  "paymentPlan": {
+   "downPct": null,
+   "years": 4
+  },
+  "maintenanceFee": null,
+  "features": [
+   "elevator",
+   "garden",
+   "gym",
+   "spa",
+   "security",
+   "balcony",
+   "terrace",
+   "restaurant",
+   "beach access"
+  ],
+  "listedDate": null,
+  "lat": null,
+  "lng": null,
+  "language": "ru",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "prian-4277775",
+  "sources": [
+   {
+    "name": "Prian.ru",
+    "url": "https://prian.ru/price/egypt-34262-4277775.html"
+   }
+  ],
+  "type": "apartment",
+  "district": "Marsa Alam",
+  "compound": null,
+  "developer": null,
+  "bedrooms": 2,
+  "bathrooms": null,
+  "sizeM2": 115,
+  "price": 97565,
+  "currency": "EUR",
+  "floor": null,
+  "floorsTotal": null,
+  "view": null,
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": "unfurnished",
+  "status": "off-plan",
+  "deliveryYear": null,
+  "paymentPlan": {
+   "downPct": null,
+   "years": 5
+  },
+  "maintenanceFee": null,
+  "features": [
+   "elevator",
+   "gym",
+   "spa",
+   "security",
+   "balcony",
+   "terrace",
+   "restaurant"
+  ],
+  "listedDate": null,
+  "lat": null,
+  "lng": null,
+  "language": "ru",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "prian-4277739",
+  "sources": [
+   {
+    "name": "Prian.ru",
+    "url": "https://prian.ru/price/egypt-20809-4277739.html"
+   }
+  ],
+  "type": "apartment",
+  "district": "Marsa Alam",
+  "compound": null,
+  "developer": null,
+  "bedrooms": 1,
+  "bathrooms": null,
+  "sizeM2": 35,
+  "price": 20901,
+  "currency": "EUR",
+  "floor": null,
+  "floorsTotal": null,
+  "view": null,
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": "unfurnished",
+  "status": "off-plan",
+  "deliveryYear": null,
+  "paymentPlan": {
+   "downPct": null,
+   "years": 2
+  },
+  "maintenanceFee": null,
+  "features": [
+   "elevator",
+   "spa",
+   "security",
+   "balcony",
+   "terrace",
+   "restaurant"
+  ],
+  "listedDate": null,
+  "lat": null,
+  "lng": null,
+  "language": "ru",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "prian-4277729",
+  "sources": [
+   {
+    "name": "Prian.ru",
+    "url": "https://prian.ru/price/egypt-20809-4277729.html"
+   }
+  ],
+  "type": "apartment",
+  "district": "Marsa Alam",
+  "compound": null,
+  "developer": null,
+  "bedrooms": 1,
+  "bathrooms": null,
+  "sizeM2": 25,
+  "price": 20956,
+  "currency": "EUR",
+  "floor": null,
+  "floorsTotal": null,
+  "view": null,
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": null,
+  "furnished": "furnished",
+  "status": "ready",
+  "deliveryYear": null,
+  "paymentPlan": null,
+  "maintenanceFee": null,
+  "features": [
+   "elevator",
+   "spa",
+   "balcony",
+   "terrace",
+   "restaurant"
+  ],
+  "listedDate": null,
+  "lat": null,
+  "lng": null,
+  "language": "ru",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "prian-4277723",
+  "sources": [
+   {
+    "name": "Prian.ru",
+    "url": "https://prian.ru/price/egypt-20809-4277723.html"
+   }
+  ],
+  "type": "apartment",
+  "district": "Marsa Alam",
+  "compound": null,
+  "developer": null,
+  "bedrooms": 2,
+  "bathrooms": null,
+  "sizeM2": 75,
+  "price": 36765,
+  "currency": "EUR",
+  "floor": null,
+  "floorsTotal": null,
+  "view": null,
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": null,
+  "furnished": "furnished",
+  "status": "ready",
+  "deliveryYear": null,
+  "paymentPlan": null,
+  "maintenanceFee": null,
+  "features": [
+   "elevator",
+   "spa",
+   "balcony",
+   "terrace",
+   "restaurant"
+  ],
+  "listedDate": null,
+  "lat": null,
+  "lng": null,
+  "language": "ru",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "prian-4277474",
+  "sources": [
+   {
+    "name": "Prian.ru",
+    "url": "https://prian.ru/price/egypt-19571-4277474.html"
+   }
+  ],
+  "type": "apartment",
+  "district": "Marsa Alam",
+  "compound": "Gatsby Residence",
+  "developer": null,
+  "bedrooms": null,
+  "bathrooms": null,
+  "sizeM2": 50,
+  "price": 66000,
+  "currency": "EUR",
+  "floor": null,
+  "floorsTotal": null,
+  "view": null,
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": "furnished",
+  "status": "off-plan",
+  "deliveryYear": null,
+  "paymentPlan": null,
+  "maintenanceFee": null,
+  "features": [
+   "security"
+  ],
+  "listedDate": null,
+  "lat": null,
+  "lng": null,
+  "language": "ru",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "prian-4277341",
+  "sources": [
+   {
+    "name": "Prian.ru",
+    "url": "https://prian.ru/price/egypt-19571-4277341.html"
+   }
+  ],
+  "type": "apartment",
+  "district": "Marsa Alam",
+  "compound": null,
+  "developer": null,
+  "bedrooms": null,
+  "bathrooms": null,
+  "sizeM2": 40,
+  "price": 55000,
+  "currency": "EUR",
+  "floor": null,
+  "floorsTotal": null,
+  "view": null,
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": null,
+  "status": "ready",
+  "deliveryYear": null,
+  "paymentPlan": null,
+  "maintenanceFee": null,
+  "features": [
+   "garden",
+   "gym",
+   "spa",
+   "security",
+   "parking",
+   "balcony",
+   "restaurant"
+  ],
+  "listedDate": null,
+  "lat": null,
+  "lng": null,
+  "language": "ru",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "prian-4277339",
+  "sources": [
+   {
+    "name": "Prian.ru",
+    "url": "https://prian.ru/price/egypt-19571-4277339.html"
+   }
+  ],
+  "type": "apartment",
+  "district": "Marsa Alam",
+  "compound": null,
+  "developer": null,
+  "bedrooms": 1,
+  "bathrooms": null,
+  "sizeM2": 30,
+  "price": 20600,
+  "currency": "EUR",
+  "floor": null,
+  "floorsTotal": null,
+  "view": null,
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": null,
+  "status": "off-plan",
+  "deliveryYear": null,
+  "paymentPlan": null,
+  "maintenanceFee": null,
+  "features": [
+   "elevator",
+   "gym",
+   "spa",
+   "security",
+   "restaurant"
+  ],
+  "listedDate": null,
+  "lat": null,
+  "lng": null,
+  "language": "ru",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "prian-4277338",
+  "sources": [
+   {
+    "name": "Prian.ru",
+    "url": "https://prian.ru/price/egypt-19571-4277338.html"
+   }
+  ],
+  "type": "apartment",
+  "district": "Marsa Alam",
+  "compound": null,
+  "developer": null,
+  "bedrooms": 1,
+  "bathrooms": null,
+  "sizeM2": 42,
+  "price": 32353,
+  "currency": "EUR",
+  "floor": null,
+  "floorsTotal": null,
+  "view": "sea",
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": null,
+  "status": "off-plan",
+  "deliveryYear": null,
+  "paymentPlan": null,
+  "maintenanceFee": null,
+  "features": [
+   "elevator",
+   "gym",
+   "spa",
+   "security",
+   "restaurant"
+  ],
+  "listedDate": null,
+  "lat": null,
+  "lng": null,
+  "language": "ru",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "prian-4277337",
+  "sources": [
+   {
+    "name": "Prian.ru",
+    "url": "https://prian.ru/price/egypt-19571-4277337.html"
+   }
+  ],
+  "type": "apartment",
+  "district": "Marsa Alam",
+  "compound": "Gatsby Residence",
+  "developer": null,
+  "bedrooms": 1,
+  "bathrooms": null,
+  "sizeM2": 45,
+  "price": 61581,
+  "currency": "EUR",
+  "floor": null,
+  "floorsTotal": null,
+  "view": null,
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": null,
+  "status": "off-plan",
+  "deliveryYear": null,
+  "paymentPlan": null,
+  "maintenanceFee": null,
+  "features": [
+   "gym",
+   "spa",
+   "security",
+   "parking",
+   "restaurant"
+  ],
+  "listedDate": null,
+  "lat": null,
+  "lng": null,
+  "language": "ru",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "prian-4277336",
+  "sources": [
+   {
+    "name": "Prian.ru",
+    "url": "https://prian.ru/price/egypt-19571-4277336.html"
+   }
+  ],
+  "type": "apartment",
+  "district": "Marsa Alam",
+  "compound": null,
+  "developer": null,
+  "bedrooms": 2,
+  "bathrooms": null,
+  "sizeM2": 105,
+  "price": 142000,
+  "currency": "EUR",
+  "floor": null,
+  "floorsTotal": null,
+  "view": "pool",
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": "furnished",
+  "status": "ready",
+  "deliveryYear": null,
+  "paymentPlan": null,
+  "maintenanceFee": null,
+  "features": [
+   "elevator",
+   "gym",
+   "spa",
+   "security",
+   "terrace",
+   "restaurant"
+  ],
+  "listedDate": null,
+  "lat": null,
+  "lng": null,
+  "language": "ru",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "prian-4277335",
+  "sources": [
+   {
+    "name": "Prian.ru",
+    "url": "https://prian.ru/price/egypt-19571-4277335.html"
+   }
+  ],
+  "type": "apartment",
+  "district": "Marsa Alam",
+  "compound": "Gatsby Residence",
+  "developer": null,
+  "bedrooms": 1,
+  "bathrooms": null,
+  "sizeM2": 65,
+  "price": 68934,
+  "currency": "EUR",
+  "floor": null,
+  "floorsTotal": null,
+  "view": null,
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": null,
+  "status": "ready",
+  "deliveryYear": null,
+  "paymentPlan": null,
+  "maintenanceFee": null,
+  "features": [
+   "spa",
+   "security",
+   "parking",
+   "terrace",
+   "restaurant"
+  ],
+  "listedDate": null,
+  "lat": null,
+  "lng": null,
+  "language": "ru",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "prian-4277318",
+  "sources": [
+   {
+    "name": "Prian.ru",
+    "url": "https://prian.ru/price/egypt-19571-4277318.html"
+   }
+  ],
+  "type": "apartment",
+  "district": "Marsa Alam",
+  "compound": null,
+  "developer": null,
+  "bedrooms": 1,
+  "bathrooms": null,
+  "sizeM2": 49,
+  "price": 36765,
+  "currency": "EUR",
+  "floor": null,
+  "floorsTotal": null,
+  "view": "sea",
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": null,
+  "status": "ready",
+  "deliveryYear": null,
+  "paymentPlan": null,
+  "maintenanceFee": null,
+  "features": [
+   "elevator",
+   "gym",
+   "spa",
+   "security",
+   "balcony",
+   "restaurant"
+  ],
+  "listedDate": null,
+  "lat": null,
+  "lng": null,
+  "language": "ru",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "prian-4277315",
+  "sources": [
+   {
+    "name": "Prian.ru",
+    "url": "https://prian.ru/price/egypt-19571-4277315.html"
+   }
+  ],
+  "type": "apartment",
+  "district": "Marsa Alam",
+  "compound": null,
+  "developer": null,
+  "bedrooms": 1,
+  "bathrooms": null,
+  "sizeM2": 30,
+  "price": 22500,
+  "currency": "EUR",
+  "floor": null,
+  "floorsTotal": null,
+  "view": null,
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": null,
+  "furnished": "furnished",
+  "status": "ready",
+  "deliveryYear": null,
+  "paymentPlan": null,
+  "maintenanceFee": null,
+  "features": [
+   "restaurant"
+  ],
+  "listedDate": null,
+  "lat": null,
+  "lng": null,
+  "language": "ru",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "prian-4277313",
+  "sources": [
+   {
+    "name": "Prian.ru",
+    "url": "https://prian.ru/price/egypt-19571-4277313.html"
+   }
+  ],
+  "type": "apartment",
+  "district": "Marsa Alam",
+  "compound": null,
+  "developer": null,
+  "bedrooms": 2,
+  "bathrooms": null,
+  "sizeM2": 131,
+  "price": 165000,
+  "currency": "EUR",
+  "floor": null,
+  "floorsTotal": null,
+  "view": null,
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": null,
+  "status": null,
+  "deliveryYear": null,
+  "paymentPlan": null,
+  "maintenanceFee": null,
+  "features": [
+   "spa",
+   "security",
+   "parking",
+   "balcony",
+   "restaurant"
+  ],
+  "listedDate": null,
+  "lat": null,
+  "lng": null,
+  "language": "ru",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "prian-4277312",
+  "sources": [
+   {
+    "name": "Prian.ru",
+    "url": "https://prian.ru/price/egypt-19571-4277312.html"
+   }
+  ],
+  "type": "apartment",
+  "district": "Marsa Alam",
+  "compound": null,
+  "developer": null,
+  "bedrooms": 2,
+  "bathrooms": null,
+  "sizeM2": 104,
+  "price": 129000,
+  "currency": "EUR",
+  "floor": null,
+  "floorsTotal": null,
+  "view": null,
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": null,
+  "status": null,
+  "deliveryYear": null,
+  "paymentPlan": null,
+  "maintenanceFee": null,
+  "features": [
+   "garden",
+   "spa",
+   "security",
+   "parking",
+   "terrace",
+   "restaurant"
+  ],
+  "listedDate": null,
+  "lat": null,
+  "lng": null,
+  "language": "ru",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "prian-4277311",
+  "sources": [
+   {
+    "name": "Prian.ru",
+    "url": "https://prian.ru/price/egypt-19571-4277311.html"
+   }
+  ],
+  "type": "apartment",
+  "district": "Marsa Alam",
+  "compound": null,
+  "developer": null,
+  "bedrooms": 2,
+  "bathrooms": null,
+  "sizeM2": 97,
+  "price": 136619,
+  "currency": "EUR",
+  "floor": null,
+  "floorsTotal": null,
+  "view": "pool",
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": null,
+  "status": null,
+  "deliveryYear": null,
+  "paymentPlan": null,
+  "maintenanceFee": null,
+  "features": [
+   "spa",
+   "security",
+   "parking",
+   "balcony",
+   "restaurant"
+  ],
+  "listedDate": null,
+  "lat": null,
+  "lng": null,
+  "language": "ru",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "eps-32469",
+  "sources": [
+   {
+    "name": "Egypt Property Sales",
+    "url": "https://egyptpropertysales.com/property/traditional-dome-villa-with-three-apartments-in-historic-habu-luxor/"
+   }
+  ],
+  "type": "villa",
+  "district": "Habu, Luxor",
+  "compound": null,
+  "developer": null,
+  "bedrooms": null,
+  "bathrooms": null,
+  "sizeM2": null,
+  "price": 120000,
+  "currency": "EUR",
+  "floor": null,
+  "floorsTotal": null,
+  "view": "mountain",
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": null,
+  "furnished": "unfurnished",
+  "status": null,
+  "deliveryYear": null,
+  "paymentPlan": null,
+  "maintenanceFee": null,
+  "features": [
+   "balcony",
+   "restaurant"
+  ],
+  "listedDate": "2026-11-09",
+  "lat": null,
+  "lng": null,
+  "language": "en",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "eps-10895",
+  "sources": [
+   {
+    "name": "Egypt Property Sales",
+    "url": "https://egyptpropertysales.com/property/villa-sale-rent-luxor-pool-nile/"
+   }
+  ],
+  "type": "villa",
+  "district": "Ramla, Luxor",
+  "compound": null,
+  "developer": null,
+  "bedrooms": 4,
+  "bathrooms": null,
+  "sizeM2": null,
+  "price": 30,
+  "currency": "USD",
+  "floor": null,
+  "floorsTotal": null,
+  "view": "nile",
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": "furnished",
+  "status": "ready",
+  "deliveryYear": null,
+  "paymentPlan": null,
+  "maintenanceFee": null,
+  "features": [
+   "garden",
+   "roof terrace",
+   "terrace"
+  ],
+  "listedDate": "2025-06-16",
+  "lat": 25.702973702746,
+  "lng": 32.63295124233,
+  "language": "en",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "eps-29768",
+  "sources": [
+   {
+    "name": "Egypt Property Sales",
+    "url": "https://egyptpropertysales.com/property/the-arabesque-dome-penthouse-luxor-east-bank/"
+   }
+  ],
+  "type": "apartment",
+  "district": "Luxor city, Luxor",
+  "compound": null,
+  "developer": null,
+  "bedrooms": null,
+  "bathrooms": null,
+  "sizeM2": null,
+  "price": 425000,
+  "currency": "USD",
+  "floor": null,
+  "floorsTotal": null,
+  "view": "nile",
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": null,
+  "furnished": "furnished",
+  "status": "ready",
+  "deliveryYear": null,
+  "paymentPlan": null,
+  "maintenanceFee": null,
+  "features": [
+   "elevator",
+   "balcony",
+   "roof terrace",
+   "terrace"
+  ],
+  "listedDate": "2025-05-20",
+  "lat": 25.696701457232,
+  "lng": 32.636551915732,
+  "language": "en",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "eps-28007",
+  "sources": [
+   {
+    "name": "Egypt Property Sales",
+    "url": "https://egyptpropertysales.com/property/beautiful-egyptian-style-2-story-home-with-swimming-pool-in-ramla/"
+   }
+  ],
+  "type": "studio",
+  "district": "Ramla, Luxor",
+  "compound": null,
+  "developer": null,
+  "bedrooms": 1,
+  "bathrooms": null,
+  "sizeM2": null,
+  "price": 2,
+  "currency": "EGP",
+  "floor": null,
+  "floorsTotal": null,
+  "view": "mountain",
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": "furnished",
+  "status": "ready",
+  "deliveryYear": null,
+  "paymentPlan": null,
+  "maintenanceFee": null,
+  "features": [
+   "garden",
+   "balcony",
+   "roof terrace",
+   "terrace"
+  ],
+  "listedDate": "2024-10-02",
+  "lat": null,
+  "lng": null,
+  "language": "en",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "eps-26034",
+  "sources": [
+   {
+    "name": "Egypt Property Sales",
+    "url": "https://egyptpropertysales.com/property/apartment-of-two-bedrooms-in-ramla/"
+   }
+  ],
+  "type": "apartment",
+  "district": "Ramla, Luxor",
+  "compound": null,
+  "developer": null,
+  "bedrooms": null,
+  "bathrooms": null,
+  "sizeM2": null,
+  "price": 80000,
+  "currency": "EUR",
+  "floor": null,
+  "floorsTotal": null,
+  "view": "nile",
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": null,
+  "furnished": "furnished",
+  "status": "ready",
+  "deliveryYear": null,
+  "paymentPlan": null,
+  "maintenanceFee": null,
+  "features": [
+   "garden",
+   "balcony",
+   "restaurant"
+  ],
+  "listedDate": "2023-04-16",
+  "lat": null,
+  "lng": null,
+  "language": "en",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "eps-5366",
+  "sources": [
+   {
+    "name": "Egypt Property Sales",
+    "url": "https://egyptpropertysales.com/property/hathor-retreat-spacious-modern/"
+   }
+  ],
+  "type": "villa",
+  "district": "Habu, Luxor",
+  "compound": null,
+  "developer": null,
+  "bedrooms": 4,
+  "bathrooms": null,
+  "sizeM2": null,
+  "price": 930000,
+  "currency": "EUR",
+  "floor": null,
+  "floorsTotal": null,
+  "view": "mountain",
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": true,
+  "furnished": null,
+  "status": null,
+  "deliveryYear": null,
+  "paymentPlan": null,
+  "maintenanceFee": null,
+  "features": [
+   "garden",
+   "balcony",
+   "roof terrace",
+   "terrace"
+  ],
+  "listedDate": "2023-02-10",
+  "lat": 25.709251582176,
+  "lng": 32.635079041599,
+  "language": "en",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "eps-18849",
+  "sources": [
+   {
+    "name": "Egypt Property Sales",
+    "url": "https://egyptpropertysales.com/property/unfurnished-apartment-on-ground-floor-with-a-garden-near-the-nile-in-luxor/"
+   }
+  ],
+  "type": "apartment",
+  "district": "Luxor, Luxor",
+  "compound": null,
+  "developer": null,
+  "bedrooms": 3,
+  "bathrooms": null,
+  "sizeM2": null,
+  "price": 65000,
+  "currency": "EUR",
+  "floor": null,
+  "floorsTotal": null,
+  "view": null,
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": null,
+  "furnished": "unfurnished",
+  "status": null,
+  "deliveryYear": null,
+  "paymentPlan": null,
+  "maintenanceFee": null,
+  "features": [
+   "garden"
+  ],
+  "listedDate": "2022-06-19",
+  "lat": null,
+  "lng": null,
+  "language": "en",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "eps-18851",
+  "sources": [
+   {
+    "name": "Egypt Property Sales",
+    "url": "https://egyptpropertysales.com/property/unfurnished-apartment-on-second-floor-near-the-nile-in-luxor/"
+   }
+  ],
+  "type": "apartment",
+  "district": "Luxor, Luxor",
+  "compound": null,
+  "developer": null,
+  "bedrooms": 3,
+  "bathrooms": null,
+  "sizeM2": null,
+  "price": 60000,
+  "currency": "EUR",
+  "floor": null,
+  "floorsTotal": null,
+  "view": null,
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": null,
+  "furnished": "unfurnished",
+  "status": null,
+  "deliveryYear": null,
+  "paymentPlan": null,
+  "maintenanceFee": null,
+  "features": [
+   "balcony",
+   "terrace"
+  ],
+  "listedDate": "2022-06-19",
+  "lat": null,
+  "lng": null,
+  "language": "en",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "eps-18853",
+  "sources": [
+   {
+    "name": "Egypt Property Sales",
+    "url": "https://egyptpropertysales.com/property/wb2124s-2-storey-unfinished-house-with-nice-garden-in-west-bank-of-luxor-djorf-for-sale/"
+   }
+  ],
+  "type": "villa",
+  "district": "Djorf, Luxor",
+  "compound": null,
+  "developer": null,
+  "bedrooms": null,
+  "bathrooms": null,
+  "sizeM2": null,
+  "price": 1500000,
+  "currency": "EGP",
+  "floor": null,
+  "floorsTotal": null,
+  "view": "nile",
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": null,
+  "furnished": null,
+  "status": "under construction",
+  "deliveryYear": null,
+  "paymentPlan": null,
+  "maintenanceFee": null,
+  "features": [
+   "garden",
+   "parking"
+  ],
+  "listedDate": "2021-12-27",
+  "lat": null,
+  "lng": null,
+  "language": "en",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "eps-5786",
+  "sources": [
+   {
+    "name": "Egypt Property Sales",
+    "url": "https://egyptpropertysales.com/property/wb27s-r-ground-floor-2-bedroom-apartment-for-sale-or-rent-in-luxor-with-nile-view-and-amazing-roof-garden/"
+   }
+  ],
+  "type": "apartment",
+  "district": "Ramla, Luxor",
+  "compound": null,
+  "developer": null,
+  "bedrooms": 2,
+  "bathrooms": null,
+  "sizeM2": 150,
+  "price": 250,
+  "currency": "EGP",
+  "floor": null,
+  "floorsTotal": null,
+  "view": "nile",
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": null,
+  "furnished": null,
+  "status": null,
+  "deliveryYear": null,
+  "paymentPlan": null,
+  "maintenanceFee": null,
+  "features": [
+   "garden",
+   "security",
+   "roof terrace",
+   "terrace",
+   "restaurant"
+  ],
+  "listedDate": "2021-12-18",
+  "lat": 25.713587043373,
+  "lng": 32.639421081521,
+  "language": "en",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "eps-5856",
+  "sources": [
+   {
+    "name": "Egypt Property Sales",
+    "url": "https://egyptpropertysales.com/property/eb2323s-three-bedroom-apartment-for-sale-nile-front-in-sheraton-st-luxor/"
+   }
+  ],
+  "type": "apartment",
+  "district": "Luxor city, Luxor",
+  "compound": null,
+  "developer": null,
+  "bedrooms": 3,
+  "bathrooms": null,
+  "sizeM2": 120,
+  "price": 2575000,
+  "currency": "EGP",
+  "floor": null,
+  "floorsTotal": null,
+  "view": "mountain",
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": null,
+  "furnished": null,
+  "status": null,
+  "deliveryYear": null,
+  "paymentPlan": null,
+  "maintenanceFee": null,
+  "features": [
+   "garden",
+   "balcony",
+   "restaurant"
+  ],
+  "listedDate": "2021-12-14",
+  "lat": 25.702096,
+  "lng": 32.647186,
+  "language": "en",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "eps-19403",
+  "sources": [
+   {
+    "name": "Egypt Property Sales",
+    "url": "https://egyptpropertysales.com/property/wb2144s-r-nubian-design-house-for-sale-in-luxor-each-floor-has-one-bedroom-apartment-for-rent-located-in-west-bank-of-luxor-ramla/"
+   }
+  ],
+  "type": "apartment",
+  "district": "Ramla, Luxor",
+  "compound": null,
+  "developer": null,
+  "bedrooms": 2,
+  "bathrooms": null,
+  "sizeM2": null,
+  "price": 2640000,
+  "currency": "EGP",
+  "floor": null,
+  "floorsTotal": null,
+  "view": "nile",
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": null,
+  "furnished": null,
+  "status": null,
+  "deliveryYear": null,
+  "paymentPlan": null,
+  "maintenanceFee": null,
+  "features": [
+   "garden"
+  ],
+  "listedDate": "2021-11-20",
+  "lat": null,
+  "lng": null,
+  "language": "en",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "eps-19821",
+  "sources": [
+   {
+    "name": "Egypt Property Sales",
+    "url": "https://egyptpropertysales.com/property/wb2154s-two-storey-villa-for-sale-in-luxor-has-amazing-garden-and-roof-terrace-with-nice-views-of-nile-and-luxor-temple/"
+   }
+  ],
+  "type": "villa",
+  "district": "Ramla, Luxor",
+  "compound": null,
+  "developer": null,
+  "bedrooms": 5,
+  "bathrooms": null,
+  "sizeM2": 440,
+  "price": 2200000,
+  "currency": "EGP",
+  "floor": null,
+  "floorsTotal": null,
+  "view": "nile",
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": null,
+  "furnished": "furnished",
+  "status": "ready",
+  "deliveryYear": null,
+  "paymentPlan": null,
+  "maintenanceFee": null,
+  "features": [
+   "garden",
+   "security",
+   "balcony",
+   "roof terrace",
+   "terrace",
+   "restaurant"
+  ],
+  "listedDate": "2021-11-20",
+  "lat": null,
+  "lng": null,
+  "language": "en",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "eps-19530",
+  "sources": [
+   {
+    "name": "Egypt Property Sales",
+    "url": "https://egyptpropertysales.com/property/eb2146s-apartment-furnished-for-sale-in-luxor-in-front-of-luxor-rowing-club/"
+   }
+  ],
+  "type": "apartment",
+  "district": "Luxor, Luxor",
+  "compound": null,
+  "developer": null,
+  "bedrooms": 2,
+  "bathrooms": null,
+  "sizeM2": 70,
+  "price": 2200000,
+  "currency": "EGP",
+  "floor": null,
+  "floorsTotal": null,
+  "view": "nile",
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": null,
+  "furnished": "furnished",
+  "status": "ready",
+  "deliveryYear": null,
+  "paymentPlan": null,
+  "maintenanceFee": null,
+  "features": [
+   "balcony"
+  ],
+  "listedDate": "2021-11-20",
+  "lat": null,
+  "lng": null,
+  "language": "en",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "eps-19306",
+  "sources": [
+   {
+    "name": "Egypt Property Sales",
+    "url": "https://egyptpropertysales.com/property/wb2140s-unfinished-two-storey-villa-for-sale-in-luxor-located-on-quite-area-habu-near-to-habu-temple-in-west-bank-of-luxor-city/"
+   }
+  ],
+  "type": "villa",
+  "district": "Habu, Luxor",
+  "compound": null,
+  "developer": null,
+  "bedrooms": 1,
+  "bathrooms": null,
+  "sizeM2": 250,
+  "price": 2690000,
+  "currency": "EGP",
+  "floor": null,
+  "floorsTotal": null,
+  "view": "mountain",
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": null,
+  "furnished": null,
+  "status": "under construction",
+  "deliveryYear": null,
+  "paymentPlan": null,
+  "maintenanceFee": null,
+  "features": [
+   "garden"
+  ],
+  "listedDate": "2021-11-20",
+  "lat": null,
+  "lng": null,
+  "language": "en",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "eps-4964",
+  "sources": [
+   {
+    "name": "Egypt Property Sales",
+    "url": "https://egyptpropertysales.com/property/wb1938s-apartment-with-special-specifications-next-to-the-temple-of-hatshepsut-for-sale-in-luxor/"
+   }
+  ],
+  "type": "apartment",
+  "district": "Qurna, Luxor",
+  "compound": null,
+  "developer": null,
+  "bedrooms": 2,
+  "bathrooms": null,
+  "sizeM2": null,
+  "price": 50000,
+  "currency": "EUR",
+  "floor": null,
+  "floorsTotal": null,
+  "view": "mountain",
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": null,
+  "furnished": null,
+  "status": "under construction",
+  "deliveryYear": null,
+  "paymentPlan": null,
+  "maintenanceFee": null,
+  "features": [
+   "balcony",
+   "roof terrace",
+   "terrace"
+  ],
+  "listedDate": "2021-04-20",
+  "lat": 25.36388227274,
+  "lng": 32.716857791994,
+  "language": "en",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "eps-17162",
+  "sources": [
+   {
+    "name": "Egypt Property Sales",
+    "url": "https://egyptpropertysales.com/property/wb2103s-r-studio-for-rent-or-sale-in-luxor-with-special-features/"
+   }
+  ],
+  "type": "studio",
+  "district": "Luxor, Luxor",
+  "compound": null,
+  "developer": null,
+  "bedrooms": 1,
+  "bathrooms": null,
+  "sizeM2": null,
+  "price": 85000,
+  "currency": "EUR",
+  "floor": null,
+  "floorsTotal": null,
+  "view": null,
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": null,
+  "furnished": null,
+  "status": null,
+  "deliveryYear": null,
+  "paymentPlan": null,
+  "maintenanceFee": null,
+  "features": [
+   "garden"
+  ],
+  "listedDate": "2021-04-18",
+  "lat": null,
+  "lng": null,
+  "language": "en",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "eps-17142",
+  "sources": [
+   {
+    "name": "Egypt Property Sales",
+    "url": "https://egyptpropertysales.com/property/wb2102s-r-nice-property-for-sale-or-rent-in-egypt-luxor/"
+   }
+  ],
+  "type": "apartment",
+  "district": "Ramla, Luxor",
+  "compound": null,
+  "developer": null,
+  "bedrooms": 2,
+  "bathrooms": null,
+  "sizeM2": 100,
+  "price": 150000,
+  "currency": "EUR",
+  "floor": null,
+  "floorsTotal": null,
+  "view": "nile",
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": null,
+  "furnished": null,
+  "status": null,
+  "deliveryYear": null,
+  "paymentPlan": null,
+  "maintenanceFee": null,
+  "features": [
+   "terrace"
+  ],
+  "listedDate": "2021-04-17",
+  "lat": null,
+  "lng": null,
+  "language": "en",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "eps-6430",
+  "sources": [
+   {
+    "name": "Egypt Property Sales",
+    "url": "https://egyptpropertysales.com/property/egyptian-lotus-retreat-habu-luxor/"
+   }
+  ],
+  "type": "villa",
+  "district": "Habu, Luxor",
+  "compound": null,
+  "developer": null,
+  "bedrooms": 7,
+  "bathrooms": null,
+  "sizeM2": 200,
+  "price": 380000,
+  "currency": "EUR",
+  "floor": null,
+  "floorsTotal": null,
+  "view": "mountain",
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": null,
+  "furnished": null,
+  "status": "under construction",
+  "deliveryYear": null,
+  "paymentPlan": null,
+  "maintenanceFee": null,
+  "features": [
+   "garden",
+   "security",
+   "parking",
+   "roof terrace",
+   "terrace"
+  ],
+  "listedDate": "2020-08-27",
+  "lat": 25.6952928,
+  "lng": 32.687634937681,
+  "language": "en",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "eps-5635",
+  "sources": [
+   {
+    "name": "Egypt Property Sales",
+    "url": "https://egyptpropertysales.com/property/wb0232s-two-storey-4-bedroom-villa-with-garden-in-kom/"
+   }
+  ],
+  "type": "villa",
+  "district": "Gezira, Luxor",
+  "compound": null,
+  "developer": null,
+  "bedrooms": 4,
+  "bathrooms": null,
+  "sizeM2": null,
+  "price": 115000,
+  "currency": "EUR",
+  "floor": null,
+  "floorsTotal": null,
+  "view": "mountain",
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": null,
+  "furnished": "unfurnished",
+  "status": "under construction",
+  "deliveryYear": null,
+  "paymentPlan": null,
+  "maintenanceFee": null,
+  "features": [
+   "garden",
+   "security",
+   "parking",
+   "roof terrace",
+   "terrace"
+  ],
+  "listedDate": "2020-08-15",
+  "lat": 25.716269439076,
+  "lng": 32.628042919282,
+  "language": "en",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "eps-5588",
+  "sources": [
+   {
+    "name": "Egypt Property Sales",
+    "url": "https://egyptpropertysales.com/property/wb0314s-three-storey-villa-for-sale-with-driveway-in-luxor/"
+   }
+  ],
+  "type": "villa",
+  "district": "Luxor city, Luxor",
+  "compound": null,
+  "developer": null,
+  "bedrooms": 5,
+  "bathrooms": null,
+  "sizeM2": 350,
+  "price": 365000,
+  "currency": "USD",
+  "floor": null,
+  "floorsTotal": null,
+  "view": "mountain",
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": null,
+  "furnished": "unfurnished",
+  "status": null,
+  "deliveryYear": null,
+  "paymentPlan": null,
+  "maintenanceFee": null,
+  "features": [
+   "garden",
+   "balcony",
+   "roof terrace",
+   "terrace"
+  ],
+  "listedDate": "2020-08-15",
+  "lat": 25.711068918474,
+  "lng": 32.625997242003,
+  "language": "en",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "eps-5183",
+  "sources": [
+   {
+    "name": "Egypt Property Sales",
+    "url": "https://egyptpropertysales.com/property/wb1858s-unfinished-one-storey-house-with-a-roof-terrace-in-west-bank-of-luxor/"
+   }
+  ],
+  "type": "villa",
+  "district": "Luxor, Luxor",
+  "compound": null,
+  "developer": null,
+  "bedrooms": 4,
+  "bathrooms": null,
+  "sizeM2": 220,
+  "price": 799000,
+  "currency": "EGP",
+  "floor": null,
+  "floorsTotal": null,
+  "view": "nile",
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": null,
+  "furnished": null,
+  "status": "under construction",
+  "deliveryYear": null,
+  "paymentPlan": null,
+  "maintenanceFee": null,
+  "features": [
+   "garden",
+   "roof terrace",
+   "terrace",
+   "restaurant"
+  ],
+  "listedDate": "2020-08-10",
+  "lat": 25.469727274624,
+  "lng": 32.629256037568,
+  "language": "en",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "realigro-36412",
+  "sources": [
+   {
+    "name": "Realigro",
+    "url": "https://egypt.realigro.com/for-sale/villa/aswan-2/36412.html"
+   }
+  ],
+  "type": "villa",
+  "district": "Koubanya, Aswan",
+  "compound": null,
+  "developer": null,
+  "bedrooms": null,
+  "bathrooms": null,
+  "sizeM2": null,
+  "price": 330749,
+  "currency": "USD",
+  "floor": null,
+  "floorsTotal": null,
+  "view": "nile",
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": null,
+  "furnished": null,
+  "status": null,
+  "deliveryYear": null,
+  "paymentPlan": null,
+  "maintenanceFee": null,
+  "features": [],
+  "listedDate": null,
+  "lat": null,
+  "lng": null,
+  "language": "en",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "realigro-28664",
+  "sources": [
+   {
+    "name": "Realigro",
+    "url": "https://egypt.realigro.com/for-sale/other-residential/aswan-2/28664.html"
+   }
+  ],
+  "type": "villa",
+  "district": "Aswan",
+  "compound": null,
+  "developer": null,
+  "bedrooms": null,
+  "bathrooms": null,
+  "sizeM2": null,
+  "price": 413424,
+  "currency": "USD",
+  "floor": null,
+  "floorsTotal": null,
+  "view": null,
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": null,
+  "furnished": null,
+  "status": null,
+  "deliveryYear": null,
+  "paymentPlan": null,
+  "maintenanceFee": null,
+  "features": [
+   "parking",
+   "terrace",
+   "restaurant"
+  ],
+  "listedDate": null,
+  "lat": null,
+  "lng": null,
+  "language": "en",
+  "collectedAt": "2026-12-11"
+ },
+ {
+  "id": "realigro-28201",
+  "sources": [
+   {
+    "name": "Realigro",
+    "url": "https://egypt.realigro.com/for-sale/2-bedrooms/luxor-2/28201.html"
+   }
+  ],
+  "type": "apartment",
+  "district": "Luxor",
+  "compound": null,
+  "developer": null,
+  "bedrooms": null,
+  "bathrooms": null,
+  "sizeM2": null,
+  "price": 52826,
+  "currency": "USD",
+  "floor": null,
+  "floorsTotal": null,
+  "view": null,
+  "distanceToBeachM": null,
+  "beach": null,
+  "pool": null,
+  "furnished": null,
+  "status": null,
+  "deliveryYear": null,
+  "paymentPlan": null,
+  "maintenanceFee": null,
+  "features": [
+   "parking",
+   "terrace",
+   "restaurant"
+  ],
+  "listedDate": null,
+  "lat": null,
+  "lng": null,
+  "language": "en",
+  "collectedAt": "2026-12-11"
+ }
+]

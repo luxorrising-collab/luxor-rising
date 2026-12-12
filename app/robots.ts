@@ -8,7 +8,7 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       // The share images (/api/og) and catalogue cards (/api/feed-card) stay
       // crawlable, so Google and social previews can fetch them.
-      allow: ["/", "/api/og/", "/api/feed-card/"],
+      allow: ["/", "/api/og/", "/api/feed-card/", "/api/feed-card-home/"],
       // Admin, API and the post-payment page shouldn't be indexed.
       disallow: ["/keystatic", "/api/", "/booking-confirmed"],
     },

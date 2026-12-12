@@ -1,69 +1,54 @@
 import type { NavLink } from "./Nav";
 
-// The property search is a local prototype for now: it shows in the menu and
-// the footer (in place of Private Villas) only while running locally.
-const PROPERTY_DEV = process.env.NODE_ENV !== "production";
-
-// The site's primary navigation, shared by every page. Destinations opens a
-// dropdown; everything else is a flat link. Kept here so the whole site
-// stays in sync from one place.
-const DESTINATIONS: NavLink["children"] = [
-  { href: "/luxor", label: "Luxor", blurb: "Temples, tombs & the Nile" },
-  {
-    href: "/hurghada",
-    label: "Hurghada",
-    blurb: "Red Sea & day trips to Luxor",
-  },
-];
+// The site's primary navigation, shared by every page. Property opens a
+// dropdown of places; everything else is a flat link. Kept here so the whole
+// site stays in sync from one place.
 
 export const MAIN_NAV: NavLink[] = [
-  // Locally, Property takes the first place and the places sit under it,
-  // each an all-in-one page (destination, experiences, property). Live, the
-  // menu keeps Destinations until the property search launches.
-  PROPERTY_DEV
-    ? {
-        href: "/dev/property",
-        label: "Property",
-        parentLink: true,
-        children: [
-          {
-            href: "/dev/property/area/luxor",
-            label: "Luxor",
-            blurb: "Temples, the Nile & homes by the river",
-          },
-          {
-            href: "/dev/property/area/aswan",
-            label: "Aswan",
-            blurb: "Nubian Nile & granite islands",
-          },
-          {
-            href: "/dev/property/area/hurghada",
-            label: "Hurghada",
-            blurb: "Red Sea town, reefs & day trips",
-          },
-          {
-            href: "/dev/property/area/el-gouna",
-            label: "El Gouna",
-            blurb: "Lagoon town north of Hurghada",
-          },
-          {
-            href: "/dev/property/area/sahl-hasheesh",
-            label: "Sahl Hasheesh",
-            blurb: "Resort bay south of Hurghada",
-          },
-          {
-            href: "/dev/property/area/soma-bay",
-            label: "Soma Bay",
-            blurb: "Quiet peninsula, golf & kitesurf",
-          },
-          {
-            href: "/dev/property/area/marsa-alam",
-            label: "Marsa Alam",
-            blurb: "Quiet reefs in the deep south",
-          },
-        ],
-      }
-    : { href: "/luxor", label: "Destinations", children: DESTINATIONS },
+  // Property takes the first place and the places sit under it, each an
+  // all-in-one page (destination, experiences, property).
+  {
+    href: "/property",
+    label: "Property",
+    parentLink: true,
+    children: [
+      {
+        href: "/property/area/luxor",
+        label: "Luxor",
+        blurb: "Temples, the Nile & homes by the river",
+      },
+      {
+        href: "/property/area/aswan",
+        label: "Aswan",
+        blurb: "Nubian Nile & granite islands",
+      },
+      {
+        href: "/property/area/hurghada",
+        label: "Hurghada",
+        blurb: "Red Sea town, reefs & day trips",
+      },
+      {
+        href: "/property/area/el-gouna",
+        label: "El Gouna",
+        blurb: "Lagoon town north of Hurghada",
+      },
+      {
+        href: "/property/area/sahl-hasheesh",
+        label: "Sahl Hasheesh",
+        blurb: "Resort bay south of Hurghada",
+      },
+      {
+        href: "/property/area/soma-bay",
+        label: "Soma Bay",
+        blurb: "Quiet peninsula, golf & kitesurf",
+      },
+      {
+        href: "/property/area/marsa-alam",
+        label: "Marsa Alam",
+        blurb: "Quiet reefs in the deep south",
+      },
+    ],
+  },
   {
     // The label itself goes to all experiences; the dropdown adds the
     // Signature days.
@@ -97,9 +82,7 @@ export const FOOTER_COLUMNS: FooterColumn[] = [
       { href: "/luxor", label: "Luxor" },
       { href: "/hurghada", label: "Hurghada" },
       { href: "/experiences", label: "Experiences" },
-      PROPERTY_DEV
-        ? { href: "/dev/property", label: "Property for Sale" }
-        : { href: "/private-villas", label: "Private Villas" },
+      { href: "/property", label: "Property for Sale" },
       { href: "/private-tours", label: "Private Tours" },
       { href: "/concierge-day", label: "Design Your Day" },
     ],

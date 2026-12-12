@@ -173,3 +173,14 @@
   background: linear-gradient(180deg, var(--color-cream), var(--color-paper));
   text-align: center;
 }
+
+/* with the area guide: room for the key-facts strip under the hero copy */
+.heroWide {
+  max-width: none;
+}
+.heroWide .heroSub {
+  max-width: 740px;
+}
+.anchor {
+  scroll-margin-top: 4.5rem;
+}

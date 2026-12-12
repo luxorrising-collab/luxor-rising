@@ -431,3 +431,86 @@
     width: calc(100% - 2 * clamp(1.4rem, 5vw, 3.5rem));
   }
 }
+
+/* Desktop header stays on one line: labels never wrap, spacing and type
+   tighten a little on narrower laptops instead. */
+@media (min-width: 921px) {
+  .links {
+    gap: clamp(1.1rem, 2.1vw, 2rem);
+  }
+  .links a,
+  .ddToggle,
+  .cta,
+  .brand {
+    white-space: nowrap;
+  }
+}
+@media (min-width: 921px) and (max-width: 1240px) {
+  .inner {
+    padding: 0 clamp(1.2rem, 2.6vw, 2.2rem);
+  }
+  .brand {
+    font-size: 1.3rem;
+  }
+  .links a,
+  .ddToggle {
+    font-size: 0.72rem;
+    letter-spacing: 0.06em;
+  }
+  .cta {
+    padding: 0.6rem 0.95rem;
+  }
+}
+@media (min-width: 921px) and (max-width: 1060px) {
+  .links {
+    gap: 0.95rem;
+  }
+  .links a,
+  .ddToggle {
+    font-size: 0.68rem;
+    letter-spacing: 0.04em;
+  }
+  .brand {
+    font-size: 1.15rem;
+  }
+  .brandMark {
+    height: 28px;
+  }
+  .cta {
+    padding: 0.55rem 0.7rem;
+    font-size: 0.68rem;
+    letter-spacing: 0.03em;
+  }
+}
+/* Keep clear air between the logo, the links and the buttons: the outer gaps
+   grow, the gaps between links give a little instead. */
+@media (min-width: 921px) {
+  .inner {
+    gap: clamp(1.2rem, 2.6vw, 2.8rem);
+  }
+  .links {
+    gap: clamp(0.95rem, 1.55vw, 1.9rem);
+  }
+}
+@media (min-width: 921px) and (max-width: 1060px) {
+  .inner {
+    gap: 1.1rem;
+  }
+  .links {
+    gap: 0.85rem;
+  }
+}
+
+/* A dropdown whose label is itself a link: label and caret sit together and
+   read as one item. */
+.ddSplit {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+.ddCaretBtn {
+  padding: 0.2rem 0.1rem;
+}
+.mobileGroupLabel:is(a) {
+  text-decoration: none;
+}

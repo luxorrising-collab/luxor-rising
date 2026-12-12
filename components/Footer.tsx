@@ -58,17 +58,17 @@ function SocialLinks({ instagramUrl, facebookUrl, youtubeUrl }: SocialLinksData)
   return (
     <div className={styles.social}>
       {instagramUrl && (
-        <a href={instagramUrl} target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+        <a href={instagramUrl} target="_blank" rel="noopener noreferrer nofollow" aria-label="Instagram">
           <IconInstagram />
         </a>
       )}
       {facebookUrl && (
-        <a href={facebookUrl} target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+        <a href={facebookUrl} target="_blank" rel="noopener noreferrer nofollow" aria-label="Facebook">
           <IconFacebook />
         </a>
       )}
       {youtubeUrl && (
-        <a href={youtubeUrl} target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+        <a href={youtubeUrl} target="_blank" rel="noopener noreferrer nofollow" aria-label="YouTube">
           <IconYoutube />
         </a>
       )}

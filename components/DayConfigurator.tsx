@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import styles from "./DayConfigurator.module.css";
 import StickyBar from "./StickyBar";
 import AvailabilityDate from "./AvailabilityDate";
@@ -1027,6 +1028,7 @@ export default function DayConfigurator({
   // per-day price and a single fixed inclusion list: Adventure Light, Reality
   // Hunting and Original all render this way (Original is still bookable).
   const conc = isLight || isReality || isOriginal;
+  const inCheckout = usePathname()?.startsWith("/concierge-day/reserve") ?? false;
   // One agreed display name per card, used everywhere (no shape variants).
   const dayName = isOriginal
     ? ORIG.title
@@ -2563,6 +2565,16 @@ export default function DayConfigurator({
                 )}
               </div>
             </div>
+            {/* the gifts, one click away (in the checkout, in a new tab) */}
+            <Link
+              href="/concierge-day#gifts"
+              className={styles.visGiftLink}
+              {...(inCheckout ? { target: "_blank", rel: "noopener" } : {})}
+            >
+              <span aria-hidden>✦</span>{" "}
+              {conc ? "A gift from your concierge, yours to keep" : "Signature gifts, hand-picked and yours to keep"}
+              <b>See the gifts →</b>
+            </Link>
             <p className={styles.visFeel}>
               {isReality
                 ? "A full day given to what you came to build — the right people, the right doors, and an honest local read on every opportunity."

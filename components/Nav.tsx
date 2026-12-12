@@ -8,7 +8,15 @@ import { MAIN_NAV } from "./mainNav";
 import { MyDayButton } from "./MyDay";
 import styles from "./Nav.module.css";
 
-export type NavLink = { href: string; label: string; blurb?: string; children?: NavLink[] };
+// parentLink: the group's own label is a real link to its hub page (crawlable,
+// one click), and the dropdown opens on hover or from the caret.
+export type NavLink = {
+  href: string;
+  label: string;
+  blurb?: string;
+  children?: NavLink[];
+  parentLink?: boolean;
+};
 
 function isActiveLink(href: string, pathname: string) {
   if (href.startsWith("#") || href.includes("#")) return false;
@@ -102,23 +110,74 @@ export default function Nav({
               if (l.children && l.children.length > 0) {
                 return (
                   <div className={styles.dd} key={l.label}>
-                    <button
-                      type="button"
-                      className={`${styles.ddToggle} ${active ? styles.active : ""}`}
-                      aria-haspopup="true"
-                      aria-expanded={openDropdown === l.label}
-                      onClick={() => setOpenDropdown((v) => (v === l.label ? null : l.label))}
-                      onBlur={(e) => {
-                        if (!e.currentTarget.parentElement?.contains(e.relatedTarget as Node)) {
-                          setOpenDropdown(null);
+                    {l.parentLink ? (
+                      <span className={styles.ddSplit}>
+                        <Link
+                          href={l.href}
+                          className={`${styles.ddToggle} ${active ? styles.active : ""}`}
+                          aria-current={
+                            isActiveLink(l.href, pathname) ? "page" : undefined
+                          }
+                        >
+                          {l.label}
+                        </Link>
+                        <button
+                          type="button"
+                          className={`${styles.ddToggle} ${styles.ddCaretBtn}`}
+                          aria-haspopup="true"
+                          aria-expanded={openDropdown === l.label}
+                          aria-label={`More in ${l.label}`}
+                          onClick={() =>
+                            setOpenDropdown((v) =>
+                              v === l.label ? null : l.label,
+                            )
+                          }
+                          onBlur={(e) => {
+                            if (
+                              !e.currentTarget
+                                .closest(`.${styles.dd}`)
+                                ?.contains(e.relatedTarget as Node)
+                            ) {
+                              setOpenDropdown(null);
+                            }
+                          }}
+                        >
+                          <span className={styles.caret}>▾</span>
+                        </button>
+                      </span>
+                    ) : (
+                      <button
+                        type="button"
+                        className={`${styles.ddToggle} ${active ? styles.active : ""}`}
+                        aria-haspopup="true"
+                        aria-expanded={openDropdown === l.label}
+                        onClick={() =>
+                          setOpenDropdown((v) =>
+                            v === l.label ? null : l.label,
+                          )
                         }
-                      }}
+                        onBlur={(e) => {
+                          if (
+                            !e.currentTarget.parentElement?.contains(
+                              e.relatedTarget as Node,
+                            )
+                          ) {
+                            setOpenDropdown(null);
+                          }
+                        }}
+                      >
+                        {l.label} <span className={styles.caret}>▾</span>
+                      </button>
+                    )}
+                    <div
+                      className={`${styles.ddMenu} ${openDropdown === l.label ? styles.ddOpen : ""}`}
                     >
-                      {l.label} <span className={styles.caret}>▾</span>
-                    </button>
-                    <div className={`${styles.ddMenu} ${openDropdown === l.label ? styles.ddOpen : ""}`}>
                       {l.children.map((c) => (
-                        <Link key={c.href} href={c.href} onClick={() => setOpenDropdown(null)}>
+                        <Link
+                          key={c.href}
+                          href={c.href}
+                          onClick={() => setOpenDropdown(null)}
+                        >
                           {c.label}
                           {c.blurb && <small>{c.blurb}</small>}
                         </Link>
@@ -144,7 +203,11 @@ export default function Nav({
             group, so the bar keeps its proportions. The basket square appears once
             something is picked and opens the drawer. */}
         <div className={styles.ctaGroup}>
-          <Link href={ctaHref} onClick={toCtaStart} className={`${styles.cta} ${hasLinks ? styles.ctaCollapsible : ""}`}>
+          <Link
+            href={ctaHref}
+            onClick={toCtaStart}
+            className={`${styles.cta} ${hasLinks ? styles.ctaCollapsible : ""}`}
+          >
             {ctaLabel}
           </Link>
           <MyDayButton className={styles.cart} />
@@ -158,7 +221,9 @@ export default function Nav({
             aria-controls={menuId}
             onClick={() => setMenuOpen((v) => !v)}
           >
-            <span className={`${styles.burgerBar} ${menuOpen ? styles.burgerBarOpen : ""}`} />
+            <span
+              className={`${styles.burgerBar} ${menuOpen ? styles.burgerBarOpen : ""}`}
+            />
           </button>
         )}
       </div>
@@ -174,7 +239,17 @@ export default function Nav({
               if (l.children && l.children.length > 0) {
                 return (
                   <div key={l.label} className={styles.mobileGroup}>
-                    <span className={styles.mobileGroupLabel}>{l.label}</span>
+                    {l.parentLink ? (
+                      <Link
+                        href={l.href}
+                        className={styles.mobileGroupLabel}
+                        onClick={() => setMenuOpen(false)}
+                      >
+                        {l.label}
+                      </Link>
+                    ) : (
+                      <span className={styles.mobileGroupLabel}>{l.label}</span>
+                    )}
                     {l.children.map((c) => (
                       <Link
                         key={c.href}
@@ -213,7 +288,11 @@ export default function Nav({
             {ctaLabel}
           </Link>
           {/* the visitor's day, under the call to action: opens the drawer */}
-          <MyDayButton className={styles.mobileDay} labelled onOpen={() => setMenuOpen(false)} />
+          <MyDayButton
+            className={styles.mobileDay}
+            labelled
+            onOpen={() => setMenuOpen(false)}
+          />
         </div>
       )}
     </header>

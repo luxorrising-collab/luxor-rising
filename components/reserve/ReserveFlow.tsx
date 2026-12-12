@@ -24,9 +24,10 @@ import { isSiteVisit, isWholeSingle, singleDepths, singleTotal, type SingleTier 
 import { euro, payModeAllowed, type PayMode } from "@/lib/payment-policy";
 import PaymentChoice, { PaymentReassure, allowedPay, payCta, todayEur } from "@/components/PaymentChoice";
 import AvailabilityDate from "@/components/AvailabilityDate";
-import { DayBar } from "@/components/MyDay";
+import { DayBar, homesLabel, useHomes, viewingDays } from "@/components/MyDay";
 import { iconFor, COMPARE_ROWS, type CompareRow } from "@/components/DayConfigurator";
 import DepthCompare from "./DepthCompare";
+import { VIEW_CARD, VIEW_LEAD, VIEW_ROWS, viewIncluded, viewSegments } from "./viewing";
 import { SIGNATURE_DAYS, SIGNATURE_DAY_HOLDS } from "@/lib/signature-days";
 import { GIFTS, giftsForDays } from "@/components/GiftMarks";
 import {
@@ -171,6 +172,11 @@ export default function ReserveFlow({
     return p ? TIER_KEY[p.low] : "signature";
   });
   const picks = myDay.picks.filter((p) => expBySlug.has(p.slug));
+  // Homes to view (the property search's list, in this browser): a viewing trip
+  // goes through the same checkout, the viewings leading. Empty on the live site.
+  const { homes, removeHome } = useHomes();
+  const viewing = homes.length > 0;
+  const homeDays = viewing ? viewingDays(homes) : 0;
   // Firm rule for the depth: any Signature-only experience in the day (a whole
   // Signature day like Initiation to Power, the desert safari, Abu Simbel…),
   // from the link or already chosen, makes the trip Signature and skips the
@@ -191,6 +197,15 @@ export default function ReserveFlow({
   const wholeDays = hasFeaturedPick ? plan.segments.filter((g) => g.whole).length : 0;
   const minDays = Math.min(5, Math.max(1, wholeDays));
   const days = Math.max(daysSel, minDays);
+  // the days the picks and the viewings fill at an easy pace
+  const fillDays = Math.min(5, (tripPicks.length ? plan.days : 0) + homeDays);
+  // homes in the trip: open on the days they need (once; the guest can change it)
+  const viewDaysSet = useRef(false);
+  useEffect(() => {
+    if (viewDaysSet.current || !viewing) return;
+    viewDaysSet.current = true;
+    setDays((n) => Math.max(n, fillDays));
+  }, [viewing, fillDays]);
   const [guests, setGuests] = useState(initial.guests ?? 2);
   const [feelOpen, setFeelOpen] = useState(false);
   // the other experiences, folded into the selection on the first page
@@ -231,7 +246,7 @@ export default function ReserveFlow({
   if (hydrated && lone === undefined) {
     const arrived = [...new Set([...picks.map((p) => p.slug), ...(initial.pick && expBySlug.has(initial.pick) ? [initial.pick] : [])])];
     const e = arrived.length === 1 ? expBySlug.get(arrived[0]) : undefined;
-    const alone = e && e.single && !FEATURED.has(e.slug) ? e : null;
+    const alone = e && e.single && !FEATURED.has(e.slug) && !viewing ? e : null;
     setLone(alone ? alone.slug : null);
     setCameEmpty(arrived.length === 0);
     if (alone) {
@@ -281,7 +296,7 @@ export default function ReserveFlow({
     if (initial.single) return;
     const rest = picks.filter((p) => p.slug !== slug);
     const e = rest.length === 1 ? expBySlug.get(rest[0].slug) : undefined;
-    if (!e || !e.single || FEATURED.has(e.slug)) return;
+    if (!e || !e.single || FEATURED.has(e.slug) || viewing) return;
     const ok = singleDepths(e.slug).map((x) => TIER_KEY[x]);
     setLone(e.slug);
     setDepth(ok.includes(depth) ? depth : ok[0]);
@@ -289,12 +304,15 @@ export default function ReserveFlow({
     setMaxIdx(0);
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
-  const toDay = (e: ReserveExp) => {
+  const toDay = (e: ReserveExp, more?: ReserveExp) => {
     if (!myDay.has(e.slug)) myDay.add({ slug: e.slug, name: e.name });
-    if (RANK[TIER_KEY[e.low]] > RANK[depth]) setDepth(TIER_KEY[e.low]);
+    if (more && !myDay.has(more.slug)) myDay.add({ slug: more.slug, name: more.name });
+    const need = [e, ...(more ? [more] : [])].map((x) => TIER_KEY[x.low]).reduce((m, k) => (RANK[k] > RANK[m] ? k : m), depth);
+    if (need !== depth) setDepth(need);
     setSingleSlug(null);
     setLone(null);
     setStepIdx(0);
+    if (more) requestAnimationFrame(() => topRef.current?.scrollIntoView({ behavior: "smooth", block: "start" }));
   };
 
   // ── price ──
@@ -329,7 +347,7 @@ export default function ReserveFlow({
   const inDepth = (e: ReserveExp) => RANK[TIER_KEY[e.low]] <= RANK[depth];
   // with nothing chosen yet, the whole Signature days lead the grid
   const gridExps = exps
-    .filter((e) => !e.transfer)
+    .filter((e) => !e.transfer && e.slug !== single?.slug)
     .sort((a, b) => (cameEmpty ? Number(FEATURED.has(b.slug)) - Number(FEATURED.has(a.slug)) : 0));
 
   // ── the hero card, as on the original checkout ──
@@ -342,7 +360,11 @@ export default function ReserveFlow({
     : [];
   const featured = featuredList[0] ?? null;
   const heroImg = single ? single.img : d.img;
-  const heroEyebrow = single ? `${single.name} · On its own · ${d.title}` : `Luxor Rising · ${d.title}${sig ? " day" : ""}`;
+  const heroEyebrow = single
+    ? `${single.name} · On its own · ${d.title}`
+    : viewing
+      ? `Property viewing trip · ${d.title}`
+      : `Luxor Rising · ${d.title}${sig ? " day" : ""}`;
   const heroTitle = single ? single.title || single.name : days > 1 ? `${days} days · ${d.title}` : d.title;
   // The live product copy: the experience's own hero text, or the day's full description.
   const feel = single ? single.hook || d.lead : d.lead;
@@ -368,7 +390,7 @@ export default function ReserveFlow({
   // ── what the order is called, for Stripe and for analytics ──
   const orderName = single
     ? `${single.name} · on its own · ${d.title}`
-    : `${days}-day ${d.title}${featuredList.length ? ` · ${featuredList.map((x) => x.name).join(" & ")}` : ""}`;
+    : `${days}-day ${d.title}${viewing ? ` · property viewing (${homes.length})` : ""}${featuredList.length ? ` · ${featuredList.map((x) => x.name).join(" & ")}` : ""}`;
   const orderSlug = single ? single.slug : `${SLUG_PREFIX[depth]}-${days}d`;
   // GA4 items: the order itself carries the value (one item, as on the purchase);
   // the experiences in the day ride along at 0 so reports show what was in it.
@@ -443,6 +465,8 @@ export default function ReserveFlow({
       !single && tripPicks.length === 0 ? "Experiences: left to the concierge" : "",
       photo ? "Add-on: private photographer / videographer" : "",
       note.trim() ? `Note: ${note.trim()}` : "",
+      // the homes to view, by their listing id (short: the note is capped)
+      viewing ? `Homes to view: ${homes.map((h) => h.id).join(", ")}` : "",
     ]
       .filter(Boolean)
       .join(" · ");
@@ -500,7 +524,9 @@ export default function ReserveFlow({
 
   // ── the trust line under each step ──
   const trust: Record<StepKey, ReactNode> = {
-    depth: (
+    depth: viewing ? (
+      <>Paid for the day, not the deal. We are not estate agents and take no commission, so we can say when not to buy.</>
+    ) : (
       <>
         <b className={s.stars}>★★★★★</b> {socialProof}
       </>
@@ -545,6 +571,7 @@ export default function ReserveFlow({
       </div>
     </div>
   ) : (
+    <>
     <div className={o.visHero}>
       <Image src={heroImg} alt="" fill sizes="(max-width: 860px) 100vw, 460px" className={o.visHeroImg} />
       <span className={o.visHeroScrim} aria-hidden />
@@ -576,11 +603,31 @@ export default function ReserveFlow({
         </div>
       )}
     </div>
+    {/* the gifts, one click away (a new tab, so the checkout stays open) */}
+    {!single && (
+      <Link href="/concierge-day#gifts" target="_blank" rel="noopener" className={o.visGiftLink}>
+        <span aria-hidden>✦</span>{" "}
+        {sig ? "Signature gifts, hand-picked and yours to keep" : "A gift from your concierge, yours to keep"}
+        <b>See the gifts →</b>
+      </Link>
+    )}
+    </>
   );
 
   // Your choices, each a tap from changing — the original recap.
   const recap = (
     <ul className={o.dsRecap}>
+      {viewing && !single && (
+        <li>
+          <span>Homes to view</span>
+          <b>
+            {homesLabel(homes.length)} · about {homeDays === 1 ? "1 day" : `${homeDays} days`}
+          </b>
+          <button type="button" onClick={() => go(steps.indexOf(entryStep))}>
+            Change
+          </button>
+        </li>
+      )}
       <li>
         <span>{single ? "Experience" : "Your day"}</span>
         <b>{single ? `${single.name} · ${d.title}` : hasFeatured && featured ? `${d.title} · ${featuredNames}` : d.title}</b>
@@ -838,20 +885,23 @@ export default function ReserveFlow({
   // The other experiences, folded into the selection: each card with what it
   // holds, one tap to add or take out. With nothing chosen, the concierge
   // chooses; with a whole Signature day, anything more is a preference.
-  const chooser = !single && (
+  // With a single experience, adding another one makes it a day with both.
+  const chooser = (
     <details className={s.add} open={addOpen} onToggle={(e) => setAddOpen((e.currentTarget as HTMLDetailsElement).open)}>
       <summary className={s.addSum}>
         <span className={s.addTx}>
-          <b>{featured ? "Anything else you would love?" : picks.length ? "Add another experience" : "Or choose what speaks to you"}</b>
+          <b>{featured || single ? "Anything else you would love?" : picks.length ? "Add another experience" : "Or choose what speaks to you"}</b>
           <span>
-            {featured
+            {single
+              ? `Add another experience and ${single.name} becomes a whole day, door to door. Optional.`
+              : featured
               ? `The places that suit ${featured.name} are already part of it. Add a preference if you wish; it is optional.`
               : `${gridExps.length} experiences, each with what it holds. Optional: your concierge can choose for you.`}
           </span>
         </span>
         <span className={s.addFold} aria-hidden />
       </summary>
-      {!featured && picks.length > 0 && (
+      {!featured && !single && picks.length > 0 && (
         <button type="button" className={`${s.addon} ${s.leave}`} onClick={() => myDay.clear()}>
           <span className={s.box} aria-hidden />
           <span>
@@ -890,7 +940,7 @@ export default function ReserveFlow({
                   type="button"
                   aria-pressed={on}
                   className={on ? s.sqGhost : s.sqGold}
-                  onClick={() => (on ? removePick(e.slug) : myDay.add({ slug: e.slug, name: e.name }))}
+                  onClick={() => (on ? removePick(e.slug) : single ? toDay(single, e) : myDay.add({ slug: e.slug, name: e.name }))}
                 >
                   {on ? "✓ In your day" : "+ Add to my day"}
                 </button>
@@ -905,16 +955,46 @@ export default function ReserveFlow({
     <div className={s.sel}>
       <span className={s.label}>
         Your selection ·{" "}
-        {picks.length === 0 ? "left to your concierge" : `${picks.length} ${picks.length === 1 ? "experience" : "experiences"}`}
+        {viewing && `${homesLabel(homes.length)} · `}
+        {picks.length === 0
+          ? viewing
+            ? "experiences left to your concierge"
+            : "left to your concierge"
+          : `${picks.length} ${picks.length === 1 ? "experience" : "experiences"}`}
       </span>
+      {/* the homes lead: the reason for the trip */}
+      {viewing && (
+        <ul className={s.selList}>
+          {homes.map((h) => (
+            <li key={h.id} className={s.selRow}>
+              <span className={s.selImg}>{h.img && <Image src={h.img} alt="" fill sizes="64px" unoptimized />}</span>
+              <span className={s.selTx}>
+                <b>{h.title}</b>
+                <span>
+                  {h.area}
+                  {h.priceEur ? ` · ${euro(h.priceEur)}` : ""}
+                </span>
+              </span>
+              <span className={s.selTag}>A viewing</span>
+              <button type="button" className={s.selX} aria-label={`Remove ${h.title}`} onClick={() => removeHome(h.id)}>
+                ×
+              </button>
+            </li>
+          ))}
+        </ul>
+      )}
       {picks.length === 0 && (
         <div className={`${s.addon} ${s.leave} ${s.addonOn}`}>
           <span className={s.box} aria-hidden>
             ✓
           </span>
           <span>
-            <b>Left to your concierge</b>
-            <span>The best of Luxor, Aswan and beyond, chosen around you, and your day properly hosted.</span>
+            <b>{viewing ? "Experiences left to your concierge" : "Left to your concierge"}</b>
+            <span>
+              {viewing
+                ? "Between viewings, the best of Luxor, Aswan and beyond, chosen around you: live the place, not only the home."
+                : "The best of Luxor, Aswan and beyond, chosen around you, and your day properly hosted."}
+            </span>
           </span>
           <em>Chosen</em>
         </div>
@@ -975,11 +1055,14 @@ export default function ReserveFlow({
           </button>
         </div>
       )}
-      {entryStep === "depth" && !hasFeaturedPick && plan.days > days && (
+      {entryStep === "depth" && !hasFeaturedPick && fillDays > days && (
         <div className={s.nudge}>
-          <span>Your picks fill {plan.days} days at an easy pace.</span>
-          <button type="button" className={s.sqGhost} onClick={() => setDays(Math.min(5, plan.days))}>
-            Make it {Math.min(5, plan.days)} days · {euro(dayPrice(depth, Math.min(5, plan.days)))}
+          <span>
+            Your {viewing ? (tripPicks.length ? "viewings and picks" : "viewings") : "picks"} fill {fillDays} days at an
+            easy pace.
+          </span>
+          <button type="button" className={s.sqGhost} onClick={() => setDays(fillDays)}>
+            Make it {fillDays} days · {euro(dayPrice(depth, fillDays))}
           </button>
         </div>
       )}
@@ -996,7 +1079,9 @@ export default function ReserveFlow({
   const FULL = 3;
   const wholeSegs = plan.segments.filter((g) => g.whole);
   const partSegs = plan.segments.filter((g) => !g.whole);
-  const partRoom = Math.max(0, days - wholeSegs.length);
+  // the viewing days lead the trip
+  const viewSegs = viewSegments(homes);
+  const partRoom = Math.max(0, days - wholeSegs.length - viewSegs.length);
   const partShown = hasFeaturedPick ? partSegs.slice(0, partRoom) : partSegs;
   // picks that need more days than chosen (featured days only: the rest follow the picks)
   const overflow = hasFeaturedPick ? partSegs.slice(partRoom).reduce((n, g) => n + g.count, 0) : 0;
@@ -1004,25 +1089,29 @@ export default function ReserveFlow({
   const extraDays = !single
     ? hasFeaturedPick
       ? Math.max(0, partRoom - partShown.length)
-      : Math.max(0, days - plan.segments.length)
+      : Math.max(0, days - (tripPicks.length ? plan.segments.length : 0) - viewSegs.length)
     : 0;
   const extraSeg = (): DaySegment => ({ where: `${d.title} experiences, chosen with you`, fill: 1, count: 0, whole: true });
   const barSegments: DaySegment[] = hasFeaturedPick
     ? [
+        ...viewSegs,
         ...partShown.map((g) => ({ ...g, fill: 1, count: g.cap ?? 4, where: g.count < FULL ? `${g.where} · ${g.count === 1 ? "your pick" : `your ${g.count} picks`} + ${FULL - g.count} more` : g.where })),
         ...wholeSegs,
         ...Array.from({ length: extraDays }, extraSeg),
       ]
-    : [...plan.segments, ...Array.from({ length: extraDays }, extraSeg)];
+    : [...viewSegs, ...(tripPicks.length ? plan.segments : []), ...Array.from({ length: extraDays }, extraSeg)];
   const barDays = barSegments.length;
   // what the days hold: each whole day is one experience; any other full day holds three
   const barCount = hasFeaturedPick
     ? wholeSegs.length + partShown.reduce((n, g) => n + Math.max(FULL, g.count), 0) + extraDays * FULL
     : tripPicks.length;
-  const dayBar = tripPicks.length > 0 && plan.segments.length > 0 && (
+  const dayBar = ((tripPicks.length > 0 && plan.segments.length > 0) || viewing) && (
     <div className={s.dayBarBox}>
       <span className={s.label}>
-        Your experiences · {barCount} · {barDays === 1 ? "1 day" : `${barDays} days`}
+        {viewing
+          ? `Your trip · ${homesLabel(homes.length)}${tripPicks.length ? ` · ${tripPicks.length} experience${tripPicks.length > 1 ? "s" : ""}` : ""}`
+          : `Your experiences · ${barCount}`}{" "}
+        · {barDays === 1 ? "1 day" : `${barDays} days`}
         {hasFeaturedPick && " · every day full"}
       </span>
       <DayBar segments={barSegments} picks={picks} />
@@ -1075,6 +1164,7 @@ export default function ReserveFlow({
         ...singleIncl(depth).map((t) => ({ title: t, desc: "" })),
       ]
     : [
+        ...(viewing ? viewIncluded(depth, homes, homeDays) : []),
         ...d.summary,
         ...(sig
           ? [{ title: `${giftCount} signature gift${giftCount > 1 ? "s" : ""} — yours to keep`, desc: "hand-picked & locally made, one per full day" }]
@@ -1134,10 +1224,15 @@ export default function ReserveFlow({
     });
   const depthDetail = (
     <div className={s.inside}>
-      <span className={s.kicker}>Inside your {d.title} day</span>
+      <span className={s.kicker}>
+        Inside your {d.title} {viewing ? "viewing trip" : "day"}
+      </span>
+      {viewing && <p className={s.insideLead}>{VIEW_LEAD[depth]}</p>}
       <p className={s.insideLead}>{d.lead || d.hook}</p>
       <DepthCompare
-        rows={COMPARE_ROWS}
+        key={viewing ? "view" : "day"}
+        openFirst={viewing}
+        rows={viewing ? [...VIEW_ROWS, ...COMPARE_ROWS] : COMPARE_ROWS}
         cols={compareCols(sigForced ? ["signature"] : depths.map((t) => t.key), (k) => dayPrice(k))}
         selected={depth}
         onSelect={setDepth}
@@ -1153,20 +1248,25 @@ export default function ReserveFlow({
     // 1 · the depth of the day — the landing page's cards, as radios
     depth: (
       <>
-        <span className={s.eyebrow}>Design your day</span>
-        <h1 className={s.h}>How deep should your day go?</h1>
+        <span className={s.eyebrow}>{viewing ? "Your property viewing trip" : "Design your day"}</span>
+        <h1 className={s.h}>{viewing ? "How much help with your viewings?" : "How deep should your day go?"}</h1>
         <p className={s.lead}>
-          Three depths of the same private day, door to door. Choose one; you can change it until you pay.
+          {viewing
+            ? "Three depths of the same private trip, door to door: your viewings first, then the place itself. Paid for the day, not the deal. Choose one; you can change it until you pay."
+            : "Three depths of the same private day, door to door. Choose one; you can change it until you pay."}
         </p>
         {entryStep === "depth" && selection}
         {depthCards(
           sigForced ? (["signature"] as DepthKey[]) : depths.map((t) => t.key),
           (k) => dayPrice(k),
+          viewing ? (k) => VIEW_CARD[k] : undefined,
         )}
         {depthDetail}
-        <p className={s.alt}>
-          Only one experience in mind? <Link href="/concierge-day#single">Book a single experience →</Link>
-        </p>
+        {!viewing && (
+          <p className={s.alt}>
+            Only one experience in mind? <Link href="/concierge-day#single">Book a single experience →</Link>
+          </p>
+        )}
       </>
     ),
 
@@ -1289,6 +1389,7 @@ export default function ReserveFlow({
           </button>
         </div>
         )}
+        {chooser}
       </>
     ),
 
@@ -1338,10 +1439,10 @@ export default function ReserveFlow({
                     className={`${s.day} ${on ? s.dayOn : ""}`}
                     onClick={() => setDays(n)}
                   >
-                    {plan.days > 1 && n === Math.min(5, plan.days) ? (
-                      <span className={s.pop}>For your picks</span>
+                    {fillDays > 1 && n === fillDays ? (
+                      <span className={s.pop}>{viewing ? "For your trip" : "For your picks"}</span>
                     ) : (
-                      n === 3 && plan.days <= 1 && <span className={s.pop}>Most popular</span>
+                      n === 3 && fillDays <= 1 && <span className={s.pop}>Most popular</span>
                     )}
                     <span className={s.dn}>
                       {n} {n > 1 ? "days" : "day"}
@@ -1468,7 +1569,11 @@ export default function ReserveFlow({
     review: (
       <div className={s.review}>
         <div className={o.bookLead}>
-          <span className={`${o.bookEyebrow} ${s.goldSoft}`}>{featured ? `${wholeDays > 1 ? "Your days" : "Your day"} · ${featuredNames}` : "Your day"}</span>
+          <span className={`${o.bookEyebrow} ${s.goldSoft}`}>{featured
+              ? `${wholeDays > 1 ? "Your days" : "Your day"} · ${featuredNames}`
+              : viewing
+                ? "Your property viewing trip"
+                : "Your day"}</span>
           <h1 className={`${o.bookTitle} ${s.reviewTitle}`}>Here&apos;s what you&apos;ve designed</h1>
         </div>
         {asideNote}
@@ -1478,20 +1583,38 @@ export default function ReserveFlow({
             {feelBlock}
             {recap}
             <div className={o.sumDetails}>
-              <div className={o.sumSub}>What&apos;s included</div>
-              <ul className={o.sumIncl}>
-                {included.map((x) => (
-                  <li key={x.title}>
-                    <b>{x.title}</b>
-                    {x.desc && <span>{x.desc}</span>}
-                  </li>
-                ))}
-              </ul>
+              {/* each part a dropdown, open from the start so nothing is hidden;
+                  tap a heading to fold it away (long on a phone) */}
+              {viewing && !single && (
+                <Fold title={`Homes to view · ${homes.length}`}>
+                  <ul className={s.recapList}>
+                    {homes.map((h) => (
+                      <li key={h.id}>
+                        <b>{h.title}</b>
+                        <p>
+                          {h.area}
+                          {h.priceEur ? ` · asking ${euro(h.priceEur)}` : " · price on enquiry"} · booked for you, with
+                          your concierge beside you
+                        </p>
+                      </li>
+                    ))}
+                  </ul>
+                </Fold>
+              )}
+              <Fold title="What’s included">
+                <ul className={o.sumIncl}>
+                  {included.map((x) => (
+                    <li key={x.title}>
+                      <b>{x.title}</b>
+                      {x.desc && <span>{x.desc}</span>}
+                    </li>
+                  ))}
+                </ul>
+              </Fold>
               {featuredList
                 .filter((fe) => fe.moments && fe.moments.length > 0)
                 .map((fe) => (
-                  <div key={fe.slug}>
-                    <div className={o.sumSub}>The moments of {fe.name}</div>
+                  <Fold key={fe.slug} title={`The moments of ${fe.name}`}>
                     <ul className={s.recapList}>
                       {fe.moments!.map((m) => (
                         <li key={m.title}>
@@ -1500,11 +1623,10 @@ export default function ReserveFlow({
                         </li>
                       ))}
                     </ul>
-                  </div>
+                  </Fold>
                 ))}
               {!single && tripPicks.length > 0 && (
-                <>
-                  <div className={o.sumSub}>Your experiences</div>
+                <Fold title={`Your experiences · ${tripPicks.length}`}>
                   <ul className={s.recapList}>
                     {tripPicks.map((p) => {
                       const e = expBySlug.get(p.slug);
@@ -1512,33 +1634,36 @@ export default function ReserveFlow({
                       return (
                         <li key={p.slug}>
                           <b>{e?.title || p.name}</b>
+                          {e?.title && e.title !== p.name && <span>{p.name}</span>}
                           {e?.hook && <p>{e.hook}</p>}
                         </li>
                       );
                     })}
                   </ul>
-                </>
+                </Fold>
               )}
               {!single && tripPicks.length === 0 && (
-                <>
-                  <div className={o.sumSub}>Your experiences</div>
+                <Fold title="Your experiences">
                   <ul className={s.recapList}>
                     <li>
                       <b>Left to your concierge</b>
-                      <p>The best of Luxor, Aswan and beyond, chosen around you, and your day properly hosted.</p>
+                      <p>
+                        {viewing
+                          ? "Between viewings, the best of Luxor, Aswan and beyond, chosen around you: live the place, not only the home."
+                          : "The best of Luxor, Aswan and beyond, chosen around you, and your day properly hosted."}
+                      </p>
                     </li>
                   </ul>
-                </>
+                </Fold>
               )}
               {!single && !hasFeatured && feeling && (
-                <>
-                  <div className={o.sumSub}>The feeling of your day</div>
+                <Fold title="The feeling of your day">
                   <ul className={s.recapList}>
                     <li>
                       <b>{feeling}</b>
                     </li>
                   </ul>
-                </>
+                </Fold>
               )}
               <a className={o.sumAsk} href={waHref("Hello! A question about my day.")} target="_blank" rel="noreferrer">
                 Questions? Ask us on WhatsApp →
@@ -1724,6 +1849,19 @@ export default function ReserveFlow({
                   <b>Love the first two hours</b>, or we refund the rest
                 </li>
               )}
+              {viewing && (
+                <>
+                  <li>
+                    <b>Paid for the day, not the deal</b>: no commission from any seller
+                  </li>
+                  <li>
+                    <b>An honest view</b>: we tell you when not to buy
+                  </li>
+                  <li>
+                    <b>Not tied to any agency</b>: every home on your list, wherever it was found
+                  </li>
+                </>
+              )}
               <li>
                 <b>A real person replies</b> —{" "}
                 <a href={waHref("Hello! A question about reserving my day.")} target="_blank" rel="noreferrer">
@@ -1770,5 +1908,18 @@ export default function ReserveFlow({
         </div>
       )}
     </div>
+  );
+}
+
+/** A part of the summary as a dropdown: open from the start, folds on a tap. */
+function Fold({ title, children }: { title: string; children: ReactNode }) {
+  return (
+    <details className={s.fold} open>
+      <summary className={`${o.sumSub} ${s.foldHead}`}>
+        <span>{title}</span>
+        <span className={o.foldChev} aria-hidden />
+      </summary>
+      {children}
+    </details>
   );
 }

@@ -7,6 +7,9 @@ import DestinationTemplate from "@/components/DestinationTemplate";
 import { FOOTER_COLUMNS } from "@/components/mainNav";
 import { reader } from "@/lib/keystatic-reader";
 import { getSocialProof } from "@/lib/social-proof";
+import { DESTINATION_GUIDE } from "@/lib/destination-guide";
+
+const SITE = "https://www.luxorrising.com";
 
 async function getEntry(slug: string) {
   const entry = await reader.collections.destinations.read(slug, { resolveLinkedFiles: true });
@@ -100,20 +103,61 @@ export default async function DestinationPage({
     closerSecondaryHref: entry.closerSecondaryHref,
   };
 
+  const guide = DESTINATION_GUIDE[destination];
+  const url = `${SITE}/${destination}`;
+  const placeName = guide?.name ?? entry.heroTitle;
+  // The FAQ on the page (Keystatic answers first, then the area guide) is
+  // what the FAQPage describes, word for word.
+  const faq = [...data.faq, ...(guide?.faq ?? [])];
   const JSON_LD = {
     "@context": "https://schema.org",
-    "@type": "TouristDestination",
-    name: entry.heroTitle,
-    description: entry.heroSubtitle,
-    url: `https://www.luxorrising.com/${destination}`,
-    image: entry.heroImage ? `https://www.luxorrising.com${entry.heroImage}` : undefined,
+    "@graph": [
+      {
+        "@type": ["TouristDestination", "City"],
+        "@id": `${url}#place`,
+        name: placeName,
+        description: guide?.summary ?? entry.heroSubtitle,
+        url,
+        image: entry.heroImage ? `${SITE}${entry.heroImage}` : undefined,
+        ...(guide
+          ? {
+              geo: { "@type": "GeoCoordinates", latitude: guide.geo.lat, longitude: guide.geo.lng },
+              containedInPlace: {
+                "@type": "AdministrativeArea",
+                name: guide.region,
+                containedInPlace: { "@type": "Country", name: "Egypt" },
+              },
+              includesAttraction: guide.attractions.map((name) => ({ "@type": "TouristAttraction", name })),
+            }
+          : {}),
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: `${SITE}/` },
+          { "@type": "ListItem", position: 2, name: placeName, item: url },
+        ],
+      },
+      ...(faq.length
+        ? [
+            {
+              "@type": "FAQPage",
+              mainEntity: faq.map((f) => ({
+                "@type": "Question",
+                name: f.question,
+                acceptedAnswer: { "@type": "Answer", text: f.answer },
+              })),
+            },
+          ]
+        : []),
+    ],
   };
 
   return (
     <>
       <JsonLd data={JSON_LD} />
       <Nav scrollAware ctaHref={entry.primaryCtaHref} ctaLabel="Design your day" />
-      <DestinationTemplate data={data} />
+      <DestinationTemplate data={data} guide={guide} />
       <FullFooter columns={FOOTER_COLUMNS} />
     </>
   );

@@ -18,14 +18,18 @@ export default function DepthCompare({
   cols,
   selected,
   onSelect,
+  openFirst = false,
 }: {
   rows: CompareRow[];
   /** The depths to show, in order, with the column head (name + price line). */
   cols: { key: DepthKey; title: string; sub: string }[];
   selected: DepthKey;
   onSelect: (k: DepthKey) => void;
+  /** Open the first section from the start (the property viewings, when the trip holds homes). */
+  openFirst?: boolean;
 }) {
-  const [open, setOpen] = useState<Record<string, boolean>>({});
+  const first = rows[0] && "group" in rows[0] ? rows[0].group : "";
+  const [open, setOpen] = useState<Record<string, boolean>>(() => (openFirst && first ? { [first]: true } : {}));
   // rows grouped under their section
   const groups: { name: string; rows: [string, string, string, string][] }[] = [];
   for (const r of rows) {

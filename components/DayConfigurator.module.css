@@ -5474,3 +5474,23 @@ details[open] > summary .foldChev {
     animation: none;
   }
 }
+
+/* the gifts link under the summary image */
+.visGiftLink {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem 0.6rem;
+  margin: 0.7rem 0 0;
+  font-size: 0.82rem;
+  color: var(--color-ink-soft, #5a4a38);
+  text-decoration: none;
+}
+.visGiftLink > span { color: var(--color-gold, #c9a063); }
+.visGiftLink b {
+  font-weight: 600;
+  color: var(--color-gold-deep, #8a6a2e);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.visGiftLink:hover b { color: var(--color-ink, #1c130a); }

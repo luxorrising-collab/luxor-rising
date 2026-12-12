@@ -20,20 +20,36 @@ export const FEED_SITE = "https://www.luxorrising.com";
 export const FEED_PROPERTY_BASE = PROPERTY_BASE;
 const UTM = "utm_source=meta&utm_medium=catalog&utm_campaign=homes";
 /** Bump when the card design changes, so Meta re-downloads every image. */
-export const PROPERTY_CARD_VERSION = 1;
+export const PROPERTY_CARD_VERSION = 2;
 export const MIN_SCORE = 80;
 
-/** Our own photos per place (no agency photos, no Google Maps). */
-export const PLACE_BG: Record<string, string> = {
-  Luxor: "/dev-property/feed-bg/luxor.jpg",
-  Aswan: "/dev-property/feed-bg/aswan.jpg",
-  Hurghada: "/dev-property/feed-bg/hurghada.jpg",
-  "El Gouna": "/dev-property/feed-bg/resort.jpg",
-  "Sahl Hasheesh": "/dev-property/feed-bg/resort.jpg",
-  "Makadi Bay": "/dev-property/feed-bg/resort.jpg",
-  "Soma Bay": "/dev-property/feed-bg/resort.jpg",
-  "Marsa Alam": "/dev-property/feed-bg/sea.jpg",
+/** Our own photos per place (no agency photos, no Google Maps), 2–3 each so
+ *  cards from one town don't all look alike in the ad carousel. */
+const BG = (...f: string[]) => f.map((x) => `/dev-property/feed-bg/${x}.jpg`);
+const RESORT = BG("resort", "resort-2", "resort-3");
+export const PLACE_BGS: Record<string, string[]> = {
+  Luxor: BG("luxor", "luxor-2", "luxor-3"),
+  Aswan: BG("aswan"), // only the photo confirmed as Aswan
+  Hurghada: BG("hurghada", "hurghada-2", "hurghada-3"),
+  "El Gouna": RESORT,
+  "Sahl Hasheesh": RESORT,
+  "Makadi Bay": RESORT,
+  "Soma Bay": RESORT,
+  "Marsa Alam": BG("sea", "sea-2", "resort-3"),
 };
+/** The first photo of each place (index and area images). */
+export const PLACE_BG: Record<string, string> = Object.fromEntries(Object.entries(PLACE_BGS).map(([k, v]) => [k, v[0]]));
+/** A steady pick per home (same id, same photo), spread across the place's photos. */
+export function bgFor(place: string, id: string): string {
+  const list = PLACE_BGS[place] ?? PLACE_BGS.Hurghada;
+  // FNV-1a with a final mix, so neighbouring ids still land on different photos.
+  let h = 2166136261;
+  for (const ch of String(id)) h = Math.imul(h ^ ch.charCodeAt(0), 16777619) >>> 0;
+  h ^= h >>> 15;
+  h = Math.imul(h, 0x2c1b3c6d) >>> 0;
+  h ^= h >>> 12;
+  return list[(h >>> 0) % list.length];
+}
 
 /** The place a buyer searches for: Luxor, Aswan, Marsa Alam, a resort town, or Hurghada for its districts. */
 export function placeOf(l: Listing): string {
@@ -147,7 +163,7 @@ export async function getPropertyFeed(): Promise<PropertyFeedItem[]> {
         facts: facts.join(" · "),
         score: g.overall,
         band: g.band,
-        bg: PLACE_BG[place] ?? PLACE_BG.Hurghada,
+        bg: bgFor(place, l.id),
       },
     });
   }

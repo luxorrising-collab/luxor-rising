@@ -45,6 +45,8 @@ export default function Nav({
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
   const [openDropdown, setOpenDropdown] = useState<string | null>(null);
+  // mobile menu: groups (Property, Experiences) start folded
+  const [mobileGroup, setMobileGroup] = useState<string | null>(null);
   const pathname = usePathname();
   const menuId = useId();
   // The call to action always lands on the start of its page. A link to the
@@ -61,6 +63,7 @@ export default function Nav({
     setLastPathname(pathname);
     setMenuOpen(false);
     setOpenDropdown(null);
+    setMobileGroup(null);
   }
 
   useEffect(() => {
@@ -232,25 +235,36 @@ export default function Nav({
         <div
           id={menuId}
           className={styles.mobileMenu}
-          style={{ maxHeight: menuOpen ? 640 : 0, opacity: menuOpen ? 1 : 0 }}
+          style={{ maxHeight: menuOpen ? "calc(100dvh - 4.5rem)" : 0, opacity: menuOpen ? 1 : 0 }}
         >
           <nav className={styles.mobileLinks}>
             {links!.map((l) => {
               if (l.children && l.children.length > 0) {
                 return (
                   <div key={l.label} className={styles.mobileGroup}>
-                    {l.parentLink ? (
-                      <Link
-                        href={l.href}
-                        className={styles.mobileGroupLabel}
-                        onClick={() => setMenuOpen(false)}
+                    <div className={styles.mobileGroupHead}>
+                      {l.parentLink || l.href ? (
+                        <Link
+                          href={l.href}
+                          className={`${styles.mobileGroupLink} ${isGroupActive(l, pathname) ? styles.active : ""}`}
+                          onClick={() => setMenuOpen(false)}
+                        >
+                          {l.label}
+                        </Link>
+                      ) : (
+                        <span className={styles.mobileGroupLink}>{l.label}</span>
+                      )}
+                      <button
+                        type="button"
+                        className={styles.mobileGroupToggle}
+                        aria-expanded={mobileGroup === l.label}
+                        aria-label={`${mobileGroup === l.label ? "Hide" : "Show"} ${l.label} links`}
+                        onClick={() => setMobileGroup((g) => (g === l.label ? null : l.label))}
                       >
-                        {l.label}
-                      </Link>
-                    ) : (
-                      <span className={styles.mobileGroupLabel}>{l.label}</span>
-                    )}
-                    {l.children.map((c) => (
+                        <span aria-hidden="true" />
+                      </button>
+                    </div>
+                    {mobileGroup === l.label && l.children.map((c) => (
                       <Link
                         key={c.href}
                         href={c.href}

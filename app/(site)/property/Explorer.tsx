@@ -4,12 +4,13 @@ import { createContext, Fragment, useCallback, useContext, useEffect, useMemo, u
 import Image from "next/image";
 import cd from "@/app/(site)/concierge-day/ConciergeDayPage.module.css";
 import MapView from "./MapView";
-import { BANDS, COAST, gradeOf, listingHref, OUTSIDE_SCORE, PROPERTY_BASE, regionOf, STAT_HOW, STAT_WEIGHTS, statsOf, yieldSpread, type AreaPack, type Listing, type Media, type Nearby } from "@/lib/dev-property";
+import { BANDS, COAST, gradeOf, listingHref, OUTSIDE_SCORE, PROPERTY_BASE, regionOf, STAT_HOW, STAT_WEIGHTS, statsOf, type AreaPack, type Listing, type Media, type Nearby } from "@/lib/dev-property";
 import { Grade, Info, StatBars } from "./StatSheet";
 import MiniMap from "./MiniMap";
 import { Icon, iconFor } from "./Icons";
 import ValueSlider from "./ValueSlider";
-import { areaNumbers, CHART_SERIES, COAST_HISTORY, COAST_NOW, INSIGHTS, seriesForArea, trendOf } from "@/lib/dev-property-area-insight";
+import type { ExploreAgg } from "@/lib/dev-property-explore";
+import { CHART_SERIES, COAST_HISTORY, COAST_NOW, INSIGHTS, seriesForArea, trendOf } from "@/lib/dev-property-area-insight";
 import PriceHistory from "./PriceHistory";
 import PlaceGuidePanel from "./PlaceGuide";
 import Disclaimer from "./Disclaimer";
@@ -169,7 +170,30 @@ const gmaps = (l: Listing, n?: Nearby) => {
 };
 const dist = (m: number) => (m < 1000 ? `${Math.round(m / 10) * 10} m` : `${(m / 1000).toFixed(1)} km`);
 
-export default function Explorer({ listings, fx, media = {}, areas = {}, nearby = {}, featuredIds = [], ranks = {}, faq = [], updatedAt }: { listings: Listing[]; fx: Fx; featuredIds?: string[]; ranks?: Record<string, number>; faq?: [string, string][]; updatedAt?: string } & Partial<Extras>) {
+type Full = { listings: Listing[]; media: Record<string, Media>; nearby: Record<string, Nearby>; ranks: Record<string, number> };
+
+// The page ships the Top 100 (and the Selection) with the figures for every home
+// already worked out on the server (agg). Every other listing is fetched from
+// /api/property/listings the first time a visitor filters, sorts, opens the map,
+// compares or asks to see all homes.
+export default function Explorer({ initial, agg, fx, media: media0 = {}, areas = {}, nearby: nearby0 = {}, featuredIds = [], ranks: ranks0 = {}, faq = [], updatedAt }: { initial: Listing[]; agg: ExploreAgg; fx: Fx; featuredIds?: string[]; ranks?: Record<string, number>; faq?: [string, string][]; updatedAt?: string } & Partial<Extras>) {
+  const [full, setFull] = useState<Full | null>(null);
+  const [loading, setLoading] = useState(false);
+  const [loadFailed, setLoadFailed] = useState(false);
+  const listings = full?.listings ?? initial;
+  const media = full?.media ?? media0;
+  const nearby = full?.nearby ?? nearby0;
+  const ranks = full?.ranks ?? ranks0;
+  const loadFull = useCallback(() => {
+    if (full || loading) return;
+    setLoading(true);
+    setLoadFailed(false);
+    fetch("/api/property/listings")
+      .then((r) => (r.ok ? (r.json() as Promise<Full>) : Promise.reject(new Error(String(r.status)))))
+      .then((d) => setFull(d))
+      .catch(() => setLoadFailed(true))
+      .finally(() => setLoading(false));
+  }, [full, loading]);
   const sel = useMemo(() => new Set(featuredIds), [featuredIds]);
   const extras = useMemo(() => ({ media, areas, nearby, ranks, sel }), [media, areas, nearby, ranks, sel]);
   const sheets = useMemo(() => {
@@ -181,11 +205,7 @@ export default function Explorer({ listings, fx, media = {}, areas = {}, nearby 
     }
     return m;
   }, [listings, media, nearby]);
-  const gradeCount = useMemo(() => {
-    const c: Record<string, number> = {};
-    for (const v of sheets.values()) c[v.letter] = (c[v.letter] ?? 0) + 1;
-    return c;
-  }, [sheets]);
+  const gradeCount = agg.gradeCount;
   const [f, setF] = useState<Filters>(EMPTY);
   const [sort, setSort] = useState<Sort>("score");
   const [open, setOpen] = useState<string | null>(null);
@@ -215,11 +235,7 @@ export default function Explorer({ listings, fx, media = {}, areas = {}, nearby 
       return next;
     });
 
-  const counts = useMemo(() => {
-    const m: Record<string, number> = {};
-    for (const l of listings) m[l.area] = (m[l.area] ?? 0) + 1;
-    return m;
-  }, [listings]);
+  const counts = agg.counts;
 
   const results = useMemo(() => {
     const r = listings.filter((l) => {
@@ -251,33 +267,23 @@ export default function Explorer({ listings, fx, media = {}, areas = {}, nearby 
       newest: (a, b) => (b.listedDate ?? "").localeCompare(a.listedDate ?? ""),
     };
     return r.sort(by[sort]);
-  }, [listings, f, sort, extras, sheets]);
+  }, [listings, f, sort, extras, sheets, ranks, sel]);
 
 
-  const sources = new Set(listings.flatMap((l) => l.sources.map((x) => x.name)));
-  const flatM2 = listings.filter((l) => l.eurM2 && l.type !== "villa" && l.type !== "townhouse").map((l) => l.eurM2!).sort((a, b) => a - b);
-  const medFlat = flatM2.length ? flatM2[Math.floor(flatM2.length / 2)] : null;
-  // Average asking €/m² over every home with a size, trimmed 5 % at each end so
-  // a few mislabelled listings cannot pull it.
-  const avgM2 = (() => {
-    const all = listings.filter((l) => l.eurM2).map((l) => l.eurM2!).sort((a, b) => a - b);
-    const cut = Math.floor(all.length * 0.05);
-    const mid = all.slice(cut, all.length - cut);
-    return mid.length ? mid.reduce((a, b) => a + b, 0) / mid.length : null;
-  })();
-  const chartSeries = useMemo(() => {
-    const ys = listings.map((l) => l.shortLet?.netYield[1]).filter((v): v is number => v != null).sort((a, b) => a - b);
-    const all = ys.length ? Math.max(0, ys[Math.floor(ys.length / 2)]) : 0.03;
-    return CHART_SERIES.map((c) => {
-      const y = c.area ? areaNumbers(listings, c.area, ranks).medYield : null;
-      return { ...c, rentYield: y != null && y > 0 ? y : all };
-    });
-  }, [listings, ranks]);
-  const under50 = listings.filter((l) => l.priceEur && l.priceEur < 50000).length;
-  const spread = useMemo(() => yieldSpread(listings), [listings]);
+  const { medFlat, avgM2, under50, spread } = agg;
+  const sources = { size: agg.sources };
+  const chartSeries = useMemo(() => CHART_SERIES.map((c) => ({ ...c, rentYield: agg.rentYields[c.id] ?? c.rentYield })), [agg]);
   const areaCount = COAST.filter((c) => counts[c.name]).length;
   const activeCount0 = f.areas.length + f.beds.length + f.types.length + f.chips.length + (f.min != null ? 1 : 0) + (f.max != null ? 1 : 0) + (f.minSize != null ? 1 : 0) + f.grades.length + Object.values(f.mins).filter((v) => v > 0).length;
   const activeCount = activeCount0;
+  // Anything beyond the opening Top 100 needs every listing.
+  const initialSet = useMemo(() => new Set(initial.map((l) => l.id)), [initial]);
+  const needAll = activeCount > 0 || sort !== "score" || showAll || view === "map" || (compare && saved.some((id) => !initialSet.has(id)));
+  useEffect(() => {
+    if (needAll) loadFull();
+  }, [needAll, loadFull]);
+  const pending = needAll && !full;
+  const total = agg.total;
   // With no filters, the list opens on our Top 100: the ten Selection homes first,
   // set apart, then our own project, then the other ninety.
   const curated = activeCount === 0 && sort === "score" && !showAll;
@@ -310,13 +316,7 @@ export default function Explorer({ listings, fx, media = {}, areas = {}, nearby 
 
   const savedListings = saved.map((id) => listings.find((l) => l.id === id)).filter(Boolean) as Listing[];
 
-  const areaStats = useMemo(() => {
-    return COAST.map((c) => {
-      const ls = listings.filter((l) => l.area === c.name && l.eurM2 && l.type !== "villa" && l.type !== "townhouse");
-      const v = ls.map((l) => l.eurM2!).sort((a, b) => a - b);
-      return { ...c, n: counts[c.name] ?? 0, med: v.length ? v[Math.floor(v.length / 2)] : null, lo: v[0] ?? null, hi: v[v.length - 1] ?? null };
-    }).filter((a) => a.n > 0);
-  }, [listings, counts]);
+  const areaStats = agg.areaStats;
   const maxMed = Math.max(1, ...areaStats.map((a) => a.hi ?? 0));
 
   return (
@@ -334,7 +334,7 @@ export default function Explorer({ listings, fx, media = {}, areas = {}, nearby 
           <span className="eyebrow">Property for sale in Egypt · Hurghada · El Gouna · Marsa Alam · Luxor · Aswan</span>
           <h1 className="display">Property for sale in Egypt: Hurghada, Marsa Alam, Luxor &amp; Aswan</h1>
           <div className={cd.oneline}>
-            {listings.length.toLocaleString("en-GB")} apartments and villas for sale on the Red Sea and by the Nile from {sources.size} agencies and portals, priced in euros and scored for value. Plus our own homes by the Nile in Luxor.
+            {total.toLocaleString("en-GB")} apartments and villas for sale on the Red Sea and by the Nile from {sources.size} agencies and portals, priced in euros and scored for value. Plus our own homes by the Nile in Luxor.
           </div>
           <form
             className={`${s.search} ${s.heroSearch}`}
@@ -371,7 +371,7 @@ export default function Explorer({ listings, fx, media = {}, areas = {}, nearby 
             <p className={s.heroCta}>Show me the best homes the area has to offer: leave it to our concierge.</p>
           </div>
           <div className={cd.heroFacts}>
-            <div className={cd.f}><b>{listings.length.toLocaleString("en-GB")}</b><span>Homes for sale</span></div>
+            <div className={cd.f}><b>{total.toLocaleString("en-GB")}</b><span>Homes for sale</span></div>
             <div className={cd.f}><b>{sources.size}</b><span>Sources</span></div>
             <div className={cd.f}><b>{(gradeCount.S ?? 0) + (gradeCount.A ?? 0)}</b><span>Score 80+</span></div>
             <div className={cd.f}><b>{avgM2 ? `${eur(avgM2)}/m²` : "–"}</b><span>Average asking</span></div>
@@ -565,7 +565,7 @@ export default function Explorer({ listings, fx, media = {}, areas = {}, nearby 
           <div className={s.results}>
             <div className={s.bar}>
               <button className={s.filtersBtn} onClick={() => setFiltersOpen(true)}>Filters{activeCount ? ` (${activeCount})` : ""}</button>
-              <p className={s.count}>{curated ? <><strong>Our Top 100</strong> of {listings.length.toLocaleString("en-GB")} listings</> : <><strong>{results.length}</strong> of {listings.length} listings</>}</p>
+              <p className={s.count}>{curated ? <><strong>Our Top 100</strong> of {total.toLocaleString("en-GB")} listings</> : <><strong>{pending ? "…" : results.length}</strong> of {total} listings</>}</p>
               <div className={s.viewSeg} role="group" aria-label="View">
                 <button className={view === "list" ? s.segOn : ""} onClick={() => setView("list")}>List</button>
                 <button className={view === "map" ? s.segOn : ""} onClick={() => setView("map")}>Map</button>
@@ -583,12 +583,17 @@ export default function Explorer({ listings, fx, media = {}, areas = {}, nearby 
               </label>
             </div>
 
-            {listings.length === 0 && <p className={s.empty}>The listings are still being collected. Refresh in a few minutes.</p>}
-            {listings.length > 0 && results.length === 0 && (
+            {total === 0 && <p className={s.empty}>The listings are still being collected. Refresh in a few minutes.</p>}
+            {pending && (
+              <p className={s.empty} role="status">
+                {loadFailed ? <>Could not load all {total.toLocaleString("en-GB")} homes. <button className={s.linkBtn} onClick={loadFull}>Try again</button></> : <>Loading all {total.toLocaleString("en-GB")} homes…</>}
+              </p>
+            )}
+            {!pending && total > 0 && results.length === 0 && (
               <p className={s.empty}>Nothing matches all of that. <button className={s.linkBtn} onClick={() => setF(EMPTY)}>Clear the filters</button></p>
             )}
 
-            {view === "map" && results.length > 0 && <MapView items={results} onPick={pickFromMap} />}
+            {view === "map" && !pending && results.length > 0 && <MapView items={results} onPick={pickFromMap} />}
             {view === "map" && results.length > 0 && <ReserveViewingCard place={rvPlace} count={rvCount} />}
 
             {view === "list" && curated && (
@@ -611,7 +616,7 @@ export default function Explorer({ listings, fx, media = {}, areas = {}, nearby 
                   <header className={s.groupHead}>
                     <p className={s.eyebrow}>Top 100</p>
                     <h2 id="top-h" className={s.groupT}>The rest of our Top 100</h2>
-                    <p className={s.groupLede}>Ranked by Luxor Rising Value Score, highest first. Filter or sort to search all {listings.length.toLocaleString("en-GB")} homes.</p>
+                    <p className={s.groupLede}>Ranked by Luxor Rising Value Score, highest first. Filter or sort to search all {total.toLocaleString("en-GB")} homes.</p>
                   </header>
                   <ol className={s.list}>
                     {topRest.slice(0, limit).map((l) => (
@@ -619,7 +624,7 @@ export default function Explorer({ listings, fx, media = {}, areas = {}, nearby 
                     ))}
                   </ol>
                   {topRest.length > limit && <button className={s.more} onClick={() => setLimit((n) => n + 24)}>Show {Math.min(24, topRest.length - limit)} more of the Top 100</button>}
-                  <button className={s.allBtn} onClick={() => { setShowAll(true); setLimit(50); setOpen(null); setTimeout(() => document.getElementById("all-h")?.scrollIntoView({ behavior: "smooth", block: "start" }), 60); }}>See all {listings.length.toLocaleString("en-GB")} homes →</button>
+                  <button className={s.allBtn} onClick={() => { setShowAll(true); setLimit(50); setOpen(null); setTimeout(() => document.getElementById("all-h")?.scrollIntoView({ behavior: "smooth", block: "start" }), 60); }}>See all {total.toLocaleString("en-GB")} homes →</button>
                   <ReserveViewingCard />
                 </section>
               </>
@@ -627,11 +632,11 @@ export default function Explorer({ listings, fx, media = {}, areas = {}, nearby 
             {view === "list" && !curated && (
               <header className={s.groupHead} id="all-h">
                 <p className={s.eyebrow}>{showAll && activeCount === 0 ? "Every home we score" : "Your search"}</p>
-                <h2 className={s.groupT}>{showAll && activeCount === 0 ? `All ${listings.length.toLocaleString("en-GB")} homes` : `${results.length.toLocaleString("en-GB")} homes match`}</h2>
+                <h2 className={s.groupT}>{showAll && activeCount === 0 ? `All ${total.toLocaleString("en-GB")} homes` : `${results.length.toLocaleString("en-GB")} homes match`}</h2>
                 <p className={s.groupLede}>Our Top 100 in full; every other home in one line, with the link to its page.</p>
               </header>
             )}
-            {view === "list" && !curated && <ol className={s.list}>
+            {view === "list" && !curated && !pending && <ol className={s.list}>
               {listed.slice(0, limit).map((l, i, shown) => (
                 <Fragment key={l.id}>
                   {(ranks[l.id] ?? 1e9) <= 100 ? (
@@ -804,7 +809,7 @@ export default function Explorer({ listings, fx, media = {}, areas = {}, nearby 
             {areaStats.map((a) => {
               const pack = extras.areas[a.name];
               const ins = INSIGHTS[a.name];
-              const nm = areaNumbers(listings, a.name, ranks);
+              const nm = agg.areaNums[a.name];
               const oc = ins?.outlook ?? seriesForArea(a.name).outlook;
               return (
                 <details key={a.name} className={s.areaItem}>

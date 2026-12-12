@@ -206,6 +206,17 @@ export default function ReserveFlow({
     viewDaysSet.current = true;
     setDays((n) => Math.max(n, fillDays));
   }, [viewing, fillDays]);
+  // Days the guest picked by hand stay; days we set for them follow the basket
+  // down when something is taken out, so the total never keeps removed items.
+  const daysManual = useRef(false);
+  const chooseDays = (n: number) => {
+    daysManual.current = true;
+    setDays(n);
+  };
+  useEffect(() => {
+    if (daysManual.current) return;
+    setDays((n) => (n > Math.max(1, fillDays) ? Math.max(1, fillDays) : n));
+  }, [fillDays]);
   const [guests, setGuests] = useState(initial.guests ?? 2);
   const [feelOpen, setFeelOpen] = useState(false);
   // the other experiences, folded into the selection on the first page
@@ -1061,7 +1072,7 @@ export default function ReserveFlow({
             Your {viewing ? (tripPicks.length ? "viewings and picks" : "viewings") : "picks"} fill {fillDays} days at an
             easy pace.
           </span>
-          <button type="button" className={s.sqGhost} onClick={() => setDays(fillDays)}>
+          <button type="button" className={s.sqGhost} onClick={() => chooseDays(fillDays)}>
             Make it {fillDays} days · {euro(dayPrice(depth, fillDays))}
           </button>
         </div>
@@ -1136,7 +1147,7 @@ export default function ReserveFlow({
           <span>
             {overflow === 1 ? "One of your picks needs" : `${overflow} of your picks need`} another day.
           </span>
-          <button type="button" className={s.sqGhost} onClick={() => setDays(Math.min(5, days + 1))}>
+          <button type="button" className={s.sqGhost} onClick={() => chooseDays(Math.min(5, days + 1))}>
             Make it {days + 1} days · {euro(dayPrice(depth, Math.min(5, days + 1)))}
           </button>
         </div>
@@ -1437,7 +1448,7 @@ export default function ReserveFlow({
                     disabled={n < minDays}
                     title={n < minDays ? `Your ${minDays} whole days need at least ${minDays} days` : undefined}
                     className={`${s.day} ${on ? s.dayOn : ""}`}
-                    onClick={() => setDays(n)}
+                    onClick={() => chooseDays(n)}
                   >
                     {fillDays > 1 && n === fillDays ? (
                       <span className={s.pop}>{viewing ? "For your trip" : "For your picks"}</span>

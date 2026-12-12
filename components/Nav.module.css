@@ -514,3 +514,48 @@
 .mobileGroupLabel:is(a) {
   text-decoration: none;
 }
+
+/* Mobile menu: Property and Experiences fold, the label still links to the
+   section page, the caret shows the places/subpages. */
+.mobileGroupHead { display: none; }
+@media (max-width: 920px) {
+  .mobileMenu { overflow-y: auto !important; overscroll-behavior: contain; }
+  .mobileGroupHead {
+    display: flex;
+    align-items: stretch;
+    border-bottom: 1px solid rgba(58, 40, 24, 0.08);
+  }
+  .mobileLinks .mobileGroupHead a.mobileGroupLink,
+  .mobileGroupLink {
+    flex: 1;
+    min-width: 0;
+    padding: 0.85rem 0;
+    font-size: 0.92rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--color-espresso);
+    border-bottom: 0;
+    text-decoration: none;
+  }
+  .mobileGroupToggle {
+    flex: none;
+    width: 44px;
+    display: grid;
+    place-items: center;
+    background: none;
+    border: 0;
+    border-left: 1px solid rgba(58, 40, 24, 0.08);
+    cursor: pointer;
+    color: var(--color-gold-deep);
+  }
+  .mobileGroupToggle span {
+    width: 8px;
+    height: 8px;
+    border-right: 1.5px solid currentColor;
+    border-bottom: 1.5px solid currentColor;
+    transform: translateY(-2px) rotate(45deg);
+    transition: transform 0.2s;
+  }
+  .mobileGroupToggle[aria-expanded="true"] span { transform: translateY(2px) rotate(-135deg); }
+  .mobileGroup .mobileSub { background: rgba(201, 160, 99, 0.05); }
+}

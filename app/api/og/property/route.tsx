@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 import { loadAll } from "@/lib/dev-property-load";
 import { areaName, gradeOf, idFromSlug, listingTitle, statsOf } from "@/lib/dev-property";
-import { PLACE_BG, placeOf } from "@/lib/dev-property-feed";
+import { PLACE_BG, bgFor, placeOf } from "@/lib/dev-property-feed";
 import { ScoreRing } from "@/lib/dev-property-ring";
 
 // The branded share image (1200×630) for the property pages, in the
@@ -51,7 +51,7 @@ export async function GET(req: Request) {
     kicker = district !== place ? `${district} · ${place}` : `${place} · Egypt`;
     line = `${listingTitle(l)}${l.sizeM2 ? `, ${l.sizeM2} m²` : ""}`;
     facts = [l.compound, l.status === "ready" ? "Ready" : l.status === "off-plan" ? "Off-plan" : null, "Viewing days by Luxor Rising"].filter(Boolean).join(" · ");
-    bg = PLACE_BG[place] ?? PLACE_BG.Hurghada;
+    bg = bgFor(place, l.id);
     score = gradeOf(statsOf(l, nearby[l.id], !!media[l.id]?.photos?.length)).overall;
   }
 

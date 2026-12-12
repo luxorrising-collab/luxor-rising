@@ -7,6 +7,7 @@ import { BUYER_FAQ } from "@/lib/dev-property-faq";
 import { COAST, rankAll, selectionOf, listingHref, listingTitle, areaName, PROPERTY_BASE, REGIONS, REGION_ORDER, regionOf } from "@/lib/dev-property";
 import { PROJECT } from "@/lib/dev-property-content";
 import { loadAll } from "@/lib/dev-property-load";
+import { exploreAggregates, pickIds, slim } from "@/lib/dev-property-explore";
 import Explorer from "./Explorer";
 
 // An independent, buyer-side property search for the Hurghada coast, Marsa
@@ -36,12 +37,15 @@ const median = (a: number[]) => {
 
 export default async function PropertyPrototype() {
   const { listings, media, areas, nearby, fx, updatedAt } = await loadAll();
-  const ids = new Set(listings.map((l) => l.id));
-  const pick = <T,>(o: Record<string, T>) => Object.fromEntries(Object.entries(o).filter(([k]) => ids.has(k)));
   const ranked = rankAll(listings, media, nearby);
   const ranks = Object.fromEntries(ranked.map((r) => [r.l.id, r.rank]));
   const selection = selectionOf(ranked, media, 10);
   const featured = selection.map((r) => r.l);
+  // The page ships the Top 100 and the Selection; the explorer fetches the rest
+  // from /api/property/listings when a visitor needs it.
+  const initialIds = new Set([...ranked.filter((r) => r.rank <= 100).map((r) => r.l.id), ...featured.map((l) => l.id)]);
+  const initial = listings.filter((l) => initialIds.has(l.id)).map(slim);
+  const agg = exploreAggregates(listings, media, nearby, ranks);
 
   // Answer-first FAQ, computed from the data (feeds the visible FAQ and FAQPage).
   // The Hurghada answers count Hurghada only; the other regions get their own answer.
@@ -128,7 +132,7 @@ export default async function PropertyPrototype() {
     <>
       <JsonLd data={ld} />
       <Nav ctaHref="/concierge-day/reserve" ctaLabel="Plan a viewing trip" />
-      <Explorer listings={listings} fx={fx} media={pick(media)} areas={areas} nearby={pick(nearby)} featuredIds={featured.map((l) => l.id)} ranks={ranks} faq={faq} updatedAt={updatedAt} />
+      <Explorer initial={initial} agg={agg} fx={fx} media={pickIds(media, initialIds)} areas={areas} nearby={pickIds(nearby, initialIds)} featuredIds={featured.map((l) => l.id)} ranks={pickIds(ranks, initialIds)} faq={faq} updatedAt={updatedAt} />
       <FullFooter columns={FOOTER_COLUMNS} />
     </>
   );

@@ -607,8 +607,9 @@ export function MyDayDrawer({
                   ))}
                 </ul>
                 <p className={styles.drawerNote}>
-                  About five viewings fit in a day. Your concierge books them,
-                  and from the Original day translates and helps you negotiate.
+                  Up to four viewings fit in a day. Your concierge books them,
+                  and from the Original day interprets every conversation in Arabic,
+                  price talks included; the licensed agency makes the offer.
                   Add experiences and live the place between viewings.
                 </p>
               </>

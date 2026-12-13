@@ -576,7 +576,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
 
           <section className={a.about} aria-labelledby="about-h">
             <h2 id="about-h" className={s.panelT}>Who wrote this page, and from what</h2>
-            <p>Written by Luxor Rising, a private concierge based in Luxor that arranges experiences and viewing trips in Upper Egypt and on the Red Sea. Prices come from {nums.n.toLocaleString("en-GB")} public listings we read{asOfLabel ? ` (as of ${asOfLabel})` : ""}; each home links to its original listing. Rent, investment potential and the scenarios are our own estimates. We are not estate agents, lawyers or financial advisers: we are paid for the trip, not the deal.</p>
+            <p>Written by Luxor Rising, a private concierge based in Luxor that arranges experiences and viewing trips in Upper Egypt and on the Red Sea. Prices come from {nums.n.toLocaleString("en-GB")} public listings we read{asOfLabel ? ` (as of ${asOfLabel})` : ""}; each home links to its original listing. Rent, investment potential and the scenarios are our own estimates. We are not currently a registered estate agent or broker, nor lawyers or financial advisers: a viewing trip costs the same whether you buy or not.</p>
           </section>
           {sources.length > 0 && (
             <div className={dg.sources}>

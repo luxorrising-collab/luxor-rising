@@ -189,7 +189,7 @@ export const TRIP_TIERS = [
     points: [
       "Everything in Adventure",
       "A research pack per home before you fly: comparable prices, fees, the developer's record",
-      "An interpreter at every viewing and help to negotiate on the spot",
+      "Every conversation interpreted in Arabic, price talks included",
       "Time for one Luxor or Red Sea experience",
     ],
   },
@@ -201,7 +201,7 @@ export const TRIP_TIERS = [
     points: [
       "Everything in Original",
       "Deep research before you decide: we coordinate an independent lawyer's title check and document review",
-      "We lead the negotiation for you",
+      "Our market data for your price talks: €/m², how the area compares, estimated rent",
       "Hotel and airport transfers arranged, and follow-up after you fly home until signing, or until you decide not to buy",
     ],
   },
@@ -209,19 +209,51 @@ export const TRIP_TIERS = [
 
 /** The viewing day, told from the concierge's side: used wherever a home offers "see it in person". */
 export const VIEWING_PITCH = {
-  t: "Your concierge, on your side from the first viewing to the handshake",
-  lede: "You enjoy the holiday; we do the legwork. We are paid for the trip, never by a seller, so our only job is to get it right for you.",
+  t: "Your concierge, on your side from the first viewing to your decision",
+  lede: "You enjoy the holiday; we do the legwork. A fixed price for the day, the same whether you buy or not, so our only job is to get it right for you.",
   points: [
     ["Start to finish, no hassle", "we plan the route, book and confirm every viewing, and drive you between the homes. You just turn up."],
     ["Checked locally", "we ask the compound, the neighbours and the builders we know what the listing leaves out, before and during your visit."],
     ["An honest verdict", "we tell you plainly whether a home is worth it, and when it is not."],
-    ["Often, a better price", "in many cases there is room on the asking price; in Arabic and with local knowledge, we help you negotiate it."],
+    ["Every word in Arabic", "we interpret every conversation, price talks included, and bring our market data. You decide; the licensed agency makes the offer."],
     ["Your holiday, to the full", "mix in a temple at dawn, a felucca at sunset or a Red Sea reef, and live the place you might call home."],
   ] as [string, string][],
-  price: "From €330 a day, priced by group size and days like every trip; translation and negotiation from the Original day, from €450. Paid for the trip, not the deal.",
+  price: "From €330 a day, priced by group size and days like every trip; interpreting in Arabic from the Original day, from €450. The day costs the same whether you buy or not.",
 };
 
-export const TRIP_PROMISE = "We are not a licensed estate agent and take no commission from sellers. We are paid for the trip, not the deal, so we can tell you when a home is not worth buying.";
+export const TRIP_PROMISE = "A fixed price for the day, the same whether you buy or not, and we tell you plainly when a home is not worth buying. You decide; the licensed agency makes the offer.";
+
+/** The viewing day's scope, word for word the same in the Terms, the checkout
+ *  and the property pages (Egypt's broker register, Decision 578/2025: a viewing
+ *  day is a fixed-price service, not brokerage; any contingent fee only through a
+ *  registered entity). Shorten only in tight UI, with a link. */
+export const VIEWING_DAY = {
+  product:
+    "A fixed-price day with your own concierge. We plan the viewings with registered agencies, drive you between them, interpret every conversation in Arabic — price talks included — and check each home with you. We give you our local view and our market data: prices per m², how the area compares, estimated rent, the questions to ask. You decide; the licensed agency makes the offer. The day costs the same whether you buy or not.",
+  short: "A fixed-price day: we plan the viewings, drive you, interpret every word in Arabic and give you our local view. You decide; the licensed agency makes the offer.",
+  offer: [
+    "Market information and our data",
+    "Comparison of areas and homes",
+    "Rent estimates (est.)",
+    "A checklist of what to look at",
+    "Questions for the agency and developer",
+    "Introductions to independent licensed lawyers and registered agencies",
+    "Interpreting and practical help all day",
+    "Signature: a written data analysis of your shortlist (price vs market, risks, rent scenarios, est.)",
+    "Signature: your purchase planned like a project, with a timeline, a document checklist and interpreted meetings",
+    "Signature: a rental plan for pricing, listing and channels (est.)",
+  ],
+  dont: [
+    "Not part of a viewing day: making offers, signing or handling purchase money (a registered agency does that)",
+    "Legal advice",
+    "Surveys or valuations",
+    "Investment advice",
+    "Running a rental or taking a share of rent",
+  ],
+  disclaimer:
+    "We are not currently a registered estate agent or broker: we don't make offers, sign or hold money for you. The licensed agency makes the offer; we interpret every word and you decide.",
+  terms: "/legal/terms#viewing-days",
+} as const;
 export const SHORTLIST_NOTE = "A personal shortlist made from public listings, for information only. Not an offer, not investment advice. Each home belongs to the agency that published it; we link to the source.";
 
 /** "Why buy now": the three reasons, each with a number and a source. */

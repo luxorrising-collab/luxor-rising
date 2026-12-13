@@ -18,15 +18,30 @@ export function Grade({ letter, overall, size = "md" }: { letter: string; overal
   );
 }
 
-/** Small "i" that opens an explanation on hover, focus or tap. */
-export function Info({ label, children, wide }: { label: string; children: React.ReactNode; wide?: boolean }) {
+/** The line every explanation ends with; estimates add the market-risk warning. */
+export const EST_NOTE = "Prices and rents can go down as well as up, past changes are no guide to the future, and the Egyptian pound can fall against your currency.";
+export function InfoFoot({ est }: { est?: boolean }) {
   return (
-    <span className={s.tip} tabIndex={0} aria-label={label}>
-      <span className={s.tipI} aria-hidden>i</span>
-      <span className={`${s.tipBox} ${wide ? s.tipWide : ""}`} role="tooltip">{children}</span>
+    <span className={s.tipFoot}>
+      {est ? `${EST_NOTE} ` : ""}Our own reading from listing data we haven&apos;t verified: not a valuation or advice.
     </span>
   );
 }
+
+/** Small "i" that opens an explanation on hover, focus or tap. */
+export function Info({ label, children, wide, est }: { label: string; children: React.ReactNode; wide?: boolean; /** an estimate (rent, return, investment): adds the market-risk warning */ est?: boolean }) {
+  return (
+    <span className={s.tip} tabIndex={0} aria-label={label}>
+      <span className={s.tipI} aria-hidden>i</span>
+      <span className={`${s.tipBox} ${wide ? s.tipWide : ""}`} role="tooltip">
+        {children}
+        <InfoFoot est={est} />
+      </span>
+    </span>
+  );
+}
+/** Readings that are estimates of money (rent, price headroom, return). */
+export const EST_KEYS = new Set(["price", "let", "invest"]);
 
 export function ScoreKey() {
   return (
@@ -67,6 +82,7 @@ export function StatBars({ stats, compact, unknown }: { stats: Stat[]; compact?:
                 <p>{st.how}</p>
                 <p className={s.stInfoData}><b>Data:</b> {st.data}</p>
                 <p className={s.stInfoData}><b>This home:</b> {st.note}.</p>
+                <p className={s.stInfoData}><InfoFoot est={EST_KEYS.has(st.key)} /></p>
               </div>
             </details>
           )}

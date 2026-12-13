@@ -5,6 +5,7 @@ import { onViewingAdded, tripDays, useViewing, type ViewingPick } from "@/lib/de
 import { PROPERTY_BASE } from "@/lib/dev-property";
 import { VIEWING_PITCH } from "@/lib/dev-property-content";
 import s from "./property.module.css";
+import ViewingScope from "@/components/reserve/ViewingScope";
 import { DayBar, openMyDay } from "@/components/MyDay";
 import my from "@/components/MyDay.module.css";
 import type { DaySegment } from "@/lib/day-plan";
@@ -69,6 +70,7 @@ export function ConciergePitch({ pick, dark = false }: { pick: ViewingPick; dark
       </ul>
       <BookViewing pick={pick} />
       <p className={s.bookPrice}>{VIEWING_PITCH.price}</p>
+      <ViewingScope short dark={dark} />
     </div>
   );
 }
@@ -223,7 +225,7 @@ export function CheckLocally({ pick }: { pick: ViewingPick }) {
  *  "show more" break, so a long list always ends in a next step. */
 export function ReserveViewingCard({ place, count, compact = false, asItem = false }: { place?: string; count?: number; compact?: boolean; asItem?: boolean }) {
   const title = place ? `See every home in ${place} with a concierge day` : "See the homes worth seeing, with a concierge day";
-  const line = `${count != null ? `${count.toLocaleString("en-GB")} home${count === 1 ? "" : "s"} listed here; w` : "W"}e shortlist, book, check locally and negotiate in Arabic. Paid for the trip, not the deal.`;
+  const line = `${count != null ? `${count.toLocaleString("en-GB")} home${count === 1 ? "" : "s"} listed here; w` : "W"}e shortlist, book, check locally and interpret every word in Arabic. One fixed price, whether you buy or not.`;
   const body = (
     <>
       <div className={s.rvText}>
@@ -280,7 +282,7 @@ export function RemoveListing({ listing, agency = "", label = "Request removal" 
     <details className={s.rmD} id="removal">
       <summary>{label}</summary>
       {state === "done" ? (
-        <p className={s.rmDone} role="status">Thank you. We&apos;ll take it down, usually within two working days, and confirm by email.</p>
+        <p className={s.rmDone} role="status">Thank you. We&apos;ll confirm within one working day and take it down within three working days, usually sooner.</p>
       ) : (
         <form className={s.rmForm} onSubmit={submit} noValidate>
           {!listing && <input name="listing" placeholder="Listing link or ID" aria-label="Listing link or ID" />}

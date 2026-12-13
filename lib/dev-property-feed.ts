@@ -4,18 +4,19 @@
 // front-loaded names, custom labels for product sets, a cache-busting card
 // version and strict CSV escaping.
 //
-// Which homes: every home with a Value Score of 80+ (computed exactly as the
-// Explorer does, gradeOf(statsOf(...))), plus EVERY home in Luxor and Aswan,
-// where we show all we find. The other ~2,750 homes are never in the catalogue.
+// Which homes: READY homes only (Egypt's Consumer Protection Law 181/2018,
+// Art. 15, bars advertising units before a building permit, so off-plan, under
+// construction and unknown status stay out of the ads), with a Value Score of
+// 80+ (computed exactly as the Explorer does, gradeOf(statsOf(...))), plus every
+// READY home in Luxor and Aswan. Everything else is never in the catalogue.
 //
-// Images: the card's numbers sit on one of the home's own listing photos, softly
-// blurred and tinted, using only photos checked to carry no agency logo (or cut
-// so the logo strip is left out: scripts/build-feed-home-tiles.mjs). Homes
-// without checked photos sit on OUR OWN photo of the place, blurred the same way.
+// Images: never an agency photo. The card's numbers sit on OUR OWN photo of the
+// place, softly blurred and tinted (public/dev-property/card-tiles/bg-*.jpg,
+// built by scripts/build-feed-home-tiles.mjs), picked steadily per home so
+// neighbouring cards differ.
 
 import { loadAll } from "@/lib/dev-property-load";
 import { BANDS, PROPERTY_BASE, areaName, gradeOf, keyNumbersOf, listingSlug, listingTitle, rankAll, regionOf, statsOf, type KeyNumber, type Listing } from "@/lib/dev-property";
-import CARD_TILES from "@/lib/dev-property-card-tiles.json";
 
 /** Canonical host with www (the apex redirects; Meta rejects redirecting links). */
 export const FEED_SITE = "https://www.luxorrising.com";
@@ -23,7 +24,7 @@ export const FEED_SITE = "https://www.luxorrising.com";
 export const FEED_PROPERTY_BASE = PROPERTY_BASE;
 const UTM = "utm_source=meta&utm_medium=catalog&utm_campaign=homes";
 /** Bump when the card design changes, so Meta re-downloads every image. */
-export const PROPERTY_CARD_VERSION = 6;
+export const PROPERTY_CARD_VERSION = 7;
 export const MIN_SCORE = 80;
 
 /** Our own photos per place (no agency photos, no Google Maps), 2–3 each so
@@ -60,7 +61,6 @@ function cardKeys(l: Listing): CardKey[] {
   if (l.eurM2) spare.push({ k: "Price per m²", v: money(l.eurM2), sub: "", score: null, tone: "mid", missing: false, plain: true });
   return keys.map((x) => (x.missing && spare.length ? spare.shift()! : x));
 }
-const TILES = CARD_TILES as Record<string, { tiles: string[]; credit: string }>;
 /** The first photo of each place (index and area images). */
 export const PLACE_BG: Record<string, string> = Object.fromEntries(Object.entries(PLACE_BGS).map(([k, v]) => [k, v[0]]));
 /** A steady pick per home (same id, same photo), spread across the place's photos. */
@@ -89,7 +89,7 @@ export type PropertyCard = {
   score: number;
   band: string;
   bg: string;
-  /** The blurred background: the home's own photo (checked, no agency logo) or ours of the place. */
+  /** The blurred background: our own photo of the place (never an agency photo). */
   photo: string;
   rank: number;
   total: number;
@@ -149,6 +149,7 @@ export async function getPropertyFeed(): Promise<PropertyFeedItem[]> {
     const g = gradeOf(statsOf(l, nearby[l.id], !!media[l.id]?.photos?.length));
     const place = placeOf(l);
     const inPlace = place === "Luxor" || place === "Aswan";
+    if (l.status !== "ready") continue; // no ads for homes without a finished building
     if (g.overall < MIN_SCORE && !inPlace) continue;
     if (!l.priceEur || !l.sources?.length) continue;
     const district = areaName(l);
@@ -163,7 +164,7 @@ export async function getPropertyFeed(): Promise<PropertyFeedItem[]> {
       [l.bedrooms ? `${l.bedrooms} bedroom${l.bedrooms === 1 ? "" : "s"}` : null, l.bathrooms ? `${l.bathrooms} bathroom${l.bathrooms === 1 ? "" : "s"}` : null, beach, status ? status.toLowerCase() : null].filter(Boolean).join(", ").replace(/^./, (c) => c.toUpperCase()) + ".",
       `Luxor Rising Value Score ${g.overall}/100 (${g.band}), our own estimate from public data; #${rank} of ${ranked.length.toLocaleString("en-GB")} homes we read.`,
       "Listed by a local agency; we link to the original listing.",
-      "We arrange viewing days: we book, check locally and negotiate in Arabic. Paid for the trip, not the deal.",
+      "We arrange viewing days: we book registered agencies, interpret every conversation in Arabic and check each home with you. The day costs the same whether you buy or not.",
     ]
       .filter((x) => x && x !== ".")
       .join(" ");
@@ -194,7 +195,7 @@ export async function getPropertyFeed(): Promise<PropertyFeedItem[]> {
         score: g.overall,
         band: g.band,
         bg: bgFor(place, l.id),
-        photo: TILES[l.id]?.tiles[0] ?? bgFor(place, l.id).replace("/feed-bg/", "/card-tiles/bg-"),
+        photo: bgFor(place, l.id).replace("/feed-bg/", "/card-tiles/bg-"),
         rank,
         total: ranked.length,
         keys: cardKeys(l),

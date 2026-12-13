@@ -266,7 +266,9 @@ export function enrich(input: RawListing[], rates: Rates, today = new Date("2026
     };
 
     const priceUsd = priceEur * eurUsd;
-    const residency: Listing["residency"] = priceUsd >= 200000 ? 5 : priceUsd >= 100000 ? 3 : priceUsd >= 50000 ? 1 : 0;
+    // Only a finished home can be registered, and only a registered home counts
+    // towards residency: off-plan and under-construction homes get no tier.
+    const residency: Listing["residency"] = r.status !== "ready" ? 0 : priceUsd >= 200000 ? 5 : priceUsd >= 100000 ? 3 : priceUsd >= 50000 ? 1 : 0;
 
     const costs: Listing["costs"] = [
       { label: "Asking price", eur: priceEur, note: `${fmtMoney(r.price, r.currency)} as listed` },
@@ -285,7 +287,7 @@ export function enrich(input: RawListing[], rates: Rates, today = new Date("2026
     if (r.beach === "private") flags.push({ level: "info", text: "\"Private beach\" is the seller's claim. Ask for the beach contract and the walking route." });
     if (delta != null && delta < -0.3) flags.push({ level: "watch", text: "Far below the area level. Could be a real deal, or missing facts: confirm size, floor and title." });
     if (reg.key === "luxor" || reg.key === "aswan") flags.push({ level: "watch", text: reg.law + " Check the plot with your own lawyer." });
-    if (residency > 0) flags.push({ level: "info", text: `Price qualifies for ${residency}-year residency, if paid in foreign currency from abroad.` });
+    if (residency > 0) flags.push({ level: "info", text: `At this price, a ${residency}-year residency is reported to be possible once the home is registered, if paid in foreign currency from abroad (check with a lawyer).` });
 
     const daysListed = r.listedDate ? Math.round((today.getTime() - new Date(r.listedDate).getTime()) / 86400000) : null;
     if (daysListed != null && daysListed > 180) flags.push({ level: "watch", text: `Listed ${Math.round(daysListed / 30)} months ago: room to negotiate, or a reason it hasn't sold.` });

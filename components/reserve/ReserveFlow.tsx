@@ -28,6 +28,7 @@ import { DayBar, homesLabel, useHomes, viewingDays } from "@/components/MyDay";
 import { iconFor, COMPARE_ROWS, type CompareRow } from "@/components/DayConfigurator";
 import DepthCompare from "./DepthCompare";
 import { VIEW_CARD, VIEW_LEAD, VIEW_ROWS, viewIncluded, viewSegments } from "./viewing";
+import ViewingScope from "./ViewingScope";
 import { SIGNATURE_DAYS, SIGNATURE_DAY_HOLDS } from "@/lib/signature-days";
 import { GIFTS, giftsForDays } from "@/components/GiftMarks";
 import {
@@ -536,7 +537,7 @@ export default function ReserveFlow({
   // ── the trust line under each step ──
   const trust: Record<StepKey, ReactNode> = {
     depth: viewing ? (
-      <>Paid for the day, not the deal. We are not estate agents and take no commission, so we can say when not to buy.</>
+      <>A fixed price for the day, the same whether you buy or not. We say when not to buy; you decide, and the licensed agency makes the offer.</>
     ) : (
       <>
         <b className={s.stars}>★★★★★</b> {socialProof}
@@ -994,6 +995,7 @@ export default function ReserveFlow({
           ))}
         </ul>
       )}
+      {viewing && <ViewingScope short />}
       {picks.length === 0 && (
         <div className={`${s.addon} ${s.leave} ${s.addonOn}`}>
           <span className={s.box} aria-hidden>
@@ -1239,6 +1241,7 @@ export default function ReserveFlow({
         Inside your {d.title} {viewing ? "viewing trip" : "day"}
       </span>
       {viewing && <p className={s.insideLead}>{VIEW_LEAD[depth]}</p>}
+      {viewing && <ViewingScope />}
       <p className={s.insideLead}>{d.lead || d.hook}</p>
       <DepthCompare
         key={viewing ? "view" : "day"}
@@ -1263,7 +1266,7 @@ export default function ReserveFlow({
         <h1 className={s.h}>{viewing ? "How much help with your viewings?" : "How deep should your day go?"}</h1>
         <p className={s.lead}>
           {viewing
-            ? "Three depths of the same private trip, door to door: your viewings first, then the place itself. Paid for the day, not the deal. Choose one; you can change it until you pay."
+            ? "Three depths of the same private trip, door to door: your viewings first, then the place itself. A fixed price for the day, the same whether you buy or not; you decide, and the licensed agency makes the offer. Choose one; you can change it until you pay."
             : "Three depths of the same private day, door to door. Choose one; you can change it until you pay."}
         </p>
         {entryStep === "depth" && selection}
@@ -1610,6 +1613,7 @@ export default function ReserveFlow({
                       </li>
                     ))}
                   </ul>
+                  <ViewingScope short />
                 </Fold>
               )}
               <Fold title="What’s included">
@@ -1863,7 +1867,7 @@ export default function ReserveFlow({
               {viewing && (
                 <>
                   <li>
-                    <b>Paid for the day, not the deal</b>: no commission from any seller
+                    <b>A fixed price, whether you buy or not</b>: you decide, the licensed agency makes the offer; we don&apos;t hold your deposit or sign for you
                   </li>
                   <li>
                     <b>An honest view</b>: we tell you when not to buy

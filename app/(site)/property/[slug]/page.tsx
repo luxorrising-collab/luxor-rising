@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import JsonLd from "@/components/JsonLd";
-import { airportOf, areaName, gradeOf, idFromSlug, keyNumbersOf, listingHref, listingSlug, listingTitle, locationOf, projectionOf, PROPERTY_BASE, rankAll, regionOf, selectionOf, statsOf, type Listing } from "@/lib/dev-property";
+import { airportOf, areaName, gradeOf, idFromSlug, keyNumbersOf, listingHref, listingSlug, listingTitle, locationOf, projectionOf, PROPERTY_BASE, rankAll, regionOf, selectionOf, statsOf, growthOf, type Listing } from "@/lib/dev-property";
 import { SHORTLIST_NOTE } from "@/lib/dev-property-content";
 import ValueSlider from "../ValueSlider";
 import PriceHistory from "../PriceHistory";
@@ -13,7 +13,7 @@ import { SiteFooter as FullFooter } from "@/components/FooterServer";
 import { FOOTER_COLUMNS } from "@/components/mainNav";
 import Disclaimer from "../Disclaimer";
 import { loadAll } from "@/lib/dev-property-load";
-import { Grade, Radar, ScoreKey, StatBars } from "../StatSheet";
+import { Grade, Info, Radar, ScoreKey, StatBars } from "../StatSheet";
 import s from "../property.module.css";
 
 // One listing, one page: built to be found (descriptive title, answer-first
@@ -23,6 +23,9 @@ const eur = (v: number) => `€${Math.round(v).toLocaleString("en-GB")}`;
 const pct = (v: number) => `${(Math.max(0, v) * 100).toFixed(1).replace(/\.0$/, "")} %`;
 const dist = (m: number) => (m < 1000 ? `${Math.round(m / 10) * 10} m` : `${(m / 1000).toFixed(1)} km`);
 const cap = (t: string) => t[0].toUpperCase() + t.slice(1);
+// Sources that are portals or classifieds: the advertising agency is named on
+// their page, so we credit the portal as where the home is listed.
+const PORTALS = new Set(["A Place in the Sun", "Rightmove Overseas", "Prian.ru", "HomesOverseas.ru", "immowelt", "Kleinanzeigen", "Domiporta.pl", "nehnutelnosti.sk", "RealityMIX.cz", "Realigro", "Red Sea Listings"]);
 
 async function get(slug: string) {
   const all = await loadAll();
@@ -81,7 +84,11 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 export default async function ListingPage({ params }: { params: Promise<{ slug: string }> }) {
   const d = await get((await params).slug);
   if (!d) notFound();
-  const { l, media, areas, nearby, listings, rank, inSel, total: totalN, prevL, nextL } = d;
+  const { l, media, areas, nearby, listings, rank, inSel, total: totalN, prevL, nextL, fx } = d;
+  // Who published it: an agency, or a portal that names the advertiser itself.
+  const src = l.sources[0];
+  const viaPortal = !!src && PORTALS.has(src.name);
+  const fxDate = fx?.asOf ? new Date(fx.asOf).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }) : l.collectedAt;
   const neighbour = (x: Listing | null, r: number): RankNeighbour =>
     x ? { rank: r, title: `${listingTitle(x)}, ${areaName(x)}`, href: listingHref(x), img: media[x.id]?.photos?.[0]?.file ?? (areas[areaName(x)]?.photos?.[0]?.file ? encodeURI(areas[areaName(x)]!.photos![0].file) : undefined), price: eur(x.priceEur) } : null;
   const m = media[l.id];
@@ -104,13 +111,21 @@ export default async function ListingPage({ params }: { params: Promise<{ slug: 
     .sort((a, b) => Math.abs((a.eurM2 ?? 0) - (l.eurM2 ?? 0)) - Math.abs((b.eurM2 ?? 0) - (l.eurM2 ?? 0)))
     .slice(0, 6);
   const total = l.costs.slice(0, 4).reduce((sum, c) => sum + (c.eur ?? 0), 0);
-  const heroPhotos = photos.length ? photos.map((p) => ({ src: p.file, credit: `Real photo · from the listing on ${p.sourceName}` })) : (area?.photos ?? []).map((p) => ({ src: encodeURI(p.file), credit: `Area photo, not this home · ${areaName(l)}, ${p.author} (${p.license}), Wikimedia Commons` }));
+  const heroPhotos = photos.length ? photos.map((p) => ({ src: p.file, credit: `Photo from the listing on ${p.sourceName}, shown with credit · rights stay with the owner` })) : (area?.photos ?? []).map((p) => ({ src: encodeURI(p.file), credit: `Area photo, not this home · ${areaName(l)}, ${p.author} (${p.license}), Wikimedia Commons` }));
   const air = airportOf(l, near);
   const loc = locationOf(l, near);
   const proj = projectionOf(l, 10);
   // The master summary: four numbers, each with a 5-pip meter (0–100 mapped to pips).
   const pips = (v: number | null) => (v == null ? 0 : Math.max(0, Math.min(5, Math.round(v / 20))));
   const summaryTiles = keyNumbersOf(l);
+  // Method, source and date beside each estimate (UCPD Art. 6; ASA on yield claims).
+  const gPath = growthOf(l);
+  const tileHow: Record<string, string> = {
+    Investment: "Our 0–100 estimate of the home as an investment: net rent 35 %, price against the area 25 %, the area's euro price path 15 %, how many comparable homes there are to resell to 15 %, build risk 10 %. Shown beside the Value Score, not in it.",
+    "Price vs area": l.bench ? `Asking price per m² against the middle of ${l.bench.n} comparable asking prices (${l.bench.scope}), collected ${l.collectedAt}. Asking prices are not sale prices.` : "Too few comparable asking prices nearby to place this home.",
+    "Net rent": `Typical holiday-let income for similar homes (${l.shortLet?.scope ?? "AirROI"}), scaled by bedrooms and view, minus 30 % for platform, management and cleaning, and the compound fee. Real income, occupancy and costs vary.`,
+    Return: `Our middle scenario over 10 years: rent after costs plus an assumed euro price path for the area of about ${(gPath.base * 100).toFixed(1)} % a year (${gPath.scope}), minus buying costs. A scenario, not a forecast.`,
+  };
 
   const facts: [string, string | null][] = [
     ["Type", cap(l.type)],
@@ -153,7 +168,7 @@ export default async function ListingPage({ params }: { params: Promise<{ slug: 
       "What could it be worth in 10 years?",
       `On our euro scenarios for a ${proj.scope} (cautious ${Math.round(proj.low * 100)} %, middle ${Math.round(proj.base * 100)} %, strong ${Math.round(proj.high * 100)} % a year), about ${eur(proj.rows.low.value)}, ${eur(proj.rows.base.value)} or ${eur(proj.rows.high.value)}. With holiday-let income after costs, the middle case returns about ${(proj.rows.base.perYear * 100).toFixed(1)} % a year. Our arithmetic on sourced history, not a forecast.`,
     ],
-    ["Can a foreigner buy it?", `${hrg || reg.key === "marsa-alam" ? "Yes. In Hurghada and the Red Sea tourist areas a 2005 decree treats foreigners like Egyptians after a security approval, and you may resell straight away; across Egypt the law allows two homes per foreigner." : `Yes, under the general rules (Law 230/1996): up to two homes for living in, no resale for five years, no farmland, and nothing in areas classed as historical, which matters around ${reg.name}'s monuments.`} You must pay in foreign currency sent from abroad through a licensed bank.${l.residency ? ` At this price the purchase is reported to qualify for a ${l.residency}-year residency (Decree 977/2023; no official text found, so confirm).` : ""} Use an independent lawyer to check the title.`],
+    ["Can a foreigner buy it?", `${hrg || reg.key === "marsa-alam" ? "Yes. In Hurghada and the Red Sea tourist areas a 2005 decree treats foreigners like Egyptians after a security approval, and you may resell straight away; across Egypt the law allows two homes per foreigner." : `Yes, under the general rules (Law 230/1996): up to two homes for living in, no resale for five years, no farmland, and nothing in areas classed as historical, which matters around ${reg.name}'s monuments.`} You must pay in foreign currency sent from abroad through a licensed bank.${l.residency ? ` At this price, paid in foreign currency, the purchase is reported to qualify for a ${l.residency}-year residency once the home is registered; off-plan homes and homes held only under a court "signature validity" judgment don't count until registration (Decree 977/2023; no official text found, so confirm).` : ""} Use an independent lawyer to check the title.`],
     [`How have prices in ${areaName(l)} moved?`, (() => { const c = seriesForArea(l.area); const ps = [...c.points].sort((x, y) => x.year - y.year); const t = trendOf(ps); const a = ps[0], b = ps[ps.length - 1]; return c.points.length < 2 ? INSIGHTS[l.area]?.now.text ?? `No reliable price series exists for ${areaName(l)}.` : t ? `${c.area ? c.name : "Hurghada town (no series for this area alone)"}: about ${eur(a.eurM2)}/m² in ${a.year} and ${eur(b.eurM2)} in ${b.year}, ${t.rate >= 0 ? "+" : "−"}${Math.abs(t.rate * 100).toFixed(1)} % a year in euros. ${INSIGHTS[l.area]?.now.text ?? COAST_NOW} Past prices do not predict future ones.` : "We have no price history for this area."; })()],
     ["Can I let it to holiday guests?", "Yes, with a licence: since Decree 209/2025 a home offered to tourists needs a Touristic Eligibility Certificate, applied for online. Rent is taxed in Egypt even if you live abroad (half is knocked off for costs first), and the compound may have its own rules, so ask."],
     ["What will it cost a year to own?", `The compound fee${l.maintenanceFee ? ` (listed at ${l.maintenanceFee.currency} ${l.maintenanceFee.amount.toLocaleString("en-GB")} per ${l.maintenanceFee.per})` : ", which the listing does not give"}, utilities, insurance and a yearly property tax on second homes of 10 % of the officially assessed rental value. Ask for the last three years' bills in writing.`],
@@ -237,11 +252,12 @@ export default async function ListingPage({ params }: { params: Promise<{ slug: 
               {l.eurM2 && <span>{eur(l.eurM2)}/m²</span>}
               {l.currency !== "EUR" && <small>listed {l.currency} {Math.round(l.price).toLocaleString("en-GB")}</small>}
             </p>
+            <p className={s.lpPriceNote}>Asking price set by the {viaPortal ? "advertiser" : "agency"}, not verified{l.currency !== "EUR" ? <>; euros at the mid-market rate of {fxDate}, for guidance only</> : null}. Buying costs are extra.</p>
             <p className={s.lpSummary}>{summary(l)}</p>
             <div className={s.lpSeeIt}>
               <p className={s.lpSeeItT}>See it in person before you decide</p>
               <p>
-                Photos and a listing only go so far. The way to judge this home is to stand in it at the hour you would live there and to meet the seller or agent face to face. We arrange it: we book the viewing, set up the meeting with the seller or agent (and the compound manager where it helps), check the building locally beforehand and come with you. We are paid for the trip, not the deal.
+                Photos and a listing only go so far. The way to judge this home is to stand in it at the hour you would live there and to meet the seller or agent face to face. We arrange it: we book the viewing with the agency, set up the meeting (and the compound manager where it helps), check the building locally beforehand and come with you, interpreting every word. You decide; the licensed agency makes the offer. The day costs the same whether you buy or not.
               </p>
             </div>
           </div>
@@ -257,14 +273,14 @@ export default async function ListingPage({ params }: { params: Promise<{ slug: 
             <ul className={s.lgSum} aria-label="Key numbers">
               {summaryTiles.map((x) => (
                 <li key={x.k} className={s[`lgSum_${x.tone}`]}>
-                  <span className={s.lgSumK}>{x.k}</span>
+                  <span className={s.lgSumK}>{x.k}<Info label={`How ${x.k} is worked out`} est>{tileHow[x.k]}</Info></span>
                   <b>{x.v}</b>
                   <small>{x.sub}</small>
                   <span className={s.lgPips} aria-hidden>{Array.from({ length: 5 }, (_, i) => <i key={i} className={i < pips(x.score) ? s.lgPipOn : ""} />)}</span>
                 </li>
               ))}
             </ul>
-            <p className={s.lgNote}>Ten readings mixed into one number; investment and return are our estimates, kept out of it. A reading, not advice.</p>
+            <p className={s.lgNote}>Ten readings mixed into one number; investment and return are our estimates, kept out of it. A reading, not advice. <a href={`${PROPERTY_BASE}#how-we-rank`}>How we rank homes</a></p>
             <div className={s.lgBtns}>
               <AddToViewing pick={{ id: l.id, title: `${listingTitle(l)}, ${areaName(l)}`, href: listingHref(l), area: areaName(l), priceEur: l.priceEur, img: heroPhotos[0]?.src }} size="lg" />
               <BookViewing pick={{ id: l.id, title: `${listingTitle(l)}, ${areaName(l)}`, href: listingHref(l), area: areaName(l), priceEur: l.priceEur, img: heroPhotos[0]?.src }} label="Reserve a viewing trip →" />
@@ -439,8 +455,8 @@ export default async function ListingPage({ params }: { params: Promise<{ slug: 
         )}
 
         <div className={s.lpFoot}>
-          <p>Facts from {l.sources.map((x, i) => <span key={x.url}>{i ? ", " : ""}<a href={x.url} target="_blank" rel="noopener noreferrer nofollow">{x.name}</a></span>)}, checked {l.collectedAt}. Prices converted to euros at the day&apos;s mid-market rate. We take nothing from sellers. {SHORTLIST_NOTE}</p>
-          <div className={s.rmLine}>Listed by {l.sources[0]?.name ?? "the agency"}{photos.length ? <> · Photos © {photos[0].sourceName}</> : null} · <RemoveListing listing={l.sources[0]?.url ?? l.id} /></div>
+          <p>Facts from {l.sources.map((x, i) => <span key={x.url}>{i ? ", " : ""}<a href={x.url} target="_blank" rel="noopener noreferrer nofollow">{x.name}</a></span>)}, checked {l.collectedAt}. Asking prices, converted to euros at the mid-market rate of {fxDate}. {SHORTLIST_NOTE}</p>
+          <div className={s.rmLine}>{viaPortal ? <>Listed at {src!.name} (the advertiser is named there)</> : <>Listed by {src?.name ?? "the agency"}</>}{photos.length ? <> · Photos: {viaPortal ? `via ${photos[0].sourceName}` : photos[0].sourceName}</> : null} · Rights holder? <RemoveListing listing={src?.url ?? l.id} /></div>
         </div>
         <ViewingBar />
       </article>

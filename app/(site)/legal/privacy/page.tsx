@@ -30,7 +30,7 @@ export default function PrivacyPage() {
           <h1 className="display" style={{ margin: ".3rem 0 .5rem" }}>
             Privacy Policy
           </h1>
-          <p className={styles.updated}>Last updated 18 November 2026</p>
+          <p className={styles.updated}>Last updated 13 December 2026</p>
 
           <p className={styles.lead}>
             We collect only what we need to arrange your trip and run the site, we
@@ -86,6 +86,16 @@ export default function PrivacyPage() {
               at any time.
             </li>
             <li>
+              <strong>Property enquiries and removal requests</strong> — your name,
+              email, the homes you ask about or want removed, and your message.
+            </li>
+            <li>
+              <strong>Information from public sources</strong> — our property pages
+              show listing information that estate agencies, developers and property
+              portals published openly: the home&apos;s details, photos, the
+              agency&apos;s name and a link to the original listing.
+            </li>
+            <li>
               <strong>Usage &amp; marketing data</strong> — only if you consent:
               analytics and advertising identifiers, as described in the{" "}
               <Link href="/legal/cookies">Cookie Policy</Link>.
@@ -99,8 +109,11 @@ export default function PrivacyPage() {
               our contract with you.
             </li>
             <li>
-              <strong>To answer enquiries and provide support</strong> — our
-              legitimate interest in responding to you.
+              <strong>To answer enquiries and arrange the viewing days or
+              experiences you ask about</strong> — steps you ask us to take before a
+              contract, and then performance of that contract (Art. 6(1)(b) GDPR);
+              for general questions and support, our legitimate interest in
+              responding to you.
             </li>
             <li>
               <strong>To take payment, charge an authorised balance and prevent
@@ -117,6 +130,33 @@ export default function PrivacyPage() {
               withdraw at any time.
             </li>
           </ul>
+
+          <h2>Property listings and agency details</h2>
+          <p>
+            Our property search shows the name of the agency that published each
+            home and a link to its original listing.{" "}
+            <strong>We don&apos;t show or keep individual agents&apos; names, personal
+            phone numbers or email addresses</strong>; if any appear by mistake, we
+            delete them as soon as we notice. We collect only from sources whose
+            robots.txt allows it. We use this information because we have a
+            legitimate interest in giving buyers a clear, comparable view of the
+            market (Art. 6(1)(f) GDPR). Because we don&apos;t collect it from you, we
+            give you this notice publicly (Art. 14(5)(b) GDPR).{" "}
+            <strong>You can object at any time</strong>, or ask us to remove your
+            data, through the &ldquo;Request removal&rdquo; link on any listing or at{" "}
+            <a href="mailto:luxor.rising.com@gmail.com">luxor.rising.com@gmail.com</a>.
+            We do so within three working days and add you to a do-not-list so it
+            isn&apos;t added again.
+          </p>
+
+          <h2>Removal requests</h2>
+          <p>
+            When you ask us to remove a listing, a photo or your data, we use your
+            name, email and request to handle it, to reply, and to keep a record that
+            we did so (Art. 6(1)(c) and (f) GDPR). We keep that record, and the
+            do-not-list entry that stops a listing coming back, for{" "}
+            <strong>3 years</strong>.
+          </p>
 
           <h2>Who we share it with</h2>
           <p>
@@ -170,6 +210,9 @@ export default function PrivacyPage() {
             deleted or anonymised. A card stored by Stripe for an automatic balance is
             no longer used by us once that balance is settled or the booking ends.
             Marketing data is kept until you withdraw consent or it expires.
+            Property enquiries that don&apos;t lead to a booking are kept for{" "}
+            <strong>24 months</strong> after our last contact; removal-request
+            records for 3 years, as above.
           </p>
 
           <h2>Your rights</h2>

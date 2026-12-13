@@ -5,7 +5,7 @@ import Image from "next/image";
 import cd from "@/app/(site)/concierge-day/ConciergeDayPage.module.css";
 import MapView from "./MapView";
 import { BANDS, COAST, gradeOf, listingHref, OUTSIDE_SCORE, PROPERTY_BASE, regionOf, STAT_HOW, STAT_WEIGHTS, statsOf, type AreaPack, type Listing, type Media, type Nearby } from "@/lib/dev-property";
-import { Grade, Info, StatBars } from "./StatSheet";
+import { EST_KEYS, Grade, Info, StatBars } from "./StatSheet";
 import MiniMap from "./MiniMap";
 import { Icon, iconFor } from "./Icons";
 import ValueSlider from "./ValueSlider";
@@ -14,6 +14,7 @@ import { CHART_SERIES, COAST_HISTORY, COAST_NOW, INSIGHTS, seriesForArea, trendO
 import PriceHistory from "./PriceHistory";
 import PlaceGuidePanel from "./PlaceGuide";
 import Disclaimer from "./Disclaimer";
+import HowWeRank from "./HowWeRank";
 import { BUYER_FAQ, FAQ_CHECKED } from "@/lib/dev-property-faq";
 import { AddToViewing, ConciergePitch, RemoveListing, ReserveViewingCard, ViewingBar } from "./ViewingUI";
 import { Freshness } from "./Freshness";
@@ -70,7 +71,7 @@ const CHIPS: { id: string; label: string; test: (l: Listing) => boolean }[] = [
   { id: "plan", label: "Payment plan", test: (l) => !!l.paymentPlan && (l.paymentPlan.years ?? 0) > 0 },
   { id: "furnished", label: "Furnished", test: (l) => l.furnished === "furnished" },
   { id: "under50", label: "Under €50k", test: (l) => l.priceEur < 50000 },
-  { id: "residency", label: "Gets you residency", test: (l) => l.residency >= 3 },
+  { id: "residency", label: "Residency-level price", test: (l) => l.residency >= 3 },
   { id: "below", label: "Cheaper than the area", test: (l) => l.delta != null && l.delta < -0.05 },
 ];
 
@@ -215,6 +216,25 @@ export default function Explorer({ initial, agg, fx, media: media0 = {}, areas =
   const [limit, setLimit] = useState(24);
   const [view, setView] = useState<"list" | "map">("list");
   const [showAll, setShowAll] = useState(false);
+  // "How we rank homes": opened from beside Sort, the Top 100 heading, or #how-we-rank
+  const [rankOpen, setRankOpen] = useState(false);
+  const openRank = () => {
+    setRankOpen(true);
+    requestAnimationFrame(() => document.getElementById("how-we-rank")?.scrollIntoView({ behavior: "smooth", block: "start" }));
+  };
+  useEffect(() => {
+    const onHash = () => {
+      if (window.location.hash !== "#how-we-rank") return;
+      setRankOpen(true);
+      requestAnimationFrame(() => document.getElementById("how-we-rank")?.scrollIntoView({ behavior: "smooth", block: "start" }));
+    };
+    const id = requestAnimationFrame(onHash);
+    window.addEventListener("hashchange", onHash);
+    return () => {
+      cancelAnimationFrame(id);
+      window.removeEventListener("hashchange", onHash);
+    };
+  }, []);
 
   useEffect(() => {
     const qs = new URLSearchParams(window.location.search);
@@ -453,7 +473,8 @@ export default function Explorer({ initial, agg, fx, media: media0 = {}, areas =
                   <br />
                   <b>Bands:</b> {BANDS.map((b, i) => `${b.name} ${b.min ? `${b.min}${i === 0 ? "+" : `–${BANDS[i - 1].min - 1}`}` : "under 60"}`).join(" · ")}. A full gold ring that glows means Superb.
                   <br />
-                  The scale is set so the 10th-best home on the coast reads about 90 and the 100th about 80. Missing data counts against a home. Open any home to see each reading.
+                  The scale is set so the 10th-best home on the coast reads about 90 and the 100th about 80. Missing data counts against a home. Open any home to see each reading. The score is calculated the same way for every home.{" "}
+                  <button type="button" className={s.linkBtn} onClick={openRank}>How we rank homes</button>
                 </Info>
               </p>
               <div className={s.gradePick}>
@@ -483,7 +504,7 @@ export default function Explorer({ initial, agg, fx, media: media0 = {}, areas =
                   return (
                     <li key={key}>
                       <span className={s.mustL}>
-                        <b>{label}{OUTSIDE_SCORE.has(key) && <em className={s.estTag}>est.</em>}<Info label={`How ${label} is worked out`}><b>{label}</b>, {weightTxt(key)} {STAT_HOW[key]}</Info></b>
+                        <b>{label}{OUTSIDE_SCORE.has(key) && <em className={s.estTag}>est.</em>}<Info label={`How ${label} is worked out`} est={EST_KEYS.has(key)}><b>{label}</b>, {weightTxt(key)} {STAT_HOW[key]}</Info></b>
                         <small>{hint}</small>
                       </span>
                       <span className={s.lvl} role="group" aria-label={label}>
@@ -581,7 +602,11 @@ export default function Explorer({ initial, agg, fx, media: media0 = {}, areas =
                   <option value="newest">Newest listed</option>
                 </select>
               </label>
+              <button type="button" className={`${s.linkBtn} ${s.rankLink}`} onClick={() => (rankOpen ? setRankOpen(false) : openRank())} aria-expanded={rankOpen} aria-controls="how-we-rank">
+                How we rank
+              </button>
             </div>
+            {rankOpen && <HowWeRank total={total} sources={sources.size} onClose={() => setRankOpen(false)} />}
 
             {total === 0 && <p className={s.empty}>The listings are still being collected. Refresh in a few minutes.</p>}
             {pending && (
@@ -602,7 +627,7 @@ export default function Explorer({ initial, agg, fx, media: media0 = {}, areas =
                   <header className={s.groupHead}>
                     <p className={s.eyebrow}>★ Luxor Rising Selection</p>
                     <h2 id="sel-h" className={s.groupT}>The ten we would see first</h2>
-                    <p className={s.groupLede}>From our Top 100 by Value Score, the ten with real photos, sound data and one per compound.</p>
+                    <p className={s.groupLede}>From our Top 100 by Value Score, the ten with real photos, sound data and one per compound. <button type="button" className={s.linkBtn} onClick={openRank}>How we rank homes</button></p>
                   </header>
                   <ol className={s.list}>
                     {selList.map((l) => (
@@ -616,7 +641,7 @@ export default function Explorer({ initial, agg, fx, media: media0 = {}, areas =
                   <header className={s.groupHead}>
                     <p className={s.eyebrow}>Top 100</p>
                     <h2 id="top-h" className={s.groupT}>The rest of our Top 100</h2>
-                    <p className={s.groupLede}>Ranked by Luxor Rising Value Score, highest first. Filter or sort to search all {total.toLocaleString("en-GB")} homes.</p>
+                    <p className={s.groupLede}>Ranked by Luxor Rising Value Score, highest first, calculated the same way for every home. <button type="button" className={s.linkBtn} onClick={openRank}>How we rank homes</button>. Filter or sort to search all {total.toLocaleString("en-GB")} homes.</p>
                   </header>
                   <ol className={s.list}>
                     {topRest.slice(0, limit).map((l) => (
@@ -781,7 +806,7 @@ export default function Explorer({ initial, agg, fx, media: media0 = {}, areas =
               <li><strong>Visitors keep coming.</strong> 19 million tourists in 2025 and a target of 30 million by 2031; Red Sea hotels about 70 % full in 2026.</li>
               <li><strong>Winter sun, close to Europe.</strong> About 3,500 hours of sun a year in Hurghada, a sea of 22 °C in January, four hours from Vienna.</li>
               <li><strong>A life for a fraction of the cost.</strong> Rents and meals cost a fraction of Bratislava or Vienna (Numbeo, small samples).</li>
-              <li><strong>Residency with the purchase.</strong> About USD 50k, 100k and 200k purchases link to 1, 3 and 5 years of residency (Decree 977 of 2023; sources differ, check with a lawyer).</li>
+              <li><strong>Residency with the purchase.</strong> About USD 50k, 100k and 200k purchases, paid in foreign currency, link to 1, 3 and 5 years of residency, but only once the home is registered: off-plan homes and homes held under a court &ldquo;signature validity&rdquo; judgment don&apos;t count until then (Decree 977 of 2023; sources differ, check with a lawyer).</li>
             </ul>
           </div>
           <div className={s.panel}>
@@ -1119,7 +1144,7 @@ function Card({ l, open, onOpen, saved, onSave }: { l: Listing; open: boolean; o
     l.floor != null ? `Floor ${l.floor}${l.floorsTotal ? `/${l.floorsTotal}` : ""}` : "",
     l.view ? `${l.view[0].toUpperCase() + l.view.slice(1)} view` : "",
     l.furnished ? (l.furnished === "partly" ? "Partly furnished" : l.furnished[0].toUpperCase() + l.furnished.slice(1)) : "",
-    l.residency > 0 ? `Residency ${l.residency} yr` : "",
+    l.residency > 0 ? `Residency ${l.residency} yr once registered` : "",
   ].filter(Boolean);
   const known = stats.filter((x) => x.value != null && x.key !== "data");
   const strong = known.filter((x) => x.value! >= 75).sort((p, q) => q.value! - p.value!).slice(0, 2).map((x) => x.label.toLowerCase());

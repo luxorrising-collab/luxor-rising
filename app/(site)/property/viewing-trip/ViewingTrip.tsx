@@ -7,6 +7,7 @@ import { PROPERTY_BASE } from "@/lib/dev-property";
 import { PROJECT, SHORTLIST_NOTE, TRIP_PROMISE, TRIP_TIERS } from "@/lib/dev-property-content";
 import { PROJECT_PICK } from "../ProjectShow";
 import s from "../property.module.css";
+import ViewingScope from "@/components/reserve/ViewingScope";
 
 // The viewing trip: the homes from the viewing list, how many days they need,
 // and the three depths we already sell (Adventure, Original, Signature),
@@ -113,12 +114,13 @@ export default function ViewingTrip({ volumeDiscount, groupSupplement }: { volum
               </form>
             )}
             <ul className={s.vtWhy}>
-              <li>No commission from sellers, ever</li>
+              <li>A fixed price for the day, the same whether you buy or not</li>
               <li>We tell you when not to buy</li>
               <li>Free cancellation up to 48 hours before</li>
             </ul>
           </div>
-          <p className={s.note}>{SHORTLIST_NOTE} We are not a licensed estate agent or lawyer; for title checks we work with independent lawyers you instruct.</p>
+          <ViewingScope />
+          <p className={s.note}>{SHORTLIST_NOTE} We are not currently a registered estate agent or broker, nor lawyers; for title checks we introduce independent licensed lawyers you instruct.</p>
         </aside>
       </section>
     </div>

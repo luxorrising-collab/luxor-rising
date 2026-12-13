@@ -2,10 +2,11 @@
 // homes to view (the property search keeps them in this browser). Nothing
 // writes that list on the live site, so there none of this shows.
 //
-// Wording rules: we are not a licensed estate agent or lawyer; independent
-// experts are introduced and their own fees, if instructed, are agreed with
-// them; translation and negotiation start at Original; paid for the day, not
-// the deal.
+// Wording rules: we are not estate agents, brokers or lawyers (Egypt's broker
+// register, Decision 578/2025): a fixed-price day, the same whether you buy or
+// not; we interpret every conversation, price talks included, and the licensed
+// agency makes the offer; independent experts are introduced and their own
+// fees, if instructed, are agreed with them. Scope text: VIEWING_DAY.
 
 import type { CompareRow } from "@/lib/compare-rows";
 import type { HomePick } from "@/components/MyDay";
@@ -21,16 +22,16 @@ export const VIEW_CARD: Record<DepthKey, string[]> = {
   ],
   original: [
     "Everything in Adventure",
-    "We negotiate in Arabic, often for a better price",
+    "Every conversation interpreted in Arabic, price talks included",
     "Our local contacts on each building",
     "An honest view, and when not to buy",
   ],
   signature: [
     "Everything in Original",
+    "A written data analysis of your shortlist: price vs market, risks, rent scenarios (est.)",
     "A lawyer on the title & an engineer on the build, before you sign",
-    "Off-market homes & plots, asked for you",
-    "For special occasions & business trips: we make the introductions",
-    "Signature gifts to keep, and the life lived: Luxor, Aswan & the sea",
+    "Your purchase planned like a project: timeline, papers, who does what",
+    "A rental plan: pricing, listing & channels to grow your income (est.)",
   ],
 };
 
@@ -39,9 +40,9 @@ export const VIEW_LEAD: Record<DepthKey, string> = {
   adventure:
     "Your viewings booked and confirmed before you fly, a private car between the homes and your concierge beside you at each one, with notes on every home after the trip so you can compare. Translation is arranged locally if you need it.",
   original:
-    "Everything in Adventure, with translation in Arabic and help to negotiate the price and the terms, our local contacts on each building (managers, neighbours, how it really runs) and an honest view: if a home is not worth buying, we say so.",
+    "Everything in Adventure, with every conversation interpreted in Arabic, price talks included (you decide; the licensed agency makes the offer), our market data on each home, our local contacts on each building (managers, neighbours, how it really runs) and an honest view: if a home is not worth buying, we say so.",
   signature:
-    "Everything in Original, with independent experts on your side: a lawyer to explain the title and the registration, an engineer to look over the build. We ask after off-market homes and plots for you, and between viewings you live the place: the best of Luxor, Aswan and the sea. Made for special occasions and for business trips: we make the introductions and brief you on how business is done in Egypt.",
+    "Everything in Original, with our European team's business-consulting and data-analysis experience on your side. Before you fly we analyse your shortlist with modern research and machine-learning tools, every figure reviewed by a person; after the trip you get a written report on each home: price against the area, the risks we found, rent and resale scenarios (est., not investment advice). If you go ahead, we plan the purchase like a project: a timeline, a document checklist, and meetings with your lawyer, the agency, the developer and the bank, every word interpreted. You decide; the licensed agency makes the offer. A lawyer explains the title and an engineer looks over the build, and for a home you mean to let, a rental plan for pricing, listing and channels (est.). We ask after off-market homes and plots, and between viewings you live the place: Luxor, Aswan and the sea. For special occasions and business trips, we make the introductions.",
 };
 
 /** Rows that lead the side-by-side comparison when the trip holds homes. */
@@ -86,8 +87,8 @@ export const VIEW_ROWS: CompareRow[] = [
     "By message",
     "✓ Video viewings and updates",
   ],
-  ["Translation in Arabic", "Arranged locally, paid locally", "✓", "✓"],
-  ["Help to negotiate the price and the terms", "–", "✓", "✓"],
+  ["Interpreting in Arabic at every viewing, price talks included", "Arranged locally, paid locally", "✓", "✓"],
+  ["Our market data for your price talks: €/m², how the area compares, estimated rent", "–", "✓", "✓"],
   [
     "Our local contacts: managers, neighbours, how a building really runs",
     "–",
@@ -95,6 +96,19 @@ export const VIEW_ROWS: CompareRow[] = [
     "✓",
   ],
   ["An honest view, and when not to buy", "✓", "✓", "✓"],
+  [
+    "Data analysis of each home: €/m² vs the area, risks, rent and resale scenarios (est.)",
+    "–",
+    "Key numbers",
+    "✓ Written report, reviewed by our analyst",
+  ],
+  [
+    "Your purchase planned like a project: timeline, document checklist, meetings with lawyer, agency, developer and bank",
+    "–",
+    "–",
+    "✓ Until the keys",
+  ],
+  ["A rental plan: pricing, listing and channels to grow rental income (est.)", "–", "–", "✓"],
   [
     "Independent experts: a lawyer for the title and registration, an engineer for the build",
     "–",
@@ -127,7 +141,7 @@ export const VIEW_ROWS: CompareRow[] = [
     "Insider access, the Nile under sail, the desert",
   ],
   [
-    "Paid for the day, not the deal: no commission from any seller",
+    "A fixed price for the day, the same whether you buy or not",
     "✓",
     "✓",
     "✓",
@@ -154,8 +168,8 @@ export function viewIncluded(
   if (k === "adventure") return base;
   const original = [
     {
-      title: "Translation in Arabic & help to negotiate",
-      desc: "the price and the terms, on the spot",
+      title: "Interpreting in Arabic, price talks included",
+      desc: "with our market data on each home; you decide, the licensed agency makes the offer",
     },
     {
       title: "Our local contacts & an honest view",

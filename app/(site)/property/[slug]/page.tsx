@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import JsonLd from "@/components/JsonLd";
-import { airportOf, areaName, gradeOf, idFromSlug, keyNumbersOf, listingHref, listingSlug, listingTitle, locationOf, projectionOf, PROPERTY_BASE, rankAll, regionOf, selectionOf, statsOf, growthOf, type Listing } from "@/lib/dev-property";
+import { airportOf, positionOf, streetStartNear, areaName, gradeOf, idFromSlug, keyNumbersOf, listingHref, listingSlug, listingTitle, locationOf, projectionOf, PROPERTY_BASE, rankAll, regionOf, selectionOf, statsOf, growthOf, type Listing } from "@/lib/dev-property";
 import { SHORTLIST_NOTE } from "@/lib/dev-property-content";
 import ValueSlider from "../ValueSlider";
 import PriceHistory from "../PriceHistory";
@@ -15,6 +15,30 @@ import Disclaimer from "../Disclaimer";
 import { loadAll } from "@/lib/dev-property-load";
 import { Grade, Info, Radar, ScoreKey, StatBars } from "../StatSheet";
 import s from "../property.module.css";
+import MapHero, { type Exp, type StreetPick } from "../MapHero";
+import { Freshness } from "../Freshness";
+import { areaPool, bearing, photosFor, placeFor, streetOk, svStreetAt, SV_FROM_SHOP } from "@/lib/property-visuals";
+import { readFileSync, existsSync } from "node:fs";
+import path from "node:path";
+
+// Experiences near each place, shown under "Show more" in the gallery.
+const NEARBY_EXP: Record<string, string[]> = {
+  Luxor: ["karnak-at-dawn", "luxor-temple", "valley-of-the-kings", "medinet-habu", "hatshepsut-temple", "felucca-sunset-sail"],
+  Aswan: ["philae-temple-aswan", "nubian-village-aswan-boat", "unfinished-obelisk-nubian-museum", "elephantine-island-satet-aswan", "tombs-of-the-nobles-aswan-st-simeon"],
+  "Marsa Alam": ["el-quseir-wadi-el-gemal", "private-desert-safari"],
+  Hurghada: ["hurghada-to-luxor-crossing", "private-desert-safari", "desert-astronomy-night"],
+};
+const RED_SEA = new Set(["El Gouna", "Sahl Hasheesh", "Makadi Bay", "Soma Bay"]);
+function expsFor(place: string): Exp[] {
+  const list = NEARBY_EXP[place] ?? (RED_SEA.has(place) ? NEARBY_EXP.Hurghada : []);
+  return list.flatMap((slug) => {
+    const file = path.join(process.cwd(), "content", "experiences", slug, "index.mdoc");
+    const img = `/images/cards/tile/${slug}.jpg`;
+    if (!existsSync(file) || !existsSync(path.join(process.cwd(), "public", img))) return [];
+    const m = readFileSync(file, "utf8").match(/^name:\s*"?(.+?)"?\s*$/m);
+    return m ? [{ slug, name: m[1], img }] : [];
+  });
+}
 
 // One listing, one page: built to be found (descriptive title, answer-first
 // summary, facts table, FAQ, schema.org RealEstateListing) and read at a glance.
@@ -38,7 +62,11 @@ async function get(slug: string) {
   // the homes either side in the ranking, for the ‹ › stepper
   const prevL = rank > 1 ? ranked[rank - 2].l : null;
   const nextL = rank < ranked.length ? ranked[rank].l : null;
-  return { l, rank, inSel, total: ranked.length, prevL, nextL, ...all };
+  // How long the top 10 % by Value Score have been on the market (from each
+  // listing's own listed date), for the freshness strip. Only with enough dates.
+  const top = ranked.slice(0, Math.ceil(ranked.length * 0.1)).map((r) => r.l.daysListed).filter((n): n is number => n != null && n >= 0).sort((a, b) => a - b);
+  const topAge = top.length >= 20 ? { median: top[Math.floor(top.length / 2)], n: top.length } : null;
+  return { l, rank, inSel, total: ranked.length, prevL, nextL, topAge, ...all };
 }
 
 function headline(l: Listing) {
@@ -84,7 +112,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 export default async function ListingPage({ params }: { params: Promise<{ slug: string }> }) {
   const d = await get((await params).slug);
   if (!d) notFound();
-  const { l, media, areas, nearby, listings, rank, inSel, total: totalN, prevL, nextL, fx } = d;
+  const { l, media, areas, nearby, listings, rank, inSel, total: totalN, prevL, nextL, fx, topAge, updatedAt } = d;
   // Who published it: an agency, or a portal that names the advertiser itself.
   const src = l.sources[0];
   const viaPortal = !!src && PORTALS.has(src.name);
@@ -112,6 +140,12 @@ export default async function ListingPage({ params }: { params: Promise<{ slug: 
     .slice(0, 6);
   const total = l.costs.slice(0, 4).reduce((sum, c) => sum + (c.eur ?? 0), 0);
   const heroPhotos = photos.length ? photos.map((p) => ({ src: p.file, credit: `Photo from the listing on ${p.sourceName}, shown with credit · rights stay with the owner` })) : (area?.photos ?? []).map((p) => ({ src: encodeURI(p.file), credit: `Area photo, not this home · ${areaName(l)}, ${p.author} (${p.license}), Wikimedia Commons` }));
+  // Gallery without agency photos: map pin, Street View, area photos (credited).
+  const vPos = positionOf(l, near);
+  // Street View only where we have seen a street (never a flat's or hotel's interior); otherwise the satellite view.
+  const vStart = vPos?.exact && streetOk(areaName(l)) && SV_FROM_SHOP.has(l.id) ? streetStartNear(vPos) : null;
+  const vStreet: StreetPick = vPos && streetOk(areaName(l)) ? (vStart ? { lat: vStart.lat, lng: vStart.lng, heading: bearing(vStart, vPos), facing: true } : svStreetAt(vPos) ? { lat: vPos.lat, lng: vPos.lng, heading: 0, facing: false } : null) : null;
+  const vPhotos = photosFor(l.id, areaPool(areaName(l), area?.photos ?? []), 14);
   const air = airportOf(l, near);
   const loc = locationOf(l, near);
   const proj = projectionOf(l, 10);
@@ -221,27 +255,7 @@ export default async function ListingPage({ params }: { params: Promise<{ slug: 
           <Link href={PROPERTY_BASE}>Property for sale in Egypt</Link> <span>›</span> <Link href={area?.slug ? `${PROPERTY_BASE}/area/${area.slug}` : `${PROPERTY_BASE}?area=${encodeURIComponent(l.area)}`}>{areaName(l)}</Link> <span>›</span> <span aria-current="page">{listingTitle(l)}</span>
         </nav>
 
-        <div className={s.lpGallery}>
-          {!photos.length && lat && lng ? (
-            <>
-              {/* No photos from the listing: show the real place from above (Google Maps embed, not copied) */}
-              <figure className={`${s.lpMain} ${s.lpSat}`}>
-                <iframe title={`Satellite view of ${areaName(l)}`} src={`https://www.google.com/maps/embed?pb=!1m10!1m8!1m3!1d${exact ? 450 : 1600}!2d${lng}!3d${lat}!3m2!1i1024!2i768!4f13.1!5e1!3m2!1sen!2seg`} loading="lazy" referrerPolicy="no-referrer-when-downgrade" />
-                <figcaption className={s.thumbNote}>Satellite view · Google Maps · {exact ? "the compound" : "the area, no address given"}, not a photo of this home</figcaption>
-              </figure>
-              {heroPhotos.slice(0, 4).map((p) => (
-                <figure key={p.src} className={s.lpSmall} style={{ backgroundImage: `url('${p.src}')` }} title={p.credit} />
-              ))}
-            </>
-          ) : (
-            heroPhotos.slice(0, 5).map((p, i) => (
-              <figure key={p.src} className={i === 0 ? s.lpMain : s.lpSmall} style={{ backgroundImage: `url('${p.src}')` }}>
-                {i === 0 && <figcaption className={s.thumbNote}>{p.credit}</figcaption>}
-              </figure>
-            ))
-          )}
-        </div>
-        {!photos.length && heroPhotos.length > 0 && <p className={`${s.note} ${s.lpGalNote}`}>Small pictures: {areaName(l)} area photos from Wikimedia Commons (by {[...new Set((area?.photos ?? []).slice(0, 4).map((p) => `${p.author} (${p.license})`))].join(", ")}), not this home.</p>}
+        <MapHero pos={vPos} street={vStreet} photos={vPhotos} exps={expsFor(placeFor(areaName(l)))} agency={src?.url ? { name: src.name, url: src.url } : null} area={areaName(l)} title={listingTitle(l)} />
 
         <header className={s.lpHead}>
           <div className={s.lpTitleBox}>
@@ -253,6 +267,13 @@ export default async function ListingPage({ params }: { params: Promise<{ slug: 
               {l.currency !== "EUR" && <small>listed {l.currency} {Math.round(l.price).toLocaleString("en-GB")}</small>}
             </p>
             <p className={s.lpPriceNote}>Asking price set by the {viaPortal ? "advertiser" : "agency"}, not verified{l.currency !== "EUR" ? <>; euros at the mid-market rate of {fxDate}, for guidance only</> : null}. Buying costs are extra.</p>
+            <div className={s.lpFresh}>
+              <Freshness updatedAt={updatedAt} className={s.lpFreshRow} />
+              <p className={s.lpFreshNote}>
+                {l.daysListed != null && l.daysListed >= 0 ? <>On the market <b>{l.daysListed === 0 ? "since today" : `${l.daysListed.toLocaleString("en-GB")} day${l.daysListed === 1 ? "" : "s"}`}</b>. </> : null}
+                {topAge ? <>Homes in our top 10 % have been listed a median of <b>{topAge.median} days</b>; listings change between our checks, so we look again every three days.</> : <>Listings change between our checks; we look again every three days.</>}
+              </p>
+            </div>
             <p className={s.lpSummary}>{summary(l)}</p>
             <div className={s.lpSeeIt}>
               <p className={s.lpSeeItT}>See it in person before you decide</p>

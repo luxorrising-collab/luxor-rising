@@ -459,6 +459,19 @@ export function setPois(p: Poi[]) {
     }
   }
 }
+/** A shop or café on a street near the home (25–260 m), where Street View can
+ *  start and look towards the home. Null when there is none. */
+export function streetStartNear(p: { lat: number; lng: number }): Poi | null {
+  const types = new Set(["supermarket", "convenience", "pharmacy", "restaurant", "cafe", "clinic"]);
+  let best: Poi | null = null, bestM = 260;
+  const cy = Math.floor(p.lat * 100), cx = Math.floor(p.lng * 100);
+  for (let dy = -1; dy <= 1; dy++) for (let dx = -1; dx <= 1; dx++) for (const x of DAILY.get(`${cy + dy}:${cx + dx}`) ?? []) {
+    if (!types.has(x.type)) continue;
+    const m = km(p, x) * 1000;
+    if (m > 25 && m < bestM) { best = x; bestM = m; }
+  }
+  return best;
+}
 /** Nearest everyday place of the given types within about 3 km, in metres. */
 function nearestM(p: { lat: number; lng: number }, types: string[]) {
   let best: number | null = null;

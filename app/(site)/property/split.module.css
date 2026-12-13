@@ -1,0 +1,66 @@
+/* Pictures without agency photos: area photo, map pin, Street View. Brand palette from globals. */
+.split { position: absolute; inset: 0; display: grid; grid-template-columns: 2fr 1fr; grid-template-rows: 1fr 1fr; gap: 3px; background: var(--color-paper); }
+.main { grid-row: 1 / -1; }
+.tile { position: relative; overflow: hidden; background: #e6dccb; min-height: 0; }
+.img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+.tile iframe { position: absolute; left: 0; width: 100%; border: 0; }
+/* Crop Google's own top panels; logo and attribution stay visible at the bottom. */
+.map iframe { top: -44px; height: calc(100% + 44px); }
+.street iframe { top: -58px; height: calc(100% + 58px); }
+.still iframe { pointer-events: none; }
+.lab { position: absolute; left: .5rem; top: .5rem; z-index: 2; font-size: .56rem; letter-spacing: .2em; text-transform: uppercase; color: var(--color-paper); background: rgba(26, 18, 11, .62); padding: .22rem .5rem; border-radius: 1px; pointer-events: none; }
+.credit { position: absolute; left: 0; right: 0; bottom: 0; z-index: 2; padding: 1.6rem .6rem .45rem; font-size: .56rem; line-height: 1.45; letter-spacing: .02em; color: rgba(253, 250, 243, .9); background: linear-gradient(180deg, transparent, rgba(20, 12, 6, .66)); pointer-events: none; }
+.credit b { display: block; font-weight: 500; font-size: .54rem; letter-spacing: .22em; text-transform: uppercase; color: var(--color-gold); margin-bottom: .1rem; }
+
+/* Our pin over the map (the map is centred on the home), with a soft pulse */
+.pin { position: absolute; left: 50%; top: calc(50% - 22px); z-index: 2; width: 22px; height: 22px; margin: -22px 0 0 -11px; pointer-events: none; }
+.pin i { position: absolute; inset: 0; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); background: var(--color-gold); border: 2px solid var(--color-ink); box-shadow: 0 4px 10px rgba(20, 12, 6, .45); }
+.pin i::after { content: ""; position: absolute; inset: 5px; border-radius: 50%; background: var(--color-ink); }
+.pin::before { content: ""; position: absolute; left: 50%; top: 100%; width: 34px; height: 34px; margin: -17px 0 0 -17px; border-radius: 50%; border: 2px solid var(--color-gold); opacity: 0; animation: pulse 2.6s ease-out infinite; }
+@keyframes pulse { 0% { transform: scale(.3); opacity: .9; } 100% { transform: scale(1.6); opacity: 0; } }
+.halo { position: absolute; left: 50%; top: calc(50% - 22px); z-index: 2; width: 46%; aspect-ratio: 1; transform: translate(-50%, -50%); border-radius: 50%; border: 2px solid var(--color-gold); background: rgba(201, 160, 99, .18); pointer-events: none; }
+/* Thin gold corner brackets on the map, nothing more */
+.corners { position: absolute; inset: 7px; z-index: 2; pointer-events: none;
+  background:
+    linear-gradient(var(--color-gold), var(--color-gold)) left top / 12px 1.5px no-repeat,
+    linear-gradient(var(--color-gold), var(--color-gold)) left top / 1.5px 12px no-repeat,
+    linear-gradient(var(--color-gold), var(--color-gold)) right top / 12px 1.5px no-repeat,
+    linear-gradient(var(--color-gold), var(--color-gold)) right top / 1.5px 12px no-repeat,
+    linear-gradient(var(--color-gold), var(--color-gold)) left bottom / 12px 1.5px no-repeat,
+    linear-gradient(var(--color-gold), var(--color-gold)) left bottom / 1.5px 12px no-repeat,
+    linear-gradient(var(--color-gold), var(--color-gold)) right bottom / 12px 1.5px no-repeat,
+    linear-gradient(var(--color-gold), var(--color-gold)) right bottom / 1.5px 12px no-repeat; }
+@media (prefers-reduced-motion: reduce) { .pin::before { animation: none; opacity: .5; transform: scale(1); } }
+
+/* Product page: map hero, Street View and an area photo; strip below; Show more */
+.hero { display: grid; grid-template-columns: 2fr 1fr; grid-template-rows: 1fr 1fr; gap: .4rem; height: clamp(300px, 40vw, 460px); border-radius: 4px; overflow: hidden; }
+.hero > :first-child { grid-row: 1 / -1; }
+.hero .map iframe, .hero .street iframe { pointer-events: auto; }
+.strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: .4rem; height: clamp(110px, 13vw, 170px); margin-top: .4rem; border-radius: 4px; overflow: hidden; }
+.more { margin-top: .4rem; }
+.moreGrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: .4rem; }
+.moreGrid .tile { aspect-ratio: 4 / 3; border-radius: 3px; }
+.moreHead { font-size: .62rem; letter-spacing: .2em; text-transform: uppercase; color: rgba(42, 28, 16, .62); margin: 1rem 0 .45rem; }
+.exp { position: relative; display: block; aspect-ratio: 4 / 3; border-radius: 3px; overflow: hidden; background: #e6dccb; color: var(--color-paper); text-decoration: none; }
+.exp span { position: absolute; left: 0; right: 0; bottom: 0; z-index: 2; padding: 1.6rem .6rem .5rem; font-family: var(--font-display); font-size: .98rem; line-height: 1.2; background: linear-gradient(180deg, transparent, rgba(20, 12, 6, .72)); }
+.exp span small { display: block; font-family: inherit; font-size: .56rem; letter-spacing: .2em; text-transform: uppercase; color: var(--color-gold); margin-bottom: .15rem; }
+.agency { display: flex; flex-direction: column; justify-content: center; gap: .4rem; aspect-ratio: 4 / 3; border-radius: 3px; padding: 1rem; background: var(--color-ink); color: var(--color-paper); text-decoration: none; }
+.agency b { font-family: var(--font-display); font-weight: 400; font-size: 1.15rem; line-height: 1.2; }
+.agency small { font-size: .7rem; color: rgba(253, 250, 243, .7); }
+.agency i { font-style: normal; color: var(--color-gold); font-size: .78rem; letter-spacing: .08em; }
+.moreBtn { display: inline-flex; align-items: center; gap: .4rem; margin-top: .55rem; padding: .5rem .95rem; font: inherit; font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; background: transparent; color: var(--color-ink); border: 1px solid rgba(58, 40, 24, .3); border-radius: 2px; cursor: pointer; }
+.moreBtn:hover { border-color: var(--color-gold); }
+.note { font-size: .74rem; color: rgba(42, 28, 16, .62); margin: .5rem 0 0; }
+
+@media (max-width: 640px) {
+  .hero { grid-template-columns: 1fr 1fr; grid-template-rows: 2fr 1fr; height: 400px; }
+  .hero > :first-child { grid-row: auto; grid-column: 1 / -1; }
+  .moreGrid { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* Narrow picture column (cards beside the filters): photo on top, map and Street View below */
+.wrap { position: absolute; inset: 0; container-type: size; }
+@container (max-width: 340px) {
+  .split { grid-template-columns: 1fr 1fr; grid-template-rows: 1.6fr 1fr; }
+  .main { grid-row: auto; grid-column: 1 / -1; }
+}

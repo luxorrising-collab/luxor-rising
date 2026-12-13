@@ -4,7 +4,7 @@ import { createContext, Fragment, useCallback, useContext, useEffect, useMemo, u
 import Image from "next/image";
 import cd from "@/app/(site)/concierge-day/ConciergeDayPage.module.css";
 import MapView from "./MapView";
-import { BANDS, COAST, gradeOf, listingHref, OUTSIDE_SCORE, PROPERTY_BASE, regionOf, STAT_HOW, STAT_WEIGHTS, statsOf, type AreaPack, type Listing, type Media, type Nearby } from "@/lib/dev-property";
+import { BANDS, COAST, gradeOf, listingHref, OUTSIDE_SCORE, positionOf, PROPERTY_BASE, regionOf, STAT_HOW, STAT_WEIGHTS, statsOf, type AreaPack, type Listing, type Media, type Nearby } from "@/lib/dev-property";
 import { EST_KEYS, Grade, Info, StatBars } from "./StatSheet";
 import MiniMap from "./MiniMap";
 import { Icon, iconFor } from "./Icons";
@@ -18,6 +18,8 @@ import HowWeRank from "./HowWeRank";
 import { BUYER_FAQ, FAQ_CHECKED } from "@/lib/dev-property-faq";
 import { AddToViewing, ConciergePitch, RemoveListing, ReserveViewingCard, ViewingBar } from "./ViewingUI";
 import { Freshness } from "./Freshness";
+import SplitMedia, { useMediaParam } from "./SplitMedia";
+import { areaPool, photosFor, streetOk, svStreetAt } from "@/lib/property-visuals";
 import { LIFE, MARKET_STRIP, OUTLOOK, PLACES, SHORTLIST_NOTE, TRIP_PROMISE, WHY_NOW, WHY_NOW_CAVEAT } from "@/lib/dev-property-content";
 
 import s from "./property.module.css";
@@ -627,7 +629,7 @@ export default function Explorer({ initial, agg, fx, media: media0 = {}, areas =
                   <header className={s.groupHead}>
                     <p className={s.eyebrow}>★ Luxor Rising Selection</p>
                     <h2 id="sel-h" className={s.groupT}>The ten we would see first</h2>
-                    <p className={s.groupLede}>From our Top 100 by Value Score, the ten with real photos, sound data and one per compound. <button type="button" className={s.linkBtn} onClick={openRank}>How we rank homes</button></p>
+                    <p className={s.groupLede}>From our Top 100 by Value Score, the ten with photos at the source, sound data and one per compound. <button type="button" className={s.linkBtn} onClick={openRank}>How we rank homes</button></p>
                   </header>
                   <ol className={s.list}>
                     {selList.map((l) => (
@@ -899,7 +901,7 @@ export default function Explorer({ initial, agg, fx, media: media0 = {}, areas =
           </div>
           <ul className={s.methodList}>
             <li><strong>A personal shortlist from public listings.</strong> Price, size, rooms, area and compound, each with a link to where it was published. {SHORTLIST_NOTE}</li>
-            <li><strong>Every photo says what it is.</strong> &ldquo;Real photo&rdquo; means it comes from the home&apos;s own listing, named on the picture. &ldquo;Area photo&rdquo; shows the neighbourhood, not the home (ours or Wikimedia Commons, credited). Our Luxor project is shown in concept visualisations made with AI, labelled as such.</li>
+            <li><strong>Every picture says what it is.</strong> &ldquo;Area photo&rdquo; shows the neighbourhood, not the home (ours or Wikimedia Commons, credited); maps, satellite and Street View are Google embeds. The home&apos;s own photos are on the agency&apos;s listing, linked from each home. Our Luxor project is shown in concept visualisations made with AI, labelled as such.</li>
             <li><strong>Euros at today&apos;s rate.</strong> Every price is converted at the day&apos;s mid-market rate{fx.asOf ? ` (${fx.asOf.slice(5, 16)})` : ""}, so a listing in pounds, dollars or crowns compares fairly.</li>
             <li><strong>Asking, not sold.</strong> Egypt publishes no sold prices. Our area level is the middle asking price per m² of comparable listings, shown with how many we found.</li>
             <li><strong>Holiday-let returns from measured data.</strong> AirROI&apos;s Hurghada data (1,470 listings, 12 months to Oct 2026): 35.9 % of nights booked, a typical one-bedroom earning about EGP 135k a year, the average listing EGP 291k. Scaled by size and view, then 30 % running costs and the compound fee come off.</li>
@@ -1121,12 +1123,15 @@ function Row({ l, rank, score, saved, onSave }: { l: Listing; rank?: number; sco
 function Card({ l, open, onOpen, saved, onSave }: { l: Listing; open: boolean; onOpen: () => void; saved: boolean; onSave: () => void }) {
   const x = useContext(X);
   const photos = x.media[l.id]?.photos ?? [];
-  const [ix, setIx] = useState(0);
-  const img = photos.length ? { src: photos[ix % photos.length].file, label: `Real photo · from the listing on ${photos[ix % photos.length].sourceName}` } : imageOf(l, x);
   const rank = x.ranks?.[l.id];
   const inSel = x.sel?.has(l.id);
   const near = x.nearby[l.id];
   const area = x.areas[areaKey(l)];
+  // No agency photos on the card: area photos (credited), the map pin and Street View.
+  const vPos = positionOf(l, near);
+  const vPhotos = photosFor(l.id, areaPool(areaKey(l), (area ?? x.areas["Hurghada"])?.photos ?? []), 3);
+  const vLayout = useMediaParam();
+  const img = vPhotos[0] ? { src: vPhotos[0].src } : imageOf(l, x);
   const g = gmaps(l, near);
   const dossier = photos.length > 0 || !!near;
   const stats = statsOf(l, near, photos.length > 0);
@@ -1154,18 +1159,13 @@ function Card({ l, open, onOpen, saved, onSave }: { l: Listing; open: boolean; o
 
   return (
     <li className={`${s.card} ${open ? s.cardOpen : ""}`} id={`l-${l.id}`}>
-      <div className={s.cardTop}>
-        <div className={s.thumb} style={{ backgroundImage: `url('${img.src}')` }}>
-          <span className={s.thumbNote}>{img.label}</span>
+      <div className={`${s.cardTop} ${s.splitTop}`}>
+        <div className={`${s.thumb} ${s.splitThumb}`}>
+          <SplitMedia photos={vPhotos} pos={vPos} street={streetOk(areaKey(l)) ? (vPos && svStreetAt(vPos) ? true : "sat") : false} title={titleOf(l)} layout={vLayout} />
+          <a className={s.splitLink} href={listingHref(l)} aria-label={`Open ${titleOf(l)}`} />
           {inSel ? <span className={s.selBadge}>★ Selection</span> : rank && rank <= 100 ? <span className={s.dossier}>Top 100 · #{rank}</span> : dossier ? <span className={s.dossier}>Full dossier</span> : null}
-          {photos.length > 1 && (
-            <>
-              <button className={`${s.gal} ${s.galL}`} onClick={() => setIx((i) => (i + photos.length - 1) % photos.length)} aria-label="Previous photo">‹</button>
-              <button className={`${s.gal} ${s.galR}`} onClick={() => setIx((i) => (i + 1) % photos.length)} aria-label="Next photo">›</button>
-              <span className={s.galN}>{(ix % photos.length) + 1}/{photos.length}</span>
-            </>
-          )}
-          <span className={s.cardGrade}><Grade letter={grade.letter} overall={grade.overall} size="md" /></span>
+          <span className={`${s.cardGrade} ${s.splitGrade}`}><Grade letter={grade.letter} overall={grade.overall} size="md" /></span>
+          {risk > 0 && <span className={`${s.flagTag} ${s.splitFlag}`}>{risk} thing{risk > 1 ? "s" : ""} to check</span>}
         </div>
         <div className={s.cardBody}>
           <div className={s.cardHead}>
@@ -1209,10 +1209,8 @@ function Card({ l, open, onOpen, saved, onSave }: { l: Listing; open: boolean; o
           <p className={s.readout}>
             <span className={s.readoutG}>Value Score {grade.overall} · {grade.band}</span>{rank ? <span className={s.readoutR}>#{rank.toLocaleString("en-GB")} of {x.ranks ? Object.keys(x.ranks).length.toLocaleString("en-GB") : ""}</span> : null} {summary}
           </p>
-
-          <div className={s.cardFoot}>
-            {risk > 0 && <span className={s.flagTag}>{risk} thing{risk > 1 ? "s" : ""} to check</span>}
-            <span className={s.grow} />
+          {/* Actions at the foot of the facts column; the picture fills the full card height beside them */}
+          <div className={`${s.cardFoot} ${s.splitFoot}`}>
             <button className={s.linkBtn} onClick={onOpen} aria-expanded={open}>{open ? "Hide numbers" : "Numbers"}</button>
             <AddToViewing pick={{ id: l.id, title: `${titleOf(l)}, ${areaKey(l)}`, href: listingHref(l), area: areaKey(l), priceEur: l.priceEur, img: img.src }} size="sm" />
             <a className={s.viewBtn} href={listingHref(l)}>View home →</a>

@@ -1835,3 +1835,7 @@ button.vsCol:hover { border-color: var(--color-gold); transform: translateY(-1px
 @container splitthumb (max-width: 340px) {
   .flagTag.splitFlag { right: .5rem; }
 }
+
+/* Hero: brand line as the big display, the keyword H1 as its subtitle */
+.page .heroSlogan { font-family: var(--font-display); font-weight: 500; font-size: clamp(2.3rem, 5.4vw, 4.3rem); line-height: 1.06; letter-spacing: -.005em; color: #fff; margin: .6rem 0 0; text-shadow: 0 2px 36px rgba(0, 0, 0, .45); text-wrap: balance; }
+.page h1.heroH1 { font-family: var(--font-body, inherit); font-size: .72rem; font-weight: 500; line-height: 1.7; letter-spacing: .28em; text-transform: uppercase; color: var(--color-gold-soft); margin: 0; text-shadow: none; max-width: 56rem; text-wrap: balance; }

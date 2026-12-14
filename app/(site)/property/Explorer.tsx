@@ -348,15 +348,16 @@ export default function Explorer({ initial, agg, fx, media: media0 = {}, areas =
       <section className={cd.phero}>
         <div className={cd.pheroBgs}>
           <div className={s.heroKb}>
-            <Image src="/images/rooftop-sunrise-red-sea-town_IMG_20250921_071224.jpg" alt="Sunrise over Hurghada and the Red Sea from a rooftop" fill priority sizes="100vw" />
+            <Image src="/images/property-hero-rooftop-chair-sunrise.jpg" alt="A chair on a rooftop terrace in Hurghada at sunrise, looking over the town to the Red Sea" fill priority sizes="100vw" style={{ objectPosition: "72% 50%" }} />
           </div>
         </div>
         <div className={cd.pheroScrim} style={{ opacity: 0.8 }} />
         <div className={`wrap ${cd.pheroContent}`}>
-          <span className="eyebrow">Property for sale in Egypt · Hurghada · El Gouna · Marsa Alam · Luxor · Aswan</span>
-          <h1 className="display">Property for sale in Egypt: Hurghada, Marsa Alam, Luxor &amp; Aswan</h1>
+          {/* The keyword H1 sits in the eyebrow slot (eyebrow style); the brand line is the big display. */}
+          <h1 className={`eyebrow ${s.heroH1}`}>Property for sale in Egypt: apartments &amp; villas in Hurghada, El Gouna, Sahl Hasheesh, Marsa Alam, Luxor &amp; Aswan</h1>
+          <p className={`display ${s.heroSlogan}`}>Arrive somewhere your real self returns to.</p>
           <div className={cd.oneline}>
-            {total.toLocaleString("en-GB")} apartments and villas for sale on the Red Sea and by the Nile from {sources.size} agencies and portals, priced in euros and scored for value. Plus our own homes by the Nile in Luxor.
+            {total.toLocaleString("en-GB")} apartments and villas for sale in Egypt, on the Red Sea and by the Nile, from {sources.size} sources in one search. Asking prices in euros, every home rated with our Value Score, a Top 100 to start from and viewing days with your own concierge to live the place you might call home.
           </div>
           <form
             className={`${s.search} ${s.heroSearch}`}
@@ -390,7 +391,7 @@ export default function Explorer({ initial, agg, fx, media: media0 = {}, areas =
           <div className={s.heroLinks}>
             <a href="#results" className="btn btn-primary btn-lg">See our Top 100 homes →</a>
             <a href={VIEW_CHECKOUT} className="btn btn-ghost btn-lg">Book a viewing day →</a>
-            <p className={s.heroCta}>Show me the best homes the area has to offer: leave it to our concierge.</p>
+            <p className={s.heroCta}>Leave the shortlist to our concierge: we show you the homes worth seeing.</p>
           </div>
           <div className={cd.heroFacts}>
             <div className={cd.f}><b>{total.toLocaleString("en-GB")}</b><span>Homes for sale</span></div>

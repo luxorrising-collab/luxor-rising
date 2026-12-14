@@ -5,6 +5,7 @@
 // and carried into the viewing-trip page.
 
 import { useSyncExternalStore } from "react";
+import { trackCartChange } from "./analytics";
 
 export type ViewingPick = { id: string; title: string; href: string; area: string; priceEur: number | null; img?: string };
 
@@ -44,14 +45,29 @@ function subscribe(cb: () => void) {
   };
 }
 
+// add_to_cart / remove_from_cart (and Meta AddToCart), as the experiences basket
+// sends them, tagged "property". The id matches the Meta catalogue row
+// ("home-<listing id>"); no price, since a home's asking price is not basket value.
+function trackViewingChange(action: "add" | "remove", p: ViewingPick) {
+  trackCartChange({ action, item: { item_id: `home-${p.id}`, item_name: p.title, item_category: "property" }, listName: "Viewing day" });
+}
+
 export function useViewing() {
   const picks = useSyncExternalStore(subscribe, read, () => EMPTY);
   const has = (id: string) => picks.some((p) => p.id === id);
   const add = (p: ViewingPick) => {
     const cur = read();
-    if (!cur.some((x) => x.id === p.id)) write([...cur, p], p);
+    if (cur.some((x) => x.id === p.id)) return;
+    write([...cur, p], p);
+    trackViewingChange("add", p);
   };
-  const remove = (id: string) => write(read().filter((p) => p.id !== id));
+  const remove = (id: string) => {
+    const cur = read();
+    const gone = cur.find((p) => p.id === id);
+    if (!gone) return;
+    write(cur.filter((p) => p.id !== id));
+    trackViewingChange("remove", gone);
+  };
   const toggle = (p: ViewingPick) => (read().some((x) => x.id === p.id) ? remove(p.id) : add(p));
   const clear = () => write([]);
   return { picks, has, add, remove, toggle, clear };

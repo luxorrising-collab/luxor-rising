@@ -5,11 +5,13 @@ import { SiteFooter as FullFooter } from "@/components/FooterServer";
 import { FOOTER_COLUMNS } from "@/components/mainNav";
 import JsonLd from "@/components/JsonLd";
 import ArticleTemplate from "@/components/ArticleTemplate";
+import ArticleMarket from "@/components/ArticleMarket";
 import { reader } from "@/lib/keystatic-reader";
 import { ARTICLE_CATEGORY_LABELS, ARTICLE_AUTHORS } from "@/lib/article-labels";
 import { dydExpHref, buildConciergeDayCards } from "@/lib/experience-cards";
 import { articleTags } from "@/lib/article-tags";
 import { ORIGINAL_DAY_RATE } from "@/lib/pricing-math";
+import { experienceFrom } from "@/lib/experience-cards";
 
 async function getEntry(slug: string) {
   const entry = await reader.collections.articles.read(slug, { resolveLinkedFiles: true });
@@ -71,7 +73,19 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
   // (on the local dev server they open, so a draft can be read before publishing).
   if (!entry || (entry.draft && !previewDrafts)) notFound();
 
-  const author = ARTICLE_AUTHORS[entry.author] ?? { name: entry.author, bio: "" };
+  const baseAuthor = ARTICLE_AUTHORS[entry.author] ?? { name: entry.author, bio: "" };
+  // Property-buying guides sell the viewing day (Reality Hunting), from the Adventure day.
+  const isProperty = entry.category === "property";
+  const viewingFrom = experienceFrom("reality-hunting").price;
+  // Property-buying guides are checked against the law and our listing data, not by an Egyptologist.
+  const author =
+    entry.category === "property" && entry.author === "Luxor Rising"
+      ? {
+          ...baseAuthor,
+          role: "Property research",
+          bio: "Written by our team between Hurghada and Luxor, from our own listing data, Egyptian law and official sources, checked before we publish and refreshed as the market moves. General information, not legal or investment advice.",
+        }
+      : baseAuthor;
   const categoryLabel = ARTICLE_CATEGORY_LABELS[entry.category] ?? entry.category;
   const fmt = (d: string) =>
     new Date(d).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
@@ -254,8 +268,15 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
           .filter((g): g is { image: string; alt: string } => Boolean(g.image))
           .map((g) => ({ src: g.image, alt: g.alt || "" }))}
         keyTakeaways={entry.keyTakeaways ? [...entry.keyTakeaways] : undefined}
+        market={entry.liveMarket ? <ArticleMarket region={entry.liveMarket} /> : undefined}
         bookCard={entry.bookCard ?? undefined}
-        fromPrice={ORIGINAL_DAY_RATE}
+        fromPrice={isProperty ? viewingFrom : ORIGINAL_DAY_RATE}
+        bookTrust={isProperty ? "Private car & driver included · Free cancellation until 48 hours before" : undefined}
+        sticky={
+          isProperty
+            ? { name: "Plan a viewing day", meta: `Hurghada & Luxor · from €${viewingFrom} a day · your own concierge`, href: "/experiences/reality-hunting", label: "See the day →" }
+            : undefined
+        }
         visit={entry.visit ?? undefined}
         relatedExperiences={relatedExperiences}
         dayCards={dayCards}

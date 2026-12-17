@@ -1014,3 +1014,114 @@
   font-size: 0.76rem;
   color: var(--color-gold-deep);
 }
+
+/* Tables in the article body: a quiet card, a small-caps header, the row's
+   name in the first column, sources set smaller. On a phone each row stacks
+   into a card and every cell shows its column name. */
+.tableWrap {
+  margin: 1.8rem 0 2.2rem;
+  overflow-x: auto;
+  border: 1px solid var(--color-line);
+  border-radius: 14px;
+  background: var(--color-paper, #fff);
+  box-shadow: 0 14px 30px -26px rgba(42, 28, 16, 0.45);
+}
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.94rem;
+  line-height: 1.45;
+  font-variant-numeric: tabular-nums;
+}
+.table thead th {
+  text-align: left;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-gold-deep);
+  background: var(--color-cream);
+  padding: 0.8rem 1rem;
+  border-bottom: 1px solid var(--color-gold-soft, var(--color-line));
+  white-space: nowrap;
+}
+.table tbody td {
+  padding: 0.85rem 1rem;
+  vertical-align: top;
+  border-top: 1px solid var(--color-line);
+  color: var(--color-ink);
+}
+.table tbody tr:first-child td {
+  border-top: 0;
+}
+.table tbody tr:nth-child(even) td {
+  background: rgba(176, 141, 87, 0.045);
+}
+.table tbody td:first-child {
+  font-weight: 600;
+  min-width: 9rem;
+}
+.table td strong {
+  font-weight: 700;
+}
+.table a {
+  color: var(--color-gold-deep);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.table .tdSrc {
+  font-size: 0.78rem;
+  color: var(--color-muted);
+  min-width: 7rem;
+}
+@media (max-width: 640px) {
+  .tableWrap {
+    overflow: visible;
+    border: 0;
+    background: none;
+    box-shadow: none;
+  }
+  .table,
+  .table tbody,
+  .table tr,
+  .table td {
+    display: block;
+    width: 100%;
+  }
+  .table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+  }
+  .table tbody tr {
+    margin: 0 0 0.75rem;
+    padding: 0.85rem 1rem 0.6rem;
+    border: 1px solid var(--color-line);
+    border-radius: 12px;
+    background: var(--color-paper, #fff);
+  }
+  .table tbody tr:nth-child(even) td {
+    background: none;
+  }
+  .table tbody td {
+    border: 0;
+    padding: 0.25rem 0;
+  }
+  .table tbody td:first-child {
+    font-size: 1.02rem;
+    padding-bottom: 0.4rem;
+    min-width: 0;
+  }
+  .table tbody td:not(:first-child)[data-label]::before {
+    content: attr(data-label);
+    display: block;
+    font-size: 0.66rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--color-gold-deep);
+    margin-bottom: 0.1rem;
+  }
+}

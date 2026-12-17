@@ -27,15 +27,15 @@ export default function MapHero({ pos, street, photos, exps, agency, area }: { p
   return (
     <div>
       <div className={v.hero}>
-        {pos ? <MapTile pos={pos} show still={false} /> : <PhotoTile p={hero ?? undefined} alt={`${area} area`} />}
+        {pos ? <MapTile pos={pos} show still={false} /> : <PhotoTile p={hero ?? undefined} alt={`${area} area`} eager />}
         {pos && street ? (
           <StreetTile lat={street.lat} lng={street.lng} heading={street.heading} show still={false} label={street.facing ? "Street View · facing the home" : "Street View · the street"} />
         ) : pos ? (
           <MapTile pos={pos} show still={false} sat label={pos.exact ? "Satellite · the compound" : "Satellite · the area"} />
         ) : (
-          <PhotoTile p={side1 ?? undefined} alt={`${area} area`} />
+          <PhotoTile p={side1 ?? undefined} alt={`${area} area`} eager />
         )}
-        <PhotoTile p={side2} alt={`${area} area`} />
+        <PhotoTile p={side2} alt={`${area} area`} eager />
       </div>
       <div className={v.strip}>
         {strip.map((p, i) => <PhotoTile key={i} p={p} alt={`${area} area`} />)}

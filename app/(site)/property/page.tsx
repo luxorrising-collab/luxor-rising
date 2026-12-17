@@ -25,7 +25,7 @@ export async function generateMetadata(): Promise<Metadata> {
     alternates: { canonical: PROPERTY_BASE },
     openGraph: { title, type: "website", images: [{ url: "/api/og/property?kind=index", width: 1200, height: 630, alt: "Homes for sale in Egypt, read and scored for value by Luxor Rising" }] },
     twitter: { card: "summary_large_image", title, images: ["/api/og/property?kind=index"] },
-    icons: { apple: [{ url: "/dev-property/share/apple-icon-180.png", sizes: "180x180" }, { url: "/dev-property/share/apple-icon-512.png", sizes: "512x512" }] },
+    icons: { icon: [{ url: "/icon.png", sizes: "64x64", type: "image/png" }], apple: [{ url: "/dev-property/share/apple-icon-180.png", sizes: "180x180" }, { url: "/dev-property/share/apple-icon-512.png", sizes: "512x512" }] },
   };
 }
 
@@ -103,7 +103,7 @@ export default async function PropertyPrototype() {
         "@id": SITE + PROPERTY_BASE,
         name: "Property for sale in Hurghada, Marsa Alam, Luxor and Aswan, Egypt, compared in euros",
         about: REGION_ORDER.map((k) => ({ "@type": "Place", name: REGIONS[k].name, geo: { "@type": "GeoCoordinates", latitude: REGIONS[k].centre.lat, longitude: REGIONS[k].centre.lng }, address: { "@type": "PostalAddress", addressLocality: REGIONS[k].name, addressRegion: k === "luxor" ? "Luxor Governorate" : k === "aswan" ? "Aswan Governorate" : "Red Sea Governorate", addressCountry: "EG" } })),
-        dateModified: "2026-12-11",
+        dateModified: updatedAt.slice(0, 10),
       },
       {
         "@type": "Dataset",

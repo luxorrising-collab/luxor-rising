@@ -7,11 +7,12 @@ import { pinMap, streetEmbed, type Pos, type VPhoto } from "@/lib/property-visua
 import v from "./split.module.css";
 
 /** One plain <img> (not the image optimiser), falling back to a local copy if the remote one fails. */
-export function AreaImg({ p, alt = "" }: { p: VPhoto; alt?: string }) {
+export function AreaImg({ p, alt = "", eager = false }: { p: VPhoto; alt?: string; eager?: boolean }) {
   const [src, setSrc] = useState(p.src);
+  // Above the fold (the detail page's hero) load at once and first; elsewhere lazily.
   return (
     // eslint-disable-next-line @next/next/no-img-element
-    <img className={v.img} src={src} alt={alt} loading="lazy" decoding="async" referrerPolicy="no-referrer" onError={() => p.local && src !== p.local && setSrc(p.local)} />
+    <img className={v.img} src={src} alt={alt} loading={eager ? "eager" : "lazy"} fetchPriority={eager ? "high" : undefined} decoding="async" referrerPolicy="no-referrer" onError={() => p.local && src !== p.local && setSrc(p.local)} />
   );
 }
 
@@ -56,12 +57,12 @@ export function StreetTile({ lat, lng, heading = 0, show, label = "Street View �
   );
 }
 
-export function PhotoTile({ p, label = "Area", alt }: { p?: VPhoto; label?: string | false; alt?: string }) {
+export function PhotoTile({ p, label = "Area", alt, eager = false }: { p?: VPhoto; label?: string | false; alt?: string; eager?: boolean }) {
   // "Area · Corniche, Luxor": say what the photo shows when we know it.
   const text = label === "Area" && p?.place ? `Area · ${p.place}` : label;
   return (
     <div className={v.tile}>
-      {p && <AreaImg p={p} alt={p.place ? `${p.place}${alt ? `: ${alt}` : ""}` : alt} />}
+      {p && <AreaImg p={p} eager={eager} alt={p.place ? `${p.place}${alt ? `: ${alt}` : ""}` : alt} />}
       {text && <span className={v.lab}>{text}</span>}
     </div>
   );

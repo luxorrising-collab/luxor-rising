@@ -94,7 +94,7 @@ export const REAL_BY_EXPERIENCE: Record<string, RealClip[]> = {
   "hatshepsut-temple": [R.dawnBalloons, R.tombsRoad],
   "deir-el-medina": [R.tombsRoad, R.villagePalms],
   "horse-ride-luxor-west-bank": [R.rooftopSunset, R.villagePalms, R.bikeVillage, R.villageDrive],
-  "reality-hunting": [R.bikeVillage, R.busyStreet, R.villagePalms, R.villageDrive],
+  "reality-hunting": [R.rooftopTerrace, R.hurghadaSunrise, R.redSeaBeach, R.rooftopSunset],
   "private-desert-safari": desert,
   "desert-astronomy-night": [R.nightTerrace, R.desertHills],
   "camel-bedouin-breakfast": [R.desertHills, R.redSeaSunrise],

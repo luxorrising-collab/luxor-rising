@@ -19,6 +19,7 @@ import MapHero, { type Exp, type StreetPick } from "../MapHero";
 import { Freshness } from "../Freshness";
 import { areaPool, bearing, photosFor, placeFor, streetOk, svStreetAt, SV_FROM_SHOP } from "@/lib/property-visuals";
 import { readFileSync, existsSync } from "node:fs";
+import { preconnect } from "react-dom";
 import path from "node:path";
 
 // Experiences near each place, shown under "Show more" in the gallery.
@@ -80,8 +81,15 @@ function summary(l: Listing) {
   ];
   if (l.bench && l.delta != null)
     parts.push(`That is ${Math.abs(l.delta) < 0.05 ? "in line with" : `${Math.round(Math.abs(l.delta) * 100)} % ${l.delta < 0 ? "below" : "above"}`} the middle asking price of ${l.bench.n} comparable listings (${eur(l.bench.median)}/m²).`);
-  if (l.shortLet) parts.push(`As a holiday let it would net about ${pct(l.shortLet.netYield[1])} a year on measured ${regionOf(l.area).name} data.`);
+  if (l.shortLet) parts.push(`As a holiday let it would net about ${pct(l.shortLet.netYield[1])} a year (est.) on measured ${regionOf(l.area).name} data.`);
   return parts.join(" ");
+}
+
+/** Cut at a word, not mid-word, for the meta description. */
+function clip(t: string, n: number) {
+  if (t.length <= n) return t;
+  const cut = t.slice(0, n - 1);
+  return `${cut.slice(0, cut.lastIndexOf(" ")).replace(/[,.;:]$/, "")}…`;
 }
 
 // The Top 100 are built ahead; every other home renders on its first visit and
@@ -100,18 +108,20 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const title = `${headline(l).replace(/, Egypt$/, "")} – ${eur(l.priceEur)}`;
   return {
     title,
-    description: summary(l).slice(0, 158),
+    description: clip(summary(l), 158),
     alternates: { canonical: listingHref(l) },
     // Share image: our own branded card, never the agency's listing photo.
     openGraph: { title, description: summary(l), type: "website", images: [{ url: `/api/og/property?kind=home&slug=${encodeURIComponent(listingSlug(l))}`, width: 1200, height: 630, alt: `${listingTitle(l)} for sale in ${areaName(l)}, Egypt` }] },
-    twitter: { card: "summary_large_image", title, description: summary(l).slice(0, 200), images: [`/api/og/property?kind=home&slug=${encodeURIComponent(listingSlug(l))}`] },
-    icons: { apple: [{ url: "/dev-property/share/apple-icon-180.png", sizes: "180x180" }, { url: "/dev-property/share/apple-icon-512.png", sizes: "512x512" }] },
+    twitter: { card: "summary_large_image", title, description: clip(summary(l), 200), images: [`/api/og/property?kind=home&slug=${encodeURIComponent(listingSlug(l))}`] },
+    icons: { icon: [{ url: "/icon.png", sizes: "64x64", type: "image/png" }], apple: [{ url: "/dev-property/share/apple-icon-180.png", sizes: "180x180" }, { url: "/dev-property/share/apple-icon-512.png", sizes: "512x512" }] },
   };
 }
 
 export default async function ListingPage({ params }: { params: Promise<{ slug: string }> }) {
   const d = await get((await params).slug);
   if (!d) notFound();
+  // The hero's area photos come from Wikimedia: open that connection early.
+  preconnect("https://upload.wikimedia.org");
   const { l, media, areas, nearby, listings, rank, inSel, total: totalN, prevL, nextL, fx, topAge, updatedAt } = d;
   // Who published it: an agency, or a portal that names the advertiser itself.
   const src = l.sources[0];
@@ -220,7 +230,7 @@ export default async function ListingPage({ params }: { params: Promise<{ slug: 
         description: summary(l),
         datePosted: l.listedDate ?? undefined,
         dateModified: l.collectedAt,
-        image: heroPhotos.slice(0, 6).map((p) => SITE + p.src),
+        image: [`${SITE}/api/og/property?kind=home&slug=${encodeURIComponent(listingSlug(l))}`, ...(area?.photos ?? []).slice(0, 3).map((p) => (p.file.startsWith("http") ? p.file : SITE + encodeURI(p.file)))],
         offers: { "@type": "Offer", price: l.priceEur, priceCurrency: "EUR", availability: "https://schema.org/InStock", businessFunction: "http://purl.org/goodrelations/v1#Sell" },
         about: {
           "@type": cls(l.type) === "house" ? "SingleFamilyResidence" : "Apartment",

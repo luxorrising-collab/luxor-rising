@@ -6,6 +6,7 @@ export const ARTICLE_CATEGORY_LABELS: Record<string, string> = {
   "planning-timing": "Planning & timing",
   "life-in-luxor": "Life in Luxor",
   "myths-mistakes": "Myths & mistakes",
+  property: "Buying property in Egypt",
 };
 
 export type ArticleAuthor = {

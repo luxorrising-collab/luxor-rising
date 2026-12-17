@@ -25,6 +25,7 @@ import { getSocialProof } from "@/lib/social-proof";
 import { resolveGift } from "@/lib/gifts";
 import { buildConciergeDayCards, dydExpHref } from "@/lib/experience-cards";
 import { REAL_BY_EXPERIENCE } from "@/lib/real-clips";
+import ViewingScope from "@/components/reserve/ViewingScope";
 
 async function getData(slug: string) {
   const [entry, globals, pricingRules, conciergePage, experiences, finalPrice, crossingPrice, socialProof] =
@@ -161,6 +162,9 @@ export default async function ExperienceDetailPage({ params }: { params: Promise
 
   // A featured Signature day: one booking block, what it includes beside the price.
   const signatureDay = funnel && SIGNATURE_DAYS.has(slug);
+  // Reality Hunting is the property viewing day: it starts in the property
+  // search (pick the homes), then reserves like any day.
+  const viewingDay = slug === "reality-hunting";
 
   // Cinematic hero slideshow, per product. Starts on the product's own hero
   // image (so first paint is unchanged / LCP-safe), then crossfades through
@@ -293,13 +297,13 @@ export default async function ExperienceDetailPage({ params }: { params: Promise
       { type: "image", src: g(0), alt: entry.title, position: "50% 50%" },
       { type: "video", ...clip("temple", "table"), position: "50% 50%" },
     ],
+    // The property viewing day: the homes, then the life around them.
     "reality-hunting": [
-      { type: "image", src: entry.heroImage ?? "", alt: entry.title, position: "50% 50%" },
+      { type: "image", src: entry.heroImage ?? "", alt: "A rooftop terrace in Hurghada at sunrise, looking over the town to the Red Sea", position: "72% 50%" },
+      { type: "image", src: "/images/experiences/sea-town.jpg", alt: "Hurghada's rooftops in the morning sun, the Red Sea beyond", position: "50% 50%" },
       { type: "video", ...clip("nile", "nile"), position: "26% 50%" },
-      { type: "image", src: g(0), alt: entry.title, position: "50% 50%" },
-      { type: "video", ...clip("desert", "yoga"), position: "50% 40%" },
-      { type: "image", src: g(1), alt: entry.title, position: "50% 50%" },
-      { type: "video", ...clip("temple", "reading"), position: "50% 50%" },
+      { type: "image", src: "/images/villas/luxor-nile-terrace.jpg", alt: "A terrace over the green fields of Luxor", position: "50% 50%" },
+      { type: "image", src: "/images/experiences/yacht-terrace.jpg", alt: "First light over the Red Sea from a terrace in Hurghada", position: "50% 50%" },
     ],
     // Balloon.
     "hot-air-balloon-luxor": balloonHero(2, 3),
@@ -471,10 +475,6 @@ export default async function ExperienceDetailPage({ params }: { params: Promise
       { video: "/videos/temple/reading.mp4", poster: "/videos/temple/reading-poster.jpg", caption: "A slow start, before the heat." },
       { video: "/videos/temple/table.mp4", poster: "/videos/temple/table-poster.jpg", caption: "A proper Bedouin breakfast, hand-picked for you." },
     ],
-    "reality-hunting": [
-      { video: "/videos/desert/desert-camp.mp4", poster: "/videos/desert/desert-camp-poster.jpg", caption: "Out in the real desert, nothing staged." },
-      { video: "/videos/temple/table.mp4", poster: "/videos/temple/table-poster.jpg", caption: "A table set, somewhere real." },
-    ],
     "hot-air-balloon-luxor": balloonGallery,
     "hot-air-balloon-private-vip": balloonGallery,
     "private-yacht-red-sea": seaGallery,
@@ -524,7 +524,7 @@ export default async function ExperienceDetailPage({ params }: { params: Promise
     "nile-dinner-cruise": g(2),
     "desert-astronomy-night": g(3),
     "camel-bedouin-breakfast": g(0),
-    "reality-hunting": g(4),
+    "reality-hunting": "/images/experiences/sea-terrace.jpg",
     "hot-air-balloon-luxor": g(2),
     "hot-air-balloon-private-vip": g(3),
     "private-yacht-red-sea": g(2),
@@ -580,6 +580,7 @@ export default async function ExperienceDetailPage({ params }: { params: Promise
   // Earlier or searched-for names, so search engines and AI answers tie them to this page.
   const ALT_NAMES: Record<string, string[]> = {
     "isis-and-osiris-honeymoon": ["The Isis & Osiris Honeymoon", "Isis and Osiris honeymoon in Luxor"],
+    "reality-hunting": ["Property viewing day", "Property viewing trip in Egypt", "Property viewing in Hurghada", "Property viewing in Luxor"],
   };
   const JSON_LD = {
     "@context": "https://schema.org",
@@ -599,9 +600,14 @@ export default async function ExperienceDetailPage({ params }: { params: Promise
         image: heroImageUrl ? [heroImageUrl, ...galleryImageUrls] : galleryImageUrls,
         description: entry.hook,
         brand: { "@type": "Brand", name: "Luxor Rising" },
-        category: "Private guided experience",
+        category: viewingDay ? "Property viewing service" : "Private guided experience",
         ...reviewJsonLd,
-        areaServed: "Luxor, Egypt",
+        areaServed: viewingDay
+          ? [
+              { "@type": "City", name: "Hurghada", containedInPlace: { "@type": "Country", name: "Egypt" } },
+              { "@type": "City", name: "Luxor", containedInPlace: { "@type": "Country", name: "Egypt" } },
+            ]
+          : "Luxor, Egypt",
         offers: isEnquiry
           ? {
               "@type": "Offer",
@@ -664,10 +670,12 @@ export default async function ExperienceDetailPage({ params }: { params: Promise
               }
             : undefined
         }
-        heroCtaLabel={wholeDay ? reserveLabel : funnel ? "Design your day →" : undefined}
-        heroCtaHref={wholeDay ? reserveHref(slug) : funnel ? "/concierge-day#design" : "#book"}
+        heroCtaLabel={viewingDay ? "Choose homes to view →" : wholeDay ? reserveLabel : funnel ? "Design your day →" : undefined}
+        heroCtaHref={viewingDay ? "/property" : wholeDay ? reserveHref(slug) : funnel ? "/concierge-day#design" : "#book"}
         heroReserve={
-          wholeDay
+          viewingDay
+            ? { label: "Reserve a viewing day →", href: reserveHref(slug) }
+            : wholeDay
             ? { label: "Design your day →", href: "/concierge-day#design" }
             : funnel
               ? { label: "Reserve this experience →", href: reserveHref(slug) }
@@ -731,10 +739,17 @@ export default async function ExperienceDetailPage({ params }: { params: Promise
         postContent={
           // a Signature day already lists all of it in its booking block
           funnel && !signatureDay ? (
-            <TakenCareOfSection
-              title={`Everything about ${shortName}, handled`}
-              items={entry.takenCareOf.map((t) => ({ title: t.title, note: t.note || undefined }))}
-            />
+            <>
+              <TakenCareOfSection
+                title={viewingDay ? "Your viewing day, handled" : `Everything about ${shortName}, handled`}
+                items={entry.takenCareOf.map((t) => ({ title: t.title, note: t.note || undefined }))}
+              />
+              {viewingDay && (
+                <div className="wrap-narrow" style={{ paddingBottom: "2.5rem" }}>
+                  <ViewingScope />
+                </div>
+              )}
+            </>
           ) : undefined
         }
         configurator={

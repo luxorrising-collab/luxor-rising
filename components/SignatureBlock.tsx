@@ -5,7 +5,7 @@ import { useCallback, useRef, useState, type ReactNode } from "react";
 import styles from "./SignatureBlock.module.css";
 import { SignatureSections, type SignatureTier, type SignatureFlowStep, type SignatureFlowNote } from "./SignatureIncluded";
 
-export type SignatureFeel = "Power" | "Love" | "Freedom" | "Knowledge" | "Return";
+export type SignatureFeel = "Reality" | "Power" | "Love" | "Freedom" | "Knowledge" | "Return";
 
 export type SignatureCard = {
   slug: string;
@@ -22,6 +22,9 @@ export type SignatureCard = {
   summary?: string;
   /** the product's "What we take care of" items */
   care?: { title: string; note?: string }[];
+  /** A day shown here that is not a Signature day (Reality Hunting, from the
+   *  Adventure day): its own tag, price and reserve link, no Signature extras. */
+  own?: { tag: string; from: number; reserveHref: string; reserveLabel: string; discoverLabel: string };
 };
 
 const ico = (children: ReactNode) => (
@@ -31,6 +34,15 @@ const ico = (children: ReactNode) => (
 );
 /** A line icon for each feeling: a crown, a heart, wings, an eye, the sun coming back. */
 const FEEL_ICON: Record<SignatureFeel, ReactNode> = {
+  // a house with a key-hole: the home you might call yours
+  Reality: ico(
+    <>
+      <path d="M3.5 11 12 4l8.5 7" />
+      <path d="M5.5 9.5V20h13V9.5" />
+      <circle cx="12" cy="13.2" r="1.5" />
+      <path d="M12 14.7V17" />
+    </>,
+  ),
   Power: ico(
     <>
       <path d="M3.5 8.5 8 12l4-6.5 4 6.5 4.5-3.5L19 17H5L3.5 8.5Z" />
@@ -171,7 +183,7 @@ export default function SignatureBlock({
           <svg className={styles.tagStar} viewBox="0 0 24 24" fill="currentColor" aria-hidden>
             <path d="M12 2.5l2.6 6.6 7 .5-5.4 4.5 1.8 6.9L12 17.2l-6 3.8 1.8-6.9L2.4 9.6l7-.5Z" />
           </svg>
-          Signature experience
+          {c.own?.tag ?? "Signature experience"}
         </span>
         <span className={styles.count} aria-hidden>
           {String(active + 1).padStart(2, "0")} <i>/</i> {String(n).padStart(2, "0")}
@@ -197,11 +209,11 @@ export default function SignatureBlock({
           ) : null}
           <div className={styles.foot}>
             {/* Signature days are not sold alone: straight into the reservation */}
-            <Link href={`/concierge-day/reserve?depth=signature&pick=${c.slug}`} className="btn btn-primary btn-lg">
-              Reserve this day →
+            <Link href={c.own?.reserveHref ?? `/concierge-day/reserve?depth=signature&pick=${c.slug}`} className="btn btn-primary btn-lg">
+              {c.own?.reserveLabel ?? "Reserve this day →"}
             </Link>
             <Link href={`/experiences/${c.slug}`} className="btn btn-ghost btn-lg">
-              Discover the day →
+              {c.own?.discoverLabel ?? "Discover the day →"}
             </Link>
             <button
               type="button"
@@ -220,11 +232,15 @@ export default function SignatureBlock({
               </li>
             ) : null}
             <li>Free cancellation until 48 hours before</li>
-            <li>
-              <a href="#gifts" className={styles.trustGift}>
-                With the Signature gift collection →
-              </a>
-            </li>
+            {c.own ? (
+              <li>From €{c.own.from} a day, for your whole group</li>
+            ) : (
+              <li>
+                <a href="#gifts" className={styles.trustGift}>
+                  With the Signature gift collection →
+                </a>
+              </li>
+            )}
           </ul>
         </div>
 
@@ -251,7 +267,7 @@ export default function SignatureBlock({
             <span className={styles.moreEyebrow}>The day in brief</span>
             {c.summary ? <p className={styles.moreText}>{c.summary}</p> : null}
             <p className={styles.morePrice}>
-              From <b>€{from}</b> a day · private, for one to four guests
+              From <b>€{c.own?.from ?? from}</b> a day · private, for one to four guests
             </p>
             <Link href={`/experiences/${c.slug}`} className={styles.moreLink} tabIndex={open ? 0 : -1}>
               The full story of {c.name} →
@@ -274,9 +290,11 @@ export default function SignatureBlock({
             </div>
           ) : null}
           {/* the rest of the day, as on its page and in the checkout: each section folded */}
-          <div className={styles.moreGroups}>
-            <SignatureSections card={tier} flow={flow} flowNotes={flowNotes} />
-          </div>
+          {c.own ? null : (
+            <div className={styles.moreGroups}>
+              <SignatureSections card={tier} flow={flow} flowNotes={flowNotes} />
+            </div>
+          )}
         </div>
       </div>
 

@@ -26,6 +26,32 @@ export type ArticleRelatedExperience = { href: string; src: string; title: strin
 export type ArticleMore = { href: string; title: string; excerpt?: string; image?: string; label?: string };
 
 // Body photos go through next/image (sized, lazy, modern formats).
+/** Article tables: each cell gets its column name (shown as a label when rows
+ *  stack into cards on a phone); the first column is the row's name; a
+ *  "Source" column is set quieter. */
+function prepTable(t: Tag): Tag {
+  const kids = t.children.filter(Tag.isTag);
+  const head = kids.find((k) => k.name === "thead");
+  const heads = head
+    ? (head.children.filter(Tag.isTag)[0]?.children.filter(Tag.isTag) ?? []).map((th) => textOf(th).trim())
+    : [];
+  const srcCol = heads.findIndex((h) => /^sources?$/i.test(h));
+  for (const body of kids.filter((k) => k.name === "tbody")) {
+    for (const tr of body.children.filter(Tag.isTag)) {
+      tr.children.filter(Tag.isTag).forEach((td, i) => {
+        if (heads[i]) td.attributes["data-label"] = heads[i];
+        if (i === srcCol) td.attributes.class = styles.tdSrc;
+      });
+    }
+  }
+  if (srcCol >= 0 && head) {
+    const th = head.children.filter(Tag.isTag)[0]?.children.filter(Tag.isTag)[srcCol];
+    if (th) th.attributes.class = styles.tdSrc;
+  }
+  t.attributes.class = styles.table;
+  return t;
+}
+
 const MARKDOC_CONFIG = {
   nodes: {
     image: {
@@ -104,6 +130,12 @@ export type ArticleTemplateProps = {
   /** #hashtags, each linking to every article with that tag. */
   tags?: ArticleTag[];
   moreArticles?: ArticleMore[];
+  /** The bar that slides up on scroll; defaults to Design your day. */
+  sticky?: { name: string; meta: string; href: string; label: string };
+  /** The small trust line under the booking card's button. */
+  bookTrust?: string;
+  /** Live box placed above the article (e.g. the property market right now). */
+  market?: React.ReactNode;
   contentNode: Node;
 };
 
@@ -126,6 +158,9 @@ export default function ArticleTemplate({
   heroImage,
   gallery,
   keyTakeaways,
+  market,
+  sticky,
+  bookTrust,
   bookCard,
   fromPrice,
   visit,
@@ -143,7 +178,11 @@ export default function ArticleTemplate({
   const blocks: RenderableTreeNode[] = Tag.isTag(transformed) ? transformed.children : [transformed];
   const toc: TocItem[] = [];
   const used = new Set<string>();
-  blocks.forEach((b) => {
+  blocks.forEach((b, i) => {
+    if (Tag.isTag(b) && b.name === "table") {
+      blocks[i] = new Tag("div", { class: styles.tableWrap }, [prepTable(b)]);
+      return;
+    }
     if (Tag.isTag(b) && b.name === "h2") {
       const label = textOf(b).trim();
       let id = slugify(label) || "section";
@@ -274,6 +313,7 @@ export default function ArticleTemplate({
       <div className={styles.cols}>
         <div className={styles.main}>
       {!heroBand && takeawayBox}
+      {market}
 
       <article className={styles.body}>
         {cuts.slice(0, -1).map((from, i) => (
@@ -334,7 +374,7 @@ export default function ArticleTemplate({
               <Link href={book.href} className="btn btn-primary" style={{ width: "100%" }}>
                 {book.ctaLabel}
               </Link>
-              <p className={styles.bcTrust}>Door-to-door transfer included · free cancellation until 48 hours before</p>
+              <p className={styles.bcTrust}>{bookTrust ?? "Door-to-door transfer included · free cancellation until 48 hours before"}</p>
             </div>
           </div>
           {bookExperience && (
@@ -426,10 +466,10 @@ export default function ArticleTemplate({
       )}
 
       <StickyBar
-        name="Design your day"
-        meta="private · from dawn · free cancellation until 48 hours before"
-        ctaHref="/concierge-day"
-        ctaLabel="Start →"
+        name={sticky?.name ?? "Design your day"}
+        meta={sticky?.meta ?? "private · from dawn · free cancellation until 48 hours before"}
+        ctaHref={sticky?.href ?? "/concierge-day"}
+        ctaLabel={sticky?.label ?? "Start →"}
         revealOnScroll
         revealAfter={700}
       />

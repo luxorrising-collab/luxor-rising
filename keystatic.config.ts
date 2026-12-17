@@ -5,6 +5,7 @@ const ARTICLE_CATEGORIES = [
   { label: "Planning & timing", value: "planning-timing" },
   { label: "Life in Luxor", value: "life-in-luxor" },
   { label: "Myths & mistakes", value: "myths-mistakes" },
+  { label: "Buying property in Egypt", value: "property" },
 ] as const;
 
 const EXPERIENCE_CATEGORIES = [
@@ -471,6 +472,20 @@ export default config({
         readingTime: fields.text({
           label: "Reading time",
           description: 'Free text, e.g. "9 min read"',
+        }),
+        liveMarket: fields.select({
+          label: "Live property-market box",
+          description:
+            "Optional. Shows a box with live numbers from the property search (homes for sale, median asking price and €/m²), plus the \"Updated · next update in…\" line. The numbers refresh every three days with the listings.",
+          options: [
+            { label: "None", value: "" },
+            { label: "All regions", value: "all" },
+            { label: "Hurghada & the Red Sea", value: "hurghada" },
+            { label: "Marsa Alam", value: "marsa-alam" },
+            { label: "Luxor", value: "luxor" },
+            { label: "Aswan", value: "aswan" },
+          ],
+          defaultValue: "",
         }),
         publishedAt: fields.date({ label: "Published at" }),
         updatedAt: fields.date({

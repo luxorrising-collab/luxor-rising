@@ -307,14 +307,18 @@ export default async function ConciergeDayPage() {
   // feed the "Your day, start to finish" list inside each booking card.
   const journeyCards = page?.dayJourneyShow ? withAspect(buildJourneyCards(page?.dayJourney ?? [])) : [];
   // The signature experiences: shown once on this page, as one block.
+  // The order here is the order of the cards: Reality Hunting (the property
+  // viewing day, from the Adventure day, not a Signature day) leads.
   const FOR_WHOM: Record<string, string> = {
-    "initiation-to-power": "For those who lead",
-    "isis-and-osiris-honeymoon": "For couples & honeymoons",
-    "like-an-eagle": "For free spirits",
+    "reality-hunting": "For a home in Egypt",
     "ancient-journey": "For seekers of knowledge",
+    "like-an-eagle": "For free spirits",
+    "isis-and-osiris-honeymoon": "For couples & honeymoons",
+    "initiation-to-power": "For those who lead",
     "the-return": "For a homecoming",
   };
   const FEEL: Record<string, SignatureCard["feel"]> = {
+    "reality-hunting": "Reality",
     "initiation-to-power": "Power",
     "isis-and-osiris-honeymoon": "Love",
     "like-an-eagle": "Freedom",
@@ -323,6 +327,8 @@ export default async function ConciergeDayPage() {
   };
   // "Read more" on the signature card: each product's hero text, condensed.
   const SUMMARY: Record<string, string> = {
+    "reality-hunting":
+      "A property viewing day in Hurghada or Luxor with your own concierge. Choose homes in our search; we book and confirm the viewings, drive you between them, stay beside you at each one and tell you plainly what we think, with every word interpreted in Arabic from the Original day. You decide; the licensed agency makes the offer. Between viewings, you live the place you might call home.",
     "initiation-to-power":
       "Egypt's kings did not hold power, they embodied it, and the Egyptians believed the same power lives in everyone. Stand where it was renewed, speak the old words in stone chambers built to carry a voice, and take the principles of the kingdom home to live.",
     "isis-and-osiris-honeymoon":
@@ -337,6 +343,8 @@ export default async function ConciergeDayPage() {
   // The essence of each day in one or two lines, and six labels: why come, and
   // what is taken care of (from each product's own claims and "What we take care of").
   const ESSENCE: Record<string, string> = {
+    "reality-hunting":
+      "See the homes you chose in Hurghada or Luxor with your own concierge, and live the place between viewings: the Red Sea, the temples, the Nile.",
     "initiation-to-power":
       "Egypt's kings did not hold power, they embodied it. Stand where it was renewed, speak the old words in stone, and find the same kingdom within you.",
     "isis-and-osiris-honeymoon":
@@ -349,6 +357,7 @@ export default async function ConciergeDayPage() {
       "For many, arriving in Luxor feels like coming home. A slow day back to your centre: where the world began, the painted tombs, and the Nile at golden hour.",
   };
   const LABELS: Record<string, string[]> = {
+    "reality-hunting": ["Your viewings, booked", "Private car, door to door", "Your concierge at every home", "An honest view", "Life around it, between viewings", "Interpreting in Arabic from Original"],
     "initiation-to-power": ["The kingdom within", "Words that create", "Your voice in the stone", "Principles to live by", "The quiet hours", "Egyptologist on request"],
     "isis-and-osiris-honeymoon": ["Egypt's great love story", "Her hidden temple, just you two", "The Nile at golden hour", "A table under the stars", "The world kept at a distance", "Your story, captured"],
     "like-an-eagle": ["The falcon's view", "Into the open desert", "Rise over Luxor at dawn", "Choices, not a timetable", "Horses, camels or your own feet", "Door to door"],
@@ -367,6 +376,16 @@ export default async function ConciergeDayPage() {
       labels: LABELS[slug],
       summary: SUMMARY[slug],
       care: (entry.takenCareOf ?? []).map((t) => ({ title: t.title, note: t.note || undefined })),
+      own:
+        slug === "reality-hunting"
+          ? {
+              tag: "Property viewing day",
+              from: experienceFrom(slug).price,
+              reserveHref: "/property",
+              reserveLabel: "Choose homes to view →",
+              discoverLabel: "Discover the day →",
+            }
+          : undefined,
     }));
   const singleRules = {
     lightDayRate: pricingRules?.lightDayRate ?? undefined,

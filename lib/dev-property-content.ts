@@ -38,7 +38,7 @@ export const PLACES: Place[] = [
     id: "hurghada",
     name: "Hurghada",
     line: "Sea, sun and a working town",
-    photo: "/images/rooftop-terrace-sunrise-sea_IMG_20251003_064411.jpg",
+    photo: "/images/web/rooftop-terrace-sunrise-sea-1400.jpg",
     photoCredit: "Hurghada · photo by Luxor Rising",
     story: "A fishing village until oil was found in 1913, Hurghada turned to tourism in the 1980s. Today it is a real town of shops, schools and hospitals on a reef coast, with resort bays (El Gouna, Sahl Hasheesh, Makadi, Soma Bay) along it.",
     numbers: [
@@ -53,7 +53,7 @@ export const PLACES: Place[] = [
     id: "luxor",
     name: "Luxor",
     line: "People have come here for 3,000 years",
-    photo: "/dev-property/project/rooftop.jpg",
+    photo: "/images/web/project-rooftop-1400.jpg",
     photoCredit: "Concept visualisation (AI), our Luxor project",
     story: "Ancient Thebes, capital of Egypt in the Middle and New Kingdoms and a UNESCO World Heritage Site since 1979. Greek and Roman travellers left over a thousand inscriptions in one royal tomb alone; Thomas Cook's first Nile steamer party came in 1869. A quiet Nile town with balloons at dawn.",
     numbers: [
@@ -68,7 +68,7 @@ export const PLACES: Place[] = [
     id: "aswan",
     name: "Aswan",
     line: "Egypt's winter town on the Nile",
-    photo: "/images/experiences/philae-temple-aswan/gallery/2/image.jpg",
+    photo: "/images/web/philae-temple-aswan-2-1400.jpg",
     photoCredit: "Philae, Aswan · Diego Delso, CC BY-SA 4.0, Wikimedia Commons",
     story: "A winter health resort since Thomas Cook built the Old Cataract Hotel in 1899, with Nubian villages, Philae and granite islands in the river. One of the sunniest towns in the world: about 3,860 hours a year.",
     numbers: [
@@ -83,7 +83,7 @@ export const PLACES: Place[] = [
     id: "marsa-alam",
     name: "Marsa Alam",
     line: "Reefs, turtles and space",
-    photo: "/dev-property/areas/marsa-alam/1.jpg",
+    photo: "/images/web/marsa-alam-1-1400.jpg",
     photoCredit: "Marsa Alam coast · Roland Unger, CC BY-SA 4.0, Wikimedia Commons",
     story: "A newer resort coast south of Hurghada, opened up when its airport started flights in 2001. Known for reefs, green turtles and dugongs at Abu Dabbab, and a sunnier, quieter pace.",
     numbers: [
@@ -142,7 +142,7 @@ export const PROJECT = {
     { file: "/dev-property/project/aerial.jpg", title: "The site at sunrise", text: "Low homes around a long pool garden, palm groves, the Nile and the Theban hills." },
     { file: "/dev-property/project/entrance.jpg", title: "The gate", text: "Lime-plaster walls, carved wood and bougainvillea, on a quiet lane." },
     { file: "/dev-property/project/courtyard.jpg", title: "The pool courtyard", text: "Shaded loggias and daybeds around one shared pool." },
-    { file: "/dev-property/project/rooftop.jpg", title: "Your roof terrace", text: "Every home has one: balloons at dawn, the Nile at dusk." },
+    { file: "/images/web/project-rooftop-1400.jpg", title: "Your roof terrace", text: "Every home has one: balloons at dawn, the Nile at dusk." },
     { file: "/dev-property/project/living.jpg", title: "Living room", text: "Vaulted ceilings keep rooms cooler; local wood and handwoven rugs." },
     { file: "/dev-property/project/bedroom.jpg", title: "Bedroom under a dome", text: "Mashrabiya shutters for shade and air, a balcony to the hills." },
     { file: "/dev-property/project/kitchen.jpg", title: "Kitchen and dining", text: "Limestone, handmade tiles, doors open to the courtyard." },
@@ -295,7 +295,7 @@ export const LIFE = {
   places: [
     {
       id: "sea", name: "On the Red Sea", where: "Hurghada, El Gouna, Marsa Alam",
-      media: { img: "/images/beach-calm-sea-boat-swimmers_IMG_20251003_152455.jpg", credit: "Real photo · Luxor Rising · the Red Sea" },
+      media: { img: "/images/web/beach-calm-sea-boat-swimmers-1400.jpg", credit: "Real photo · Luxor Rising · the Red Sea" },
       rhythm: [["Morning", "A swim before breakfast, while the sea is calm and the reef is clear."], ["Day", "Work from a shaded terrace, or take a boat out to the islands."], ["Evening", "The marina or the old souq once the heat drops; dinner late and outdoors."]],
       picks: [{ slug: "red-sea-boat-snorkelling", t: "A boat day on the reefs" }, { slug: "private-desert-safari", t: "The desert at sunset" }, { slug: "el-quseir-wadi-el-gemal", t: "El Quseir and Wadi el Gemal" }, { slug: "hurghada-to-luxor-crossing", t: "Across to Luxor" }],
     },
@@ -307,7 +307,7 @@ export const LIFE = {
     },
     {
       id: "aswan", name: "In Aswan", where: "Upper Egypt, a drive from Luxor",
-      media: { img: "/images/cards/nubian-village-aswan-boat.jpg", credit: "Real photo · Luxor Rising · Aswan" },
+      media: { img: "/images/web/nubian-village-aswan-boat-1400.jpg", credit: "Real photo · Luxor Rising · Aswan" },
       rhythm: [["Morning", "A boat to Philae while the water is still."], ["Day", "Islands, granite and Nubian villages with painted houses."], ["Evening", "Mint tea on the far bank as the dunes turn gold."]],
       picks: [{ slug: "philae-temple-aswan", t: "Philae by boat" }, { slug: "nubian-village-aswan-boat", t: "A Nubian village" }],
     },

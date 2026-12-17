@@ -107,7 +107,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title,
     openGraph: { title, description, url: `${SITE}${PROPERTY_BASE}/area/${d.area.slug}`, type: "website", images: [{ url: `/api/og/property?kind=area&slug=${d.area.slug}`, width: 1200, height: 630, alt: `${d.name}, Egypt: things to do and homes for sale` }] },
     twitter: { card: "summary_large_image", title, description, images: [`/api/og/property?kind=area&slug=${d.area.slug}`] },
-    icons: { apple: [{ url: "/dev-property/share/apple-icon-180.png", sizes: "180x180" }, { url: "/dev-property/share/apple-icon-512.png", sizes: "512x512" }] },
+    icons: { icon: [{ url: "/icon.png", sizes: "64x64", type: "image/png" }], apple: [{ url: "/dev-property/share/apple-icon-180.png", sizes: "180x180" }, { url: "/dev-property/share/apple-icon-512.png", sizes: "512x512" }] },
     description,
     alternates: { canonical: `${PROPERTY_BASE}/area/${d.area.slug}` },
   };

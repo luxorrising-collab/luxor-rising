@@ -84,22 +84,22 @@ const TYPES: [string, string][] = [
 const AREA_PHOTO: Record<string, string> = {
   "El Gouna": "/images/resort-pool-dusk-palms_IMG_20251004_182250.jpg",
   "Sahl Hasheesh": "/images/beach-buoy-line-calm-sea_IMG_20251003_162604.jpg",
-  "Makadi Bay": "/images/beach-calm-sea-boat-swimmers_IMG_20251003_152455.jpg",
+  "Makadi Bay": "/images/web/beach-calm-sea-boat-swimmers-1400.jpg",
   "Soma Bay": "/images/destinations/red-sea-boat.jpg",
-  "El Mamsha": "/images/rooftop-terrace-sunrise-sea_IMG_20251003_064411.jpg",
-  Intercontinental: "/images/rooftop-terrace-sunrise-sea_IMG_20251003_064411.jpg",
-  "Village Road": "/images/rooftop-terrace-sunrise-sea_IMG_20251003_064411.jpg",
+  "El Mamsha": "/images/web/rooftop-terrace-sunrise-sea-1400.jpg",
+  Intercontinental: "/images/web/rooftop-terrace-sunrise-sea-1400.jpg",
+  "Village Road": "/images/web/rooftop-terrace-sunrise-sea-1400.jpg",
   Dahar: "/images/rooftop-sunrise-red-sea-town_IMG_20250921_071224.jpg",
   Hadaba: "/images/rooftop-sunrise-red-sea-town_IMG_20250921_071224.jpg",
   Sekalla: "/images/rooftop-sunrise-red-sea-town_IMG_20250921_071224.jpg",
 };
 const SEA_POOL = [
   "/images/rooftop-terrace-dawn-sea-view_IMG_20250925_061644.jpg",
-  "/images/rooftop-terrace-sunrise-sea_IMG_20251003_064411.jpg",
+  "/images/web/rooftop-terrace-sunrise-sea-1400.jpg",
   "/images/beach-buoy-line-calm-sea_IMG_20251003_162604.jpg",
   "/images/destinations/red-sea-boat.jpg",
   "/images/rooftop-sunrise-red-sea-town_IMG_20250921_071224.jpg",
-  "/images/beach-calm-sea-boat-swimmers_IMG_20251003_152455.jpg",
+  "/images/web/beach-calm-sea-boat-swimmers-1400.jpg",
   "/images/resort-pool-dusk-palms_IMG_20251004_182250.jpg",
 ];
 const VILLA_POOL = ["/images/private-villa-pool.jpg", "/images/resort-pool-dusk-palms_IMG_20251004_182250.jpg"];
@@ -930,7 +930,7 @@ export default function Explorer({ initial, agg, fx, media: media0 = {}, areas =
 // homes worth seeing (listed and off-market) and fills the day with the best
 // of Luxor, Aswan and the coast, so the guest lives the place before deciding.
 const SCOUT_SHOTS = [
-  { file: "/images/rooftop-terrace-sunrise-sea_IMG_20251003_064411.jpg", t: "Sunrise from a Hurghada rooftop" },
+  { file: "/images/web/rooftop-terrace-sunrise-sea-1400.jpg", t: "Sunrise from a Hurghada rooftop" },
   { file: "/images/luxor-hills-night-rooftop-view_IMG_20251008_224422.jpg", t: "The Theban hills from a Luxor roof" },
   { file: "/images/desert-highway-mountains-dashboard_IMG_20251008_094256.jpg", t: "On the road between the coast and Luxor" },
 ];

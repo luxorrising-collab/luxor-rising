@@ -27,7 +27,7 @@ export const SLUG_TO_TIERS: Record<string, Tier[]> = {
   "ramesseum-valley-of-queens": ORIG,
   "valley-of-the-kings": ALL,
   "camel-bedouin-breakfast": ORIG,
-  "reality-hunting": ORIG,
+  "reality-hunting": ALL, // the property viewing day, from Adventure (€330)
   // from Original (€450)
   "luxor-by-night": ORIG,
   "banana-island-felucca": ORIG,

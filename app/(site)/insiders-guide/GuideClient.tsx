@@ -15,6 +15,7 @@ const FILTERS = [
   { value: "planning-timing", label: "Planning & timing" },
   { value: "life-in-luxor", label: "Life in Luxor" },
   { value: "myths-mistakes", label: "Myths & mistakes" },
+  { value: "property", label: "Buying property" },
 ];
 
 export type CmsArticlePost = Post;

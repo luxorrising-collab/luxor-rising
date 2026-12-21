@@ -83,6 +83,7 @@ export const FOOTER_COLUMNS: FooterColumn[] = [
       { href: "/hurghada", label: "Hurghada" },
       { href: "/experiences", label: "Experiences" },
       { href: "/property", label: "Property for Sale" },
+      { href: "/private-villas", label: "Private Villas" },
       { href: "/private-tours", label: "Private Tours" },
       { href: "/concierge-day", label: "Design Your Day" },
     ],

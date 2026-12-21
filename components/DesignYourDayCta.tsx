@@ -103,11 +103,6 @@ export default async function DesignYourDayCta({
           and see the price for your group.
         </span>
         <div className={b.asideBtns}>{[reserve, add, design]}</div>
-        <span className={b.asideNote}>
-          Fully hosted, your concierge also arranges your stay from our{" "}
-          <Link href="/private-villas" className={b.asideLink}>Premium Villa Selection →</Link>, at our partner rate,
-          confirmed directly with them.
-        </span>
         <span className={b.asideNote}>{dep}% today reserves it · Free cancellation until 48 hours before</span>
       </aside>
     );

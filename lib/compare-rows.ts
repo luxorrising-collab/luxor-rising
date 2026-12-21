@@ -7,15 +7,6 @@
 // of Luxor; Original and Signature the best of Luxor; Signature adds depth,
 // insider access and private time in the temples. "✓" included, "–" not.
 export type CompareRow = { group: string } | [string, string, string, string];
-/** The stay (the Premium Villa Selection, /private-villas): part of the
- *  concierge experience, arranged by us, confirmed and paid by the guest
- *  directly with our partner. Never in our price (a stay bundled into the price
- *  would make the booking an EU package trip), never "included". */
-export const STAY_LABEL = "Your stay — Premium Villa Selection";
-/** The short copy for the stay, wherever a Signature day is described. */
-export const STAY_TITLE = "Your stay, arranged by your concierge";
-export const STAY_COPY =
-  "A private villa or a European-standard apartment, hand-picked from our trusted local partners — the highest-rated available for your dates — at our partner rate. You confirm it directly with them; your concierge takes care of everything on the ground.";
 export const COMPARE_ROWS: CompareRow[] = [
   { group: "The heart of each day" },
   ["The depth of the day", "The must-sees, at your pace", "Luxor without compromise, in depth", "As deep as Luxor goes"],
@@ -58,8 +49,4 @@ export const COMPARE_ROWS: CompareRow[] = [
   ["An unhurried day — food stops, a slow afternoon or the desert", "A food stop · the rest on request", "Local food stops · the desert", "✓"],
   ["A flexible schedule — stay longer when a place speaks to you", "Within the day's plan", "Within the day's plan", "✓"],
   ["Home, door to door", "✓", "✓", "✓"],
-  // Not part of the price: arranged by your concierge, confirmed and paid by the
-  // guest directly with our partner (see STAY_LABEL).
-  { group: "Arranged by your concierge" },
-  [STAY_LABEL, "–", "On request", "Hand-picked and arranged by your concierge"],
 ];

@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import * as React from "react";
 import Image from "next/image";
 import Link from "next/link";
 import Nav from "@/components/Nav";
@@ -7,251 +6,449 @@ import { SiteFooter as FullFooter } from "@/components/FooterServer";
 import Reveal from "@/components/Reveal";
 import EnquiryForm from "@/components/EnquiryForm";
 import GalleryMosaic from "@/components/GalleryMosaic";
+import Faq from "@/components/Faq";
+import JsonLd from "@/components/JsonLd";
+import PhotoCredits from "@/components/PhotoCredits";
 import { FOOTER_COLUMNS } from "@/components/mainNav";
-import { reader } from "@/lib/keystatic-reader";
+import { mixIn, REAL } from "@/lib/real-clips";
 import styles from "./VillasPage.module.css";
-import { mixIn, REAL_VILLAS } from "@/lib/real-clips";
 
-async function getData() {
-  return reader.singletons.privateVillasPage.read();
-}
+// Our own Luxor roof-terrace clips (REAL_VILLAS opens with a coast rooftop; this page is Luxor and Aswan).
+const CLIPS = [REAL.terraceSunrise, REAL.nightTerrace, REAL.rooftopSunset, REAL.dawnBalloons];
 
-export async function generateMetadata(): Promise<Metadata> {
-  const page = await getData();
-  if (!page) return {};
-  return {
-    title: page.metaTitle || "Private Villas",
-    description: page.metaDescription,
-    alternates: { canonical: "/private-villas" },
+// Premium Villa Selection: a stay arranged by your concierge, on request. Not
+// part of any day's price or tier: the guest confirms and pays the host
+// directly. The copy lives here (not in the old `privateVillasPage` Keystatic
+// singleton) because the page was rewritten.
+//
+// Photos: the owner's own (terraces, pools, rooms, the Luxor night) and a few
+// open-licence Wikimedia Commons photos of Luxor and Aswan, prefixed `place-`
+// and captioned only as places — credits in docs/image-credits/private-villas.md.
+// The new photos are pre-sized (≤1600 px) and served `unoptimized` so they add
+// no /_next/image transformations (see the Vercel image quota note).
+
+const DESIGN_HREF = "/concierge-day#design";
+const HERO = "/images/villas/place-luxor-nile-sunset.jpg";
+
+const TITLE = "Premium Villa Selection — Private Villas & Apartments in Luxor, Arranged by Your Concierge";
+const DESCRIPTION =
+  "A private villa or a European-standard apartment in Luxor, arranged by your concierge from our trusted local partners, chosen by guest reviews and by what is available for your dates. You confirm and pay the host directly, at our partner rate.";
+
+export const metadata: Metadata = {
+  title: TITLE,
+  description: DESCRIPTION,
+  alternates: { canonical: "/private-villas" },
+  openGraph: {
+    type: "website",
+    siteName: "Luxor Rising",
+    title: "Premium Villa Selection — Luxor Rising",
+    description: DESCRIPTION,
+    images: [{ url: HERO, width: 1600, height: 1067, alt: "The Nile at Luxor at sunset" }],
+  },
+};
+
+const TRUST = [
+  "Arranged by your concierge",
+  "Private villa or European-standard apartment",
+  "Chosen by guest reviews and availability",
+  "At our partner rate, confirmed directly",
+];
+
+/** How we choose — the scannable grid. */
+const CRITERIA = [
+  {
+    icon: "✦",
+    title: "Atmosphere",
+    text: "How it feels to walk in, sit down and stay. Light, calm, the sound of the place.",
+  },
+  {
+    icon: "◆",
+    title: "High standard",
+    text: "Clean, modern, well kept. Good beds, real showers, air-conditioning that works.",
+  },
+  {
+    icon: "❖",
+    title: "Service",
+    text: "A host who answers, knows the house and sorts things the same day.",
+  },
+  {
+    icon: "◴",
+    title: "The view",
+    text: "The river, the fields, the Theban hills. Something worth waking up for.",
+  },
+  {
+    icon: "⌖",
+    title: "Location",
+    text: "Close to where your day begins, safe to walk, quiet at night.",
+  },
+  {
+    icon: "▢",
+    title: "Space",
+    text: "Room to breathe: a terrace, a garden or a roof that becomes your living room.",
+  },
+  {
+    icon: "☼",
+    title: "The feel of the place",
+    text: "Character you remember — local craft, colour and a sense of where you are.",
+  },
+];
+
+const KINDS = [
+  {
+    eyebrow: "A private villa",
+    title: "Your own garden, your own pool, your own pace.",
+    text: "A house for you alone — a terrace or a garden, sometimes a pool, and nobody else's footsteps. Kept by a host we know by name.",
+    image: "/images/private-villa-pool.jpg",
+    alt: "A private villa pool with painted walls, Luxor",
+    caption: "A villa pool, painted in the old way",
+    points: ["Private terrace, garden or pool", "A host nearby who answers", "Room for a family or a few friends"],
+  },
+  {
+    eyebrow: "A private apartment",
+    title: "European standard, in the middle of real Luxor.",
+    text: "Bright, modern rooms, a proper kitchen and a terrace with a view — familiar comfort, a short walk from the river and the everyday life of the town.",
+    image: "/images/villas/luxor-nile-terrace.jpg",
+    alt: "A private terrace with loungers over palm fields and the Nile, Luxor",
+    caption: "A terrace over the fields and the Nile",
+    points: ["Modern interiors, proper kitchen", "Air-conditioning and Wi-Fi", "Walk to cafés, the souq and the river"],
+  },
+];
+
+/** What the concierge takes care of around the stay. */
+const CARE = [
+  {
+    title: "Hand-picked for your dates",
+    text: "Two or three places from our trusted partners, chosen by guest reviews and by what is available for your dates. Never a random listing.",
+  },
+  {
+    title: "Our partner rate",
+    text: "You confirm and pay the host directly, at the rate we've agreed with them as their partners.",
+  },
+  {
+    title: "An introduction to your host",
+    text: "Our friends, our contacts. We introduce you to your host, so you arrive somewhere you're expected.",
+  },
+  {
+    title: "Your concierge, a message away",
+    text: "From your arrival to your last evening: help with transfers, a drive or a walk through town, anything you need — so you always feel at ease.",
+  },
+];
+
+const STEPS = [
+  {
+    title: "Tell us your dates",
+    text: "When you're coming, who's with you and how you like to stay — a sentence is enough.",
+  },
+  {
+    title: "We propose 2–3 places",
+    text: "Hand-picked for atmosphere, standard, service, view, location, space and the feel of the place — with real photos and honest notes.",
+  },
+  {
+    title: "You confirm with the host",
+    text: "Choose the one that feels right, then confirm and pay the host directly at our partner rate.",
+  },
+  {
+    title: "We look after you there",
+    text: "Your concierge takes care of your arrival, transfers and anything you need until your last evening.",
+  },
+];
+
+const GALLERY = [
+  { image: "/images/villas/place-aswan-felucca-last-light.jpg", caption: "Aswan, a felucca at last light" },
+  { image: "/images/villas/nile-fields-sunset.jpg", caption: "Luxor, the fields and the Nile at dusk" },
+  { image: "/images/villas/place-aswan-nubian-domes.jpg", caption: "Aswan, the Nubian village" },
+  { image: "/images/villas/pool-aerial.jpg", caption: "A pool to yourselves" },
+  { image: "/images/villas/place-aswan-nile-cataract.jpg", caption: "Aswan, the Nile at the cataract" },
+  { image: "/images/villas/terrace-fruit.jpg", caption: "Breakfast on the terrace" },
+  { image: "/images/villas/place-aswan-nubian-blue-window.jpg", caption: "Nubian blue, near Aswan" },
+  { image: "/images/villas/bedroom.jpg", caption: "Rooms made for sleeping in" },
+  { image: "/images/villas/place-aswan-mosque-feluccas.jpg", caption: "Aswan, feluccas at sunset" },
+  { image: "/images/villas/poolside-breakfast.jpg", caption: "Poolside, first thing" },
+  { image: "/images/villas/place-aswan-elephantine-palms.jpg", caption: "Aswan, palms on Elephantine" },
+  { image: "/images/villas/living-room.jpg", caption: "A living room, not a hotel room" },
+  { image: "/images/villas/luxor-night-rooftop.jpg", caption: "Luxor after dark, from the roof" },
+];
+
+const FAQ_ITEMS = [
+  {
+    q: "How does the Premium Villa Selection work?",
+    a: "Tell us your dates and how you like to stay. Your concierge proposes two or three places from our trusted local partners, chosen by guest reviews and by what is available for your dates. You confirm and pay the host directly at our partner rate, and your concierge is a message away from your arrival to your last evening.",
+  },
+  {
+    q: "Do you sell the stay?",
+    a: "No. The stay is booked and paid directly with the host, at our partner rate, and the host is responsible for it. What we add is the choosing and the arranging. It is never part of the price of a day with us.",
+  },
+  {
+    q: "Which villa or apartment will I stay in?",
+    a: "We don't promise a specific place in advance. For your dates we propose places from our partners, chosen by guest reviews and by what is available for your dates, with real photos, and you choose before anything is fixed.",
+  },
+  {
+    q: "How do you choose the places?",
+    a: "Not by photos alone. We look at the atmosphere, the standard, the service, the view, the location, the space and the feel of the place. Every place should have its genius loci — its own spirit — and our partners are people we know personally.",
+  },
+  {
+    q: "Do I need to book a day with you?",
+    a: "No. Send us your dates and we'll propose places. If you also book a day with us, your concierge collects you from wherever you stay.",
+  },
+  {
+    q: "Can I walk around on my own?",
+    a: "Of course. Luxor is a town to explore on foot. Your concierge is always a message away to drive you, show you around and make sure you feel safe.",
+  },
+  {
+    q: "Can I stay longer?",
+    a: "Yes. Tell us your dates and we'll ask the host about extra nights, or propose another place we'd stay in ourselves.",
+  },
+];
+
+export default function PrivateVillasPage() {
+  const faqJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: FAQ_ITEMS.map((f) => ({
+      "@type": "Question",
+      name: f.q,
+      acceptedAnswer: { "@type": "Answer", text: f.a },
+    })),
   };
-}
-
-function multiline(text: string) {
-  return text.split("\n").map((line, i) => (
-    <React.Fragment key={i}>
-      {i > 0 && <br />}
-      {line}
-    </React.Fragment>
-  ));
-}
-
-export default async function PrivateVillasPage() {
-  const page = await getData();
-  if (!page) return null;
 
   return (
     <>
-      <Nav scrollAware={false} ctaHref="#request" ctaLabel="Request availability" />
+      <JsonLd data={faqJsonLd} />
+      <Nav scrollAware={false} ctaHref={DESIGN_HREF} ctaLabel="Design your day" />
 
       {/* HERO */}
       <header className={styles.hero}>
-        {page.heroImage && (
-          <div className={styles.heroBg}>
-            <Image src={page.heroImage} alt="" fill priority sizes="100vw" />
-          </div>
-        )}
+        <div className={styles.heroBg}>
+          <Image src={HERO} alt="" fill priority unoptimized sizes="100vw" />
+        </div>
         <div className={styles.heroScrim} />
         <Reveal className={`wrap ${styles.heroIn}`}>
-          <span className="eyebrow">{page.heroEyebrow}</span>
-          <h1 className="display">{multiline(page.heroTitle)}</h1>
-          <p className="lead" style={{ maxWidth: "58ch", margin: "1rem auto 0" }}>
-            {page.heroLead}
+          <span className="eyebrow">Premium Villa Selection</span>
+          <h1 className="display">
+            Where you stay
+            <br />
+            is part of the day.
+          </h1>
+          <p className={`lead ${styles.heroLead}`}>
+            A private villa or a European-standard apartment, arranged by your concierge from our trusted local
+            partners, chosen by guest reviews and by what is available for your dates. You confirm and pay the host directly, at our partner rate.
           </p>
           <div className={styles.rule} />
-          <Link href="#request" className="btn btn-primary btn-lg">
-            {page.heroCtaLabel}
-          </Link>
+          <div className={styles.ctaRow}>
+            <Link href="#request" className="btn btn-primary btn-lg">
+              Find my stay →
+            </Link>
+            <Link href={DESIGN_HREF} className="btn btn-ghost btn-lg">
+              Design your day
+            </Link>
+          </div>
         </Reveal>
+        <span className={styles.heroCaption}>Luxor, the Nile at sunset</span>
       </header>
 
       {/* TRUST */}
-      {page.trustItems.length > 0 && (
-        <div className={styles.trust}>
-          <div className={`wrap ${styles.trustIn}`}>
-            {page.trustItems.map((item, i) => (
-              <div className={styles.trustItem} key={item}>
-                {i > 0 && <span className={styles.tdot} />}
-                {item}
-              </div>
-            ))}
-          </div>
-        </div>
-      )}
+      <div className={styles.trust}>
+        <ul className={`wrap ${styles.trustIn}`}>
+          {TRUST.map((item) => (
+            <li className={styles.trustItem} key={item}>
+              <span className={styles.tdot} aria-hidden />
+              {item}
+            </li>
+          ))}
+        </ul>
+      </div>
 
-      {/* HOW WE CHOOSE */}
+      {/* NOT JUST A FEEL — how we choose */}
       <section className={styles.intro}>
         <div className="wrap">
-          <div className="center">
-            <span className="eyebrow">{page.introEyebrow}</span>
-            <h2 className="display">{page.introTitle}</h2>
-            {page.introLead && (
-              <p
-                className="lead"
-                style={{ marginTop: ".7rem", maxWidth: "64ch", marginLeft: "auto", marginRight: "auto" }}
-              >
-                {page.introLead}
-              </p>
-            )}
+          <div className={`center ${styles.introHead}`}>
+            <span className="eyebrow">How we choose</span>
+            <h2 className="display">A detailed selection, not just a feel.</h2>
+            <p className="lead">
+              Anyone can choose a place from its photos. We choose the way we would for our own family — we look at
+              the atmosphere and the standard, the service and the view, where it sits and how much room it gives
+              you. And every place should have its genius loci: a spirit of its own you feel the moment you arrive.
+            </p>
           </div>
-          {page.vibePoints.length > 0 && (
-            <Reveal className={styles.pillars}>
-              {page.vibePoints.map((p, i) => (
-                <div className={styles.pillar} key={p.title || i}>
-                  <div className={styles.pillarIcon} aria-hidden>
-                    {["✦", "❖", "◆"][i % 3]}
-                  </div>
-                  <h4>{p.title}</h4>
-                  <p>{p.description}</p>
+          <Reveal className={styles.criteria}>
+            {CRITERIA.map((c) => (
+              <div className={styles.criterion} key={c.title}>
+                <div className={styles.critIcon} aria-hidden>
+                  {c.icon}
                 </div>
-              ))}
-            </Reveal>
-          )}
+                <h3>{c.title}</h3>
+                <p>{c.text}</p>
+              </div>
+            ))}
+            <div className={`${styles.criterion} ${styles.critQuote}`}>
+              <span className={styles.quoteMark} aria-hidden>
+                “
+              </span>
+              <p>Every place should have its genius loci.</p>
+              <span className={styles.quoteSub}>Then it&apos;s on our list.</span>
+            </div>
+          </Reveal>
         </div>
       </section>
 
-      {/* PLACES — Hurghada & Luxor */}
-      {page.places.length > 0 && (
-        <section>
-          <div className="wrap">
-            <div className="center" style={{ marginBottom: "2.4rem" }}>
-              <span className="eyebrow">{page.placesEyebrow}</span>
-              <h2 className="display">{page.placesTitle}</h2>
-            </div>
-            {page.places.map((place, i) => (
-              <Reveal
-                className={`${styles.place} ${i % 2 === 1 ? styles.rev : ""}`}
-                key={place.title || i}
-              >
-                <div className={styles.placeMedia}>
-                  {place.image && <Image src={place.image} alt={place.title} fill sizes="(max-width: 900px) 100vw, 50vw" />}
-                </div>
-                <div className={styles.placeBody}>
-                  <span className="eyebrow">{place.eyebrow}</span>
-                  <h3>{place.title}</h3>
-                  <p>{place.description}</p>
-                  {place.points.length > 0 && (
-                    <ul className={styles.placePoints}>
-                      {place.points.map((pt) => (
-                        <li key={pt}>{pt}</li>
-                      ))}
-                    </ul>
-                  )}
-                </div>
-              </Reveal>
-            ))}
+      {/* VILLA OR APARTMENT */}
+      <section>
+        <div className="wrap">
+          <div className={`center ${styles.sectionHead}`}>
+            <span className="eyebrow">Two ways to stay</span>
+            <h2 className="display">A private villa, or a private apartment.</h2>
           </div>
-        </section>
-      )}
-
-      {/* FEATURES */}
-      {page.features.length > 0 && (
-        <section style={{ background: "var(--color-paper)", borderTop: "1px solid var(--color-cream-deep)", borderBottom: "1px solid var(--color-cream-deep)" }}>
-          <div className="wrap">
-            <div className="center">
-              <span className="eyebrow">{page.featuresEyebrow}</span>
-              <h2 className="display">{page.featuresTitle}</h2>
-            </div>
-            <Reveal className={styles.features}>
-              {page.features.map((f, i) => (
-                <div className={styles.feature} key={f.title || i}>
-                  <div className={styles.featIcon} aria-hidden>
-                    {f.icon}
-                  </div>
-                  <h4>{f.title}</h4>
-                  <p>{f.description}</p>
-                </div>
-              ))}
+          {KINDS.map((k, i) => (
+            <Reveal className={`${styles.place} ${i % 2 === 1 ? styles.rev : ""}`} key={k.title}>
+              <figure className={styles.placeMedia}>
+                <Image src={k.image} alt={k.alt} fill unoptimized sizes="(max-width: 900px) 100vw, 50vw" />
+                <figcaption className={styles.mediaCaption}>{k.caption}</figcaption>
+              </figure>
+              <div className={styles.placeBody}>
+                <span className="eyebrow">{k.eyebrow}</span>
+                <h3>{k.title}</h3>
+                <p>{k.text}</p>
+                <ul className={styles.placePoints}>
+                  {k.points.map((pt) => (
+                    <li key={pt}>{pt}</li>
+                  ))}
+                </ul>
+              </div>
             </Reveal>
-          </div>
-        </section>
-      )}
+          ))}
+          <p className={styles.kindNote}>
+            Which one depends on your dates, your group, guest reviews and what is available when you travel. We
+            never promise a specific house in advance — your concierge proposes, you choose.
+          </p>
+        </div>
+      </section>
 
-      {/* RETREAT BAND */}
-      {page.retreatTitle && (
-        <section className={styles.retreat}>
-          {page.retreatImage && <Image src={page.retreatImage} alt="" fill sizes="100vw" />}
-          <div className={styles.retreatScrim} />
-          <Reveal className={`wrap ${styles.retreatIn}`}>
-            <span className="eyebrow">{page.retreatEyebrow}</span>
-            <h2 className="display">{page.retreatTitle}</h2>
-            <p>{page.retreatLead}</p>
+      {/* GENIUS LOCI BAND */}
+      <section className={styles.retreat}>
+        <Image src="/images/villas/luxor-night-hills.jpg" alt="" fill unoptimized sizes="100vw" />
+        <div className={styles.retreatScrim} />
+        <Reveal className={`wrap ${styles.retreatIn}`}>
+          <span className="eyebrow">Genius loci</span>
+          <h2 className="display">The spirit of a place is what you take home.</h2>
+          <p>
+            The Theban hills lit above the palms at night. The call to prayer drifting over the roofs at dusk. Tea on
+            the terrace while the river turns gold. We choose places you&apos;ll remember for how they felt — not only
+            for what they had.
+          </p>
+        </Reveal>
+        <span className={styles.heroCaption}>Luxor after dark, from a roof terrace</span>
+      </section>
+
+      {/* ARRANGED BY YOUR CONCIERGE */}
+      <section className={styles.included}>
+        <div className="wrap">
+          <div className={`center ${styles.sectionHead}`}>
+            <span className="eyebrow">Arranged by your concierge</span>
+            <h2 className="display">Your stay, arranged by your concierge.</h2>
+            <p className={styles.keyLine}>
+              A private villa or a European-standard apartment from our trusted local partners, chosen by guest reviews and by what is available for your dates. You
+              confirm and pay it directly with the host, at our partner rate; we do the choosing and the arranging.
+            </p>
+          </div>
+          <Reveal className={styles.incGrid}>
+            {CARE.map((x, i) => (
+              <div className={styles.incItem} key={x.title}>
+                <span className={styles.incNum}>{String(i + 1).padStart(2, "0")}</span>
+                <div>
+                  <h3>{x.title}</h3>
+                  <p>{x.text}</p>
+                </div>
+              </div>
+            ))}
           </Reveal>
-        </section>
-      )}
-
-      {/* GALLERY */}
-      {page.gallery.length > 0 && (
-        <section>
-          <div className="wrap center" style={{ marginBottom: ".4rem" }}>
-            <span className="eyebrow">{page.galleryEyebrow}</span>
-            <h2 className="display">{page.galleryTitle}</h2>
-          </div>
-          <div className="wrap">
-            <GalleryMosaic
-              items={mixIn(page.gallery.map((g) => ({ image: g.image ?? "", caption: g.caption })), REAL_VILLAS)}
-              initial={8}
-            />
-          </div>
-        </section>
-      )}
+        </div>
+      </section>
 
       {/* HOW IT WORKS */}
-      {page.steps.length > 0 && (
-        <section style={{ background: "var(--color-paper)" }}>
-          <Reveal className="wrap-narrow center">
-            <span className="eyebrow">{page.stepsEyebrow}</span>
-            <h2 className="display">{page.stepsTitle}</h2>
-            <div className="steps3">
-              {page.steps.map((s, i) => (
-                <div className="s3" key={s.title || i}>
-                  <div className="num">{String(i + 1).padStart(2, "0")}</div>
-                  <h4>{s.title}</h4>
-                  <p>{s.description}</p>
-                </div>
-              ))}
-            </div>
-          </Reveal>
-        </section>
-      )}
+      <section style={{ background: "var(--color-paper)" }}>
+        <Reveal className="wrap center">
+          <span className="eyebrow">How it works</span>
+          <h2 className="display">Four steps, one concierge.</h2>
+          <div className={styles.steps4}>
+            {STEPS.map((s, i) => (
+              <div className="s3" key={s.title}>
+                <div className="num">{String(i + 1).padStart(2, "0")}</div>
+                <h4>{s.title}</h4>
+                <p>{s.text}</p>
+              </div>
+            ))}
+          </div>
+        </Reveal>
+      </section>
 
-      {/* FORM */}
+      {/* GALLERY */}
+      <section>
+        <div className={`wrap center ${styles.sectionHead}`}>
+          <span className="eyebrow">Luxor and Aswan</span>
+          <h2 className="display">The feel of the places we choose from.</h2>
+          <p className={styles.galleryNote}>
+            Terraces, pools and rooms from our partners&apos; places, and the river towns around them.
+          </p>
+        </div>
+        <div className="wrap">
+          <GalleryMosaic items={mixIn(GALLERY, CLIPS)} initial={8} />
+        </div>
+      </section>
+
+      {/* FAQ */}
+      <section style={{ background: "var(--color-paper)", borderTop: "1px solid var(--color-cream-deep)" }}>
+        <div className="wrap">
+          <div className="center">
+            <span className="eyebrow">Questions</span>
+            <h2 className="display">About your stay</h2>
+          </div>
+          <Faq items={FAQ_ITEMS} />
+        </div>
+      </section>
+
+      {/* REQUEST FORM — step one: dates and how you like to stay */}
       <section id="request">
         <Reveal className={`wrap ${styles.split}`}>
           <div>
-            <span className="eyebrow">{page.formEyebrow}</span>
+            <span className="eyebrow">Step one</span>
             <h2 className="display" style={{ margin: ".3rem 0 1rem" }}>
-              {page.formTitle}
+              Tell us your dates and how you like to stay.
             </h2>
-            <p style={{ color: "var(--color-muted)" }}>{page.formLead}</p>
-            <p style={{ fontSize: ".88rem", marginTop: "1rem" }}>
-              Want the days arranged too?{" "}
-              <Link href="/private-guide" style={{ color: "var(--color-gold-deep)", borderBottom: "1px solid var(--color-gold-soft)" }}>
-                Meet your concierge →
-              </Link>
+            <p style={{ color: "var(--color-muted)" }}>
+              When you&apos;re coming, who&apos;s with you, villa or apartment, a pool or a view of the river. Your
+              concierge comes back with two or three hand-picked places, real photos and honest notes — you confirm
+              and pay the host directly at our partner rate.
             </p>
           </div>
-          <EnquiryForm note={page.formNote} topic="private-villas" />
+          <EnquiryForm
+            note="We reply within 24 hours. No spam, no selling your details. By sending you agree to our privacy policy."
+            topic="private-villas"
+          />
         </Reveal>
       </section>
 
       {/* CLOSER */}
       <section className={styles.closer}>
         <Reveal className="wrap-narrow">
-          <span className="eyebrow">{page.closerEyebrow}</span>
-          <h2 className="display">{page.closerTitle}</h2>
+          <span className="eyebrow">Our hospitality</span>
+          <h2 className="display">Come for the day. Stay somewhere that feels like Luxor.</h2>
           <p className="lead" style={{ marginTop: ".8rem" }}>
-            {page.closerText}
+            Tell us your dates, and your concierge arranges the place to stay — with the host&apos;s name attached.
           </p>
-          <div style={{ marginTop: "1.8rem", display: "flex", gap: ".8rem", justifyContent: "center", flexWrap: "wrap" }}>
+          <div className={styles.ctaRow} style={{ marginTop: "1.8rem" }}>
             <Link href="#request" className="btn btn-primary btn-lg">
-              Request availability →
+              Find my stay →
             </Link>
-            <Link href="/concierge-day" className="btn btn-line btn-lg">
+            <Link href={DESIGN_HREF} className="btn btn-line btn-lg">
               Design your day
             </Link>
           </div>
         </Reveal>
       </section>
+
+      <div className="wrap">
+        <PhotoCredits slug="private-villas" />
+      </div>
 
       <FullFooter columns={FOOTER_COLUMNS} />
     </>

@@ -521,6 +521,32 @@ export const IMAGE_CREDITS: Record<string, ImageCredit[]> = {
       "source": "https://commons.wikimedia.org/wiki/File:Marsa_Alam_R03.jpg"
     }
   ],
+  "private-villas": [
+    {
+      "image": "/images/villas/place-luxor-nile-sunset.jpg",
+      "author": "Diego Delso",
+      "licence": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:El_Nilo_a_su_paso_por_Luxor,_Egipto,_2022-03-31,_DD_01.-03_HDR.jpg"
+    },
+    {
+      "image": "/images/villas/place-aswan-felucca-last-light.jpg",
+      "author": "Diego Delso",
+      "licence": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:El_Nilo_a_su_paso_por_Asu%C3%A1n,_Egipto,_2022-04-01,_DD_175-177_HDR.jpg"
+    },
+    {
+      "image": "/images/villas/place-aswan-nile-cataract.jpg",
+      "author": "Martin Strachoň",
+      "licence": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Aswan_-_Nile_from_Old_Cataract_-_2007.jpg"
+    },
+    {
+      "image": "/images/villas/place-aswan-mosque-feluccas.jpg",
+      "author": "Güldem Üstün from Istanbul, Turkey",
+      "licence": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Egypt_(Aswan)_A_sunset_view_of_a_Mosque_and_feluccas_on_the_Nile_River_(25743016964).jpg"
+    }
+  ],
   "tombs-of-the-nobles-aswan-st-simeon": [
     {
       "image": "/images/experiences/tombs-of-the-nobles-aswan-st-simeon/heroImage.jpg",
@@ -1169,6 +1195,41 @@ export const IMAGE_CREDIT_BY_SRC: Record<string, Omit<ImageCredit, "image">> = {
     "author": "Marc Ryckaert (MJJR)",
     "licence": "CC BY 3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Marsa_Alam_R03.jpg"
+  },
+  "/images/villas/place-luxor-nile-sunset.jpg": {
+    "author": "Diego Delso",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:El_Nilo_a_su_paso_por_Luxor,_Egipto,_2022-03-31,_DD_01.-03_HDR.jpg"
+  },
+  "/images/villas/place-aswan-felucca-last-light.jpg": {
+    "author": "Diego Delso",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:El_Nilo_a_su_paso_por_Asu%C3%A1n,_Egipto,_2022-04-01,_DD_175-177_HDR.jpg"
+  },
+  "/images/villas/place-aswan-nile-cataract.jpg": {
+    "author": "Martin Strachoň",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aswan_-_Nile_from_Old_Cataract_-_2007.jpg"
+  },
+  "/images/villas/place-aswan-mosque-feluccas.jpg": {
+    "author": "Güldem Üstün from Istanbul, Turkey",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Egypt_(Aswan)_A_sunset_view_of_a_Mosque_and_feluccas_on_the_Nile_River_(25743016964).jpg"
+  },
+  "/images/villas/place-aswan-nubian-domes.jpg": {
+    "author": "Warren LeMay from Chicago, IL, United States",
+    "licence": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nubian_House,_Nagaa_Suhayl_Gharb,_AG,_EGY_(48026709012).jpg"
+  },
+  "/images/villas/place-aswan-nubian-blue-window.jpg": {
+    "author": "Warren LeMay from Chicago, IL, United States",
+    "licence": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nubian_House,_Nagaa_Suhayl_Gharb,_AG,_EGY_(48026602843).jpg"
+  },
+  "/images/villas/place-aswan-elephantine-palms.jpg": {
+    "author": "Warren LeMay from Cullowhee, NC, United States",
+    "licence": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Elephantine_Island,_Aswan,_AG,_EGY_(48025587842).jpg"
   },
   "/images/experiences/tombs-of-the-nobles-aswan-st-simeon/heroImage.jpg": {
     "author": "Güldem Üstün from Istanbul, TURKEY",

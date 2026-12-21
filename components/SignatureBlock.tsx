@@ -284,10 +284,7 @@ export default function SignatureBlock({
               From <b>€{c.own?.from ?? from}</b> a day · private, for one to four guests
             </p>
             {!c.own && tierFrom ? (
-              <p className={styles.moreText}>
-                When you reserve, you choose how deep the day goes; fully hosted, your concierge also{" "}
-                <Link href="/private-villas" tabIndex={open ? 0 : -1}>arranges your stay</Link>.
-              </p>
+              <p className={styles.moreText}>When you reserve, you choose how deep the day goes.</p>
             ) : null}
             <Link href={experienceHref(c.slug)} className={styles.moreLink} tabIndex={open ? 0 : -1}>
               The full story of {c.name} →

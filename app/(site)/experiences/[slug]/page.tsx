@@ -19,13 +19,17 @@ import type { HeroShowItem } from "@/components/HeroShow";
 import EnquiryForm from "@/components/EnquiryForm";
 import { reader } from "@/lib/keystatic-reader";
 import { getFinalPrice, parseEuro } from "@/lib/pricing";
-import { experienceFrom, SLUG_TO_TIERS } from "@/lib/experience-cards";
+import { experienceFrom, SLUG_TO_TIERS, TIER_FROM } from "@/lib/experience-cards";
 import { isWholeSingle, reserveHref, singleFrom, singleTier } from "@/lib/single-experience";
 import { getSocialProof } from "@/lib/social-proof";
 import { resolveGift } from "@/lib/gifts";
 import { buildConciergeDayCards, dydExpHref } from "@/lib/experience-cards";
 import { REAL_BY_EXPERIENCE } from "@/lib/real-clips";
+import { experiencePath } from "@/lib/public-slug";
 import ViewingScope from "@/components/reserve/ViewingScope";
+
+// Christmas 1+1 prices are baked into this page; re-render hourly so they switch off after lib/promo.ts endsAt.
+export const revalidate = 3600;
 
 async function getData(slug: string) {
   const [entry, globals, pricingRules, conciergePage, experiences, finalPrice, crossingPrice, socialProof] =
@@ -92,7 +96,7 @@ export async function generateMetadata({
   return {
     title,
     description,
-    alternates: { canonical: `/experiences/${slug}` },
+    alternates: { canonical: experiencePath(slug) },
     openGraph: {
       type: "website",
       siteName: "Luxor Rising",
@@ -100,7 +104,7 @@ export async function generateMetadata({
       description,
       // A branded share image: the hero photo, a warm tint, the price and the share line.
       images: entry.heroImage ? [{ url: `/api/og/experience/${slug}`, width: 1200, height: 630, alt: entry.name || entry.title }] : undefined,
-      url: `/experiences/${slug}`,
+      url: experiencePath(slug),
     },
   };
 }
@@ -400,6 +404,19 @@ export default async function ExperienceDetailPage({ params }: { params: Promise
       { type: "image", src: "/images/experiences/real/medinet-habu-05.jpg", alt: entry.title, position: "50% 40%" },
       { type: "image", src: "/images/experiences/real/nile-02.jpg", alt: entry.title, position: "50% 50%" },
     ],
+    // Reset your age: joy at the bow of a felucca, then the day in order (Medinet
+    // Habu, Hatshepsut), then the days you can add: the Valley, the Hidden Temple
+    // of the Divine Feminine, the desert, Luxor Temple lit against the dark.
+    "reset-your-age": [
+      { type: "image", src: "/images/experiences/real/nile-01.jpg", alt: "Arms raised in joy at the bow of a felucca on the Nile at sunset", position: "50% 40%" },
+      realHero("felucca", "50% 50%"),
+      { type: "image", src: "/images/experiences/real/medinet-habu-01.jpg", alt: entry.title, position: "50% 50%" },
+      { type: "image", src: "/images/experiences/real/hatshepsut-01.jpg", alt: entry.title, position: "50% 50%" },
+      { type: "image", src: "/images/experiences/real/valley-of-the-kings-05.jpg", alt: entry.title, position: "50% 50%" },
+      { type: "image", src: "/images/experiences/deir-el-shelwit/heroImage.jpg", alt: "Isis and the gods carved on the walls of Deir el-Shelwit, the Temple of Isis in Luxor", position: "50% 30%" },
+      realHero("desert", "50% 50%"),
+      { type: "image", src: "/images/experiences/real/luxor-temple-03.jpg", alt: entry.title, position: "50% 50%" },
+    ],
     "ancient-journey": [
       { type: "image", src: "/images/experiences/real/karnak-24.jpg", alt: entry.title, position: "50% 62%" },
       realHero("yoga", "45% 50%"),
@@ -436,6 +453,7 @@ export default async function ExperienceDetailPage({ params }: { params: Promise
     "like-an-eagle",
     "ancient-journey",
     "the-return",
+    "reset-your-age",
   ]);
   const heroMedia = LONG_SIGNATURE.has(slug) && HERO_MEDIA[slug] ? HERO_MEDIA[slug] : heroPhotos;
 
@@ -537,6 +555,7 @@ export default async function ExperienceDetailPage({ params }: { params: Promise
     "like-an-eagle": "/images/experiences/real/desert-car-10.jpg",
     "ancient-journey": "/images/experiences/real/karnak-12.jpg",
     "the-return": "/images/experiences/real/luxor-life-03.jpg",
+    "reset-your-age": "/images/experiences/real/nile-04.jpg",
   });
   const momentImage = MOMENT_IMAGE[slug];
 
@@ -581,6 +600,8 @@ export default async function ExperienceDetailPage({ params }: { params: Promise
   const ALT_NAMES: Record<string, string[]> = {
     "isis-and-osiris-honeymoon": ["The Isis & Osiris Honeymoon", "Isis and Osiris honeymoon in Luxor"],
     "reality-hunting": ["Property viewing day", "Property viewing trip in Egypt", "Property viewing in Hurghada", "Property viewing in Luxor"],
+    "reset-your-age": ["Reset your age in Luxor", "Inner child journey in Egypt", "A private day of new beginnings in Luxor"],
+    "valley-of-the-kings": ["Valley of the Kings", "Valley of the Kings private tour", "Valley of the Kings tombs, Luxor"],
   };
   const JSON_LD = {
     "@context": "https://schema.org",
@@ -590,7 +611,7 @@ export default async function ExperienceDetailPage({ params }: { params: Promise
         itemListElement: [
           { "@type": "ListItem", position: 1, name: "Home", item: "https://www.luxorrising.com/" },
           { "@type": "ListItem", position: 2, name: "Experiences", item: "https://www.luxorrising.com/experiences" },
-          { "@type": "ListItem", position: 3, name: entry.title, item: `https://www.luxorrising.com/experiences/${slug}` },
+          { "@type": "ListItem", position: 3, name: entry.title, item: `https://www.luxorrising.com${experiencePath(slug)}` },
         ],
       },
       {
@@ -613,7 +634,18 @@ export default async function ExperienceDetailPage({ params }: { params: Promise
               "@type": "Offer",
               priceSpecification: { "@type": "PriceSpecification", priceCurrency: "EUR" },
               availability: "https://schema.org/LimitedAvailability",
-              url: `https://www.luxorrising.com/experiences/${slug}#book`,
+              url: `https://www.luxorrising.com${experiencePath(slug)}#book`,
+            }
+          : signatureDay
+          ? {
+              // A whole day built around a feeling: the same day at three depths.
+              "@type": "AggregateOffer",
+              lowPrice: String(pricingRules?.lightDayRate ?? TIER_FROM.Adventure),
+              highPrice: String(pricingRules?.dayRate ?? TIER_FROM.Signature),
+              offerCount: "3",
+              priceCurrency: "EUR",
+              availability: "https://schema.org/InStock",
+              url: `https://www.luxorrising.com${experiencePath(slug)}#book`,
             }
           : {
               "@type": "Offer",
@@ -621,7 +653,7 @@ export default async function ExperienceDetailPage({ params }: { params: Promise
               price: String(isLuxorFunnel ? experienceFrom(slug).price : basePrice),
               priceCurrency: "EUR",
               availability: "https://schema.org/InStock",
-              url: `https://www.luxorrising.com/experiences/${slug}#book`,
+              url: `https://www.luxorrising.com${experiencePath(slug)}#book`,
             },
       },
       {
@@ -655,14 +687,20 @@ export default async function ExperienceDetailPage({ params }: { params: Promise
         heroPrice={
           isLuxorFunnel
             ? {
-                label: wholeDay ? `A whole ${dayTier} day, from` : "Included in a private day from",
+                label: signatureDay ? "A whole private day, from" : wholeDay ? `A whole ${dayTier} day, from` : "Included in a private day from",
                 amount: experienceFrom(slug).price,
-                note: wholeDay && dayTier === "Signature" ? "· everything included" : "· transfer included",
+                // a featured day: one quiet line, the depth is chosen in the checkout
+                note: signatureDay
+                  ? ""
+                  : wholeDay && dayTier === "Signature"
+                    ? "· everything included"
+                    : "· transfer included",
               }
             : undefined
         }
         heroLabels={
-          isLuxorFunnel
+          // a featured day shows the single quiet price line (heroPrice) instead
+          isLuxorFunnel && !signatureDay
             ? {
                 tiers: [...(SLUG_TO_TIERS[slug] ?? [])].reverse(),
                 from: experienceFrom(slug).price,
@@ -872,7 +910,9 @@ export default async function ExperienceDetailPage({ params }: { params: Promise
         <StickyBar
           name={shortName}
           meta={
-            wholeDay
+            signatureDay
+              ? `A whole private day from €${experienceFrom(slug).price} · private`
+              : wholeDay
               ? `A whole ${dayTier} day from €${experienceFrom(slug).price} · private`
               : `On its own from €${singleFrom(slug, {
                   lightDayRate: pricingRules?.lightDayRate ?? undefined,

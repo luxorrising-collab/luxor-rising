@@ -1,4 +1,5 @@
 import { collection, config, fields, singleton } from "@keystatic/core";
+import { block, wrapper } from "@keystatic/core/content-components";
 
 const ARTICLE_CATEGORIES = [
   { label: "Temples & tombs", value: "temples-tombs" },
@@ -620,6 +621,43 @@ export default config({
               directory: "public/images/experiences",
               publicPath: "/images/experiences/",
             },
+          },
+          components: {
+            // One stop of the day as a scannable card (components/ItineraryStop).
+            stop: wrapper({
+              label: "Itinerary stop",
+              description: "One stop of the day: number, time of day, place, its meaning, what you do (the text inside), duration.",
+              schema: {
+                step: fields.text({ label: "Number", description: 'e.g. "01"' }),
+                when: fields.text({ label: "Time of day", description: 'e.g. "Morning"' }),
+                place: fields.text({ label: "Place" }),
+                meaning: fields.text({ label: "Its meaning, in one line" }),
+                duration: fields.text({ label: "Duration", description: "Include the drive and time in reserve" }),
+                href: fields.text({ label: "Link (optional)", description: 'e.g. "/experiences/hatshepsut-temple"' }),
+              },
+            }),
+            // A carrying experience as a full-bleed photo banner, in the hero's
+            // language (components/MomentBanner).
+            moment: wrapper({
+              label: "Moment banner",
+              description: "A carrying experience as a full-width photo banner: photo, small eyebrow, big title, and one or two lines (the text inside).",
+              schema: {
+                image: fields.text({ label: "Photo path", description: 'e.g. "/images/experiences/real/karnak-03.jpg"' }),
+                eyebrow: fields.text({ label: "Eyebrow", description: 'e.g. "Day two · Karnak"' }),
+                title: fields.text({ label: "Title", description: 'e.g. "Walk Karnak as the architecture of your own soul"' }),
+                position: fields.text({ label: "Photo focus (optional)", description: 'e.g. "50% 35%"' }),
+              },
+            }),
+            // "Read more" under a place: opens that experience's full story in
+            // place, then links to its page (components/ExperienceReadMore).
+            more: block({
+              label: "Read more (an experience's full story)",
+              description: "A fold that opens the full story of another experience, then offers its page and gallery.",
+              schema: {
+                experience: fields.text({ label: "Experience slug", description: 'e.g. "karnak-at-dawn"' }),
+                label: fields.text({ label: "Fold label (optional)", description: 'e.g. "Read more about Karnak"' }),
+              },
+            }),
           },
         }),
         momentQuote: fields.text({
@@ -1888,6 +1926,12 @@ export default config({
           defaultValue: true,
           description:
             "When on, the two feed URLs below return the live catalogue. Turn off to disable them.",
+        }),
+        homesInFeeds: fields.checkbox({
+          label: "Show homes for sale in the feeds",
+          defaultValue: true,
+          description:
+            "Off pauses every property listing in the ads: in the Meta catalogue feed the homes go out as \"out of stock\", and in the Meta homes feed (/api/feeds/meta-homes) as \"off_market\", so Meta stops showing them but keeps the items, ids and product sets for when you turn this back on. The experiences are not affected. Open the manual refresh link after changing it.",
         }),
         metaFeedUrl: fields.url({
           label: "Meta catalogue feed URL",

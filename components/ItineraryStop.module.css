@@ -1,0 +1,132 @@
+/* One stop of the day, inside an experience page's story (.body): a cream
+   card with a gold numeral, linked to the next stop by a thin gold line. The
+   selectors carry the element name so they win over the story's own h3/p. */
+.stop {
+  position: relative;
+  display: grid;
+  grid-template-columns: 5.4rem minmax(0, 1fr);
+  gap: 0 1.4rem;
+  margin: 0 0 1.1rem;
+  padding: 1.5rem 1.6rem 1.35rem 1.2rem;
+  border: 1px solid rgba(201, 160, 99, 0.38);
+  border-radius: 6px;
+  background: linear-gradient(170deg, var(--color-paper), var(--color-cream));
+  text-align: left;
+}
+/* the thread from one stop to the next */
+.stop + .stop::before {
+  content: "";
+  position: absolute;
+  top: calc(-1.1rem - 1px);
+  left: calc(1.2rem + 2.7rem);
+  width: 1px;
+  height: 1.1rem;
+  background: var(--color-gold);
+}
+
+.mark {
+  display: grid;
+  align-content: start;
+  justify-items: center;
+  gap: 0.35rem;
+  padding-top: 0.15rem;
+  text-align: center;
+}
+.num {
+  font-family: var(--font-display);
+  font-size: 2.3rem;
+  font-weight: 500;
+  line-height: 1;
+  color: var(--color-gold-deep);
+}
+.when {
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  line-height: 1.35;
+  color: var(--color-muted);
+}
+
+.tx {
+  min-width: 0;
+}
+.stop h3.place {
+  margin: 0 0 0.25rem;
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 500;
+  line-height: 1.15;
+  color: var(--color-ink);
+}
+.placeLink {
+  color: inherit;
+  text-decoration: none;
+  background-image: linear-gradient(var(--color-gold), var(--color-gold));
+  background-size: 100% 1px;
+  background-position: 0 100%;
+  background-repeat: no-repeat;
+}
+.placeLink:hover {
+  color: var(--color-gold-deep);
+}
+.stop p.meaning {
+  margin: 0 0 0.8rem;
+  font-family: var(--font-display);
+  font-size: 1.08rem;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--color-gold-deep);
+}
+.what {
+  font-size: 0.98rem;
+  line-height: 1.6;
+  color: var(--color-espresso);
+}
+.stop .what p {
+  margin: 0 0 0.7rem;
+}
+.stop .what p:last-child {
+  margin-bottom: 0;
+}
+.stop p.duration {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin: 0.95rem 0 0;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--color-line);
+  font-size: 0.8rem;
+  letter-spacing: 0.02em;
+  color: var(--color-muted);
+}
+.duration svg {
+  flex: none;
+  width: 1rem;
+  height: 1rem;
+  color: var(--color-gold-deep);
+}
+
+/* phones: the numeral and the time of day sit in one line above the place */
+@media (max-width: 600px) {
+  .stop {
+    grid-template-columns: 1fr;
+    padding: 1.15rem 1.1rem 1.05rem;
+  }
+  .stop + .stop::before {
+    left: 2rem;
+  }
+  .mark {
+    grid-auto-flow: column;
+    justify-content: start;
+    align-items: baseline;
+    gap: 0.7rem;
+    margin-bottom: 0.45rem;
+  }
+  .num {
+    font-size: 1.8rem;
+  }
+  .stop h3.place {
+    font-size: 1.32rem;
+  }
+}

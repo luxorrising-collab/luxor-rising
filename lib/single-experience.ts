@@ -17,7 +17,13 @@ import {
 } from "@/lib/pricing-math";
 
 export type SingleTier = "Adventure" | "Original" | "Signature";
-export type SingleRules = { lightDayRate?: number; dayRate?: number; groupSupplement: GroupSupplementTier[] };
+export type SingleRules = {
+  lightDayRate?: number;
+  dayRate?: number;
+  groupSupplement: GroupSupplementTier[];
+  /** The moment to price at (defaults to now): a running offer (lib/promo.ts) applies. */
+  now?: Date | number;
+};
 
 const ORDER: SingleTier[] = ["Adventure", "Original", "Signature"];
 
@@ -77,8 +83,8 @@ export function singleTotal(slug: string, guests: number, rules: SingleRules, de
   const g = Math.max(1, Math.min(4, Math.round(guests)));
   const day =
     tier === "Adventure"
-      ? lightTotal(1, g, rules.lightDayRate ?? LIGHT_DAY_RATE)
-      : dayTotal(1, g, tier === "Original" ? ORIGINAL_DAY_RATE : (rules.dayRate ?? 800), [], rules.groupSupplement);
+      ? lightTotal(1, g, rules.lightDayRate ?? LIGHT_DAY_RATE, undefined, rules.now)
+      : dayTotal(1, g, tier === "Original" ? ORIGINAL_DAY_RATE : (rules.dayRate ?? 800), [], rules.groupSupplement, rules.now);
   // a whole day on its own is the day; anything else is half of it
   return isWholeSingle(slug) ? Math.round(day) : Math.round(day / 2);
 }
@@ -91,6 +97,9 @@ export function singleFrom(slug: string, rules: SingleRules): number | null {
 /** Where a card's "book" action goes: alone, or straight into a day. */
 export function reserveHref(slug: string): string {
   if (singleTier(slug)) return `/concierge-day/reserve?single=${slug}`;
+  // A whole day built around a feeling (Reset Your Age…) is taken at any
+  // depth: the checkout opens on the choice of the three.
+  if (SIGNATURE_DAYS.has(slug)) return `/concierge-day/reserve?pick=${slug}`;
   const { tier } = experienceFrom(slug);
   const depth = tier === "Adventure" ? "adventure" : tier === "Original" ? "original" : "signature";
   return `/concierge-day/reserve?depth=${depth}&pick=${slug}`;

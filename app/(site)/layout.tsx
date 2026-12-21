@@ -11,6 +11,8 @@ import ConsentBanner from "@/components/consent/ConsentBanner";
 import JsonLd from "@/components/JsonLd";
 import { reader } from "@/lib/keystatic-reader";
 import ImageFallback from "@/components/ImageFallback";
+import PromoBar from "@/components/PromoBar";
+import { isPromoActive, promoBootScript, PROMO_BAR_ID } from "@/lib/promo";
 import { EMPTY_CONFIG, type ConsentConfig } from "@/lib/consent";
 
 const SITE = "https://www.luxorrising.com";
@@ -126,11 +128,21 @@ export default async function RootLayout({
     <html
       lang="en"
       className={`${cormorant.variable} ${inter.variable} h-full antialiased`}
+      // the promo bar's boot script sets data-promo / --promo-offset on <html>
+      // before React hydrates (components/PromoBar)
+      suppressHydrationWarning
     >
       <body className="min-h-full flex flex-col">
         {/* first in the body: if a resized photo fails, show the original instead */}
         <ImageFallback />
         <JsonLd data={orgGraph} />
+        {/* the seasonal offer bar (lib/promo.ts): only while the offer runs */}
+        {isPromoActive() && (
+          <>
+            <PromoBar />
+            <script dangerouslySetInnerHTML={{ __html: promoBootScript(PROMO_BAR_ID) }} />
+          </>
+        )}
         <ConsentProvider config={trackingConfig}>
           <ConsentManager />
           {children}

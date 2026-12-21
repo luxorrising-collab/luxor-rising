@@ -1,5 +1,7 @@
 import { experienceFrom, experienceWhere, SLUG_TO_TIERS } from "@/lib/experience-cards";
 import { dayLength } from "@/lib/day-plan";
+import { SIGNATURE_ORDER } from "@/lib/signature-days";
+import { experienceHref, experiencePath } from "@/lib/public-slug";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Nav from "@/components/Nav";
@@ -76,7 +78,8 @@ export default async function ExperiencesPage() {
   // not in the grid.
   const LONG = new Set(["thirty-days-in-the-desert"]);
   // The signature experiences lead the page in their own "Featured" section.
-  const FEATURED = ["initiation-to-power","isis-and-osiris-honeymoon","like-an-eagle","ancient-journey","the-return"];
+  // One order everywhere (lib/signature-days): Reset Your Age leads.
+  const FEATURED: readonly string[] = SIGNATURE_ORDER;
   const gridExperiences = activeExperiences.filter(({ slug }) => !LONG.has(slug));
   // Single source of truth: the Product-prices singleton wins over the stored basePrice.
   const priceOf = (slug: string, entry: { basePrice?: number | null }) =>
@@ -118,7 +121,7 @@ export default async function ExperiencesPage() {
   const cmsItems: CmsExperienceItem[] = gridExperiences.map(({ slug, entry }) => ({
     // Medinet Habu lives at the top level; link straight there rather than
     // bouncing through the /experiences/[slug] redirect.
-    href: slug === "medinet-habu" ? "/medinet-habu" : `/experiences/${slug}`,
+    href: experienceHref(slug),
     src: entry.heroImage || "/images/medinet-habu-facade.jpg",
     alt: entry.name || entry.title,
     title: entry.title,
@@ -180,7 +183,7 @@ export default async function ExperiencesPage() {
     description: entry.hook,
     brand: BRAND,
     category: entry.category,
-    url: `https://www.luxorrising.com/experiences/${slug}`,
+    url: `https://www.luxorrising.com${experiencePath(slug)}`,
     // Always emit an image (Google requires it for Product) — fall back to a
     // dependable static hero when an entry has none.
     image: `https://www.luxorrising.com${entry.heroImage || "/images/medinet-habu-facade.jpg"}`,
@@ -189,7 +192,7 @@ export default async function ExperiencesPage() {
       price: String(isFunnel(slug, entry.bookingType) ? experienceFrom(slug).price : priceOf(slug, entry)),
       priceCurrency: "EUR",
       availability: "https://schema.org/InStock",
-      url: `https://www.luxorrising.com/experiences/${slug}#book`,
+      url: `https://www.luxorrising.com${experiencePath(slug)}#book`,
     },
   }));
 

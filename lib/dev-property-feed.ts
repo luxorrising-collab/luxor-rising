@@ -221,12 +221,13 @@ export const FEED_COLUMNS = [
 
 const REGION_OF_PLACE = (p: string) => (p === "Luxor" ? "Luxor Governorate" : p === "Aswan" ? "Aswan Governorate" : "Red Sea Governorate");
 
-export function feedRows(items: PropertyFeedItem[]): string[][] {
+export function feedRows(items: PropertyFeedItem[], paused = false): string[][] {
   return items.map((p) => [
     p.id,
     p.name,
     p.description,
-    "for_sale",
+    // paused in the CMS ("Show homes for sale in the feeds" off): Meta stops showing them
+    paused ? "off_market" : "for_sale",
     `${p.price} EUR`,
     p.url,
     `${FEED_SITE}/api/feed-card-home/${encodeURIComponent(p.id)}?v=${cardVersion(p.card)}`,
@@ -255,8 +256,8 @@ export function feedRows(items: PropertyFeedItem[]): string[][] {
   ]);
 }
 
-export async function buildPropertyCsv(): Promise<string> {
-  const rows = feedRows(await getPropertyFeed());
+export async function buildPropertyCsv(paused = false): Promise<string> {
+  const rows = feedRows(await getPropertyFeed(), paused);
   return [FEED_COLUMNS.join(","), ...rows.map((r) => r.map(esc).join(","))].join("\n") + "\n";
 }
 

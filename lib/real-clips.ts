@@ -114,6 +114,7 @@ export const REAL_BY_EXPERIENCE: Record<string, RealClip[]> = {
   "like-an-eagle": [R.desertRoad, R.feluccaSunset, R.dawnBalloons, R.desertHills, R.sailingBank, R.hurghadaSunrise, R.bikeVillage],
   "ancient-journey": [R.keyOfLife, R.karnakHall, R.medinetReliefs, R.karnakLight, R.medinetHall, R.templeNiche, R.karnakRuins],
   "the-return": [R.terraceSunrise, R.medinetCourtyard, R.medinetReliefs, R.sunOverNile, R.feluccaSunset, R.medinetHall],
+  "reset-your-age": [R.feluccaSunset, R.medinetReliefs, R.tombsRoad, R.desertHills, R.karnakLight, R.sunOverNile, R.bikeVillage],
 };
 
 /** The month: every real clip we have — the days, the homes, the views. */

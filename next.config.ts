@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import { PUBLIC_SLUGS } from "./lib/public-slug";
 
 const nextConfig: NextConfig = {
   // Without this, Next resolves @keystatic/core/ui's "./ui" export using
@@ -30,11 +31,31 @@ const nextConfig: NextConfig = {
     deviceSizes: [640, 750, 828, 1080, 1200, 1280, 1440, 1680, 1920, 2048, 2560, 2880, 3840],
   },
   // The property section moved from its local prototype path to /property.
+  // Experiences with a public slug (lib/public-slug.ts) send their old address
+  // to the new one for good. Redirects only match the incoming request, never a
+  // rewritten path, so the rewrite below cannot loop back into them.
   async redirects() {
     return [
       { source: "/dev/property", destination: "/property", permanent: true },
       { source: "/dev/property/:path*", destination: "/property/:path*", permanent: true },
+      ...Object.entries(PUBLIC_SLUGS).map(([slug, pub]) => ({
+        source: `/experiences/${slug}`,
+        destination: `/experiences/${pub}`,
+        permanent: true,
+      })),
     ];
+  },
+  // The public address serves the existing /experiences/[slug] page under its
+  // data key, so bookings, saved days, feeds and Stripe keep the same slug.
+  async rewrites() {
+    return {
+      beforeFiles: [],
+      afterFiles: Object.entries(PUBLIC_SLUGS).map(([slug, pub]) => ({
+        source: `/experiences/${pub}`,
+        destination: `/experiences/${slug}`,
+      })),
+      fallback: [],
+    };
   },
   async headers() {
     const dev = process.env.NODE_ENV === "development";

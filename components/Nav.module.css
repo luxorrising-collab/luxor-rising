@@ -1,10 +1,11 @@
 .nav {
   position: fixed;
-  top: 0;
+  /* just under the seasonal promo bar while it is on screen (components/PromoBar) */
+  top: var(--promo-offset, 0px);
   left: 0;
   right: 0;
   z-index: 100;
-  transition: 0.4s;
+  transition: 0.4s, top 0s;
   padding: 1.05rem 0;
   background: transparent;
 }

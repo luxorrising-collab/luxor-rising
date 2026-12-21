@@ -8,6 +8,7 @@ import { dayLength } from "@/lib/day-plan";
 import { LIGHT_DAY_RATE } from "@/lib/pricing-math";
 import { buildDepths, type ReserveDepth } from "@/lib/reserve-depths";
 import { singleTier } from "@/lib/single-experience";
+import { SIGNATURE_DAYS, signatureRank } from "@/lib/signature-days";
 import ReserveFlow, { type ReserveExp } from "@/components/reserve/ReserveFlow";
 
 export const metadata: Metadata = {
@@ -17,7 +18,8 @@ export const metadata: Metadata = {
 };
 
 const SLUG_RE = /^[a-z0-9-]{2,80}$/;
-const FEATURED_DAYS = new Set(["ancient-journey", "initiation-to-power", "isis-and-osiris-honeymoon", "like-an-eagle", "the-return"]);
+// The whole days built around a feeling (one list: lib/signature-days).
+const FEATURED_DAYS = SIGNATURE_DAYS;
 
 export default async function ReservePage({
   searchParams,
@@ -39,7 +41,7 @@ export default async function ReservePage({
 
   // Every experience a day can hold, with the lowest day that includes it.
   const bySlug = new Map(all.map((e) => [e.slug, e.entry]));
-  const exps: ReserveExp[] = Object.entries(SLUG_TO_TIERS)
+  const listed: ReserveExp[] = Object.entries(SLUG_TO_TIERS)
     .filter(([slug]) => bySlug.get(slug)?.isActive && catalogue[slug])
     .map(([slug, tiers]) => {
       const entry = bySlug.get(slug)!;
@@ -62,6 +64,12 @@ export default async function ReservePage({
           : undefined,
       };
     });
+
+  // the whole Signature days in their one order (Reset Your Age first), each
+  // in the place the list gives the Signature days
+  const sigSorted = listed.filter((e) => SIGNATURE_DAYS.has(e.slug)).sort((a, b) => signatureRank(a.slug) - signatureRank(b.slug));
+  let k = 0;
+  const exps = listed.map((e) => (SIGNATURE_DAYS.has(e.slug) ? sigSorted[k++] : e));
 
   const single = sp.single && SLUG_RE.test(sp.single) && singleTier(sp.single) ? sp.single : undefined;
   const pick = sp.pick && SLUG_RE.test(sp.pick) && exps.some((e) => e.slug === sp.pick) ? sp.pick : undefined;

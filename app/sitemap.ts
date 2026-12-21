@@ -3,6 +3,7 @@ import type { MetadataRoute } from "next";
 import { reader } from "@/lib/keystatic-reader";
 import { loadAll } from "@/lib/dev-property-load";
 import { PROPERTY_BASE, listingHref } from "@/lib/dev-property";
+import { experiencePath } from "@/lib/public-slug";
 
 // Keep in sync with metadataBase in app/(site)/layout.tsx. Update when the real
 // domain is connected.
@@ -44,7 +45,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   for (const e of experiences) {
     if (!e.entry.isActive || e.slug === "medinet-habu") continue;
     urls.push({
-      url: `${BASE}/experiences/${e.slug}`,
+      url: `${BASE}${experiencePath(e.slug)}`,
       lastModified: now,
       changeFrequency: "monthly",
       priority: 0.7,

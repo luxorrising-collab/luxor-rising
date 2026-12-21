@@ -39,6 +39,9 @@ import ViewItemTracker from "@/components/analytics/ViewItemTracker";
 import styles from "./ConciergeDayPage.module.css";
 import { mixIn, REAL_DAY } from "@/lib/real-clips";
 
+// Christmas 1+1 prices are baked into this page; re-render hourly so they switch off after lib/promo.ts endsAt.
+export const revalidate = 3600;
+
 export const metadata: Metadata = {
   title: "The Signature Concierge Day",
   description:
@@ -212,7 +215,7 @@ export default async function ConciergeDayPage() {
       named("Colossi of Memnon", "colossi-of-memnon"),
       named("A night in Luxor city", "luxor-by-night"),
       freeExp("Authentic local contacts", "Hosts, artisans & storytellers, introduced for you"),
-      bonusOf("Deir el-Shelwit — hidden temple of Isis", "deir-el-shelwit"),
+      bonusOf("The Hidden Temple of the Divine Feminine", "deir-el-shelwit"),
     ],
     [
       named("Valley of the Workers — Deir el-Medina", "deir-el-medina"),
@@ -307,9 +310,11 @@ export default async function ConciergeDayPage() {
   // feed the "Your day, start to finish" list inside each booking card.
   const journeyCards = page?.dayJourneyShow ? withAspect(buildJourneyCards(page?.dayJourney ?? [])) : [];
   // The signature experiences: shown once on this page, as one block.
-  // The order here is the order of the cards: Reality Hunting (the property
-  // viewing day, from the Adventure day, not a Signature day) leads.
+  // The order here is the order of the cards: Reset Your Age (feel "Wonder")
+  // always leads (lib/signature-days SIGNATURE_ORDER), then Reality Hunting
+  // (the property viewing day, from the Adventure day, not a Signature day).
   const FOR_WHOM: Record<string, string> = {
+    "reset-your-age": "For a new beginning",
     "reality-hunting": "For a home in Egypt",
     "ancient-journey": "For seekers of knowledge",
     "like-an-eagle": "For free spirits",
@@ -324,6 +329,7 @@ export default async function ConciergeDayPage() {
     "like-an-eagle": "Freedom",
     "ancient-journey": "Knowledge",
     "the-return": "Return",
+    "reset-your-age": "Wonder",
   };
   // "Read more" on the signature card: each product's hero text, condensed.
   const SUMMARY: Record<string, string> = {
@@ -339,6 +345,8 @@ export default async function ConciergeDayPage() {
       "The Egyptians believed the soul could rise to the luminous state they called the akh, and Luxor was built as the map of that ascent: the living city on the side of the sunrise, eternity on the side of the sunset, the Nile between. Walk it as the soul's journey home.",
     "the-return":
       "For many people, arriving in Luxor feels like coming home. The Egyptians built this city around returns: the first land rising from the water, the soul flying back by night, the sun coming back every morning. A slow day to come back to your centre after a hard season, and take your own seat again.",
+    "reset-your-age":
+      "Reset your age, in Luxor. Not a promise about the years: a way of meeting the day the way a child does, with wonder and joy. Begin again at Medinet Habu, find the Hidden Temple of the Divine Feminine, meet Hatshepsut and celebrate on the Nile at sunset. Add days to rest in the Valley of the Kings and venture on to Aswan and Dendera.",
   };
   // The essence of each day in one or two lines, and six labels: why come, and
   // what is taken care of (from each product's own claims and "What we take care of").
@@ -355,6 +363,8 @@ export default async function ConciergeDayPage() {
       "Luxor, walked as a map of the soul's journey: the living city where the sun rises, eternity where it sets, and the river crossing between.",
     "the-return":
       "For many, arriving in Luxor feels like coming home. A slow day back to your centre: where the world began, the painted tombs, and the Nile at golden hour.",
+    "reset-your-age":
+      "Reset your age, in Luxor: a day back to the present moment, the inner child and a new direction. Begin again, meet the divine feminine, celebrate on the Nile.",
   };
   const LABELS: Record<string, string[]> = {
     "reality-hunting": ["Your viewings, booked", "Private car, door to door", "Your concierge at every home", "An honest view", "Life around it, between viewings", "Interpreting in Arabic from Original"],
@@ -363,6 +373,7 @@ export default async function ConciergeDayPage() {
     "like-an-eagle": ["The falcon's view", "Into the open desert", "Rise over Luxor at dawn", "Choices, not a timetable", "Horses, camels or your own feet", "Door to door"],
     "ancient-journey": ["Luxor as a map of the soul", "Sunrise to sunset, east to west", "The knowledge behind the stone", "The crossing, by water", "Time alone where it matters", "Egyptologist on request"],
     "the-return": ["Coming home to Luxor", "Where the world began", "Back to your centre", "The Nile at golden hour", "Time to sit, not just to see", "Egyptologist on request"],
+    "reset-your-age": ["Begin again", "Your vision, said aloud", "The hidden temple of the divine feminine", "A celebration on the Nile", "On foot, at your pace", "More days: the Valley, Aswan & Dendera"],
   };
   const signatureCards: SignatureCard[] = Object.keys(FOR_WHOM)
     .map((slug) => experiences.find((e) => e.slug === slug))
@@ -702,7 +713,8 @@ export default async function ConciergeDayPage() {
           {/* the four signature experiences — their one place on this page */}
           <SignatureBlock
             cards={signatureCards}
-            from={TIER_FROM.Signature}
+            from={TIER_FROM.Adventure}
+            tierFrom={{ adventure: TIER_FROM.Adventure, original: TIER_FROM.Original, signature: TIER_FROM.Signature }}
             socialProof={socialProof}
             tier={{
               included: [...(page?.cards?.signature?.included ?? [])],

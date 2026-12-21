@@ -235,7 +235,7 @@ export default function Nav({
         <div
           id={menuId}
           className={styles.mobileMenu}
-          style={{ maxHeight: menuOpen ? "calc(100dvh - 4.5rem)" : 0, opacity: menuOpen ? 1 : 0 }}
+          style={{ maxHeight: menuOpen ? "calc(100dvh - 4.5rem - var(--promo-offset, 0px))" : 0, opacity: menuOpen ? 1 : 0 }}
         >
           <nav className={styles.mobileLinks}>
             {links!.map((l) => {

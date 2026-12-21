@@ -14,6 +14,8 @@
   --color-sand: #E8D9BC;
   --color-muted: #7A6754;
   --color-line: rgba(58, 40, 24, 0.12);
+  /* muted festive red, for seasonal accents only (the Christmas promo bar) */
+  --color-festive: #9A3229;
 
   --font-display: var(--font-cormorant), Georgia, serif;
   --font-body: var(--font-inter), system-ui, -apple-system, sans-serif;

@@ -6,7 +6,9 @@ import { experienceFrom } from "@/lib/experience-cards";
 import { dayTotal, lightTotal, LIGHT_DAY_RATE, ORIGINAL_DAY_RATE } from "@/lib/pricing-math";
 import { AddToDay } from "@/components/MyDay";
 import { dayLength } from "@/lib/day-plan";
+import { SIGNATURE_DAYS } from "@/lib/signature-days";
 import b from "./BookPanels.module.css";
+import PromoBadge from "@/components/PromoBadge";
 
 /**
  * The booking block at the foot of a Luxor experience page, on the
@@ -75,6 +77,42 @@ export default async function DesignYourDayCta({
   );
   const add = slug && <AddToDay key="add" slug={slug} name={what} variant="hero" />;
 
+  // A whole day built around a feeling (Reset Your Age…): one quiet price and
+  // one Reserve, as before; the depth of the day is chosen in the next step.
+  if (variant === "aside" && slug && SIGNATURE_DAYS.has(slug)) {
+    const fromOne = lightTotal(1, 1, rules?.lightDayRate ?? LIGHT_DAY_RATE);
+    return (
+      <aside className={`${b.aside} ${image ? b.asideHasImg : ""}`}>
+        {image && (
+          <div className={b.asideImg}>
+            <Image src={image} alt="" fill unoptimized className={b.heroImg} />
+            <span className={b.heroShade} aria-hidden />
+            <span className={b.asideCap}>
+              <span className={b.k}>A whole private day</span>
+              <b>{what}</b>
+            </span>
+          </div>
+        )}
+        {!image && <span className={b.k}>A whole private day</span>}
+        <p className={b.asidePrice}>
+          <span>The whole day, from</span>
+          <b>{eur(fromOne)}</b> for one <PromoBadge dark />
+        </p>
+        <span className={b.asideNote}>
+          For your whole group · transfer from the coast included. In the next step you choose how deep the day goes,
+          and see the price for your group.
+        </span>
+        <div className={b.asideBtns}>{[reserve, add, design]}</div>
+        <span className={b.asideNote}>
+          Fully hosted, your concierge also arranges your stay from our{" "}
+          <Link href="/private-villas" className={b.asideLink}>Premium Villa Selection →</Link>, at our partner rate,
+          confirmed directly with them.
+        </span>
+        <span className={b.asideNote}>{dep}% today reserves it · Free cancellation until 48 hours before</span>
+      </aside>
+    );
+  }
+
   if (variant === "aside" && slug) {
     return (
       <aside className={`${b.aside} ${image ? b.asideHasImg : ""}`}>
@@ -92,6 +130,8 @@ export default async function DesignYourDayCta({
         <p className={b.asidePrice}>
           <span>{nDays > 1 ? `All ${nDays} days` : "The whole day"}</span>
           <b>{eur(one)}</b> for one · <b>{eur(two)}</b> for two
+          {" "}
+          <PromoBadge dark />
         </p>
         <span className={b.asideNote}>For your whole group · transfer from the coast included</span>
         <div className={b.asideBtns}>{[reserve, add, design]}</div>
@@ -125,6 +165,7 @@ export default async function DesignYourDayCta({
           <p className={b.heroPrice}>
             <span>{isSingle ? (slug && singleDepths(slug).length > 1 ? "On its own, from" : "On its own") : nDays > 1 ? `All ${nDays} days` : "The whole day"}</span>
             <b>{eur(one)}</b> for one · <b>{eur(two)}</b> for two
+            <PromoBadge dark />
             <span className={b.heroPriceSub}>
               {eur(Math.round((two * dep) / 100))} today reserves it for two · Free cancellation until 48 hours before
             </span>

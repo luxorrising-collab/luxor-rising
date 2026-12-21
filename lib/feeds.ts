@@ -2,6 +2,8 @@ import { isRedSeaStandalone } from "./red-sea";
 import { reader } from "@/lib/keystatic-reader";
 import { getFinalPriceMap } from "@/lib/pricing";
 import { SLUG_TO_TIERS, experienceWhere, experienceFrom } from "@/lib/experience-cards";
+import { experienceHref } from "@/lib/public-slug";
+import { SIGNATURE_DAYS } from "@/lib/signature-days";
 import { getPropertyFeed, cardVersion as homeCardVersion, priceBand as homePriceBand } from "@/lib/dev-property-feed";
 
 // Marketing product feeds, generated live from the current Keystatic content:
@@ -174,7 +176,7 @@ export async function getFeedProducts(): Promise<FeedProduct[]> {
       title: feedTitle(name, entry.title, region),
       description,
       price,
-      link: slug === "medinet-habu" ? `${SITE}/medinet-habu` : `${SITE}/experiences/${slug}`,
+      link: `${SITE}${experienceHref(slug)}`,
       image: entry.heroImage ? `${SITE}${entry.heroImage}` : "",
       category: entry.category || "Experience",
       region,
@@ -205,7 +207,7 @@ const esc = (v: unknown) => {
  *  band and place, plus _3 = Value Score band and _4 = feed set
  *  (score-80plus / all-in-place). Home ids carry a "home-" prefix. */
 export async function buildMetaCsv(): Promise<string> {
-  const [products, homes] = await Promise.all([getFeedProducts(), getPropertyFeed().catch(() => [])]);
+  const [products, homes, homesOn] = await Promise.all([getFeedProducts(), getPropertyFeed().catch(() => []), homesInFeeds()]);
   const cols = [
     "id", "title", "description", "availability", "condition",
     "price", "link", "image_link", "brand", "product_type",
@@ -228,7 +230,8 @@ export async function buildMetaCsv(): Promise<string> {
   for (const h of homes) {
     rows.push(
       [
-        `home-${h.id}`, h.name, h.description, "in stock",
+        // Paused in the CMS → "out of stock": Meta stops advertising them but keeps the items.
+        `home-${h.id}`, h.name, h.description, homesOn ? "in stock" : "out of stock",
         // off-plan and newly finished homes are new; the rest are resales
         h.yearBuilt && h.yearBuilt >= new Date().getFullYear() ? "new" : "used",
         `${h.price}.00 EUR`,
@@ -320,6 +323,8 @@ const fit = (s: string, max = MAX): string => {
 const SHORT_TITLE: Record<string, string> = {
   "design-your-day": "Design Your Day",
   "camel-bedouin-breakfast": "Camel Ride & Breakfast",
+  // Google's ~25-character slot: the full "…, and rest there" name does not fit.
+  "valley-of-the-kings": "Valley of the Kings",
 };
 
 // The builder tiles carry the short, hand-written product names ("Luxor on
@@ -352,9 +357,14 @@ export async function buildGoogleDynamicCsv(): Promise<string> {
     const where = p.id === "design-your-day" ? "Luxor, Egypt" : experienceWhere(p.id) || p.region;
     const subtitle = where.length > MAX ? where.replace(/,\s*Egypt$/, "") : where;
     const place = subtitle.split(/,| to /)[0].trim();
-    // The day it sells, by price tier (the page shows the same "From €X").
+    // The day it sells, by price tier (the page shows the same "From €X"). The
+    // whole days built around a feeling sell from €330 at any of the three depths.
     const category =
-      p.id === "design-your-day" ? "Concierge day" : p.price >= 800 ? "Signature day" : p.price >= 450 ? "Original day" : "Adventure day";
+      p.id === "design-your-day"
+        ? "Concierge day"
+        : SIGNATURE_DAYS.has(p.id)
+          ? "Signature experience"
+          : p.price >= 800 ? "Signature day" : p.price >= 450 ? "Original day" : "Adventure day";
     rows.push(
       [
         p.id,
@@ -371,6 +381,13 @@ export async function buildGoogleDynamicCsv(): Promise<string> {
     );
   }
   return rows.join("\n") + "\n";
+}
+
+/** "Show homes for sale in the feeds" from the "Marketing feeds" singleton:
+ *  off pauses the property listings in the ads without removing them. */
+export async function homesInFeeds(): Promise<boolean> {
+  const s = await reader.singletons.marketingFeeds.read();
+  return s?.homesInFeeds ?? true;
 }
 
 /** Master switch from the "Marketing feeds" Keystatic singleton. */

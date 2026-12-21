@@ -3,9 +3,10 @@
 import Link from "next/link";
 import { useCallback, useRef, useState, type ReactNode } from "react";
 import styles from "./SignatureBlock.module.css";
+import { experienceHref } from "@/lib/public-slug";
 import { SignatureSections, type SignatureTier, type SignatureFlowStep, type SignatureFlowNote } from "./SignatureIncluded";
 
-export type SignatureFeel = "Reality" | "Power" | "Love" | "Freedom" | "Knowledge" | "Return";
+export type SignatureFeel = "Reality" | "Power" | "Love" | "Freedom" | "Knowledge" | "Return" | "Wonder";
 
 export type SignatureCard = {
   slug: string;
@@ -32,7 +33,7 @@ const ico = (children: ReactNode) => (
     {children}
   </svg>
 );
-/** A line icon for each feeling: a crown, a heart, wings, an eye, the sun coming back. */
+/** A line icon for each feeling: a crown, a heart, wings, an eye, the sun coming back, a star. */
 const FEEL_ICON: Record<SignatureFeel, ReactNode> = {
   // a house with a key-hole: the home you might call yours
   Reality: ico(
@@ -67,6 +68,13 @@ const FEEL_ICON: Record<SignatureFeel, ReactNode> = {
       <path d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3" />
       <path d="M4.5 3.5v3.7h3.7" />
       <circle cx="12" cy="12" r="2.2" />
+    </>,
+  ),
+  // a four-pointed star with a small one beside it: the wonder of a child
+  Wonder: ico(
+    <>
+      <path d="M10 3.5c.6 3.9 2.6 5.9 6.5 6.5-3.9.6-5.9 2.6-6.5 6.5-.6-3.9-2.6-5.9-6.5-6.5 3.9-.6 5.9-2.6 6.5-6.5Z" />
+      <path d="M18 14.5c.3 1.8 1.2 2.7 3 3-1.8.3-2.7 1.2-3 3-.3-1.8-1.2-2.7-3-3 1.8-.3 2.7-1.2 3-3Z" />
     </>,
   ),
 };
@@ -108,6 +116,7 @@ const careIcon = (title: string) => CARE_ICONS.find(([re]) => re.test(title))?.[
 export default function SignatureBlock({
   cards,
   from,
+  tierFrom,
   socialProof,
   tier,
   flow,
@@ -115,7 +124,10 @@ export default function SignatureBlock({
   id = "signature",
 }: {
   cards: SignatureCard[];
+  /** the lowest day price a whole day built around a feeling is taken at */
   from: number;
+  /** each depth's day price: the same day at Adventure, Original or Signature */
+  tierFrom?: { adventure: number; original: number; signature: number };
   /** what every Signature day includes, as on the product page and the checkout */
   tier?: SignatureTier;
   flow?: SignatureFlowStep[];
@@ -208,11 +220,11 @@ export default function SignatureBlock({
             </ul>
           ) : null}
           <div className={styles.foot}>
-            {/* Signature days are not sold alone: straight into the reservation */}
-            <Link href={c.own?.reserveHref ?? `/concierge-day/reserve?depth=signature&pick=${c.slug}`} className="btn btn-primary btn-lg">
+            {/* whole days are not sold alone: into the reservation, on the choice of depth */}
+            <Link href={c.own?.reserveHref ?? `/concierge-day/reserve?pick=${c.slug}`} className="btn btn-primary btn-lg">
               {c.own?.reserveLabel ?? "Reserve this day →"}
             </Link>
-            <Link href={`/experiences/${c.slug}`} className="btn btn-ghost btn-lg">
+            <Link href={experienceHref(c.slug)} className="btn btn-ghost btn-lg">
               {c.own?.discoverLabel ?? "Discover the day →"}
             </Link>
             <button
@@ -234,6 +246,8 @@ export default function SignatureBlock({
             <li>Free cancellation until 48 hours before</li>
             {c.own ? (
               <li>From €{c.own.from} a day, for your whole group</li>
+            ) : tierFrom ? (
+              <li>From €{tierFrom.adventure} a day, for your whole group</li>
             ) : (
               <li>
                 <a href="#gifts" className={styles.trustGift}>
@@ -269,7 +283,13 @@ export default function SignatureBlock({
             <p className={styles.morePrice}>
               From <b>€{c.own?.from ?? from}</b> a day · private, for one to four guests
             </p>
-            <Link href={`/experiences/${c.slug}`} className={styles.moreLink} tabIndex={open ? 0 : -1}>
+            {!c.own && tierFrom ? (
+              <p className={styles.moreText}>
+                When you reserve, you choose how deep the day goes; fully hosted, your concierge also{" "}
+                <Link href="/private-villas" tabIndex={open ? 0 : -1}>arranges your stay</Link>.
+              </p>
+            ) : null}
+            <Link href={experienceHref(c.slug)} className={styles.moreLink} tabIndex={open ? 0 : -1}>
               The full story of {c.name} →
             </Link>
           </div>
@@ -299,7 +319,7 @@ export default function SignatureBlock({
       </div>
 
       <p className={styles.reassure}>
-        Each one takes a whole private day, with the best of Luxor and Aswan included. 20% secures your date.
+        Each one takes a whole private day, from €{from}, door to door. 20% secures your date.
       </p>
       {/* the other two ways in, under the whole days */}
       <div className={styles.orWays}>

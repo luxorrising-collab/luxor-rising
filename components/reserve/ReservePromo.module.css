@@ -1,0 +1,193 @@
+/* The Christmas 1+1 offer inside the reservation (ReservePromo.tsx): the
+   ribbon after the guest count and the corner motif on the depth cards. Gold and the
+   muted festive red (--color-festive), the lights twinkling gently; no motion
+   for anyone who asks the system for less. */
+
+.ribbon {
+  position: relative;
+  margin: 0.9rem 0 0.4rem;
+  border-radius: 10px;
+  background: var(--color-ink);
+  color: var(--color-cream);
+  overflow: hidden;
+}
+.inner {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.75rem 1rem 0.5rem;
+  font-size: 0.86rem;
+  line-height: 1.45;
+}
+.starWrap {
+  flex: none;
+  display: inline-flex;
+  width: 22px;
+  height: 22px;
+  align-items: center;
+  justify-content: center;
+}
+.star {
+  width: 18px;
+  height: 18px;
+  color: var(--color-gold);
+  filter: drop-shadow(0 0 4px rgba(201, 160, 99, 0.7));
+  animation: starGlow 2.6s ease-in-out infinite;
+  transform-origin: 50% 55%;
+}
+.label {
+  flex: none;
+  color: var(--color-gold);
+  font-weight: 500;
+  font-size: 0.7rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+.line {
+  min-width: 0;
+  flex: 1;
+  font-weight: 300;
+}
+.sub {
+  color: rgba(250, 243, 228, 0.7);
+}
+.state {
+  flex: none;
+  padding: 0.3rem 0.6rem;
+  border: 1px solid rgba(229, 212, 170, 0.4);
+  border-radius: 99px;
+  color: var(--color-gold-soft);
+  font-size: 0.62rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.stateOn {
+  border-color: rgba(154, 50, 41, 0.9);
+  background: var(--color-festive);
+  color: #fff;
+}
+
+/* the garland along the lower edge: the gold string and its bulbs */
+.garland {
+  position: relative;
+  height: 12px;
+}
+.string {
+  position: absolute;
+  inset: 0 0 auto;
+  display: block;
+}
+.bulbs {
+  position: absolute;
+  inset: 0 0.8rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  pointer-events: none;
+}
+.bulb {
+  width: 6px;
+  height: 7px;
+  margin-top: 3px;
+  border-radius: 50% 50% 45% 45%;
+  animation-name: twinkle;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+.bulb:nth-child(4n + 2) {
+  margin-top: 5px;
+}
+.bulbRed {
+  background: #c4473a;
+  box-shadow: 0 0 6px 1px rgba(196, 71, 58, 0.75);
+}
+.bulbGold {
+  background: #f0cf86;
+  box-shadow: 0 0 6px 1px rgba(240, 207, 134, 0.75);
+}
+
+@keyframes twinkle {
+  0%,
+  100% {
+    opacity: 1;
+    filter: brightness(1.15);
+  }
+  45% {
+    opacity: 0.35;
+    filter: brightness(0.7);
+  }
+  60% {
+    opacity: 0.9;
+  }
+}
+@keyframes starGlow {
+  0%,
+  100% {
+    transform: scale(1) rotate(0deg);
+    filter: drop-shadow(0 0 3px rgba(201, 160, 99, 0.55));
+  }
+  50% {
+    transform: scale(1.12) rotate(6deg);
+    filter: drop-shadow(0 0 8px rgba(240, 207, 134, 0.95));
+  }
+}
+
+/* ── the corner of a depth card ── */
+.corner {
+  position: absolute;
+  top: 0;
+  right: 0;
+  z-index: 2;
+  width: min(84px, 32%);
+  aspect-ratio: 1;
+  pointer-events: none;
+  filter: drop-shadow(0 2px 3px rgba(20, 12, 6, 0.35));
+}
+.corner svg {
+  display: block;
+}
+.cBulb {
+  animation: twinkle 2s ease-in-out infinite;
+}
+.cb2 {
+  animation-delay: 0.6s;
+  animation-duration: 2.4s;
+}
+.cb3 {
+  animation-delay: 1.2s;
+  animation-duration: 1.8s;
+}
+.cStar {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: starGlow 3s ease-in-out infinite;
+}
+
+@media (max-width: 760px) {
+  .inner {
+    flex-wrap: wrap;
+    gap: 0.25rem 0.55rem;
+    font-size: 0.8rem;
+  }
+  .line {
+    flex-basis: 100%;
+    order: 3;
+  }
+  .state {
+    margin-left: auto;
+  }
+  /* the cards sit in a row on a phone, the photo narrow: a larger share of it */
+  .corner {
+    width: min(64px, 50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .star,
+  .bulb,
+  .cBulb,
+  .cStar {
+    animation: none;
+  }
+}

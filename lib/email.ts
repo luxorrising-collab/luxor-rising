@@ -1,5 +1,6 @@
 import { TIER_LABEL, type OrderSummary } from "@/lib/order-summary";
 import { isSiteVisit } from "@/lib/single-experience";
+import { experiencePath } from "@/lib/public-slug";
 import { Resend } from "resend";
 import { esc, renderEmail, SITE_URL, type SummaryRow } from "./email-template";
 import {
@@ -217,6 +218,12 @@ function orderRows(order?: OrderSummary): SummaryRow[] {
   ];
   if (order.tier) rows.push({ label: "Depth", value: TIER_LABEL[order.tier] });
   if (order.kind === "day" && order.days) rows.push({ label: "Days", value: String(order.days) });
+  // homes to view: after the whole Signature day, on the day(s) that follow it
+  if (order.viewing)
+    rows.push({
+      label: "Property viewing",
+      value: `${order.viewing.dayLabel ? `${order.viewing.dayLabel} · ` : ""}${order.viewing.homes} home${order.viewing.homes > 1 ? "s" : ""}${order.viewing.after ? ", after the experience" : ""}`,
+    });
   return rows;
 }
 // The whole Signature days in the order, each with what it already holds.
@@ -1033,8 +1040,16 @@ export function buildAhmedBrief(b: AhmedBrief): { subject: string; html: string;
     sections.push({
       title: b.order.wholeDays.length > 1 ? "Whole Signature days — each as on its page" : "Whole Signature day — as on its page",
       items: b.order.wholeDays.map(
-        (w) => `${w.name}${w.holds.length ? ` (holds ${w.holds.join(", ")})` : ""} — ${SITE_URL}/experiences/${w.slug}`,
+        (w) => `${w.name}${w.holds.length ? ` (holds ${w.holds.join(", ")})` : ""} — ${SITE_URL}${experiencePath(w.slug)}`,
       ),
+    });
+  // homes to view after the whole day: their own day(s), the listing ids in the preferences
+  if (b.order?.viewing?.after)
+    sections.push({
+      title: `${b.order.viewing.dayLabel ?? "The next day"} — property viewing`,
+      items: [
+        `${b.order.viewing.homes} home${b.order.viewing.homes > 1 ? "s" : ""} to view, after the experience: book every viewing and arrange the meetings (listing ids under "Homes to view" in the preferences).`,
+      ],
     });
   if (ordered.length)
     sections.push({
@@ -1142,7 +1157,7 @@ export function buildAhmedBrief(b: AhmedBrief): { subject: string; html: string;
     b.clientEmail ? `Email: ${b.clientEmail}` : "",
     "",
     ...(b.order?.wholeDays.length
-      ? ["", "Whole Signature days — each as on its page:", ...b.order.wholeDays.map((w) => `· ${w.name}${w.holds.length ? ` (holds ${w.holds.join(", ")})` : ""} — ${SITE_URL}/experiences/${w.slug}`)]
+      ? ["", "Whole Signature days — each as on its page:", ...b.order.wholeDays.map((w) => `· ${w.name}${w.holds.length ? ` (holds ${w.holds.join(", ")})` : ""} — ${SITE_URL}${experiencePath(w.slug)}`)]
       : []),
     ordered.length ? (isSignature ? "What the client has chosen so far:" : "What the client ordered:") : "",
     ...ordered.map((i) => `· ${i}`),
@@ -1240,7 +1255,7 @@ function savedPickCards(picks: SavedDayEmail["picks"]): string {
     .slice(0, 8)
     .map((p) => {
       const img = p.slug ? `${SITE_URL}/images/cards/${p.slug}.jpg` : "";
-      const page = p.slug ? `${SITE_URL}/experiences/${p.slug}` : SITE_URL;
+      const page = p.slug ? `${SITE_URL}${experiencePath(p.slug)}` : SITE_URL;
       const reason = why(p.hook);
       return `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border-collapse:collapse;margin:0 0 18px;background:#FFFFFF;border:1px solid #E7DCC5;border-radius:6px;">
         <tr>
@@ -1333,7 +1348,7 @@ export function buildSavedDay(d: SavedDayEmail): { subject: string; html: string
     ...d.picks.flatMap((p) => [
       `· ${p.name}${p.title && p.title !== p.name ? ` — ${p.title}` : ""}`,
       ...(why(p.hook) ? [`  ${why(p.hook)}`] : []),
-      ...(p.slug ? [`  Read more: ${SITE_URL}/experiences/${p.slug}`] : []),
+      ...(p.slug ? [`  Read more: ${SITE_URL}${experiencePath(p.slug)}`] : []),
     ]),
     "",
     ...(d.tiers?.length

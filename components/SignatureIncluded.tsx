@@ -1,4 +1,5 @@
-import { COMPARE_ROWS } from "@/lib/compare-rows";
+import Link from "next/link";
+import { COMPARE_ROWS, STAY_COPY, STAY_TITLE } from "@/lib/compare-rows";
 import { iconFor } from "@/lib/brochure-icons";
 import styles from "./SignatureDayInside.module.css";
 
@@ -160,6 +161,19 @@ export function SignatureSections({
       <SigGroup name="Included in Signature" lines={includedLines(card)} open={openIncluded} />
       <SigGroup name={card.caveatsLabel || "As you add days"} lines={(card.caveats ?? []).map(splitLine)} />
       <SigFlow flow={flow} notes={flowNotes} />
+      <StayNote />
     </>
+  );
+}
+
+/** The stay: part of the concierge experience, never part of the price (it is
+ *  confirmed and paid by the guest directly with our partner), so it sits apart
+ *  from "Included in Signature". */
+export function StayNote() {
+  return (
+    <p className={styles.inclFoot}>
+      <b>{STAY_TITLE}.</b> {STAY_COPY}{" "}
+      <Link href="/private-villas">The Premium Villa Selection →</Link>
+    </p>
   );
 }

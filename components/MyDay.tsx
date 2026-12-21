@@ -3,6 +3,7 @@
 import { useEffect, useState, useSyncExternalStore } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { experienceHref } from "@/lib/public-slug";
 import { usePathname } from "next/navigation";
 import {
   onDayPickAdded,
@@ -496,11 +497,7 @@ export function MyDayDrawer({
                   {picks.map((p) => (
                     <li key={p.slug}>
                       <Link
-                        href={
-                          p.slug === "medinet-habu"
-                            ? "/medinet-habu"
-                            : `/experiences/${p.slug}`
-                        }
+                        href={experienceHref(p.slug)}
                         className={styles.drawerItem}
                         onClick={close}
                       >

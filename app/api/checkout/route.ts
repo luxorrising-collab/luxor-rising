@@ -74,6 +74,14 @@ export async function POST(req: Request) {
       { status: 400 },
     );
   }
+  // The price is for quote.guests (1–4 on a Luxor day). A request for more —
+  // or a fractional or zero count — is refused rather than charged as fewer.
+  if (guests != null && (!Number.isInteger(Number(guests)) || Number(guests) !== quote.guests)) {
+    return NextResponse.json(
+      { error: "Online booking is for one to four guests. For a larger group, please ask your concierge." },
+      { status: 400 },
+    );
+  }
 
   // Every way to pay needs a valid date from tomorrow on; "20% today" with the
   // automatic balance needs at least three days (the balance is charged 48 hours
@@ -182,6 +190,8 @@ export async function POST(req: Request) {
         // read the booking from these, with the slug and the picks)
         single: single ? "1" : "",
         single_depth: single ? (depthOk ?? "") : "",
+        // the offer this price includes (lib/promo.ts), e.g. "xmas-2026"
+        promo: quote.promoId ?? "",
       },
       // {CHECKOUT_SESSION_ID} is substituted by Stripe on redirect — it lets the
       // confirmation page retrieve the real, paid amount server-side for analytics.

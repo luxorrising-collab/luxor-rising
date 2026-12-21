@@ -4,6 +4,9 @@ import Image from "next/image";
 import Link from "next/link";
 import Markdoc, { Tag, type Node } from "@markdoc/markdoc";
 import Reveal from "./Reveal";
+import ItineraryStop from "./ItineraryStop";
+import MomentBanner from "./MomentBanner";
+import ExperienceReadMore from "./ExperienceReadMore";
 import Faq from "./Faq";
 import Gallery, { type GalleryImage } from "./Gallery";
 import ConsigliereSection from "./ConsigliereSection";
@@ -112,6 +115,47 @@ export type Testimonial = {
   signatureSub?: string;
   signatureHref?: string;
   image?: string;
+};
+
+// The story's own Markdoc tags, registered in keystatic.config.ts too.
+// {% stop %}: one stop of the day as a scannable block (components/ItineraryStop).
+// {% moment %}: a carrying experience as a full-bleed photo banner in the
+// hero's language (components/MomentBanner).
+// {% more experience="slug" /%}: a "Read more" fold with that experience's
+// full story, fetched when opened (components/ExperienceReadMore).
+const STORY_MARKDOC = {
+  tags: {
+    stop: {
+      render: "ItineraryStop",
+      children: ["paragraph", "list", "inline"],
+      attributes: {
+        step: { type: String },
+        when: { type: String },
+        place: { type: String },
+        meaning: { type: String },
+        duration: { type: String },
+        href: { type: String },
+      },
+    },
+    moment: {
+      render: "MomentBanner",
+      children: ["paragraph", "inline"],
+      attributes: {
+        image: { type: String },
+        title: { type: String },
+        eyebrow: { type: String },
+        position: { type: String },
+      },
+    },
+    more: {
+      render: "ExperienceReadMore",
+      selfClosing: true,
+      attributes: {
+        experience: { type: String },
+        label: { type: String },
+      },
+    },
+  },
 };
 
 export type ExperienceTemplateProps = {
@@ -274,7 +318,7 @@ export default function ExperienceTemplate({
   giftFeatured,
   showValueAnchor = false,
 }: ExperienceTemplateProps) {
-  const transformed = Markdoc.transform(contentNode);
+  const transformed = Markdoc.transform(contentNode, STORY_MARKDOC);
   const contentChildren = Tag.isTag(transformed) ? transformed.children : [transformed];
 
   return (
@@ -409,7 +453,7 @@ export default function ExperienceTemplate({
       {/* CONTENT (flowing narrative from markdoc) */}
       <section id="content">
         <Reveal className={`wrap ${styles.body}`}>
-          {Markdoc.renderers.react(contentChildren, React, {})}
+          {Markdoc.renderers.react(contentChildren, React, { components: { ItineraryStop, MomentBanner, ExperienceReadMore } })}
         </Reveal>
       </section>
 

@@ -112,6 +112,7 @@ export async function POST(req: Request) {
     picks,
     single: md.single === "1",
     singleDepth: md.single_depth || undefined,
+    preferences,
     names: Object.fromEntries(Object.values(await getDayCatalogue()).map((x) => [x.slug, x.name])),
   });
   const experiences = order.experiences.length ? order.experiences : picks.map((p) => p.name);

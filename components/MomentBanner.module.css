@@ -1,0 +1,126 @@
+/* One carrying experience of a day, full-bleed inside an experience's story
+   (.body, a 720px column): the page hero's language — a big photograph, the
+   warm left-to-bottom veil, a gold eyebrow, a display-serif title and a short
+   italic line. Selectors carry two classes so they win over the story's own
+   h3 / p rules. */
+.banner {
+  position: relative;
+  /* break out of the story column to the full width of the screen
+     (body has overflow-x: hidden, so 100vw never adds a scrollbar) */
+  width: 100vw;
+  margin: clamp(2rem, 4vw, 3rem) 0 clamp(1.4rem, 3vw, 2rem) calc(50% - 50vw);
+  /* compact: a band that marks the moment, not a second page hero (owner, 2026-12-21) */
+  min-height: clamp(17rem, 44vh, 26rem);
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+  background: #160d05;
+  text-align: left;
+}
+.bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+.bg :global(img) {
+  object-fit: cover;
+  object-position: center;
+  transform: scale(1.02);
+  transition: transform 8s ease-out;
+}
+.banner:hover .bg :global(img) {
+  transform: scale(1.07);
+}
+@media (prefers-reduced-motion: reduce) {
+  .bg :global(img),
+  .banner:hover .bg :global(img) {
+    transition: none;
+    transform: none;
+  }
+}
+/* the hero's veil: dark on the left where the words sit, and at the foot */
+.scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+      90deg,
+      rgba(10, 8, 4, 0.74) 0%,
+      rgba(10, 8, 4, 0.42) 48%,
+      rgba(10, 8, 4, 0.1) 100%
+    ),
+    linear-gradient(180deg, rgba(10, 8, 4, 0.22) 0%, transparent 34%, rgba(10, 8, 4, 0.66) 100%);
+}
+.inner {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 3rem clamp(1.4rem, 5vw, 3.5rem) clamp(1.8rem, 4vw, 2.8rem);
+  color: #fff;
+}
+.banner .eyebrow {
+  display: block;
+  color: var(--color-gold-soft);
+}
+.banner h3.title {
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 3.3vw, 2.75rem);
+  font-weight: 500;
+  line-height: 1.08;
+  color: #fff;
+  text-shadow: 0 2px 40px rgba(0, 0, 0, 0.4);
+  margin: 0.5rem 0 0;
+  max-width: 26ch;
+  text-wrap: balance;
+}
+.banner .line {
+  max-width: 560px;
+  margin-top: 0.7rem;
+}
+.banner .line p {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: clamp(1.05rem, 1.6vw, 1.25rem);
+  line-height: 1.45;
+  color: #f5ead2;
+  margin: 0;
+}
+.banner .line p + p {
+  margin-top: 0.5rem;
+}
+
+/* phones: a shorter frame, the veil heavier at the foot where the words sit */
+@media (max-width: 600px) {
+  .banner {
+    min-height: min(24rem, 62svh);
+  }
+  .scrim {
+    background: linear-gradient(
+      180deg,
+      rgba(10, 8, 4, 0.18) 0%,
+      rgba(10, 8, 4, 0.12) 30%,
+      rgba(10, 8, 4, 0.62) 62%,
+      rgba(10, 8, 4, 0.86) 100%
+    );
+  }
+  .banner h3.title {
+    font-size: clamp(1.6rem, 7vw, 2.1rem);
+    max-width: none;
+  }
+}
+
+/* The paragraph right after a banner opens that moment: a touch larger, so
+   the page scans by its openings while the text stays whole prose. */
+.banner + p {
+  font-size: clamp(1.12rem, 1.35vw, 1.24rem);
+  line-height: 1.62;
+  color: var(--color-ink, inherit);
+}
+.banner + p strong:first-child {
+  font-family: var(--font-display, inherit);
+  font-size: 1.18em;
+  font-weight: 500;
+  letter-spacing: 0.005em;
+}

@@ -9,6 +9,7 @@
 import { experienceFrom } from "@/lib/experience-cards";
 import { isWholeSingle } from "@/lib/single-experience";
 import { SIGNATURE_DAYS, SIGNATURE_DAY_HOLDS } from "@/lib/signature-days";
+import { viewingFromPreferences } from "@/lib/booking-mode";
 
 export type OrderTier = "signature" | "original" | "adventure";
 export const TIER_LABEL: Record<OrderTier, string> = { adventure: "Adventure", original: "Original", signature: "Signature" };
@@ -18,7 +19,7 @@ export type OrderSummary = {
   tier?: OrderTier;
   /** Days of a Design Your Day booking (1 for a single experience). */
   days?: number;
-  /** One line: "2-day Signature · Initiation to Power" / "Medinet Habu · on its own · Original". */
+  /** One line: "Initiation to Power · 2-day Signature" / "Medinet Habu · on its own · Original". */
   title: string;
   /** The whole Signature days in the order, each with what it already holds. */
   wholeDays: { slug: string; name: string; holds: string[] }[];
@@ -28,6 +29,9 @@ export type OrderSummary = {
   wholeAlone: boolean;
   /** The single experience, if that is what was booked. */
   single?: { slug: string; name: string };
+  /** Homes to view in the order (lib/booking-mode): after a whole Signature
+   *  day, on the day(s) that follow it ("Day 2"); otherwise the viewings lead. */
+  viewing?: { homes: number; after: boolean; dayLabel?: string };
 };
 
 type Pick = { slug: string; name: string };
@@ -44,6 +48,8 @@ export function summarizeOrder(o: {
   singleDepth?: string;
   /** Every experience name by slug (the day catalogue), for what a whole day holds. */
   names?: Record<string, string>;
+  /** The booking's preferences line (carries the homes to view). */
+  preferences?: string;
 }): OrderSummary {
   const day = o.slug.match(/^concierge-(day|original|light)-(\d+)d$/);
   const nameOf = new Map(o.picks.map((p) => [p.slug, p.name]));
@@ -78,7 +84,8 @@ export function summarizeOrder(o: {
     holds: (SIGNATURE_DAY_HOLDS[w.slug] ?? []).map((s) => nameOf.get(s) ?? o.names?.[s] ?? "").filter(Boolean),
   }));
   const experiences = o.picks.map((p) => {
-    if (SIGNATURE_DAYS.has(p.slug)) return `${p.name} — a whole Signature day`;
+    // taken at any depth since 2026-12: say the depth the guest chose
+    if (SIGNATURE_DAYS.has(p.slug)) return `${p.name} — a whole ${TIER_LABEL[tier]} day`;
     const holder = whole.find((w) => SIGNATURE_DAY_HOLDS[w.slug]?.includes(p.slug));
     if (holder) return `${p.name} — part of ${holder.name}`;
     if (experienceFrom(p.slug).tier === "Signature") return `${p.name} — Signature only`;
@@ -86,13 +93,26 @@ export function summarizeOrder(o: {
   });
   const names = whole.map((w) => w.name);
   const named = names.length > 1 ? `${names.slice(0, -1).join(", ")} & ${names[names.length - 1]}` : (names[0] ?? "");
+  // homes to view: after a whole Signature day they take the day(s) after it
+  const v = viewingFromPreferences(o.preferences);
+  const after = !!(v && named && v.daysAfter);
+  const first = after ? Math.max(1, days - (v!.daysAfter ?? 1) + 1) : 0;
+  const viewing = v
+    ? { homes: v.homes, after, dayLabel: after ? (first >= days ? `Day ${days}` : `Days ${first}–${days}`) : undefined }
+    : undefined;
   return {
     kind: "day",
     tier,
     days,
-    title: `${days}-day ${TIER_LABEL[tier]}${named ? ` · ${named}` : ""}`,
+    // a whole Signature day is the product (lib/booking-mode): its name leads,
+    // the depth says how deep it goes — "Reset Your Age · 2-day Signature";
+    // a viewing after it follows the name — "Reset Your Age + property viewing · 2-day Signature"
+    title: named
+      ? `${named}${after ? " + property viewing" : ""} · ${days}-day ${TIER_LABEL[tier]}`
+      : `${days}-day ${TIER_LABEL[tier]}${viewing ? ` · property viewing (${viewing.homes})` : ""}`,
     wholeDays,
     experiences,
     wholeAlone: false,
+    viewing,
   };
 }

@@ -71,3 +71,12 @@ reports/
 # Raw real photos/videos (originals, ~1 GB) and the local cutting-room log — never commit
 public/real23.11/
 .dev-cuts.json
+
+# Local capsule pentest fixtures (reports/Capsule pentest 2026-12-21.md) — never commit
+public/capsules/_pentest/
+
+# Capsules sealed locally on approval in development (lib/capsule/publish.ts) — never commit
+public/capsules/sealed/
+
+# Local demo data for the Made Beautiful cabinet (lib/gallery-demo-db.ts) — never commit
+.gallery-demo/

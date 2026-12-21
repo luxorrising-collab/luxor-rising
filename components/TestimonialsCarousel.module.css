@@ -5,7 +5,7 @@
 }
 .stage {
   position: relative;
-  height: 650px;
+  height: clamp(420px, 62vw, 540px);
   overflow: hidden;
 }
 .slide {
@@ -13,9 +13,8 @@
   top: 50%;
   left: 50%;
   width: 60%;
-  max-width: 330px;
-  /* mobile format: every card is a tall 9:16 frame, quotes and films alike */
-  aspect-ratio: 9 / 16;
+  max-width: 430px;
+  aspect-ratio: 4 / 5;
   margin: 0;
   padding: 1.7rem 1.7rem 1.5rem;
   display: flex;
@@ -72,7 +71,7 @@
   margin: 0;
   font-family: var(--font-display);
   font-style: italic;
-  font-size: clamp(1.08rem, 1.9vw, 1.42rem);
+  font-size: clamp(1.16rem, 2.2vw, 1.6rem);
   line-height: 1.4;
   color: #fbf3e6;
   text-wrap: balance;
@@ -180,127 +179,28 @@
 }
 @media (max-width: 620px) {
   .slide {
-    width: 74%;
-    max-width: 320px;
-    padding: 1.3rem 1.15rem 1.15rem;
+    width: 82%;
+    max-width: 340px;
+    padding: 1.4rem 1.3rem 1.2rem;
   }
   .stage {
-    height: clamp(500px, 140vw, 600px);
+    height: clamp(420px, 118vw, 470px);
   }
 }
 
-/* wide screens: the stage runs the full width of the page. The middle three
-   cards sit on the 1240px centre column (--cw, measured in JS); the cards beyond
-   carry on outward and fade gradually into the page at both edges. */
-@media (min-width: 980px) {
-  .wrap {
-    max-width: 1240px;
-  }
+/* swipe sideways on touch screens, the page still scrolls up and down */
+.stage {
+  touch-action: pan-y;
+}
+.arrow:focus-visible,
+.dot:focus-visible,
+.sigLink:focus-visible,
+.foot:focus-visible {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 3px;
+}
+@media (prefers-reduced-motion: reduce) {
   .slide {
-    width: 34%;
-  }
-  .stage {
-    width: 100vw;
-    margin-left: calc(50% - 50vw);
-    -webkit-mask-image: linear-gradient(
-      90deg,
-      transparent 0,
-      #000 calc(50% - var(--cw) * 0.5),
-      #000 calc(50% + var(--cw) * 0.5),
-      transparent 100%
-    );
-    mask-image: linear-gradient(
-      90deg,
-      transparent 0,
-      #000 calc(50% - var(--cw) * 0.5),
-      #000 calc(50% + var(--cw) * 0.5),
-      transparent 100%
-    );
-  }
-  .prev {
-    left: calc(50% - var(--cw) * 0.5 + 4px);
-  }
-  .next {
-    right: calc(50% - var(--cw) * 0.5 + 4px);
-  }
-}
-
-/* a film card: our own subtitled clip, full frame, no quote over it */
-.film {
-  padding: 0;
-}
-.filmShade {
-  position: absolute;
-  inset: 0;
-  z-index: 1;
-  background: linear-gradient(180deg, rgba(18, 11, 5, 0.62) 0%, rgba(18, 11, 5, 0) 26%);
-  pointer-events: none;
-}
-.filmTag {
-  position: absolute;
-  z-index: 2;
-  top: 1.05rem;
-  left: 0;
-  right: 0;
-  font-size: 0.62rem;
-  font-weight: 600;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
-  color: var(--color-gold);
-  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.5);
-}
-.filmCap {
-  position: absolute;
-  z-index: 2;
-  top: 2.2rem;
-  left: 1rem;
-  right: 1rem;
-  font-family: var(--font-display);
-  font-style: italic;
-  font-size: 1.02rem;
-  line-height: 1.25;
-  color: #fbf3e6;
-  text-wrap: balance;
-  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.55);
-}
-.soundBtn {
-  position: absolute;
-  z-index: 3;
-  right: 0.8rem;
-  bottom: 0.8rem;
-  padding: 0.35rem 0.75rem;
-  border-radius: 99px;
-  border: 1px solid rgba(229, 212, 170, 0.6);
-  background: rgba(18, 11, 5, 0.55);
-  color: #f5ead2;
-  font: inherit;
-  font-size: 0.68rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  cursor: pointer;
-}
-.soundBtn:hover {
-  background: rgba(201, 160, 99, 0.85);
-  color: var(--color-ink);
-}
-.dotFilm {
-  border-radius: 1px;
-  transform: rotate(45deg);
-}
-.dotFilm.on {
-  transform: rotate(45deg) scale(1.3);
-}
-
-/* phones get the reviews as full-screen stories; larger screens the coverflow */
-.phoneStories {
-  display: none;
-}
-@media (max-width: 680px) {
-  .phoneStories {
-    display: block;
-    margin-top: 1.4rem;
-  }
-  .deskOnly {
-    display: none;
+    transition: none;
   }
 }

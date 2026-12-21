@@ -1,4 +1,5 @@
 import { isRedSeaStandalone } from "./red-sea";
+import { experienceHref } from "./public-slug";
 import { LIGHT_DAY_RATE, ORIGINAL_DAY_RATE } from "@/lib/pricing-math";
 import type { ReactNode } from "react";
 import type { ExperienceCardData } from "@/components/ExperienceGrid";
@@ -62,12 +63,15 @@ export const SLUG_TO_TIERS: Record<string, Tier[]> = {
   "coast-road-trip-egypt": ORIG,
   "horse-ride-beach-hurghada": SIG,
   "horse-ride-luxor-west-bank": SIG,
-  // The signature experiences (2026-11): a full day or more, Signature only.
-  "initiation-to-power": SIG,
-  "isis-and-osiris-honeymoon": SIG,
-  "like-an-eagle": SIG,
-  "ancient-journey": SIG,
-  "the-return": SIG,
+  // The signature experiences, whole days built around a feeling: since
+  // 2026-12 bookable at every depth (Adventure €330, Original €450, Signature
+  // €800). The day is the same; the depth decides what is settled for you.
+  "initiation-to-power": ALL,
+  "isis-and-osiris-honeymoon": ALL,
+  "like-an-eagle": ALL,
+  "ancient-journey": ALL,
+  "the-return": ALL,
+  "reset-your-age": ALL,
 };
 
 /** The day rate each tier starts from (Adventure, Original, Signature). */
@@ -97,6 +101,7 @@ export const SIGNATURE_SLUGS = new Set([
   "like-an-eagle",
   "ancient-journey",
   "the-return",
+  "reset-your-age",
 ]);
 
 // Small selling-point icons for the cards — a common one on every card (insider
@@ -196,6 +201,7 @@ export const SLUG_TO_FEATURES: Record<string, Feat[]> = {
   "like-an-eagle": [INSIDER, f(FEAT.desert, "Open desert"), f(FEAT.nile, "Under sail"), f(FEAT.balloon, "The sky at dawn")],
   "ancient-journey": [INSIDER, f(FEAT.temple, "Karnak as the map"), f(FEAT.crowd, "The quiet hours"), f(FEAT.guide, "Egyptologist on request")],
   "the-return": [INSIDER, f(FEAT.temple, "Where the world began"), f(FEAT.crowd, "The quiet hours"), f(FEAT.nile, "The Nile at golden hour")],
+  "reset-your-age": [INSIDER, f(FEAT.temple, "Begin again"), f(FEAT.crowd, "The hidden temple"), f(FEAT.nile, "A celebration on the Nile")],
   "abu-dabbab-turtles-marsa-alam": [INSIDER, f(FEAT.nile, "Turtles from the shore"), f(FEAT.dawn, "At opening")],
   "hurghada-museum-souq-evening": [INSIDER, f(FEAT.night, "After dark"), f(FEAT.temple, "Museum & souq")],
   "coast-road-trip-egypt": [INSIDER, f(FEAT.ticket, "Hotel to hotel"), f(FEAT.nile, "Three stops")],
@@ -227,8 +233,7 @@ type ExpInput = {
 
 // Where each experience links. Medinet has its own top-level page; the rest
 // live under /experiences. (Kept here so every page funnels the same way.)
-export const dydExpHref = (slug: string) =>
-  slug === "medinet-habu" ? "/medinet-habu" : `/experiences/${slug}`;
+export const dydExpHref = (slug: string) => experienceHref(slug);
 
 // The curated cards, keyed by place name so a card survives reordering and maps
 // to its product via CARD_TO_SLUG. Used only as the fallback when the Concierge
@@ -243,7 +248,7 @@ const EXPERIENCES = [
 ];
 
 const BONUS_EXPERIENCES = [
-  { src: "/images/experiences/deir-el-shelwit-hero.jpg", k: "Signature bonus ★", h: "Deir el-Shelwit — the hidden temple of Isis", p: "A near-secret Greco-Roman temple, its ceilings still deep with colour. On us." },
+  { src: "/images/experiences/deir-el-shelwit-hero.jpg", k: "Signature bonus ★", h: "The Hidden Temple of the Divine Feminine", p: "A near-secret Greco-Roman temple, its ceilings still deep with colour. On us." },
   { src: "/images/experiences/luxor-by-night-hero.jpg", k: "After dark", h: "A night in Luxor city", p: "The souk, the lantern-lit Corniche, and hosts who actually know the place." },
 ];
 
@@ -264,6 +269,7 @@ const CARD_TO_SLUG: Record<string, string> = {
   "Medinet Habu": "medinet-habu",
   "Hot-air balloon at dawn": "hot-air-balloon-luxor",
   "Deir el-Shelwit — the hidden temple of Isis": "deir-el-shelwit",
+  "The Hidden Temple of the Divine Feminine": "deir-el-shelwit",
   "A night in Luxor city": "luxor-by-night",
   "Hatshepsut at Deir el-Bahari": "hatshepsut-temple",
   "A private Nile dinner cruise": "nile-dinner-cruise",
@@ -288,6 +294,9 @@ const CARD_TO_SLUG: Record<string, string> = {
   "Fly Like an Eagle": "like-an-eagle",
   "The Ancient Journey": "ancient-journey",
   "The Return": "the-return",
+  "Reset Your Age": "reset-your-age",
+  "Reset Your Age in Luxor": "reset-your-age",
+  "Valley of the Kings, and rest there": "valley-of-the-kings",
 };
 
 const cardClip = (dir: string, name: string, position: string) => ({
@@ -313,6 +322,7 @@ export const SLUG_TO_CLIP: Record<string, { src: string; poster: string; positio
   "like-an-eagle": cardClip("sky", "balloon", "68% 45%"),
   "ancient-journey": cardClip("temple", "reading", "50% 45%"),
   "the-return": cardClip("temple", "driven", "66% 45%"),
+  "reset-your-age": cardClip("nile", "felucca", "30% 45%"),
 };
 
 // A custom line icon per experience, chosen to suit each one — shown on its card.

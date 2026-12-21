@@ -2007,3 +2007,21 @@
 .recapList li > span {
   margin-top: 0.15rem;
 }
+
+/* one booking, one thing (lib/booking-mode): what was left out, small and neutral */
+.modeNote {
+  margin-top: 0.8rem;
+  color: var(--color-espresso);
+  opacity: 0.85;
+}
+.modeNote a {
+  color: var(--color-gold-deep);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  white-space: nowrap;
+}
+
+/* the card's own label always reads above the Christmas corner motif */
+.dbadge {
+  z-index: 3;
+}

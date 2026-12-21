@@ -16,6 +16,8 @@ import { DAY_PICKS_EVENT, planDays as estimateDays, readDayPicks, useMyDay } fro
 import { dayLength } from "@/lib/day-plan";
 import { trackBeginCheckout, trackLead } from "@/lib/analytics";
 import { dayTotal, discountForDays, lightTotal, LIGHT_DAY_RATE, ORIGINAL_DAY_RATE, PHOTO_PRO } from "@/lib/pricing-math";
+import PromoBadge, { PromoGuestNote } from "./PromoBadge";
+import { CHRISTMAS, isPromoActive } from "@/lib/promo";
 
 type DayCount = 1 | 2 | 3 | 4 | 5;
 type SignatureJourney = "medinet" | "karnak" | "balloon";
@@ -2016,6 +2018,7 @@ export default function DayConfigurator({
                       ? "Travelling with others? Add them — the per-person rate drops. Local costs are paid on the day."
                       : "Travelling with your partner or friends? Add them — the per-person price drops."}
             </div>
+            {!bigGroup && <PromoGuestNote />}
             <div className={styles.dsPart} data-step="days">
               <span className={styles.dsPartH}>How many days</span>
             {myDay.days > 0 && (
@@ -2184,6 +2187,7 @@ export default function DayConfigurator({
                           <>
                             <b>{euro(tot)}</b>
                             <span className={styles.dsPosterPp}>{group > 1 ? `${euro(Math.round(tot / group))} pp` : "total"}</span>
+                            <PromoBadge dark className={styles.dsPosterPromo} />
                           </>
                         )}
                       </span>
@@ -2254,6 +2258,16 @@ export default function DayConfigurator({
                               </span>
                               <b>{euro(tot)}</b>
                             </div>
+                            {isPromoActive() && (
+                              <div className={styles.dsPriceRow}>
+                                <PromoBadge dark />
+                                <span>
+                                  {group > 1
+                                    ? "The second guest is on us"
+                                    : `Bring a second guest at no extra cost: book by ${CHRISTMAS.endsLabel}, travel any time`}
+                                </span>
+                              </div>
+                            )}
                             {group > 1 && (
                               <div className={styles.dsPriceRow}>
                                 <span>Per person</span>
@@ -2976,6 +2990,7 @@ export default function DayConfigurator({
               {dydSaving > 0 && (
                 <span className={styles.sumSavepill}>Save {euro(dydSaving)}</span>
               )}
+              <PromoBadge />
             </div>
             <div className={styles.sumAllin}>
               {isLight

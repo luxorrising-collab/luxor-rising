@@ -13,6 +13,7 @@ import {
   type ExpSupplementTier,
 } from "@/lib/pricing-math";
 import { singleTotal } from "@/lib/single-experience";
+import { promoFor } from "@/lib/promo";
 
 // Authoritative, SERVER-SIDE price for a booking. The checkout route charges
 // this — never a figure sent by the browser — so the price cannot be tampered
@@ -29,6 +30,8 @@ export type QuoteInput = {
   single?: boolean;
   /** The depth a single experience is booked at (defaults to the lowest). */
   singleDepth?: "Adventure" | "Original" | "Signature";
+  /** Price at this moment instead of now (tests); decides whether an offer runs. */
+  now?: Date | number;
 };
 
 export type Quote = {
@@ -36,6 +39,12 @@ export type Quote = {
   totalCents: number;
   /** Deposit percentage from the pricing rules (for the "pay a deposit" path). */
   depositPercent: number;
+  /** The offer (lib/promo.ts) this price includes, if any, e.g. "xmas-2026". */
+  promoId?: string;
+  /** The number of guests this price is for (the request is clamped to the
+   *  product's range). The checkout refuses a booking whose guests differ, so
+   *  five guests can never be charged as four. */
+  guests: number;
 };
 
 const clamp = (n: number, lo: number, hi: number) =>
@@ -55,6 +64,8 @@ export async function quoteBooking(input: QuoteInput): Promise<Quote | null> {
   ]);
   const depositPercent = pricingRules?.depositPercent ?? 50;
   const crossing = priceMap.get(CROSSING_SLUG) ?? CROSSING_FALLBACK;
+  // One moment for the whole quote, so an offer is either in or out, never half.
+  const now = input.now ?? Date.now();
 
   // ── Concierge day: slug encodes the day count, e.g. concierge-day-3d ──
   const conc = /^concierge-day-(\d+)d$/.exec(input.slug);
@@ -70,11 +81,11 @@ export async function quoteBooking(input: QuoteInput): Promise<Quote | null> {
       minGuests: t.minGuests ?? 0,
       extraPerDay: t.extraPerDay ?? 0,
     }));
-    let total = dayTotal(days, guests, dayRate, volumeDiscount, groupSupplement);
+    let total = dayTotal(days, guests, dayRate, volumeDiscount, groupSupplement, now);
     if (input.photo) total += PHOTO_PRO;
     if (input.hurg) total += crossing;
     if (input.seaTransfer) total += priceMap.get(SEA_TRANSFER_SLUG) ?? SEA_TRANSFER_FALLBACK;
-    return { totalCents: Math.round(total) * 100, depositPercent };
+    return { totalCents: Math.round(total) * 100, depositPercent, promoId: promoFor(guests, now)?.id, guests };
   }
 
   // ── Original: the full sightseeing day — priced on the SAME rule as the
@@ -92,10 +103,10 @@ export async function quoteBooking(input: QuoteInput): Promise<Quote | null> {
       minGuests: t.minGuests ?? 0,
       extraPerDay: t.extraPerDay ?? 0,
     }));
-    let total = dayTotal(days, guests, ORIGINAL_DAY_RATE, volumeDiscount, groupSupplement);
+    let total = dayTotal(days, guests, ORIGINAL_DAY_RATE, volumeDiscount, groupSupplement, now);
     if (input.photo) total += PHOTO_PRO;
     if (input.seaTransfer) total += priceMap.get(SEA_TRANSFER_SLUG) ?? SEA_TRANSFER_FALLBACK;
-    return { totalCents: Math.round(total) * 100, depositPercent };
+    return { totalCents: Math.round(total) * 100, depositPercent, promoId: promoFor(guests, now)?.id, guests };
   }
 
   // ── Adventure Light: concierge only, flat per day, e.g. concierge-light-2d ──
@@ -107,10 +118,10 @@ export async function quoteBooking(input: QuoteInput): Promise<Quote | null> {
       minDays: t.minDays ?? 0,
       discountPercent: t.discountPercent ?? 0,
     }));
-    let total = lightTotal(days, guests, pricingRules?.lightDayRate ?? LIGHT_DAY_RATE, volumeDiscount);
+    let total = lightTotal(days, guests, pricingRules?.lightDayRate ?? LIGHT_DAY_RATE, volumeDiscount, now);
     if (input.photo) total += PHOTO_PRO;
     if (input.seaTransfer) total += priceMap.get(SEA_TRANSFER_SLUG) ?? SEA_TRANSFER_FALLBACK;
-    return { totalCents: Math.round(total) * 100, depositPercent };
+    return { totalCents: Math.round(total) * 100, depositPercent, promoId: promoFor(guests, now)?.id, guests };
   }
 
   // ── Single experience: read the live catalogue entry ──
@@ -127,12 +138,13 @@ export async function quoteBooking(input: QuoteInput): Promise<Quote | null> {
       lightDayRate: pricingRules?.lightDayRate ?? LIGHT_DAY_RATE,
       dayRate: pricingRules?.dayRate ?? 800,
       groupSupplement,
+      now,
     }, input.singleDepth);
     if (half == null) return null;
     let total = half;
     if (input.photo) total += PHOTO_PRO;
     if (input.seaTransfer) total += priceMap.get(SEA_TRANSFER_SLUG) ?? SEA_TRANSFER_FALLBACK;
-    return { totalCents: Math.round(total) * 100, depositPercent };
+    return { totalCents: Math.round(total) * 100, depositPercent, promoId: promoFor(clamp(input.guests, 1, 4), now)?.id, guests: clamp(input.guests, 1, 4) };
   }
 
   const base = priceMap.get(input.slug) ?? entry.basePrice ?? 0;
@@ -154,5 +166,5 @@ export async function quoteBooking(input: QuoteInput): Promise<Quote | null> {
   // upsell, same product as Design Your Day, offered on non-Red-Sea experiences.
   if (input.seaTransfer && !isRedSea) total += priceMap.get(SEA_TRANSFER_SLUG) ?? SEA_TRANSFER_FALLBACK;
 
-  return { totalCents: Math.round(total) * 100, depositPercent };
+  return { totalCents: Math.round(total) * 100, depositPercent, guests };
 }

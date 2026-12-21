@@ -5,6 +5,8 @@ import Link from "next/link";
 import { iconFor } from "@/components/DayConfigurator";
 import type { DepthKey, ReserveDepth } from "@/lib/reserve-depths";
 import styles from "./DepthChooser.module.css";
+import PromoBadge from "@/components/PromoBadge";
+import { isPromoActive } from "@/lib/promo";
 
 // "How deep should your day go?" — the three depths of the day as cards: the
 // photograph in its own frame at the top, then the name, the depth in one
@@ -23,6 +25,8 @@ export default function DepthChooser({
   socialProof: string;
   depositPercent?: number;
 }) {
+  // Christmas 1+1 (lib/promo.ts): one or two guests pay the same
+  const promo = isPromoActive();
   const eur = (n: number) => `€${n.toLocaleString("en-GB")}`;
   return (
     <div className={styles.wrap}>
@@ -68,12 +72,13 @@ export default function DepthChooser({
                   ))}
                 </span>
                 <span className={styles.foot}>
+                  <PromoBadge dark className={styles.promo} />
                   <span className={styles.price}>
                     <b>{eur(price)}</b>
                     <span>
-                      for two, the whole day
+                      {promo ? "for one or two" : "for two"}, the whole day
                       <br />
-                      {eur(Math.round(price / 2))} per person
+                      {eur(Math.round(price / 2))} per person{promo ? " for two" : ""}
                     </span>
                   </span>
                   <span className={styles.cta}>Reserve {d.title}</span>

@@ -216,11 +216,11 @@ export default function ExperiencesClient({
         <Reveal className={styles.sec}>
           <div className={styles.secHead} id="signature" style={{ scrollMarginTop: "6rem" }}>
             <h2>Signature experiences</h2>
-            <span className={styles.tag}>From €800 a day · private</span>
+            <span className={styles.tag}>From €330 a day · private</span>
           </div>
           <p className={styles.secSub}>
-            Four days built around a feeling, not a list of places. Each one takes a whole private day,
-            with the best of Luxor and Aswan included, and your concierge shapes it around you. 20% secures your date, with free
+            Whole days built around a feeling, not a list of places. Each one takes a whole private day, as an Adventure,
+            Original or Signature day, and your concierge shapes it around you. 20% secures your date, with free
             cancellation until 48 hours before.
           </p>
           <div className={styles.grid}>

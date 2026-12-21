@@ -143,7 +143,7 @@ export const DESTINATION_GUIDE: Record<string, DestinationGuide> = {
           video: "/videos/real/g/fields.mp4",
           alt: "Green fields and a palm at first light, the hills behind",
           picks: [
-            { href: "/experiences/valley-of-the-kings", t: "The Valley of the Kings" },
+            { href: "/experiences/valley-of-the-kings-and-rest-there", t: "The Valley of the Kings, and rest there" },
             { href: "/medinet-habu", t: "Medinet Habu" },
           ],
         },

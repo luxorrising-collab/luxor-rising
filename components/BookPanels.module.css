@@ -544,3 +544,60 @@
   text-wrap: balance;
   text-shadow: 0 2px 16px rgba(0, 0, 0, 0.5);
 }
+
+/* the aside of a whole day built around a feeling: the same day at three
+   depths, each a row straight into the checkout at that depth */
+.asideTiers {
+  display: grid;
+  gap: 0.45rem;
+  width: 100%;
+  margin: 0.2rem 0 0;
+  padding: 0;
+  list-style: none;
+  text-align: left;
+}
+.asideTier {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 0.1rem 0.8rem;
+  padding: 0.7rem 0.85rem;
+  border: 1px solid rgba(201, 160, 99, 0.32);
+  border-radius: 4px;
+  color: var(--color-cream);
+  text-decoration: none;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+.asideTier:hover,
+.asideTier:focus-visible {
+  border-color: var(--color-gold-soft);
+  background: rgba(201, 160, 99, 0.1);
+}
+.asideTierSig {
+  border-color: rgba(201, 160, 99, 0.6);
+  background: rgba(201, 160, 99, 0.08);
+}
+.asideTier > b {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 1.12rem;
+  color: #fff;
+}
+.asideTier > em {
+  grid-row: span 2;
+  font-style: normal;
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  color: #fff;
+  white-space: nowrap;
+}
+.asideTier > span {
+  font-size: 0.74rem;
+  line-height: 1.4;
+  color: rgba(243, 231, 207, 0.72);
+}
+.asideLink {
+  color: var(--color-gold-soft);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}

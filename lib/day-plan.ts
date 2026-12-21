@@ -34,15 +34,12 @@ const WHOLE_DAYS: Record<string, number> = {
   "like-an-eagle": 1,
   "ancient-journey": 1,
   "the-return": 1,
+  "reset-your-age": 1,
 };
 const NO_DAY = new Set(["private-airport-pickup", "hurghada-to-luxor-crossing"]);
-// Only on the Signature day.
+// Only on the Signature day. (The whole days built around a feeling, Initiation
+// to Power…, are bookable at every depth since 2026-12, so they are not here.)
 const SIGNATURE_ONLY = new Set([
-  "initiation-to-power",
-  "isis-and-osiris-honeymoon",
-  "like-an-eagle",
-  "ancient-journey",
-  "the-return",
   "private-desert-safari",
   "dendera-abydos",
   "sailing-lesson-nile",

@@ -1,0 +1,31 @@
+/* The FAQ fold (globals .qa / .qa-q / .pl), as a native <details>. */
+.more {
+  border-top: 1px solid var(--color-cream-deep);
+  border-bottom: 1px solid var(--color-cream-deep);
+  margin: -0.35rem 0 2.2rem;
+}
+.more > summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 0.95rem 0;
+}
+.more > summary::-webkit-details-marker {
+  display: none;
+}
+.more > summary:focus-visible {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 4px;
+}
+.more[open] > summary :global(.pl) {
+  transform: rotate(45deg);
+}
+.story {
+  padding: 0.4rem 0 1.8rem;
+}
+.story :global(h3) {
+  margin-top: 1.6rem;
+}
+.wait {
+  opacity: 0.6;
+  font-style: italic;
+}

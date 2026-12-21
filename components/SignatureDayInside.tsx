@@ -42,10 +42,10 @@ export default function SignatureDayInside({
     <div className={styles.band}>
       <Reveal className={`wrap ${styles.inner}`}>
         <div className={styles.head}>
-          <span className="eyebrow">Reserve {name} · a Signature day</span>
-          <h2 className="display">The best of Luxor, all included</h2>
+          <span className="eyebrow">Reserve {name} · a whole private day</span>
+          <h2 className="display">One whole day, shaped around you</h2>
           <p className="lead">
-            One whole private day, door to door. Everything below is part of it, and your concierge shapes it around you: the places, the hours and the light.
+            Door to door, your concierge beside you from the first minute, shaping it around you: the places, the hours and the light. Below, the day fully hosted; when you reserve, you choose how deep it goes.
           </p>
         </div>
 
@@ -54,7 +54,7 @@ export default function SignatureDayInside({
             <h3 className={styles.inclTitle}>Inside your Signature day</h3>
             {card.lead && (
               <p className={styles.inclLead}>
-                <b>{name} is a whole Signature day.</b> {card.lead}
+                <b>{name} at Signature, fully hosted.</b> {card.lead}
               </p>
             )}
             <SigGroup name="Only on this day" lines={special} open />

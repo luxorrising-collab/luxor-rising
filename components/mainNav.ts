@@ -59,7 +59,7 @@ export const MAIN_NAV: NavLink[] = [
       {
         href: "/experiences#signature",
         label: "Signature experiences",
-        blurb: "Four days, each built around a feeling",
+        blurb: "Whole days, each built around a feeling",
       },
     ],
   },

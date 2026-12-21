@@ -298,3 +298,8 @@
     transition: none;
   }
 }
+/* the Christmas 1+1 badge, above the price */
+.promo {
+  align-self: flex-start;
+  margin-bottom: 0.65rem;
+}

@@ -5494,3 +5494,8 @@ details[open] > summary .foldChev {
   text-underline-offset: 3px;
 }
 .visGiftLink:hover b { color: var(--color-ink, #1c130a); }
+/* the Christmas 1+1 badge on a day poster, at the end of the price line */
+.dsPosterPromo {
+  margin-left: auto;
+  align-self: center;
+}

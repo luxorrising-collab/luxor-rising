@@ -2,7 +2,10 @@
 // by the browser builders (DayConfigurator / ExperienceConfigurator) and the
 // server-side authoritative quote (lib/quote.ts). Keeping both sides on these
 // exact functions is what stops the displayed price and the charged price from
-// ever drifting apart. No imports, no side effects.
+// ever drifting apart. No side effects; the only import is the offer calendar
+// (lib/promo.ts), so a running offer reaches every price, shown and charged.
+
+import { secondGuestOnUs } from "./promo";
 
 export type VolumeDiscountTier = { minDays: number; discountPercent: number };
 export type GroupSupplementTier = { minGuests: number; extraPerDay: number };
@@ -11,10 +14,14 @@ export type ExpSupplementTier = { minGuests: number; extraPerGuest: number };
 /** Flat premium for the optional private photographer/videographer add-on. */
 export const PHOTO_PRO = 190;
 
-/** Concierge day: per-day party supplement summed across the tiers up to g. */
-export function extraPerDay(g: number, groupSupplement: GroupSupplementTier[]): number {
+/** Concierge day: per-day party supplement summed across the tiers up to g.
+ *  While the Christmas 1+1 offer runs (lib/promo.ts), the second guest's tier
+ *  is skipped: one or two guests pay the one-guest price. */
+export function extraPerDay(g: number, groupSupplement: GroupSupplementTier[], now?: Date | number): number {
+  const skipSecond = secondGuestOnUs(now);
   let s = 0;
   for (let i = 2; i <= g; i++) {
+    if (i === 2 && skipSecond) continue;
     const tier = groupSupplement.find((t) => t.minGuests === i);
     if (tier) s += tier.extraPerDay;
   }
@@ -37,10 +44,12 @@ export function dayTotal(
   dayRate: number,
   volumeDiscount: VolumeDiscountTier[],
   groupSupplement: GroupSupplementTier[],
+  /** The moment to price at (defaults to now) — decides whether an offer runs. */
+  now?: Date | number,
 ): number {
   const discount = discountForDays(d, volumeDiscount);
   // The multi-day discount applies to the whole day price (rate + supplement).
-  const perDay = dayRate + extraPerDay(g, groupSupplement);
+  const perDay = dayRate + extraPerDay(g, groupSupplement, now);
   return Math.round(perDay * d * (1 - discount / 100));
 }
 
@@ -64,8 +73,12 @@ export function lightTotal(
   /** The shared multi-day discount table (pricing rules). When given, Adventure
    *  takes exactly the same % off per stage as Signature and Original. */
   volumeDiscount?: VolumeDiscountTier[],
+  /** The moment to price at (defaults to now) — decides whether an offer runs. */
+  now?: Date | number,
 ): number {
-  const guestMult = 1 + GUEST_STEP * (g - 1);
+  // Christmas 1+1 (lib/promo.ts): the second guest adds nothing while it runs.
+  const charged = Math.max(0, g - 1 - (g >= 2 && secondGuestOnUs(now) ? 1 : 0));
+  const guestMult = 1 + GUEST_STEP * charged;
   const dayDiscount =
     volumeDiscount && volumeDiscount.length ? discountForDays(d, volumeDiscount) / 100 : DAY_DISCOUNT_STEP * (d - 1);
   return Math.round(lightDayRate * guestMult * d * (1 - dayDiscount));

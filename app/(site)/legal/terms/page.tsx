@@ -88,6 +88,13 @@ export default function TermsPage() {
               booking is confirmed.
             </li>
             <li>
+              Christmas 1+1 offer: on Luxor days (Adventure, Original and
+              Signature, and experiences booked on their own) booked by 31
+              December 2026, the second guest is at no extra cost, for travel
+              on any date you choose; a third and fourth guest are priced as
+              usual. Other terms unchanged.
+            </li>
+            <li>
               You reserve by choosing one of three ways to pay: the full price; a
               20% deposit with the balance charged automatically 48 hours before;
               or a 20% deposit with the balance paid locally on the day, in cash

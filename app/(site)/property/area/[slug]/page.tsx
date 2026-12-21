@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { experienceHref } from "@/lib/public-slug";
 import { notFound } from "next/navigation";
 import JsonLd from "@/components/JsonLd";
 import Nav from "@/components/Nav";
@@ -162,7 +163,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
           text,
           img: life.imgs[i],
           alt: `${reg.name}, ${label.toLowerCase()}`,
-          picks: lp.picks.slice(i, i + 2).map((p) => ({ href: `/experiences/${p.slug}`, t: p.t })),
+          picks: lp.picks.slice(i, i + 2).map((p) => ({ href: experienceHref(p.slug), t: p.t })),
         }))
       : [];
 
@@ -258,7 +259,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
         ...(hrg && name !== "Hurghada" ? [{ "@type": "ListItem", position: 2, name: "Hurghada", item: SITE + PROPERTY_BASE + "/area/hurghada" }] : []),
         { "@type": "ListItem", position: hrg && name !== "Hurghada" ? 3 : 2, name: `${name}`, item: SITE + url },
       ] },
-      ...(exps.length ? [{ "@type": "ItemList", name: `Private experiences around ${reg.name}`, itemListElement: exps.map((e, i) => ({ "@type": "ListItem", position: i + 1, name: e.name, url: `${SITE}/experiences/${e.slug}` })) }] : []),
+      ...(exps.length ? [{ "@type": "ItemList", name: `Private experiences around ${reg.name}`, itemListElement: exps.map((e, i) => ({ "@type": "ListItem", position: i + 1, name: e.name, url: `${SITE}${experienceHref(e.slug)}` })) }] : []),
       ...(top.length ? [{ "@type": "ItemList", "@id": SITE + url + "#top-homes", name: top.length >= 5 ? `Top-ranked homes for sale in ${name}` : `Homes for sale in ${name}`, numberOfItems: top.length, itemListOrder: "https://schema.org/ItemListOrderAscending", itemListElement: top.map(({ l: x }, i) => ({ "@type": "ListItem", position: i + 1, name: `${listingTitle(x)}${x.sizeM2 ? `, ${x.sizeM2} m²` : ""}, ${x.area}`, url: SITE + listingHref(x) })) }] : []),
       { "@type": "WebPage", "@id": SITE + url + "#page", url: SITE + url, name: `${name}: things to do, life there and property for sale`, inLanguage: "en", about: { "@id": SITE + url }, ...(asOf ? { dateModified: asOf.slice(0, 10) } : {}), publisher: { "@id": SITE + "/#org" } },
       { "@type": "FAQPage", mainEntity: faq.map(([q, ans]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: ans } })) },
@@ -343,7 +344,7 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
                 {exps.map((e) => (
                   <ExperienceCard
                     key={e.slug}
-                    href={`/experiences/${e.slug}`}
+                    href={experienceHref(e.slug)}
                     src={`/images/cards/${e.slug}.jpg`}
                     alt={e.name}
                     title={e.name}

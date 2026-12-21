@@ -1,5 +1,6 @@
 import Reveal from "./Reveal";
 import { SigGroup, SignatureSections, type SigLine, type SignatureTier, type SignatureFlowStep } from "./SignatureIncluded";
+import FoldOnMobile from "./FoldOnMobile";
 import styles from "./SignatureDayInside.module.css";
 
 export type SignatureStop = {
@@ -50,7 +51,9 @@ export default function SignatureDayInside({
         </div>
 
         <div className={styles.split}>
-          <div className={styles.incl}>
+          {/* on a phone the booking panel comes first and the list below it is
+              folded (CSS order + FoldOnMobile) */}
+          <div className={styles.incl} data-fold-mobile>
             <h3 className={styles.inclTitle}>Inside your Signature day</h3>
             {card.lead && (
               <p className={styles.inclLead}>
@@ -63,6 +66,7 @@ export default function SignatureDayInside({
           </div>
           {aside}
         </div>
+        <FoldOnMobile />
       </Reveal>
     </div>
   );

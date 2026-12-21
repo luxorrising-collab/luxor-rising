@@ -254,6 +254,10 @@
   .split {
     grid-template-columns: minmax(0, 1fr);
   }
+  /* the booking panel first, what the day holds below it */
+  .split > .incl {
+    order: 2;
+  }
 }
 @media (max-width: 680px) {
   .inclList {

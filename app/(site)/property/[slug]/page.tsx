@@ -93,7 +93,7 @@ function clip(t: string, n: number) {
 }
 
 // The Top 100 are built ahead; every other home renders on its first visit and
-// is then kept for a day (the data refreshes every three days).
+// is then kept for a day (the data refreshes about every ten days).
 export const revalidate = 86400;
 export const dynamicParams = true;
 export async function generateStaticParams() {
@@ -281,7 +281,7 @@ export default async function ListingPage({ params }: { params: Promise<{ slug: 
               <Freshness updatedAt={updatedAt} className={s.lpFreshRow} />
               <p className={s.lpFreshNote}>
                 {l.daysListed != null && l.daysListed >= 0 ? <>On the market <b>{l.daysListed === 0 ? "since today" : `${l.daysListed.toLocaleString("en-GB")} day${l.daysListed === 1 ? "" : "s"}`}</b>. </> : null}
-                {topAge ? <>Homes in our top 10 % have been listed a median of <b>{topAge.median} days</b>; listings change between our checks, so we look again every three days.</> : <>Listings change between our checks; we look again every three days.</>}
+                {topAge ? <>Homes in our top 10 % have been listed a median of <b>{topAge.median} days</b>; listings change between our checks, so we look again about every ten days.</> : <>Listings change between our checks; we look again about every ten days.</>}
               </p>
             </div>
             <p className={s.lpSummary}>{summary(l)}</p>

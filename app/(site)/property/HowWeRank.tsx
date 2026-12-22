@@ -30,7 +30,7 @@ export default function HowWeRank({ total, sources, onClose }: { total: number; 
         )}
       </div>
       <p>
-        We read homes for sale in Egypt that agencies, developers and property portals publish openly, about every three days. Today we show{" "}
+        We read homes for sale in Egypt that agencies, developers and property portals publish openly, about every ten days. Today we show{" "}
         <strong>{total.toLocaleString("en-GB")}</strong> homes from {`${sources} sources`}. That isn&apos;t every home for sale, and some may already be sold.
         We leave out listings under €10,000 or €300 a m², which are almost always a deposit or an instalment shown as the price, and we merge duplicates.
       </p>

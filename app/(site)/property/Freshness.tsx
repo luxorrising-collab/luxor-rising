@@ -4,10 +4,10 @@ import { useEffect, useState } from "react";
 import s from "./property.module.css";
 
 // When the listings were last refreshed, and a live countdown to the next run.
-// The refresh runs at 06:00 Bratislava time on days 1, 4, 7 … 28 of each month
-// (a full sweep on the 1st). The date is rendered on the server; the countdown
+// The refresh runs at 06:00 Bratislava time on days 1, 11 and 21 of each month,
+// about every ten days (a full sweep on the 1st). The date is rendered on the server; the countdown
 // only after mount, so server and browser HTML always match.
-const RUN_DAYS = [1, 4, 7, 10, 13, 16, 19, 22, 25, 28];
+const RUN_DAYS = [1, 11, 21];
 const TZ = "Europe/Bratislava";
 
 /** Offset of Bratislava from UTC (minutes) at a given instant. */
@@ -79,7 +79,7 @@ export function Freshness({ updatedAt, dark = false, className = "" }: { updated
         Updated <time dateTime={updatedAt}>{fmtDate(updatedAt)}</time>
       </span>
       <span className={s.freshNext} title={next ? `Next refresh: ${next.toLocaleString("en-GB", { timeZone: TZ, dateStyle: "medium", timeStyle: "short" })} (Bratislava time)${full ? ", full re-check of every listing" : ""}` : undefined}>
-        {next ? <>Next update in {left(next.getTime() - (now as Date).getTime())}</> : <>Refreshed every three days</>}
+        {next ? <>Next update in {left(next.getTime() - (now as Date).getTime())}</> : <>Refreshed about every ten days</>}
       </span>
     </p>
   );

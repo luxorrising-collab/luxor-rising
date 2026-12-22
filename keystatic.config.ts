@@ -477,7 +477,7 @@ export default config({
         liveMarket: fields.select({
           label: "Live property-market box",
           description:
-            "Optional. Shows a box with live numbers from the property search (homes for sale, median asking price and €/m²), plus the \"Updated · next update in…\" line. The numbers refresh every three days with the listings.",
+            "Optional. Shows a box with live numbers from the property search (homes for sale, median asking price and €/m²), plus the \"Updated · next update in…\" line. The numbers refresh about every ten days with the listings.",
           options: [
             { label: "None", value: "" },
             { label: "All regions", value: "all" },

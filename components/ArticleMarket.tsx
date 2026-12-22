@@ -5,7 +5,7 @@ import { Freshness } from "@/app/(site)/property/Freshness";
 import s from "./ArticleMarket.module.css";
 
 // The live market box on property-buying articles: the same listings, the same
-// refresh (every three days) and the same "Updated · next update in" line as
+// refresh (about every ten days) and the same "Updated · next update in" line as
 // /property, so the numbers in an article never go stale.
 
 const eur = (v: number) => `€${Math.round(v).toLocaleString("en-GB")}`;

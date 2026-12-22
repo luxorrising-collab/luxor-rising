@@ -345,7 +345,7 @@ export default function TermsPage() {
             developers and property portals have published openly (the
             &ldquo;sources&rdquo;). We show them in one place, add our own figures,
             and link each home to its original listing. We refresh them about{" "}
-            <strong>every three days</strong>. That is not every home for sale, and a
+            <strong>every ten days</strong>. That is not every home for sale, and a
             home may already be sold or changed.{" "}
             <strong>
               We are not an estate agent, broker or seller. We don&apos;t act for any

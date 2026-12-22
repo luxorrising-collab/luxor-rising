@@ -1,7 +1,7 @@
 import "server-only";
 // Outdoor Street View for a point, when a Google Maps key is set. The metadata
 // request is free and returns the nearest OUTDOOR panorama (no flats, hotels or
-// shops inside). Meant for the 3-day refresh: look each home up once and keep
+// shops inside). Meant for the regular (10-day) refresh: look each home up once and keep
 // the pano id with the listing; nothing runs without GOOGLE_MAPS_API_KEY.
 export type OutdoorPano = { pano: string; lat: number; lng: number };
 

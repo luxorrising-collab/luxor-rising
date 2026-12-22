@@ -9,6 +9,7 @@ import DayReel from "./destination/DayReel";
 import type { DestinationGuide, Src } from "@/lib/destination-guide";
 import styles from "./DestinationTemplate.module.css";
 import d from "./destination/destination.module.css";
+import TrustLine from "@/components/TrustLine";
 
 export type DestinationCard = {
   image: string;
@@ -140,7 +141,7 @@ export default function DestinationTemplate({ data, guide }: { data: Destination
           </div>
           {data.heroTrustLine && (
             <Link href="/reviews" className={styles.heroTrust} title="Read our reviews">
-              <span className="stars">★ ★ ★ ★ ★</span> {data.heroTrustLine} ↗
+              <TrustLine text={data.heroTrustLine} starsClassName="stars" stars="★ ★ ★ ★ ★" /> ↗
             </Link>
           )}
           {guide && (

@@ -110,9 +110,9 @@ export default async function MedinetHabuPage() {
     { video: "/videos/medinet/table.mp4", poster: "/videos/medinet/table-poster.jpg", caption: "A hand-picked local table — a real meal where locals eat." },
   ];
 
-  // Guest reviews also power star ratings in search results. Emitted ONLY once
-  // reviewsVerified is true — i.e. every review is a real, attributable guest.
-  // Sample reviews still render on the page, but never as structured data.
+  // No review / rating markup on products: the moments shown here are excerpts
+  // from a few guests, used across every product, so a per-product rating would
+  // overstate them. Reviews live on /reviews, linked to their Google originals.
   const realReviews = (globals?.testimonials ?? []).filter((t) => t.quote && t.author);
   // Visual review summary (stars in the hero + on the price card). Shown for
   // sample reviews too — it's presentational only; structured data stays gated.
@@ -120,43 +120,10 @@ export default async function MedinetHabuPage() {
   const reviewAverage = reviewCount
     ? (realReviews.reduce((a, t) => a + (t.rating ?? 5), 0) / reviewCount).toFixed(1)
     : undefined;
-  const reviewJsonLd =
-    globals?.reviewsVerified && realReviews.length
-      ? {
-          aggregateRating: {
-            "@type": "AggregateRating",
-            ratingValue: (
-              realReviews.reduce((a, t) => a + (t.rating ?? 5), 0) / realReviews.length
-            ).toFixed(1),
-            reviewCount: realReviews.length,
-          },
-          review: realReviews.map((t) => ({
-            "@type": "Review",
-            reviewBody: t.quote,
-            author: { "@type": "Person", name: t.author },
-            ...(t.date ? { datePublished: t.date } : {}),
-            reviewRating: {
-              "@type": "Rating",
-              ratingValue: String(t.rating ?? 5),
-              bestRating: "5",
-            },
-          })),
-        }
-      : {};
 
   const JSON_LD = {
     "@context": "https://schema.org",
     "@graph": [
-      {
-        "@type": "Organization",
-        "@id": "https://www.luxorrising.com/#org",
-        name: "Luxor Rising",
-        url: "https://www.luxorrising.com",
-        logo: "https://www.luxorrising.com/images/logo-footer.png",
-        description:
-          "Private concierge and advisor for unhurried, certified-guided experiences in Luxor and the Egyptian Nile.",
-        areaServed: "Luxor, Egypt",
-      },
       {
         "@type": "BreadcrumbList",
         itemListElement: [
@@ -172,7 +139,6 @@ export default async function MedinetHabuPage() {
         description: entry.hook,
         brand: { "@type": "Brand", name: "Luxor Rising" },
         category: "Private guided experience",
-        ...reviewJsonLd,
         areaServed: "Luxor, Egypt",
         offers: {
           "@type": "Offer",

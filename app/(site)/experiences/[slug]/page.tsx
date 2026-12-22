@@ -562,9 +562,9 @@ export default async function ExperienceDetailPage({ params }: { params: Promise
   const heroImageUrl = entry.heroImage ? `https://www.luxorrising.com${entry.heroImage}` : undefined;
   const galleryImageUrls = entry.gallery.map((g) => `https://www.luxorrising.com${g.image}`);
 
-  // Guest reviews also power star ratings in search results. Emitted ONLY once
-  // reviewsVerified is true — i.e. every review is a real, attributable guest.
-  // Sample reviews still render on the page, but never as structured data.
+  // No review / rating markup on products: the moments shown here are excerpts
+  // from a few guests, used across every product, so a per-product rating would
+  // overstate them. Reviews live on /reviews, linked to their Google originals.
   const realReviews = (globals?.testimonials ?? []).filter((t) => t.quote && t.author);
   // Visual review summary (stars in the hero + on the price card). Shown for
   // sample reviews too — it's presentational only; structured data stays gated.
@@ -572,29 +572,6 @@ export default async function ExperienceDetailPage({ params }: { params: Promise
   const reviewAverage = reviewCount
     ? (realReviews.reduce((a, t) => a + (t.rating ?? 5), 0) / reviewCount).toFixed(1)
     : undefined;
-  const reviewJsonLd =
-    globals?.reviewsVerified && realReviews.length
-      ? {
-          aggregateRating: {
-            "@type": "AggregateRating",
-            ratingValue: (
-              realReviews.reduce((a, t) => a + (t.rating ?? 5), 0) / realReviews.length
-            ).toFixed(1),
-            reviewCount: realReviews.length,
-          },
-          review: realReviews.map((t) => ({
-            "@type": "Review",
-            reviewBody: t.quote,
-            author: { "@type": "Person", name: t.author },
-            ...(t.date ? { datePublished: t.date } : {}),
-            reviewRating: {
-              "@type": "Rating",
-              ratingValue: String(t.rating ?? 5),
-              bestRating: "5",
-            },
-          })),
-        }
-      : {};
 
   // Earlier or searched-for names, so search engines and AI answers tie them to this page.
   const ALT_NAMES: Record<string, string[]> = {
@@ -622,7 +599,6 @@ export default async function ExperienceDetailPage({ params }: { params: Promise
         description: entry.hook,
         brand: { "@type": "Brand", name: "Luxor Rising" },
         category: viewingDay ? "Property viewing service" : "Private guided experience",
-        ...reviewJsonLd,
         areaServed: viewingDay
           ? [
               { "@type": "City", name: "Hurghada", containedInPlace: { "@type": "Country", name: "Egypt" } },

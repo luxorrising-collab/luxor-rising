@@ -12,7 +12,6 @@ function fmtMonth(d: string | null) {
 
 export default function PartnerCard({ partner }: { partner: Partner }) {
   const sourceLabel = SOURCE_LABELS[partner.source] ?? partner.source;
-  const hasNumbers = partner.rating > 0;
   const initial = partner.name.trim().charAt(0).toUpperCase() || "•";
 
   return (
@@ -45,7 +44,7 @@ export default function PartnerCard({ partner }: { partner: Partner }) {
         </div>
       </div>
 
-      {hasNumbers && (
+      {partner.rating > 0 && (
         <div className={styles.partnerScore}>
           <span className={styles.stars}>{"★".repeat(Math.round(partner.rating))}</span>
           <b>{partner.rating.toFixed(1)}</b>

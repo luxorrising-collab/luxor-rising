@@ -38,6 +38,7 @@ import { VALUE_LINES } from "@/lib/value-lines";
 import ViewItemTracker from "@/components/analytics/ViewItemTracker";
 import styles from "./ConciergeDayPage.module.css";
 import { mixIn, REAL_DAY } from "@/lib/real-clips";
+import TrustLine from "@/components/TrustLine";
 
 // Christmas 1+1 prices are baked into this page; re-render hourly so they switch off after lib/promo.ts endsAt.
 export const revalidate = 3600;
@@ -991,7 +992,7 @@ export default async function ConciergeDayPage() {
           <h1 className="display">{page?.heroTitle}</h1>
           <div className={styles.oneline}>{page?.heroSubtitle}</div>
           <Link href="/reviews" className={styles.raterow} title="Read our reviews">
-            <span className="stars">★ ★ ★ ★ ★</span> {socialProof} ↗
+            <TrustLine text={socialProof} starsClassName="stars" stars="★ ★ ★ ★ ★" /> ↗
           </Link>
           <div className={styles.priceRow}>
             <span className="from">From</span>

@@ -36,7 +36,7 @@ export default function ReviewCard({ review }: { review: Review }) {
             target="_blank"
             rel="noopener noreferrer nofollow"
           >
-            ✓ Verified · {sourceLabel} ↗
+            ✓ {sourceLabel} review ↗
           </a>
         ) : review.sourceUrl ? (
           <a

@@ -15,6 +15,7 @@ import { reader } from "@/lib/keystatic-reader";
 import { getFinalPriceMap } from "@/lib/pricing";
 import { getSocialProof } from "@/lib/social-proof";
 import styles from "./ExperiencesPage.module.css";
+import TrustLine from "@/components/TrustLine";
 
 export const metadata: Metadata = {
   title: "Experiences in Luxor — Private, Curated, One Day at a Time",
@@ -247,7 +248,7 @@ export default async function ExperiencesPage() {
           </div>
           <div className={styles.trustItem}>
             <span className={styles.dot} />
-            <b>★</b> {socialProof}
+            <TrustLine text={socialProof} />
           </div>
         </div>
       </div>

@@ -5,6 +5,7 @@ import { useCallback, useRef, useState, type ReactNode } from "react";
 import styles from "./SignatureBlock.module.css";
 import { experienceHref } from "@/lib/public-slug";
 import { SignatureSections, type SignatureTier, type SignatureFlowStep, type SignatureFlowNote } from "./SignatureIncluded";
+import TrustLine from "@/components/TrustLine";
 
 export type SignatureFeel = "Reality" | "Power" | "Love" | "Freedom" | "Knowledge" | "Return" | "Wonder";
 
@@ -132,7 +133,7 @@ export default function SignatureBlock({
   tier?: SignatureTier;
   flow?: SignatureFlowStep[];
   flowNotes?: SignatureFlowNote[];
-  /** e.g. "4.9 · 33+ private days arranged" (Site settings) */
+  /** e.g. "33+ private days arranged · ★★★★★ on Google" (Site settings) */
   socialProof?: string;
   id?: string;
 }) {
@@ -240,7 +241,7 @@ export default function SignatureBlock({
           <ul className={styles.trust}>
             {socialProof ? (
               <li>
-                <span aria-hidden className={styles.trustStar}>★</span> {socialProof}
+                <TrustLine text={socialProof} starsClassName={styles.trustStar} />
               </li>
             ) : null}
             <li>Free cancellation until 48 hours before</li>

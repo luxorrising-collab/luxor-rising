@@ -10,6 +10,7 @@ import StickyBar from "./StickyBar";
 import { GIFTS } from "./GiftMarks";
 import { GIFT_DEFAULTS, type GiftKey } from "@/lib/gifts";
 import { trackBeginCheckout } from "@/lib/analytics";
+import TrustLine from "@/components/TrustLine";
 
 type Pay = PayMode;
 
@@ -99,7 +100,7 @@ export default function ExperienceConfigurator({
   glanceIncludes,
   includeItems,
   feelText,
-  socialProof = "4.9 · 33+ private days arranged",
+  socialProof = "33+ private days arranged · ★★★★★ on Google",
   image,
   title,
   region = "Luxor",
@@ -321,7 +322,7 @@ export default function ExperienceConfigurator({
             </>
           )}
           <a href="/reviews" className={styles.sumStars} title="Read our reviews">
-            <span className={styles.stars}>★★★★★</span> {socialProof} ↗
+            <TrustLine text={socialProof} starsClassName={styles.stars} /> ↗
           </a>
           <div className={styles.sumProof}>Private &amp; fully arranged</div>
           <div className={styles.sumPrice}>{euro(total)}</div>

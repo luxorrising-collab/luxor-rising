@@ -18,6 +18,7 @@ import { mixIn, type RealClip } from "@/lib/real-clips";
 import { type GiftKey } from "@/lib/gifts";
 import ViewItemTracker from "@/components/analytics/ViewItemTracker";
 import styles from "./ExperienceTemplate.module.css";
+import TrustLine from "@/components/TrustLine";
 
 const HIGHLIGHT_ICONS = ["✦", "❖", "◆", "✧"];
 
@@ -288,7 +289,7 @@ export default function ExperienceTemplate({
   postContent,
   preBook,
   pageEnd,
-  socialProof = "4.9 · 33+ private days arranged",
+  socialProof = "33+ private days arranged · ★★★★★ on Google",
   configurator,
   basePrice,
   priceNote,
@@ -404,7 +405,7 @@ export default function ExperienceTemplate({
             )}
           </div>
           <Link href="/reviews" className={styles.heroTrust} title="Read our reviews">
-            <span className="stars">★ ★ ★ ★ ★</span> {socialProof} ↗
+            <TrustLine text={socialProof} starsClassName="stars" stars="★ ★ ★ ★ ★" /> ↗
           </Link>
           {giftFeatured && (
             <p className={styles.heroGift}>

@@ -48,6 +48,7 @@ import type { DepthKey, ReserveDepth } from "@/lib/reserve-depths";
 import o from "@/components/DayConfigurator.module.css";
 import s from "./ReserveFlow.module.css";
 import c from "@/app/(site)/concierge-day/ConciergeDayPage.module.css";
+import TrustLine from "@/components/TrustLine";
 
 export type { DepthKey, ReserveDepth };
 export type ReserveExp = {
@@ -601,12 +602,12 @@ export default function ReserveFlow({
       <>A fixed price for the day, the same whether you buy or not. We say when not to buy; you decide, and the licensed agency makes the offer.</>
     ) : (
       <>
-        <b className={s.stars}>★★★★★</b> {socialProof}
+        <TrustLine text={socialProof} starsClassName={s.stars} />
       </>
     ),
     exp: (
       <>
-        <b className={s.stars}>★★★★★</b> {socialProof}
+        <TrustLine text={socialProof} starsClassName={s.stars} />
       </>
     ),
     guests: <>Private: only your group, never shared with strangers.</>,
@@ -1868,7 +1869,7 @@ export default function ReserveFlow({
           </div>
           <div className={`${o.summary} ${s.summary}`}>
             <div className={o.sumStars}>
-              <span className={o.stars}>★★★★★</span> {socialProof}
+              <TrustLine text={socialProof} starsClassName={o.stars} />
             </div>
             <div className={o.sumForline}>
               {single ? single.name : featured ? `${featuredNames}${viewAfter ? " + property viewing" : ""} · ${d.title}` : d.title} · {single ? "on its own" : days === 1 ? "1 day" : `${days} days`} · {glabel}

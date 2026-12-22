@@ -7,6 +7,7 @@ import type { DepthKey, ReserveDepth } from "@/lib/reserve-depths";
 import styles from "./DepthChooser.module.css";
 import PromoBadge from "@/components/PromoBadge";
 import { isPromoActive } from "@/lib/promo";
+import TrustLine from "@/components/TrustLine";
 
 // "How deep should your day go?" — the three depths of the day as cards: the
 // photograph in its own frame at the top, then the name, the depth in one
@@ -93,7 +94,7 @@ export default function DepthChooser({
       </div>
       <ul className={styles.trust}>
         <li>
-          <b>★★★★★</b> {socialProof}
+          <TrustLine text={socialProof} />
         </li>
         <li>Free cancellation until 48 hours before</li>
         <li>{depositPercent}% reserves your day</li>

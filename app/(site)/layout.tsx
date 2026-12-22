@@ -92,7 +92,10 @@ export default async function RootLayout({
 
   // Site-wide structured data: Organization (a travel agency) + WebSite, so
   // search engines can attach the brand, logo and socials to every page.
-  const sameAs = [settings?.instagramUrl, settings?.facebookUrl, settings?.youtubeUrl].filter(
+  // Our Google Business Profile, so search engines and AI answers tie the brand
+  // to its independent reviews. Swap for the Maps profile link when available.
+  const GOOGLE_PROFILE = "https://share.google/fSc20sLpJddUivZGe";
+  const sameAs = [settings?.instagramUrl, settings?.facebookUrl, settings?.youtubeUrl, GOOGLE_PROFILE].filter(
     (u): u is string => !!u,
   );
   const orgGraph = {

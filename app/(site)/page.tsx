@@ -13,6 +13,7 @@ import { reader } from "@/lib/keystatic-reader";
 import { getSocialProof } from "@/lib/social-proof";
 import styles from "./HomePage.module.css";
 import { mixIn, REAL_HOME } from "@/lib/real-clips";
+import TrustLine from "@/components/TrustLine";
 
 export const metadata: Metadata = {
   // Absolute so the home page keeps the full brand title, not the "%s | …" template.
@@ -81,7 +82,7 @@ export default async function HomePage() {
             </Link>
           </div>
           <Link href="/reviews" className={styles.heroTrust} title="Read our reviews">
-            <span className="stars">★ ★ ★ ★ ★</span> {socialProof} ↗
+            <TrustLine text={socialProof} starsClassName="stars" stars="★ ★ ★ ★ ★" /> ↗
           </Link>
         </div>
         <div className={styles.scrollHint}>Scroll</div>

@@ -176,7 +176,7 @@ export default function TestimonialsCarousel({
       )}
 
       <Link href={reviewsHref} className={styles.foot}>
-        Verified guest reviews — read them in full ↗
+        Five-star reviews from our guests: read them in full ↗
       </Link>
     </div>
   );

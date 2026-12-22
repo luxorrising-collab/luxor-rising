@@ -18,6 +18,7 @@ import { trackBeginCheckout, trackLead } from "@/lib/analytics";
 import { dayTotal, discountForDays, lightTotal, LIGHT_DAY_RATE, ORIGINAL_DAY_RATE, PHOTO_PRO } from "@/lib/pricing-math";
 import PromoBadge, { PromoGuestNote } from "./PromoBadge";
 import { CHRISTMAS, isPromoActive } from "@/lib/promo";
+import TrustLine from "@/components/TrustLine";
 
 type DayCount = 1 | 2 | 3 | 4 | 5;
 type SignatureJourney = "medinet" | "karnak" | "balloon";
@@ -883,7 +884,7 @@ export default function DayConfigurator({
   priceTable,
   brandTable,
   supplementTable,
-  socialProof = "4.9 · 33+ private days arranged",
+  socialProof = "33+ private days arranged · ★★★★★ on Google",
   whatsappNumber = "",
   cards,
   dayFlow = [],
@@ -2839,7 +2840,7 @@ export default function DayConfigurator({
             <div className={styles.summary}>
             {/* social proof — a high-ticket day needs trust up front */}
             <div className={styles.sumStars}>
-              <span className={styles.stars}>★★★★★</span> {socialProof}
+              <TrustLine text={socialProof} starsClassName={styles.stars} />
             </div>
 
             {/* 5+ guests or 5+ days: same card, but a short proposal request

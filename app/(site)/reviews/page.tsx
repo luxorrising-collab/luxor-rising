@@ -3,7 +3,6 @@ import Image from "next/image";
 import Nav from "@/components/Nav";
 import { SiteFooter as FullFooter } from "@/components/FooterServer";
 import { FOOTER_COLUMNS } from "@/components/mainNav";
-import JsonLd from "@/components/JsonLd";
 import PartnersTrackRecord from "@/components/reviews/PartnersTrackRecord";
 import GuestStoriesCarousel from "@/components/reviews/GuestStoriesCarousel";
 import TestimonialsCarousel from "@/components/TestimonialsCarousel";
@@ -11,29 +10,19 @@ import { reader } from "@/lib/keystatic-reader";
 import { sourceStats } from "@/lib/partners";
 import { getReviews } from "@/lib/reviews-server";
 import { getPartners } from "@/lib/partners-server";
-import { getSocialProof } from "@/lib/social-proof";
 import styles from "@/components/reviews/reviews.module.css";
 
 export const metadata: Metadata = {
   title: "Reviews — what guests say about their private days in Luxor",
   description:
-    "Real, verified reviews of Luxor Rising's private concierge days — from our own Google profile and our hand-picked local partners.",
+    "What guests say about their private days in Luxor with Luxor Rising, linked to the originals on Google, and the public Google reviews of the local partners we work with.",
   alternates: { canonical: "/reviews" },
 };
 
-function fmtMonth(d: string | null) {
-  if (!d) return "";
-  const p = new Date(d);
-  return Number.isNaN(p.getTime())
-    ? ""
-    : p.toLocaleDateString("en-GB", { month: "short", year: "numeric" });
-}
-
 export default async function ReviewsPage() {
-  const [reviews, partners, socialProof, productSettings] = await Promise.all([
+  const [reviews, partners, productSettings] = await Promise.all([
     getReviews(),
     getPartners(),
-    getSocialProof(),
     reader.singletons.productPageSettings.read(),
   ]);
   // the same "moments" carousel as Design Your Day and the product pages
@@ -46,7 +35,7 @@ export default async function ReviewsPage() {
   // Our own Google Business Profile — the one link that proves the stories below.
   const ourProfile = directSources.find((p) => p.profileUrl) ?? null;
 
-  // The long-form guest stories: our own verified reviews. Featured first,
+  // The long-form guest stories: reviews of our own days. Featured first,
   // then explicit order, then the fullest account.
   const stories = reviews
     .filter((r) => r.verified && directSources.some((s) => s.slug === r.partner))
@@ -57,41 +46,20 @@ export default async function ReviewsPage() {
         b.quote.length - a.quote.length,
     );
 
-  // Structured data (Luxor Rising's own AggregateRating) is emitted ONLY from
-  // our own verified reviews — never a partner's, which belong to the partner,
-  // not us. Kept consistent with the stories actually shown on the page.
-  const storyAvg = stories.length
-    ? Math.round((stories.reduce((s, r) => s + r.rating, 0) / stories.length) * 10) / 10
-    : 0;
-  const structuredData = stories.length
-    ? {
-        "@context": "https://schema.org",
-        "@type": "LocalBusiness",
-        name: "Luxor Rising",
-        url: "https://www.luxorrising.com",
-        aggregateRating: {
-          "@type": "AggregateRating",
-          ratingValue: String(storyAvg),
-          reviewCount: String(stories.length),
-          bestRating: "5",
-        },
-        review: stories.map((r) => ({
-          "@type": "Review",
-          author: { "@type": "Person", name: r.author },
-          reviewRating: {
-            "@type": "Rating",
-            ratingValue: String(r.rating),
-            bestRating: "5",
-          },
-          ...(r.date ? { datePublished: r.date } : {}),
-          reviewBody: r.quote,
-        })),
-      }
-    : null;
+  // The concierge's own transfer company: its public Google record, shown as-is.
+  const conciergeCo = partnerSources.find((p) => p.slug === "royal-transfer-egypt") ?? null;
+  const asOf = (d: string | null) => {
+    const p = d ? new Date(d) : null;
+    return p && !Number.isNaN(p.getTime())
+      ? p.toLocaleDateString("en-GB", { month: "short", year: "numeric" })
+      : "";
+  };
+
+  // No rating markup here: Google treats a business's reviews of itself as
+  // self-serving, and the originals already live on Google, linked below.
 
   return (
     <>
-      {structuredData && <JsonLd data={structuredData} />}
       <Nav scrollAware={false} ctaHref="/concierge-day" ctaLabel="Design your day" />
 
       <section className={`wrap ${styles.hero}`}>
@@ -104,20 +72,42 @@ export default async function ReviewsPage() {
           few of those days, told in full — in the words guests reached for
           afterwards.
         </p>
-        <div className={styles.heroProof}>
-          <span className={styles.stars}>★★★★★</span>
-          <span className={styles.heroProofText}>{socialProof}</span>
-          {ourProfile?.profileUrl && (
-            <a
-              className={styles.heroProofLink}
-              href={ourProfile.profileUrl}
-              target="_blank"
-              rel="noopener noreferrer nofollow"
-            >
-              on Google ↗
-            </a>
+        <dl className={styles.ledger}>
+          <div>
+            <dt>33+</dt>
+            <dd>private days arranged</dd>
+          </div>
+          <div>
+            <dt className={styles.ledgerStars} aria-label="Five stars">★★★★★</dt>
+            <dd>
+              {ourProfile?.profileUrl ? (
+                <a href={ourProfile.profileUrl} target="_blank" rel="noopener noreferrer nofollow">
+                  every review on Google ↗
+                </a>
+              ) : (
+                "every review on Google"
+              )}
+            </dd>
+          </div>
+          {conciergeCo && conciergeCo.rating > 0 && (
+            <div>
+              <dt>{conciergeCo.rating.toFixed(1)}</dt>
+              <dd>
+                {conciergeCo.profileUrl ? (
+                  <a href={conciergeCo.profileUrl} target="_blank" rel="noopener noreferrer nofollow">
+                    your concierge on Google
+                    {conciergeCo.reviewCount > 0 && <> · {conciergeCo.reviewCount} reviews</>} ↗
+                  </a>
+                ) : (
+                  <>
+                    your concierge on Google
+                    {conciergeCo.reviewCount > 0 && <> · {conciergeCo.reviewCount} reviews</>}
+                  </>
+                )}
+              </dd>
+            </div>
           )}
-        </div>
+        </dl>
       </section>
 
       {/* The guest days, told in full, straight under the hero: equal cards, each opening in place. */}
@@ -128,7 +118,7 @@ export default async function ReviewsPage() {
             <h2 className="display" style={{ margin: ".2rem 0 0" }}>
               Read the whole stories
             </h2>
-            <p>Every story here comes from a guest whose days we arranged, in their own words.</p>
+            <p>Every story here comes from a guest whose day we arranged, in their own words, linked to the original on Google where they posted it.</p>
           </div>
           <GuestStoriesCarousel stories={stories} />
         </section>
@@ -171,7 +161,7 @@ export default async function ReviewsPage() {
                     {partnerStats.count === 1 ? "review" : "reviews"} on Google
                   </span>
                   {partnerStats.asOf && (
-                    <span className={styles.asof}>· as of {fmtMonth(partnerStats.asOf)}</span>
+                    <span className={styles.asof}>· as of {asOf(partnerStats.asOf)}</span>
                   )}
                 </div>
               )}

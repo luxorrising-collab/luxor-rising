@@ -132,6 +132,14 @@ export async function POST(req: Request) {
       mode: "payment",
       // "Book" reads better than "Pay" for a reservation.
       submit_type: "book",
+      // Our own mark and name on the Stripe page (this session only; the account's
+      // default branding stays as it is). Always the live site's image, so Stripe can fetch it.
+      branding_settings: {
+        display_name: "Luxor Rising",
+        icon: { type: "url", url: "https://www.luxorrising.com/images/stripe-icon.png" },
+      },
+      // The card form first: no "Pay with Link" button above it.
+      wallet_options: { link: { display: "never" } },
       // Email is always collected by Checkout; also ask for a phone number so
       // the concierge / delivery partner can coordinate on the day.
       phone_number_collection: { enabled: true },

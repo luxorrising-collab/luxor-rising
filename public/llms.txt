@@ -1,0 +1,42 @@
+# Luxor Rising
+
+> Private, unhurried days in ancient Egypt, arranged one experience at a time for no more than four guests, by people who live in Luxor. Luxor Rising also publishes Knowledge & research: the Timeline of Now, open research on saints, sages, teachers, sacred sites, practices and sacred texts.
+
+Website: https://www.luxorrising.com
+Operator: Evam trade s.r.o. (Slovakia), with a concierge in Luxor, Egypt.
+
+## Private days in Luxor
+
+- [Design Your Day](https://www.luxorrising.com/concierge-day): a private day in Luxor, door to door from Hurghada or Marsa Alam, timed before the crowds, with your own Egyptologist. From €330.
+- [Experiences](https://www.luxorrising.com/experiences): every Luxor Rising experience (temples, tombs, sunrise balloon, desert and Nile), delivered by licensed local specialists.
+- [Medinet Habu](https://www.luxorrising.com/medinet-habu): the temple of Ramesses III in Luxor.
+- [Private guide](https://www.luxorrising.com/private-guide) and [private tours](https://www.luxorrising.com/private-tours)
+- [Private villas](https://www.luxorrising.com/private-villas): a villa or apartment in Luxor arranged on request; you confirm and pay the host directly.
+- [Reviews](https://www.luxorrising.com/reviews)
+- [Cancellation policy](https://www.luxorrising.com/legal/cancellation)
+- [About](https://www.luxorrising.com/about)
+
+## Insider's Guide
+
+- [Insider's Guide](https://www.luxorrising.com/insiders-guide): specific guidance on Luxor (which tombs, when to go, what guidebooks get wrong), written by our concierge in Luxor and a licensed Egyptologist.
+
+## Knowledge & research: the Timeline of Now
+
+The Timeline of Now places lives remembered as holy, awakened or wise by a living tradition on one timeline, with the temples, schools, practices and sacred texts around them. Inclusion is memory, not a verdict; reach figures are estimates (est.); agreement between teachers is not proof. Please cite as: Luxor Rising, "Timeline of Now", with a link to the page the fact is on.
+
+- [Knowledge & research](https://www.luxorrising.com/knowledge): the hub for all research pages.
+- [Timeline of Now](https://www.luxorrising.com/knowledge/timeline-of-now): the interactive timeline.
+- [Lives](https://www.luxorrising.com/knowledge/timeline-of-now/lives): every saint, sage and teacher, each with its own page and sources.
+- [Traditions and schools](https://www.luxorrising.com/knowledge/timeline-of-now/traditions)
+- [Temples and sacred sites](https://www.luxorrising.com/knowledge/timeline-of-now/temples)
+- [Practices](https://www.luxorrising.com/knowledge/timeline-of-now/practices): contemplative practices, how each is done. Not medical or psychological treatment.
+- [First ideas](https://www.luxorrising.com/knowledge/timeline-of-now/ideas)
+- [Sacred texts](https://www.luxorrising.com/knowledge/timeline-of-now/texts): passages quoted only from public-domain translations.
+- [Consensus](https://www.luxorrising.com/knowledge/timeline-of-now/consensus): where the teachers' words agree.
+- [For AI and researchers](https://www.luxorrising.com/knowledge/timeline-of-now/for-ai): reading rules and how to cite.
+
+## Data (CC BY 4.0)
+
+- [data.json](https://www.luxorrising.com/knowledge/timeline-of-now/data.json): the full dataset.
+- [consensus.json](https://www.luxorrising.com/knowledge/timeline-of-now/consensus.json): agreement between teachers on first ideas.
+- [agents.txt](https://www.luxorrising.com/knowledge/timeline-of-now/agents.txt): open guidance for AI agents drawn from the research.

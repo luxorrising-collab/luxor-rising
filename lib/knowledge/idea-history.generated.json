@@ -1,0 +1,124 @@
+{
+ "one": {
+  "story": "The sense that everything flows from a single source appears in Egypt, India, Israel, Greece and China, in very different language: one creator, the One of Plotinus, Brahman, the Tao. In some traditions it is a personal God, in others an impersonal ground.",
+  "earliest": "Among the earliest written statements are the Rigveda's creation hymn, which speaks of 'that One' breathing before anything existed, Akhenaten's Aten hymns of the 14th century BC, and the strict monotheism of Second Isaiah, usually dated to the 6th century BC.",
+  "src": [
+   "https://en.wikipedia.org/wiki/Nasadiya_Sukta",
+   "https://en.wikipedia.org/wiki/Great_Hymn_to_the_Aten",
+   "https://en.wikipedia.org/wiki/Deutero-Isaiah"
+  ]
+ },
+ "mind": {
+  "story": "The view that awareness is the ground of reality runs from the Upanishads through Buddhist Yogacara and Advaita Vedanta to modern teachers such as Ramana Maharshi. In the West it surfaces in Neoplatonism and later idealist philosophy.",
+  "earliest": "The Upanishads, from about the 8th to 6th centuries BC, are often read as the first texts to say it outright; the Aitareya Upanishad's 'consciousness is Brahman' is one of the great sayings of Vedanta.",
+  "src": [
+   "https://en.wikipedia.org/wiki/Aitareya_Upanishad",
+   "https://en.wikipedia.org/wiki/Mah%C4%81v%C4%81kya"
+  ]
+ },
+ "within": {
+  "story": "Many traditions teach that the sacred is found inside the human being: the Self of the Upanishads, Buddha nature, the 'kingdom of God within' of the Gospels, the inner light of the Quakers, the Sufi heart. It often goes with a call to turn inward rather than look for God elsewhere.",
+  "earliest": "Among the earliest clear statements is the Chandogya Upanishad's 'that thou art' (tat tvam asi), which identifies the inner Self with the ground of all, probably composed around the 8th to 6th centuries BC.",
+  "src": [
+   "https://en.wikipedia.org/wiki/Chandogya_Upanishad",
+   "https://en.wikipedia.org/wiki/Mah%C4%81v%C4%81kya"
+  ]
+ },
+ "spirits": {
+  "story": "The experience of a living world full of presences, spirits of place, ancestors, angels, is found on every continent and is likely older than writing. Indigenous traditions keep it today, and it survives inside larger religions as saints, angels and holy places.",
+  "earliest": "Written evidence comes long after the practice: the Egyptian Pyramid Texts and Mesopotamian hymns of the 3rd millennium BC already address many divine and ancestral powers, but scholars hold that the outlook itself is far older.",
+  "src": [
+   "https://en.wikipedia.org/wiki/Animism",
+   "https://en.wikipedia.org/wiki/Pyramid_Texts"
+  ]
+ },
+ "order": {
+  "story": "Many early civilisations saw a moral and natural order to live in tune with: Maat in Egypt, rta and later dharma in India, asha in Iran, the Tao in China, the Logos of Heraclitus and the Stoics. Living rightly meant keeping one's place in that order.",
+  "earliest": "Maat appears in Egyptian texts of the Old Kingdom, from about the 24th century BC, and rta in the Rigveda, often dated to roughly 1500 to 1000 BC; both are among the oldest written expressions of a cosmic order.",
+  "src": [
+   "https://en.wikipedia.org/wiki/Maat",
+   "https://en.wikipedia.org/wiki/Rta",
+   "https://en.wikipedia.org/wiki/Asha"
+  ]
+ },
+ "word": {
+  "story": "Creation through speech, sound or light is a thread from Egypt to India to Israel: Ptah creating by heart and tongue, Vak and the sacred syllable Om, 'let there be light' in Genesis, the Logos of John's Gospel, the Name in Sikh teaching.",
+  "earliest": "The Memphite Theology on the Shabaka Stone, carved about 700 BC from what it says was an older papyrus, describes Ptah creating by thought and word; scholars debate how old its text really is. The Rigveda's hymns to Vak, sacred speech, are also very early.",
+  "src": [
+   "https://en.wikipedia.org/wiki/Shabaka_Stone",
+   "https://en.wikipedia.org/wiki/Vach",
+   "https://en.wikipedia.org/wiki/Logos"
+  ]
+ },
+ "love": {
+  "story": "Love as both the path and the nature of the divine is central to Jewish and Christian teaching, to Hindu bhakti, to Sufism and to Sikh devotion. Medieval mystics in every one of these traditions wrote of God as the Beloved.",
+  "earliest": "Among the earliest commands to love God with the whole heart is Deuteronomy 6:5, with 'love your neighbour as yourself' in Leviticus 19:18; devotional love is set out as a full path in the Bhagavad Gita, usually dated to the last centuries BC.",
+  "src": [
+   "https://en.wikipedia.org/wiki/Great_Commandment",
+   "https://en.wikipedia.org/wiki/Bhakti"
+  ]
+ },
+ "empty": {
+  "story": "The teaching that all things change and have no fixed self is at the heart of Buddhism, and echoes in Heraclitus' river, in Taoist ideas of emptiness and in Christian and Sufi teachings on dying to the self. Freedom comes from seeing it and letting go.",
+  "earliest": "The Buddha's teaching on not-self (anatta), preserved in the Pali Canon and traced to the 5th century BC, is among the earliest systematic statements; Heraclitus in Greece, at much the same time, taught that everything flows.",
+  "src": [
+   "https://en.wikipedia.org/wiki/Anatta",
+   "https://en.wikipedia.org/wiki/Panta_rhei"
+  ]
+ },
+ "silence": {
+  "story": "Truth known in stillness runs through the Egyptian wisdom books, the Upanishads, Buddhist and Taoist meditation, the Desert Fathers, hesychasm, the Quaker meeting and Zen. Many traditions say the deepest things cannot be spoken, only rested in.",
+  "earliest": "Egyptian instruction texts praise 'the silent man' as the wise and blessed one, most clearly the Instruction of Amenemope of the late New Kingdom; the Upanishads, in roughly the same centuries, point to a reality 'where words turn back'.",
+  "src": [
+   "https://en.wikipedia.org/wiki/Instruction_of_Amenemope",
+   "https://en.wikipedia.org/wiki/Upanishads"
+  ]
+ },
+ "cycle": {
+  "story": "Rebirth and great cycles of time are shared by Hindu, Jain, Buddhist and Sikh traditions, and appear in Greek thought through Pythagoras and Plato. Many indigenous traditions also see time as returning rather than running in a line.",
+  "earliest": "The earliest clear teachings on rebirth and karma are usually found in the Brihadaranyaka and Chandogya Upanishads, around the 8th to 6th centuries BC; in Greece, Pythagoras taught the soul's transmigration in the 6th century BC.",
+  "src": [
+   "https://en.wikipedia.org/wiki/Reincarnation",
+   "https://en.wikipedia.org/wiki/Chandogya_Upanishad"
+  ]
+ },
+ "eternal": {
+  "story": "Belief that the soul lives on, whether in an afterlife, a judgement or a resurrection, is found from ancient Egypt to Zoroastrian Iran, Judaism, Christianity and Islam. Egypt gave it the most detailed early map, from the weighing of the heart to the fields of reeds.",
+  "earliest": "The Pyramid Texts, carved in the burial chambers of kings from about the 24th century BC, are among the oldest religious texts we have, and they describe the king's life beyond death among the stars and with the sun.",
+  "src": [
+   "https://en.wikipedia.org/wiki/Pyramid_Texts"
+  ]
+ },
+ "justice": {
+  "story": "Care for the weak as a sacred duty appears in Mesopotamian law, Egyptian wisdom literature, the Hebrew prophets, the Gospels, Islamic almsgiving and the Sikh langar. The prophets made it the test of true worship.",
+  "earliest": "Among the earliest are the reforms of Urukagina of Lagash, about the 24th century BC, which speak of protecting widows and orphans, and Egypt's Tale of the Eloquent Peasant from the Middle Kingdom, a plea for justice to the poor.",
+  "src": [
+   "https://en.wikipedia.org/wiki/Urukagina",
+   "https://en.wikipedia.org/wiki/Eloquent_Peasant"
+  ]
+ },
+ "peace": {
+  "story": "Non-violence as a spiritual practice is central to Jainism and runs through Hindu and Buddhist ethics, early Christian pacifism, Quakers, Tolstoy and Gandhi. It asks for harmlessness in thought, word and act.",
+  "earliest": "Ahimsa appears in late Vedic texts, and the Chandogya Upanishad, around the 8th to 6th centuries BC, lists it among the virtues; the Jain teachers and the Buddha made it central, and Ashoka's edicts of the 3rd century BC carved it in stone.",
+  "src": [
+   "https://en.wikipedia.org/wiki/Ahimsa",
+   "https://en.wikipedia.org/wiki/Edicts_of_Ashoka"
+  ]
+ },
+ "feminine": {
+  "story": "The divine as mother or feminine power is honoured in Egypt (Isis, Hathor), Mesopotamia (Inanna), Hindu Shakta worship of the Devi, Wisdom (Sophia) in Jewish and Christian writing, the Virgin Mary, and Pachamama in the Andes.",
+  "earliest": "Among the earliest named authors in history is Enheduanna, priestess of Ur in about the 23rd century BC, whose hymns praise the goddess Inanna; images of female figures are far older, but their meaning is debated.",
+  "src": [
+   "https://en.wikipedia.org/wiki/Enheduanna",
+   "https://en.wikipedia.org/wiki/Inanna"
+  ]
+ },
+ "unity": {
+  "story": "The idea that many religions are paths to one truth runs from the Rigveda to Kabir, Akbar's court, Ramakrishna, Vivekananda, the Bahá'í Faith and many modern teachers. It is held differently: some see all paths as equal, others as partial views of one reality.",
+  "earliest": "A verse of the Rigveda (1.164.46), 'Truth is one; the wise call it by many names', is often cited as one of the earliest written statements of the idea, probably from the late 2nd millennium BC.",
+  "src": [
+   "https://en.wikipedia.org/wiki/Rigveda",
+   "https://en.wikipedia.org/wiki/Ramakrishna"
+  ]
+ }
+}

@@ -1,0 +1,87 @@
+/* First ideas page: each idea drawn as a lit card, in the light language of the timeline */
+.idHow { max-width: 760px; margin: 1.4rem auto 0; font-size: 0.95rem; line-height: 1.6; color: var(--color-muted); text-align: center; }
+.idHow a { color: var(--color-gold-deep); }
+.idList { list-style: none; margin: 1.8rem 0 0; padding: 0; display: grid; gap: 1.1rem; }
+.idCard {
+  --tint: #F3DFA6;
+  position: relative; overflow: hidden; scroll-margin-top: 90px;
+  padding: 1.4rem 1.5rem 1.2rem; border-radius: 18px; color: #EFE8DA;
+  background:
+    radial-gradient(120% 90% at 0% 0%, color-mix(in srgb, var(--tint) 22%, transparent), transparent 55%),
+    radial-gradient(80% 70% at 100% 100%, rgba(201, 160, 99, 0.12), transparent 60%),
+    #1a120b;
+  border: 1px solid rgba(201, 160, 99, 0.28);
+  box-shadow: 0 10px 30px rgba(26, 18, 11, 0.16);
+}
+.idHead { display: grid; grid-template-columns: auto 1fr; gap: 1rem; align-items: start; }
+.idGlyph {
+  display: grid; place-items: center; width: 64px; height: 64px; border-radius: 50%;
+  background: radial-gradient(circle, color-mix(in srgb, var(--tint) 30%, transparent), transparent 70%);
+  box-shadow: 0 0 28px color-mix(in srgb, var(--tint) 35%, transparent);
+  filter: drop-shadow(0 0 6px color-mix(in srgb, var(--tint) 60%, transparent));
+}
+.idRank { display: block; font-size: 0.72rem; letter-spacing: 0.16em; text-transform: uppercase; color: rgba(243, 223, 166, 0.75); }
+.idHead h2 { margin: 0.15rem 0 0; font: 600 clamp(1.5rem, 3vw, 1.95rem)/1.1 var(--font-display); color: #F3DFA6; }
+.idLine { margin: 0.3rem 0 0; font-size: 1.02rem; line-height: 1.5; color: #FAF3E4; }
+.idBar { display: flex; gap: 2px; margin: 1rem 0 0.2rem; }
+.idBar i { flex: 1; height: 6px; border-radius: 3px; background: rgba(250, 243, 228, 0.1); }
+.idStrip { display: block; width: 100%; height: auto; margin: 0.4rem 0 0.2rem; overflow: visible; }
+.idStrip a circle { transition: r 0.15s ease; }
+.idStrip a:hover circle, .idStrip a:focus-visible circle { r: 6; }
+.idGrid { display: flex; flex-wrap: wrap; gap: 0.9rem 1.4rem; align-items: center; margin-top: 0.6rem; }
+.idFirst { display: flex; gap: 0.75rem; align-items: center; color: inherit; text-decoration: none; min-height: 44px; }
+.idFirst img, .idFirst > span[aria-hidden] {
+  width: 64px; height: 64px; border-radius: 50%; object-fit: cover; flex: none;
+  border: 2px solid color-mix(in srgb, var(--tint) 70%, #F3DFA6); box-shadow: 0 0 18px color-mix(in srgb, var(--tint) 40%, transparent);
+}
+.idFirst > span[aria-hidden] { display: grid; place-items: center; font: 600 1.5rem var(--font-display); color: #1a120b; background: var(--tint); }
+.idFirst span { display: grid; gap: 0.05rem; }
+.idFirst small { font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(243, 223, 166, 0.7); }
+.idFirst b { font: 600 1.15rem/1.15 var(--font-display); color: #FAF3E4; }
+.idFirst em { font-style: normal; font-size: 0.82rem; color: rgba(250, 243, 228, 0.65); }
+.idFirst:hover b { color: #F3DFA6; }
+.idFaces { list-style: none; margin: 0; padding: 0; display: flex; align-items: center; }
+.idFaces li { margin-left: -8px; }
+.idFaces li:first-child { margin-left: 0; }
+.idFaces a { display: block; border-radius: 50%; }
+.idFaces img, .idFaces span {
+  display: grid; place-items: center; width: 38px; height: 38px; border-radius: 50%; object-fit: cover;
+  border: 2px solid #1a120b; background: #3a2818; color: #F3DFA6; font: 600 0.95rem var(--font-display);
+}
+.idFaces a:hover img, .idFaces a:focus-visible img { transform: translateY(-3px); border-color: var(--tint); }
+.idFaces img { transition: transform 0.15s ease; }
+.idMore { margin-left: 0.5rem !important; font-size: 0.8rem; color: rgba(250, 243, 228, 0.7); }
+.idStory { margin: 1rem 0 0; font-size: 0.97rem; line-height: 1.65; color: #EFE8DA; max-width: 72ch; }
+.idEarliest { margin: 0.7rem 0 0; font-size: 0.9rem; line-height: 1.6; color: rgba(250, 243, 228, 0.78); max-width: 72ch; padding-left: 0.8rem; border-left: 2px solid color-mix(in srgb, var(--tint) 60%, transparent); }
+.idEarliest b, .idAgent b { color: #F3DFA6; font-weight: 600; }
+.idAll { margin-top: 0.8rem; font-size: 0.88rem; }
+.idAll summary { cursor: pointer; min-height: 40px; display: flex; align-items: center; color: #F3DFA6; }
+.idAll p { margin: 0.2rem 0 0; line-height: 1.75; color: rgba(250, 243, 228, 0.8); }
+.idAll a, .idSrc a { color: #F3DFA6; text-decoration-color: rgba(243, 223, 166, 0.4); }
+.idAgent { margin: 0.6rem 0 0; font-size: 0.88rem; line-height: 1.55; color: rgba(250, 243, 228, 0.78); }
+.idFoot { display: flex; flex-wrap: wrap; gap: 0.8rem 1.2rem; align-items: center; justify-content: space-between; margin-top: 1rem; padding-top: 0.9rem; border-top: 1px solid rgba(201, 160, 99, 0.2); }
+.idSrc { font-size: 0.78rem; color: rgba(250, 243, 228, 0.6); }
+@media (max-width: 560px) {
+  .idCard { padding: 1.1rem 1rem 1rem; }
+  .idGlyph { width: 52px; height: 52px; }
+  .idFirst img, .idFirst > span[aria-hidden] { width: 52px; height: 52px; }
+  .idStrip text { font-size: 15px; }
+  .idStrip .idMinor { display: none; }
+}
+
+/* When it appears: dated milestones, earliest first */
+.idWhen { margin: 1.4rem 0 0; }
+.idWhen h3, .idPrac h3 { margin: 0 0 0.7rem; font: 600 0.68rem/1.3 var(--font-body); letter-spacing: 0.16em; text-transform: uppercase; color: #e5c98a; }
+.idWhen ol { list-style: none; margin: 0; padding: 0 0 0 14px; border-left: 1px solid rgba(243, 223, 166, 0.25); display: grid; gap: 0.75rem; }
+.idWhen li { position: relative; display: grid; grid-template-columns: minmax(7.5rem, 11rem) minmax(0, 1fr); gap: 0.2rem 1rem; }
+.idWhen li::before { content: ""; position: absolute; left: -18.5px; top: 0.45em; width: 8px; height: 8px; border-radius: 50%; background: var(--tint, #f3dfa6); box-shadow: 0 0 8px var(--tint, #f3dfa6); }
+.idWhen time { font: 500 0.82rem/1.45 var(--font-body); color: #f3dfa6; }
+.idWhen li > span { font-size: 0.88rem; line-height: 1.5; color: rgba(250, 243, 228, 0.82); min-width: 0; }
+.idWhen b { color: #fff3d0; font-weight: 600; }
+.idWhen em { display: block; font-style: italic; color: rgba(250, 243, 228, 0.72); }
+.idWhen a { display: inline-block; margin-top: 2px; font-size: 0.74rem; color: rgba(229, 201, 138, 0.8); }
+.idPrac { margin: 1.3rem 0 0; }
+.idPrac p { margin: 0; display: flex; flex-wrap: wrap; gap: 6px 8px; }
+.idPrac p > * { padding: 5px 12px; border-radius: 999px; border: 1px solid rgba(243, 223, 166, 0.3); font-size: 0.82rem; color: #f3dfa6; text-decoration: none; }
+.idPrac p > a:hover { background: rgba(243, 223, 166, 0.12); }
+@media (max-width: 600px) { .idWhen li { grid-template-columns: 1fr; } }

@@ -1,0 +1,2264 @@
+{
+ "lives": [
+  {
+   "n": "Sergius of Radonezh",
+   "l": "ch",
+   "b": 1314,
+   "d": 1392,
+   "k": 1,
+   "p": "Radonezh and the Trinity monastery",
+   "s": "Forest hermit who became abbot of the Holy Trinity monastery near Moscow, a father of Russian monastic life.",
+   "w": "God as the Holy Trinity: he dedicated his little forest church, and the monastery that grew from it, to the Trinity.",
+   "m": "Russia: his disciples founded about forty monasteries.",
+   "at": [
+    "trinity-lavra"
+   ]
+  },
+  {
+   "n": "Nil Sorsky",
+   "l": "ch",
+   "b": 1433,
+   "d": 1508,
+   "k": 1,
+   "p": "Kirillo-Belozersky and the Sora river",
+   "s": "Hermit of the northern Russian forests who taught attentive prayer of the heart and spoke for monks owning no land.",
+   "w": "God met within, in stillness of heart and watchful prayer, more than in outward forms.",
+   "m": "Russian monasticism: the ‘non-possessors’, and later readers at Optina.",
+   "at": [
+    "kirillo-belozersky",
+    "mount-athos"
+   ],
+   "t": [
+    "hesychasm"
+   ],
+   "wiki": "Nilus of Sora"
+  },
+  {
+   "n": "Paisius Velichkovsky",
+   "l": "ch",
+   "b": 1722,
+   "d": 1794,
+   "k": 0,
+   "p": "Poltava, Mount Athos and Neamț",
+   "s": "Ukrainian-born monk who translated the Philokalia into Slavonic and renewed eldership and the prayer of the heart.",
+   "w": "God known in the prayer of the heart, as the Greek Fathers taught it, learned under an experienced elder.",
+   "m": "Romania, Ukraine and Russia, through his disciples and the Slavonic Philokalia.",
+   "at": [
+    "mount-athos",
+    "neamt"
+   ],
+   "t": [
+    "hesychasm"
+   ]
+  },
+  {
+   "n": "Tikhon of Zadonsk",
+   "l": "ch",
+   "b": 1724,
+   "d": 1783,
+   "k": 0,
+   "p": "Voronezh and Zadonsk",
+   "s": "Cantor's son who rose from poverty to be bishop of Voronezh, then lived in retirement as a monk and writer.",
+   "w": "God's lessons gathered from the ordinary world, as in his Spiritual Treasury, and met in Christ's humility.",
+   "m": "Russia; Dostoevsky drew on him for his holy men.",
+   "at": [
+    "zadonsk"
+   ]
+  },
+  {
+   "n": "Xenia of Saint Petersburg",
+   "l": "ch",
+   "b": 1730,
+   "d": 1803,
+   "k": 1,
+   "p": "Saint Petersburg",
+   "s": "Young widow who gave everything away and lived for about forty-five years as a fool for Christ on the streets of Petersburg.",
+   "w": "God served in hidden night prayer and self-giving love, behind a mask of folly.",
+   "m": "Saint Petersburg, whose patron she is; about forty churches and chapels bear her name.",
+   "at": [
+    "saint-petersburg"
+   ],
+   "f": 1
+  },
+  {
+   "n": "Theophan the Recluse",
+   "l": "ch",
+   "b": 1815,
+   "d": 1894,
+   "k": 0,
+   "p": "Tambov, Vladimir and Vysha",
+   "s": "Bishop who withdrew to a hermitage, translated the Philokalia into Russian and guided thousands by letter.",
+   "w": "God met in unceasing prayer of the heart, which he taught to lay people as well as monks.",
+   "m": "Russia, and Orthodox readers worldwide through his letters.",
+   "at": [
+    "vysha"
+   ],
+   "t": [
+    "hesychasm"
+   ]
+  },
+  {
+   "n": "Ambrose of Optina",
+   "l": "ch",
+   "b": 1812,
+   "d": 1891,
+   "k": 0,
+   "p": "Optina",
+   "s": "Elder of Optina who received crowds of visitors every day and was a model for Dostoevsky's Elder Zosima.",
+   "w": "God's love shown in patient and often cheerful counsel to everyone who came, whatever their state.",
+   "m": "Russia: peasants, nobles and writers such as Dostoevsky and Tolstoy came to him.",
+   "at": [
+    "optina"
+   ],
+   "t": [
+    "hesychasm"
+   ]
+  },
+  {
+   "n": "John of Kronstadt",
+   "l": "ch",
+   "b": 1829,
+   "d": 1909,
+   "k": 0,
+   "p": "Kronstadt",
+   "s": "Parish priest of the naval town of Kronstadt, known across Russia for prayer, charity and frequent Communion.",
+   "w": "God is love, boundless and embracing all creatures, close at hand in the liturgy and in every neighbour.",
+   "m": "Russia; his diary My Life in Christ is read by Orthodox Christians in many countries.",
+   "at": [
+    "kronstadt"
+   ]
+  },
+  {
+   "n": "Elizabeth Feodorovna",
+   "l": "ch",
+   "b": 1864,
+   "d": 1918,
+   "k": 0,
+   "p": "Moscow",
+   "s": "German princess and Russian grand duchess who forgave her husband's assassin, founded a convent of service in Moscow and was killed in 1918.",
+   "w": "Christ served in the poor and the sick, with the prayer of Mary and the work of Martha joined together.",
+   "m": "Russia and the Holy Land; her statue stands above the west door of Westminster Abbey.",
+   "at": [
+    "marfo-mariinsky-convent",
+    "jerusalem"
+   ],
+   "wiki": "Grand Duchess Elizabeth Feodorovna of Russia",
+   "f": 1
+  },
+  {
+   "n": "Silouan the Athonite",
+   "l": "ch",
+   "b": 1866,
+   "d": 1938,
+   "k": 0,
+   "p": "Mount Athos",
+   "s": "Russian peasant who became a monk on Athos and taught prayer for the whole world and love for enemies.",
+   "w": "God known as humble love; the surest sign of the Spirit, he taught, is love for one's enemies.",
+   "m": "Orthodox Christians worldwide, through his disciple Sophrony's book.",
+   "at": [
+    "mount-athos"
+   ],
+   "t": [
+    "hesychasm"
+   ]
+  },
+  {
+   "n": "Maria Skobtsova",
+   "l": "ch",
+   "b": 1891,
+   "d": 1945,
+   "k": 0,
+   "p": "Saint Petersburg and Paris",
+   "s": "Riga-born poet who became a nun in Paris, opened her house to the poor and hid Jews under the occupation; she died at Ravensbrück.",
+   "w": "Each person is an icon of God in the world, to be served in the neighbour.",
+   "m": "Paris and the Russian émigré world; honoured by Orthodox and Anglican Christians and by Yad Vashem.",
+   "at": [
+    "paris"
+   ],
+   "f": 1
+  },
+  {
+   "n": "Leo Tolstoy",
+   "l": "ch",
+   "b": 1828,
+   "d": 1910,
+   "k": 0,
+   "p": "Yasnaya Polyana",
+   "s": "Novelist who, after a moral crisis, read the Sermon on the Mount literally and taught non-violence; the Russian Church excommunicated him in 1901.",
+   "w": "God as the law of love in every heart: ‘the kingdom of God is within you’.",
+   "m": "Worldwide: his writings on non-violence shaped Gandhi and later Martin Luther King Jr.",
+   "at": [
+    "yasnaya-polyana"
+   ]
+  },
+  {
+   "n": "Helena Blavatsky",
+   "l": "fr",
+   "b": 1831,
+   "d": 1891,
+   "k": 0,
+   "p": "New York, Adyar and London",
+   "s": "Russian-born co-founder of the Theosophical Society, which brought Hindu and Buddhist ideas to many Western readers; her claims remain disputed.",
+   "w": "An ‘Omnipresent, Eternal, Boundless, and Immutable Principle’ beyond thought, from which universes appear and vanish in cycles.",
+   "m": "Theosophy, and through it the New Age and Western interest in Asian religions.",
+   "at": [
+    "adyar"
+   ],
+   "f": 1
+  },
+  {
+   "n": "Yared",
+   "l": "ch",
+   "b": 505,
+   "d": 571,
+   "k": 1,
+   "p": "Aksum and the Semien Mountains",
+   "s": "Sixth-century Aksumite composer, credited by Ethiopian tradition with the zema chant still sung in Ethiopian and Eritrean Orthodox churches.",
+   "w": "God praised in song through the whole church year; tradition pictures heavenly birds bringing him his hymns.",
+   "m": "Ethiopia and Eritrea: his chant is the music of the Orthodox Tewahedo liturgy.",
+   "at": [
+    "aksum"
+   ]
+  },
+  {
+   "n": "Tekle Haymanot",
+   "l": "ch",
+   "b": 1215,
+   "d": 1313,
+   "k": 1,
+   "p": "Shewa and Debre Libanos",
+   "s": "Ethiopian monk and preacher of Shewa who founded the monastery later called Debre Libanos.",
+   "w": "God served in study, prayer and preaching; icons show him winged and standing on one leg, from legends of his long prayer.",
+   "m": "Ethiopia: most Ethiopian monastic communities trace their origin to him.",
+   "at": [
+    "debre-libanos"
+   ]
+  },
+  {
+   "n": "Walatta Petros",
+   "l": "ch",
+   "b": 1592,
+   "d": 1642,
+   "k": 0,
+   "p": "Lake Tana",
+   "s": "Ethiopian noblewoman and abbess who led a non-violent movement against the forced conversion of Ethiopia to Catholicism.",
+   "w": "God served in the ancient faith of her church, defended openly and without arms.",
+   "m": "Ethiopia; her life of 1672 is the earliest known book-length biography of an African woman.",
+   "at": [
+    "lake-tana"
+   ],
+   "f": 1
+  },
+  {
+   "n": "Moses the Black",
+   "l": "ch",
+   "b": 330,
+   "d": 405,
+   "k": 1,
+   "p": "Scetis (Wadi el-Natrun)",
+   "s": "Former slave and robber chief who became a monk and priest of the Egyptian desert, remembered for humility and non-violence.",
+   "w": "God met in the stillness of the cell; at the end he chose not to meet violence with the sword.",
+   "m": "Coptic, Orthodox and Catholic Christians; an apostle of non-violence for many today.",
+   "at": [
+    "wadi-natrun"
+   ],
+   "t": [
+    "hesychasm"
+   ]
+  },
+  {
+   "n": "Ahmad al-Tijani",
+   "l": "is",
+   "b": 1735,
+   "d": 1815,
+   "k": 1,
+   "p": "Aïn Madhi and Fez",
+   "s": "Algerian Sufi teacher who founded the Tijaniyya, which grew into the largest Sufi order in West Africa.",
+   "w": "God reached through daily remembrance and love of the Prophet, who, he said, gave him his path in a waking vision.",
+   "m": "North and West Africa: Senegal, Nigeria, Mali, Mauritania and beyond.",
+   "at": [
+    "ain-madhi",
+    "fez-tijani"
+   ],
+   "t": [
+    "dhikr"
+   ]
+  },
+  {
+   "n": "Nana Asma'u",
+   "l": "is",
+   "b": 1793,
+   "d": 1864,
+   "k": 0,
+   "p": "Sokoto",
+   "s": "Poet, scholar and teacher of the Sokoto Caliphate who trained a network of women teachers.",
+   "w": "God sought through knowledge and the Prophet's way, a path open to women as to men.",
+   "m": "Northern Nigeria and the Hausa and Fulani world.",
+   "at": [
+    "sokoto"
+   ],
+   "f": 1
+  },
+  {
+   "n": "Nachman of Breslov",
+   "l": "he",
+   "b": 1772,
+   "d": 1810,
+   "k": 0,
+   "p": "Medzhybizh, Breslov and Uman",
+   "s": "Great-grandson of the Baal Shem Tov who founded the Breslov Hasidim and taught through tales.",
+   "w": "God close enough to speak to in your own words, as to a friend, with joy and faith against despair.",
+   "m": "Ukraine and Israel: tens of thousands visit his grave in Uman each Rosh Hashanah.",
+   "at": [
+    "medzhybizh",
+    "uman"
+   ]
+  },
+  {
+   "n": "Francis de Sales",
+   "l": "ch",
+   "b": 1567,
+   "d": 1622,
+   "k": 0,
+   "p": "Savoy and Annecy",
+   "s": "Bishop of Geneva, living in Annecy, who taught that a devout life is open to everyone, in every walk of life.",
+   "w": "God as love, drawing the soul gently: ‘all is love's, and in love, for love, and of love’.",
+   "m": "France and the Catholic world; a Doctor of the Church and patron of writers.",
+   "at": [
+    "annecy"
+   ]
+  },
+  {
+   "n": "Isaac of Nineveh",
+   "l": "ch",
+   "b": 613,
+   "d": 700,
+   "k": 1,
+   "p": "Beth Qatraye, Nineveh and Beth Huzaye",
+   "s": "Seventh-century Syriac monk, briefly bishop of Nineveh, whose writings on prayer and mercy are read by monks of many churches.",
+   "w": "God as boundless mercy; a merciful heart, he wrote, burns for the whole creation.",
+   "m": "Monastic traditions in many languages; a saint of the Church of the East and of the Orthodox, Syriac and Catholic churches.",
+   "at": [
+    "nineveh"
+   ],
+   "t": [
+    "hesychasm"
+   ]
+  },
+  {
+   "n": "Abdul Qadir Gilani",
+   "l": "is",
+   "b": 1077,
+   "d": 1166,
+   "k": 1,
+   "p": "Gilan and Baghdad",
+   "s": "Hanbali jurist and preacher of Baghdad, named as founder by the Qadiriyya, one of the oldest Sufi orders.",
+   "w": "God served in a sober Sufism joined to the law, which won his path wide acceptance.",
+   "m": "Throughout the Muslim world, through the Qadiriyya; his tomb in Baghdad still draws devotees.",
+   "at": [
+    "baghdad"
+   ],
+   "t": [
+    "dhikr"
+   ]
+  },
+  {
+   "n": "Mencius",
+   "l": "cn",
+   "b": -371,
+   "d": -289,
+   "k": 1,
+   "p": "Zou, Shandong",
+   "s": "Confucian philosopher honoured as the Second Sage, who taught that human nature is good.",
+   "w": "Heaven (Tian) is known by fully developing one's own heart, whose four sprouts of goodness Heaven gives to everyone.",
+   "m": "China, Korea and Japan: the Mencius is one of the Four Books.",
+   "at": [
+    "zoucheng"
+   ]
+  },
+  {
+   "n": "Xuanzang",
+   "l": "bu",
+   "b": 602,
+   "d": 664,
+   "k": 0,
+   "p": "Chang'an and India",
+   "s": "Pilgrim monk who walked to India, studied at Nalanda and spent his last years translating the texts he brought back.",
+   "w": "Consciousness only: what we take for an outer world is a transformation of consciousness, to be seen through on the way to awakening.",
+   "m": "China, Korea and Japan; his journey inspired the novel Journey to the West.",
+   "at": [
+    "nalanda",
+    "wild-goose-pagoda"
+   ]
+  },
+  {
+   "n": "Zhiyi",
+   "l": "bu",
+   "b": 538,
+   "d": 597,
+   "k": 0,
+   "p": "Hubei and Mount Tiantai, Zhejiang",
+   "s": "Founder of the Tiantai school, who built a complete path of meditation and doctrine around the Lotus Sutra.",
+   "w": "A single moment of mind contains three thousand worlds; all things are at once empty, provisionally real and the middle.",
+   "m": "China, and Japan through the Tendai school and the Nichiren schools.",
+   "at": [
+    "guoqing-temple"
+   ]
+  },
+  {
+   "n": "Linji Yixuan",
+   "l": "bu",
+   "b": 810,
+   "d": 866,
+   "k": 1,
+   "p": "Shandong and Hebei",
+   "s": "Tang Chan master of the shout and the sudden blow, from whom the Rinzai lines of Zen descend. Born in the Yuanhe era (806 to 820).",
+   "w": "The true person of no rank, depending on nothing, is right here, acting through your own senses.",
+   "m": "Rinzai Zen in Japan, Korean Seon and Vietnamese Thien.",
+   "at": [
+    "linji-temple"
+   ],
+   "t": [
+    "koan"
+   ]
+  },
+  {
+   "n": "Wang Chongyang",
+   "l": "cn",
+   "b": 1113,
+   "d": 1170,
+   "k": 0,
+   "p": "Shaanxi and Shandong",
+   "s": "Founder of Quanzhen, the Complete Perfection school of Taoism, and teacher of the Seven Perfected.",
+   "w": "Return to the Tao by refining one's own nature; Taoism, Buddhism and Confucianism are three teachings of one source.",
+   "m": "Quanzhen, the monastic Taoism of China today.",
+   "at": [
+    "zhongnan"
+   ],
+   "t": [
+    "neidan"
+   ]
+  },
+  {
+   "n": "Zhu Xi",
+   "l": "cn",
+   "b": 1130,
+   "d": 1200,
+   "k": 0,
+   "p": "Fujian",
+   "s": "Neo-Confucian master who joined principle and vital energy into one system and set the Four Books at the heart of East Asian learning.",
+   "w": "Principle (li), whose summit is the Supreme Ultimate (Taiji), is present whole in every thing and every heart.",
+   "m": "China, Korea, Japan and Vietnam; his commentaries were the basis of China's examinations from 1313 to 1905.",
+   "at": [
+    "white-deer-grotto"
+   ]
+  },
+  {
+   "n": "Xuyun",
+   "l": "bu",
+   "b": 1840,
+   "d": 1959,
+   "k": 1,
+   "p": "Fujian, Guangdong and Jiangxi",
+   "s": "Chan master whose life spanned the late Qing empire and the early People's Republic; he restored ruined monasteries across China. His birth year of 1840 is traditional.",
+   "w": "The mind is originally pure and still; holding one question, 'who is mindful of the Buddha?', leads back to it.",
+   "m": "Chinese Chan in China, Hong Kong, Taiwan, South-East Asia and the West.",
+   "at": [
+    "nanhua",
+    "zhenru-temple"
+   ],
+   "t": [
+    "koan"
+   ]
+  },
+  {
+   "n": "Wei Huacun",
+   "l": "cn",
+   "b": 252,
+   "d": 334,
+   "k": 2,
+   "p": "Shandong",
+   "s": "Taoist libationer revered as the first patriarch of the Shangqing (Highest Clarity) school. Her life is known from Shangqing hagiography.",
+   "w": "Perfected beings dwell in the heavens and within the body itself; visualising them unites the adept with the Tao.",
+   "m": "Shangqing Taoism, centred on Mount Mao near Nanjing.",
+   "at": [
+    "maoshan"
+   ],
+   "f": 1
+  },
+  {
+   "n": "Mazu",
+   "l": "cn",
+   "b": 960,
+   "d": 987,
+   "k": 2,
+   "p": "Meizhou Island, Fujian",
+   "s": "Lin Moniang, a shamaness of a Fujian fishing community, revered after her early death as Mazu, protector of seafarers. Traditional dates.",
+   "w": "Tradition holds that she was devoted to Guanyin and that her compassion reaches everyone who calls on her at sea.",
+   "m": "Coastal China, Taiwan and Chinese communities across South-East Asia.",
+   "at": [
+    "meizhou"
+   ],
+   "f": 1
+  },
+  {
+   "n": "Kukai",
+   "l": "bu",
+   "b": 774,
+   "d": 835,
+   "k": 0,
+   "p": "Shikoku, Kyoto and Mount Koya",
+   "s": "Kobo Daishi, founder of Shingon esoteric Buddhism in Japan, also a poet and calligrapher.",
+   "w": "The cosmic Buddha Mahavairocana is the universe itself and teaches through every form; one can become a Buddha in this very body.",
+   "m": "Japan: Mount Koya, To-ji in Kyoto and the Shikoku pilgrimage.",
+   "at": [
+    "koyasan"
+   ],
+   "wiki": "Kūkai"
+  },
+  {
+   "n": "Shinran",
+   "l": "bu",
+   "b": 1173,
+   "d": 1263,
+   "k": 0,
+   "p": "Kyoto, Echigo and the Kanto",
+   "s": "Disciple of Honen and founder of Jodo Shinshu, True Pure Land Buddhism, who called himself neither monk nor layman.",
+   "w": "Amida Buddha's Primal Vow embraces every being; even the trust that receives it is Amida's own working.",
+   "m": "Japan, and Japanese communities abroad.",
+   "at": [
+    "nishi-hongan-ji"
+   ]
+  },
+  {
+   "n": "Nichiren",
+   "l": "bu",
+   "b": 1222,
+   "d": 1282,
+   "k": 0,
+   "p": "Awa, Kamakura, Sado and Mount Minobu",
+   "s": "Japanese monk who taught that the Lotus Sutra alone leads to awakening in this age, through chanting its title.",
+   "w": "Buddhahood is inherent in every life, and chanting Namu Myoho Renge Kyo opens it here in this world.",
+   "m": "Japan, and worldwide through Nichiren Shu, Nichiren Shoshu and Soka Gakkai.",
+   "at": [
+    "kuon-ji"
+   ]
+  },
+  {
+   "n": "Mugai Nyodai",
+   "l": "bu",
+   "b": 1223,
+   "d": 1298,
+   "k": 1,
+   "p": "Kamakura and Kyoto",
+   "s": "Abbess remembered as the first woman Zen master of Japan, Dharma heir of Mugaku Sogen and founder of the Keiai-ji convent.",
+   "w": "Rinzai Zen: one's original nature, awakened in meditation, is Buddha.",
+   "m": "The Five Mountain Rinzai convents of Kyoto.",
+   "at": [
+    "kyoto"
+   ],
+   "t": [
+    "zazen"
+   ],
+   "f": 1
+  },
+  {
+   "n": "Wonhyo",
+   "l": "bu",
+   "b": 617,
+   "d": 686,
+   "k": 0,
+   "p": "Silla (Korea)",
+   "s": "Korean scholar-monk who wrote over eighty works and sought to reconcile the disputes between Buddhist schools.",
+   "w": "The One Mind: all beings arise from it and return to it; it is pure by nature and beyond words.",
+   "m": "Korea, and Huayan thought in China and Japan.",
+   "at": [
+    "bunhwangsa"
+   ]
+  },
+  {
+   "n": "Jinul",
+   "l": "bu",
+   "b": 1158,
+   "d": 1210,
+   "k": 0,
+   "p": "Goryeo (Korea)",
+   "s": "Korean Seon master who founded Songgwangsa and is credited as founder of the Jogye Order, the leading Buddhist order in Korea today.",
+   "w": "Everyone is originally a Buddha; the mind, deluded or awakened, is numinous, aware and never dark.",
+   "m": "Korean Buddhism, above all the Jogye Order.",
+   "at": [
+    "songgwangsa"
+   ],
+   "t": [
+    "koan"
+   ]
+  },
+  {
+   "n": "Atisha",
+   "l": "bu",
+   "b": 982,
+   "d": 1054,
+   "k": 1,
+   "p": "Bengal, Sumatra and Tibet",
+   "s": "Bengali master of Vikramashila who went to Tibet in 1040 and inspired the Kadam school and the mind-training teachings.",
+   "w": "Compassion and wisdom together: the mind of awakening, joined to Nagarjuna's view of emptiness, is the whole path.",
+   "m": "Tibet: the Kadam and later Gelug schools, and lojong mind training.",
+   "at": [
+    "vikramashila"
+   ],
+   "t": [
+    "tonglen"
+   ],
+   "wiki": "Atiśa"
+  },
+  {
+   "n": "Tsongkhapa",
+   "l": "bu",
+   "b": 1357,
+   "d": 1419,
+   "k": 0,
+   "p": "Amdo and Central Tibet",
+   "s": "Tibetan monk, philosopher and yogi whose work gave rise to the Gelug school, the school of the Dalai Lamas.",
+   "w": "All things are empty of intrinsic nature yet exist dependently and conventionally; seeing this through reasoning and meditation frees the mind.",
+   "m": "Tibet, Mongolia and the Himalaya: the Gelug monasteries of Ganden, Drepung and Sera.",
+   "at": [
+    "ganden",
+    "lhasa"
+   ],
+   "wiki": "Je Tsongkhapa"
+  },
+  {
+   "n": "Sera Khandro",
+   "l": "bu",
+   "b": 1892,
+   "d": 1940,
+   "k": 0,
+   "p": "Lhasa and Golok",
+   "s": "Tibetan visionary, treasure revealer (terton) and teacher of leading Nyingma lamas, who wrote one of the few autobiographies by a Tibetan woman.",
+   "w": "The luminous nature of mind of the Great Perfection; tradition holds that her revealed treasures came from Padmasambhava and Yeshe Tsogyal.",
+   "m": "The Nyingma tradition of eastern Tibet.",
+   "at": [
+    "golok"
+   ],
+   "t": [
+    "dzogchen"
+   ],
+   "f": 1,
+   "wiki": "Kunzang Dekyong Wangmo"
+  },
+  {
+   "n": "Ajahn Mun",
+   "l": "bu",
+   "b": 1870,
+   "d": 1949,
+   "k": 0,
+   "p": "Isan, Thailand",
+   "s": "Wandering forest monk who, with his teacher Ajahn Sao, founded the Thai Forest Tradition of meditation monks.",
+   "w": "The heart, cleansed by virtue, concentration and insight, knows the Dhamma directly; that knowing is release.",
+   "m": "Thailand and Laos, and forest monasteries worldwide through his disciples' lines.",
+   "at": [
+    "sakon-nakhon"
+   ],
+   "t": [
+    "vipassana"
+   ]
+  },
+  {
+   "n": "Mae Chee Kaew",
+   "l": "bu",
+   "b": 1901,
+   "d": 1991,
+   "k": 0,
+   "p": "Baan Huay Sai, northeast Thailand",
+   "s": "Thai Buddhist nun (mae chee) of the forest tradition, taught by Ajahn Mun and Ajahn Maha Boowa, and remembered by her tradition as fully awakened.",
+   "w": "When even the mind's own radiance is let go, nothing remains to cling to: that is the Dhamma.",
+   "m": "Women's practice in the Thai Forest Tradition.",
+   "t": [
+    "vipassana"
+   ],
+   "f": 1,
+   "at": [],
+   "wiki": "-"
+  },
+  {
+   "n": "Mahasi Sayadaw",
+   "l": "bu",
+   "b": 1904,
+   "d": 1982,
+   "k": 0,
+   "p": "Burma (Myanmar)",
+   "s": "Burmese monk and meditation master whose noting method of insight meditation spread across Asia and to the West.",
+   "w": "Seeing the rise and fall of every bodily and mental event reveals impermanence, suffering and not-self, the door to nibbana.",
+   "m": "Myanmar, South-East Asia and the Western insight meditation movement.",
+   "at": [
+    "yangon"
+   ],
+   "t": [
+    "vipassana"
+   ]
+  },
+  {
+   "n": "Trần Nhân Tông",
+   "l": "bu",
+   "b": 1258,
+   "d": 1308,
+   "k": 0,
+   "p": "Đại Việt (northern Vietnam)",
+   "s": "Vietnamese emperor who led the defence against the Mongol invasions, then became a monk and founded the Truc Lam school of Zen.",
+   "w": "Awakening is not apart from ordinary life: the Buddha is found in one's own clear and quiet mind.",
+   "m": "Vietnam, where Yen Tu remains the heart of Truc Lam Zen.",
+   "at": [
+    "yen-tu"
+   ]
+  },
+  {
+   "n": "Dipa Ma",
+   "l": "bu",
+   "b": 1911,
+   "d": 1989,
+   "k": 0,
+   "p": "Chittagong, Yangon and Kolkata",
+   "s": "Bengali Buddhist laywoman who learned insight meditation in Burma and taught householders in Kolkata and teachers of the West.",
+   "w": "Awakening is possible in any life: moment-to-moment mindfulness frees the heart, whether at home, at work or on retreat.",
+   "m": "Bengali Buddhists of Kolkata and the insight meditation movement of the West.",
+   "at": [
+    "yangon",
+    "kolkata"
+   ],
+   "t": [
+    "vipassana"
+   ],
+   "f": 1
+  },
+  {
+   "n": "Enheduanna",
+   "l": "in",
+   "b": -2300,
+   "d": -2250,
+   "k": 2,
+   "p": "Ur, in Sumer (today's southern Iraq)",
+   "s": "High priestess of the moon god Nanna at Ur and daughter of Sargon of Akkad, remembered as the earliest named author; whether she composed the hymns given to her is debated.",
+   "w": "The divine is many and near: Inana, radiant and fierce, holds the powers of heaven and earth, and the moon god keeps the city; a priestess's song can reach them.",
+   "m": "The temple hymns of Sumer and Babylon, copied in scribal schools for centuries; today, readers of the earliest poetry.",
+   "at": [
+    "ur"
+   ],
+   "f": 1
+  },
+  {
+   "n": "Abraham",
+   "l": "he",
+   "b": -1800,
+   "d": -1625,
+   "k": 2,
+   "p": "Ur, Harran, Canaan and Hebron, in the tradition's telling",
+   "s": "Patriarch remembered in Genesis and the Qur'an as the one who left his father's house at God's call and trusted his promise; a figure of tradition whose historicity cannot be established.",
+   "w": "One God, Creator of heaven and earth, who calls, promises and makes covenant; met as a guest at the tent and pleaded with as the Judge of all the earth.",
+   "m": "Remembered as a forefather in faith by Jews, Christians and Muslims, and honoured in the Bahá'í Faith.",
+   "at": [
+    "ur",
+    "harran",
+    "hebron"
+   ]
+  },
+  {
+   "n": "Ali ibn Abi Talib",
+   "l": "is",
+   "b": 600,
+   "d": 661,
+   "k": 1,
+   "p": "Mecca, Medina and Kufa",
+   "s": "Cousin and son-in-law of Muhammad, raised in his household; fourth caliph, remembered for his sayings on justice, knowledge and mercy, and as the first Imam by the Shia.",
+   "w": "God the One, beyond every description the mind can make, known through his signs and through humility of heart.",
+   "m": "Muslims everywhere; the sayings and letters gathered in Nahj al-Balagha; most Sufi chains trace their teaching to him.",
+   "at": [
+    "mecca",
+    "medina",
+    "kufa",
+    "najaf"
+   ],
+   "wiki": "Ali"
+  },
+  {
+   "n": "Fatima al-Zahra",
+   "l": "is",
+   "b": 605,
+   "d": 632,
+   "k": 1,
+   "p": "Mecca and Medina",
+   "s": "Daughter of Muhammad and Khadija, wife of Ali and mother of Hasan and Husayn; remembered for her devotion, her generosity to the poor and her grief after her father's death.",
+   "w": "God the One, to whom she turned in long night prayer; faith purifies the heart and prayer humbles pride.",
+   "m": "Muslims everywhere, and above all the Shia, who honour her as a model of faith; her name and titles are given to girls across the Muslim world.",
+   "at": [
+    "mecca",
+    "medina"
+   ],
+   "wiki": "Fatima",
+   "f": 1
+  },
+  {
+   "n": "Attar of Nishapur",
+   "l": "is",
+   "b": 1145,
+   "d": 1221,
+   "k": 1,
+   "p": "Nishapur, Khorasan",
+   "s": "Persian poet and apothecary of Nishapur whose Conference of the Birds tells of thirty birds who seek the Simurgh and find it in themselves; Rumi honoured him as a master.",
+   "w": "God is the hidden centre of all things: every form is a veil, and the soul that loses itself in love finds that the seeker and the sought were one.",
+   "m": "Persian poetry and the Sufi way; Rumi and the poets after him; readers of The Conference of the Birds worldwide.",
+   "at": [
+    "nishapur"
+   ]
+  },
+  {
+   "n": "Suhrawardi",
+   "l": "is",
+   "b": 1154,
+   "d": 1191,
+   "k": 0,
+   "p": "Suhravard, Maragheh, Isfahan and Aleppo",
+   "s": "Persian philosopher who taught that all that exists is light flowing from the Light of Lights, known by illumination as well as by reason; executed in Aleppo at thirty-seven.",
+   "w": "God is the Light of Lights: everything that is, is light in degrees, nearer to or further from its source, and to know is to be illumined.",
+   "m": "Philosophy in Iran, through the Illuminationist school and later thinkers such as Mulla Sadra; readers of Persian mystical philosophy.",
+   "at": [
+    "aleppo"
+   ],
+   "wiki": "Shihab al-Din Yahya ibn Habash Suhrawardi"
+  },
+  {
+   "n": "Basava",
+   "l": "hi",
+   "b": 1131,
+   "d": 1196,
+   "k": 1,
+   "p": "Kudalasangama and Kalyana (Basavakalyan), Karnataka",
+   "s": "Kannada poet and minister at the Kalachuri court who addressed his vachanas to Shiva, 'lord of the meeting rivers', gathered seekers of every caste and gave each a linga to wear.",
+   "w": "Shiva, lord of the meeting rivers, near to every person without priest or temple: the moving body itself is his shrine.",
+   "m": "Karnataka, where the Lingayats keep his vachanas; Kannada literature.",
+   "at": [
+    "kudalasangama",
+    "basavakalyan"
+   ],
+   "t": [
+    "bhakti"
+   ]
+  },
+  {
+   "n": "Jnaneshwar",
+   "l": "hi",
+   "b": 1275,
+   "d": 1296,
+   "k": 1,
+   "p": "Alandi, Nevasa and Pandharpur, Maharashtra",
+   "s": "Marathi poet who, at about fifteen, explained the Bhagavad Gita in the people's own language, and at twenty-one entered samadhi at Alandi.",
+   "w": "One reality appears as the whole world, as the sun with its light; devotion to Vitthal and knowing the One are a single path.",
+   "m": "Maharashtra: the Varkari pilgrims carry his sandals from Alandi to Pandharpur every year; Marathi literature.",
+   "at": [
+    "alandi",
+    "pandharpur"
+   ],
+   "wiki": "Dnyaneshwar",
+   "t": [
+    "bhakti"
+   ]
+  },
+  {
+   "n": "Lalon Fakir",
+   "l": "fr",
+   "b": 1774,
+   "d": 1890,
+   "k": 1,
+   "p": "Kushtia (Cheuriya), Bengal",
+   "s": "Bengali mystic singer whose songs ask what caste a person belongs to, and answer that the 'Man of the Heart' lives in every body; his followers gather each year at his akhra in Kushtia.",
+   "w": "The 'Man of the Heart' (moner manush) lives within the body; the divine is found there, not in caste, creed or scripture.",
+   "m": "Bangladesh and West Bengal: Baul singers, and poets such as Rabindranath Tagore and Kazi Nazrul Islam.",
+   "at": [
+    "kushtia"
+   ],
+   "wiki": "Lalon"
+  },
+  {
+   "n": "Kumārajīva",
+   "l": "bu",
+   "b": 344,
+   "d": 413,
+   "k": 1,
+   "p": "Kucha, Kashmir, Liangzhou and Chang'an",
+   "s": "Monk of Kucha who led the team in Chang'an that put the Lotus, Diamond and Amitabha sutras and Nagarjuna's Middle Way into the Chinese still read today.",
+   "w": "Emptiness: all things arise in dependence and have no fixed self; the Buddha's teaching points beyond words and thought.",
+   "m": "Chinese, Korean, Japanese and Vietnamese Buddhism, which still recite his translations.",
+   "at": [
+    "kucha",
+    "chang-an"
+   ]
+  },
+  {
+   "n": "Hōnen",
+   "l": "bu",
+   "b": 1133,
+   "d": 1212,
+   "k": 0,
+   "p": "Mimasaka, Mount Hiei and Kyoto",
+   "s": "Japanese monk who left the learning of Mount Hiei for one practice open to everyone, calling the name of Amida Buddha; founder of the Jodo school and teacher of Shinran.",
+   "w": "Amida Buddha, whose vow of compassion embraces everyone who calls his name, monk or layperson, woman or man.",
+   "m": "Japan: the Jodo-shu and, through Shinran, the Jodo Shinshu, together the largest family of Buddhist temples in the country.",
+   "at": [
+    "kyoto",
+    "chion-in"
+   ]
+  },
+  {
+   "n": "Ikkyū",
+   "l": "bu",
+   "b": 1394,
+   "d": 1481,
+   "k": 0,
+   "p": "Kyoto, Sakai and Takigi",
+   "s": "Zen monk and poet, said to be a son of Emperor Go-Komatsu, who mocked hollow piety, lived among ordinary people, and in old age was made abbot of Daitoku-ji.",
+   "w": "Original mind, already present: awakening is met in ordinary life, a crow's cry or a fisherman's song, not in texts or stiff meditation.",
+   "m": "Japanese Zen and the arts it shaped, from poetry and calligraphy to tea; remembered in Japanese folk tales.",
+   "at": [
+    "kyoto",
+    "daitokuji"
+   ],
+   "t": [
+    "koan",
+    "zazen"
+   ]
+  },
+  {
+   "n": "Ryōkan",
+   "l": "bu",
+   "b": 1758,
+   "d": 1831,
+   "k": 0,
+   "p": "Izumozaki, Entsu-ji and Mount Kugami, Echigo",
+   "s": "Soto Zen monk who, after his training, lived alone in a hut on Mount Kugami, begging, writing poems and playing with the village children.",
+   "w": "Truth is not far away: look for delusion and truth at the bottom of your own heart, in the moon at the window and the falling leaves.",
+   "m": "Japan, where his poems and calligraphy are loved; readers of Zen poetry worldwide.",
+   "at": [
+    "izumozaki"
+   ],
+   "t": [
+    "zazen"
+   ]
+  },
+  {
+   "n": "Sunan Kalijaga",
+   "l": "is",
+   "b": 1450,
+   "d": 1513,
+   "k": 2,
+   "p": "Tuban, Cirebon and Demak, Java",
+   "s": "One of the Wali Sanga, the nine saints remembered for bringing Islam to Java, said to have taught through shadow puppetry, gamelan and song; his dates and many of his stories are traditional.",
+   "w": "God the One, whose message can grow from within a people's own arts and customs.",
+   "m": "Java, where his grave at Kadilangu near Demak is visited by pilgrims.",
+   "at": [
+    "demak"
+   ]
+  },
+  {
+   "n": "Marguerite Porete",
+   "l": "ch",
+   "b": 1250,
+   "d": 1310,
+   "k": 1,
+   "p": "Hainaut, Valenciennes and Paris",
+   "s": "Beguine from Hainaut whose Mirror of Simple Souls describes the soul 'annihilated' in divine love; burned in Paris in 1310 for refusing to withdraw her book.",
+   "w": "God is Love, who is all; the soul that wills nothing of its own becomes free and one with that Love.",
+   "m": "The Mirror circulated for centuries in several languages without her name; today, readers of medieval women mystics.",
+   "at": [
+    "valenciennes",
+    "paris"
+   ],
+   "f": 1
+  },
+  {
+   "n": "Isaiah Shembe",
+   "l": "ch",
+   "b": 1865,
+   "d": 1935,
+   "k": 1,
+   "p": "Natal: Inanda, Ekuphakameni and Mount Nhlangakazi",
+   "s": "Zulu healer and preacher who founded the Nazareth Baptist Church (ibandla lamaNazaretha), composed Zulu hymns and sacred dances, and began the yearly pilgrimage to Mount Nhlangakazi.",
+   "w": "God, who speaks through Scripture, dreams and healing, and is worshipped in Zulu song and sacred dance on the holy mountain.",
+   "m": "South Africa, where the Nazareth Baptist Church is one of the largest African-initiated churches.",
+   "at": [
+    "inanda"
+   ]
+  },
+  {
+   "n": "Simon Kimbangu",
+   "l": "ch",
+   "b": 1887,
+   "d": 1951,
+   "k": 0,
+   "p": "Nkamba and Elisabethville, Congo",
+   "s": "Congolese catechist whose months of preaching and healing in 1921 drew great crowds; arrested by the colonial authorities, he spent thirty years in prison, and his followers founded the Kimbanguist Church.",
+   "w": "God the healer and liberator, who calls people to leave fetishes, violence and drink and to live by love, the commandments and work.",
+   "m": "DR Congo and Central Africa: the Kimbanguist Church, a member of the World Council of Churches since 1969.",
+   "at": [
+    "nkamba",
+    "lubumbashi"
+   ]
+  },
+  {
+   "n": "Parmenides",
+   "l": "gr",
+   "b": -515,
+   "d": -450,
+   "k": 1,
+   "p": "Elea, southern Italy",
+   "s": "Philosopher-poet of Elea whose poem has a goddess teach the way of truth, that what is, is, uncreated and whole, and the way of opinion, the world as mortals see it.",
+   "w": "Being is one, uncreated and imperishable, whole and unmoving; what can be thought and what can be are the same.",
+   "m": "Plato and the whole of Western metaphysics; the Eleatic school of Zeno and Melissus.",
+   "at": [
+    "elea"
+   ]
+  },
+  {
+   "n": "Empedocles",
+   "l": "gr",
+   "b": -494,
+   "d": -434,
+   "k": 1,
+   "p": "Akragas, Sicily",
+   "s": "Philosopher-poet of Akragas who taught that four roots, fire, air, water and earth, are joined by Love and parted by Strife; the ancient stories of his leap into Etna are legend.",
+   "w": "Nothing is born and nothing dies: the four roots mingle and part, drawn together by Love and divided by Strife, in endless cycles.",
+   "m": "Greek philosophy and medicine: the four elements of Plato, Aristotle and Galen, for two thousand years.",
+   "at": [
+    "akragas",
+    "etna"
+   ]
+  },
+  {
+   "n": "Sor Juana Inés de la Cruz",
+   "l": "ch",
+   "b": 1648,
+   "d": 1695,
+   "k": 1,
+   "p": "San Miguel Nepantla and Mexico City",
+   "s": "Poet, scholar and Hieronymite nun of Mexico City who defended a woman's right to learn in her Reply to Sister Filotea; near the end of her life she gave away her books.",
+   "w": "God, the source of all wisdom, is honoured by the use of the mind he gave; learning and devotion are not opposed.",
+   "m": "Spanish-language literature and Mexico; the long history of women's education.",
+   "at": [
+    "mexico-city"
+   ],
+   "wiki": "Juana Inés de la Cruz",
+   "f": 1
+  }
+ ],
+ "places": {
+  "trinity-lavra": {
+   "n": "Trinity Lavra of St Sergius",
+   "kind": "monastery",
+   "country": "Russia",
+   "wiki": "Trinity Lavra of St. Sergius"
+  },
+  "kirillo-belozersky": {
+   "n": "Kirillo-Belozersky Monastery",
+   "kind": "monastery",
+   "country": "Russia",
+   "wiki": "Kirillo-Belozersky Monastery"
+  },
+  "neamt": {
+   "n": "Neamț Monastery",
+   "kind": "monastery",
+   "country": "Romania",
+   "wiki": "Neamț Monastery"
+  },
+  "zadonsk": {
+   "n": "Zadonsk",
+   "kind": "city",
+   "country": "Russia",
+   "wiki": "Zadonsk"
+  },
+  "saint-petersburg": {
+   "n": "Saint Petersburg",
+   "kind": "city",
+   "country": "Russia",
+   "wiki": "Saint Petersburg"
+  },
+  "vysha": {
+   "n": "Vysha Hermitage",
+   "kind": "monastery",
+   "country": "Russia",
+   "wiki": "ru:Вышенский Успенский монастырь"
+  },
+  "optina": {
+   "n": "Optina Monastery",
+   "kind": "monastery",
+   "country": "Russia",
+   "wiki": "Optina Monastery"
+  },
+  "kronstadt": {
+   "n": "Kronstadt",
+   "kind": "city",
+   "country": "Russia",
+   "wiki": "Kronstadt"
+  },
+  "marfo-mariinsky-convent": {
+   "n": "Martha and Mary Convent, Moscow",
+   "kind": "monastery",
+   "country": "Russia",
+   "wiki": "Marfo-Mariinsky Convent"
+  },
+  "paris": {
+   "n": "Paris",
+   "kind": "city",
+   "country": "France",
+   "wiki": "Paris"
+  },
+  "yasnaya-polyana": {
+   "n": "Yasnaya Polyana",
+   "kind": "site",
+   "country": "Russia",
+   "wiki": "Yasnaya Polyana"
+  },
+  "adyar": {
+   "n": "Theosophical Society, Adyar",
+   "kind": "site",
+   "country": "India",
+   "wiki": "Theosophical Society Adyar"
+  },
+  "aksum": {
+   "n": "Aksum",
+   "kind": "city",
+   "country": "Ethiopia",
+   "wiki": "Axum"
+  },
+  "debre-libanos": {
+   "n": "Debre Libanos",
+   "kind": "monastery",
+   "country": "Ethiopia",
+   "wiki": "Debre Libanos"
+  },
+  "lake-tana": {
+   "n": "Lake Tana",
+   "kind": "region",
+   "country": "Ethiopia",
+   "wiki": "Lake Tana"
+  },
+  "ain-madhi": {
+   "n": "Aïn Madhi",
+   "kind": "city",
+   "country": "Algeria",
+   "wiki": "Aïn Madhi"
+  },
+  "fez-tijani": {
+   "n": "Zawiya of Sidi Ahmed al-Tijani, Fez",
+   "kind": "shrine",
+   "country": "Morocco",
+   "wiki": "Zawiya of Sidi Ahmed al-Tijani"
+  },
+  "sokoto": {
+   "n": "Sokoto",
+   "kind": "city",
+   "country": "Nigeria",
+   "wiki": "Sokoto (city)"
+  },
+  "uman": {
+   "n": "Uman",
+   "kind": "city",
+   "country": "Ukraine",
+   "wiki": "Uman"
+  },
+  "annecy": {
+   "n": "Annecy",
+   "kind": "city",
+   "country": "France",
+   "wiki": "Annecy"
+  },
+  "nineveh": {
+   "n": "Nineveh",
+   "kind": "site",
+   "country": "Iraq",
+   "wiki": "Nineveh"
+  },
+  "zoucheng": {
+   "n": "Zoucheng",
+   "kind": "city",
+   "country": "China",
+   "wiki": "Zoucheng"
+  },
+  "wild-goose-pagoda": {
+   "n": "Giant Wild Goose Pagoda",
+   "kind": "temple",
+   "country": "China",
+   "wiki": "Giant Wild Goose Pagoda"
+  },
+  "guoqing-temple": {
+   "n": "Guoqing Temple, Mount Tiantai",
+   "kind": "monastery",
+   "country": "China",
+   "wiki": "Guoqing Temple"
+  },
+  "linji-temple": {
+   "n": "Linji Temple",
+   "kind": "temple",
+   "country": "China",
+   "wiki": "Linji Temple"
+  },
+  "zhongnan": {
+   "n": "Zhongnan Mountains",
+   "kind": "mountain",
+   "country": "China",
+   "wiki": "Zhongnan Mountains"
+  },
+  "white-deer-grotto": {
+   "n": "White Deer Grotto Academy",
+   "kind": "site",
+   "country": "China",
+   "wiki": "White Deer Grotto Academy"
+  },
+  "zhenru-temple": {
+   "n": "Zhenru Temple, Mount Yunju",
+   "kind": "monastery",
+   "country": "China",
+   "wiki": "Zhenru Temple (Jiangxi)"
+  },
+  "maoshan": {
+   "n": "Mount Mao (Maoshan)",
+   "kind": "mountain",
+   "country": "China",
+   "wiki": "fr:Maoshan"
+  },
+  "meizhou": {
+   "n": "Meizhou Island",
+   "kind": "shrine",
+   "country": "China",
+   "wiki": "Meizhou Island"
+  },
+  "koyasan": {
+   "n": "Mount Koya",
+   "kind": "monastery",
+   "country": "Japan",
+   "wiki": "Mount Kōya"
+  },
+  "nishi-hongan-ji": {
+   "n": "Nishi Hongan-ji",
+   "kind": "temple",
+   "country": "Japan",
+   "wiki": "Nishi Hongan-ji"
+  },
+  "kuon-ji": {
+   "n": "Kuon-ji, Mount Minobu",
+   "kind": "temple",
+   "country": "Japan",
+   "wiki": "Kuon-ji"
+  },
+  "kyoto": {
+   "n": "Kyoto",
+   "kind": "city",
+   "country": "Japan",
+   "wiki": "Kyoto"
+  },
+  "bunhwangsa": {
+   "n": "Bunhwangsa",
+   "kind": "temple",
+   "country": "South Korea",
+   "wiki": "Bunhwangsa"
+  },
+  "songgwangsa": {
+   "n": "Songgwangsa",
+   "kind": "monastery",
+   "country": "South Korea",
+   "wiki": "Songgwangsa"
+  },
+  "vikramashila": {
+   "n": "Vikramashila",
+   "kind": "site",
+   "country": "India",
+   "wiki": "Vikramashila"
+  },
+  "ganden": {
+   "n": "Ganden Monastery",
+   "kind": "monastery",
+   "country": "Tibet",
+   "wiki": "Ganden Monastery"
+  },
+  "golok": {
+   "n": "Golok",
+   "kind": "region",
+   "country": "Tibet",
+   "wiki": "Golog Tibetan Autonomous Prefecture"
+  },
+  "sakon-nakhon": {
+   "n": "Sakon Nakhon",
+   "kind": "city",
+   "country": "Thailand",
+   "wiki": "Sakon Nakhon"
+  },
+  "yangon": {
+   "n": "Yangon (Mahasi Sasana Yeiktha)",
+   "kind": "city",
+   "country": "Myanmar",
+   "wiki": "Yangon"
+  },
+  "yen-tu": {
+   "n": "Yên Tử Mountain",
+   "kind": "mountain",
+   "country": "Vietnam",
+   "wiki": "Yên Tử Mountain"
+  },
+  "ur": {
+   "n": "Ur",
+   "kind": "city",
+   "country": "Iraq",
+   "wiki": "Ur"
+  },
+  "harran": {
+   "n": "Harran",
+   "kind": "city",
+   "country": "Turkey",
+   "wiki": "Harran"
+  },
+  "hebron": {
+   "n": "Hebron",
+   "kind": "city",
+   "country": "Palestine",
+   "wiki": "Hebron"
+  },
+  "kufa": {
+   "n": "Kufa",
+   "kind": "city",
+   "country": "Iraq",
+   "wiki": "Kufa"
+  },
+  "najaf": {
+   "n": "Najaf",
+   "kind": "city",
+   "country": "Iraq",
+   "wiki": "Najaf"
+  },
+  "nishapur": {
+   "n": "Nishapur",
+   "kind": "city",
+   "country": "Iran",
+   "wiki": "Nishapur"
+  },
+  "aleppo": {
+   "n": "Aleppo",
+   "kind": "city",
+   "country": "Syria",
+   "wiki": "Aleppo"
+  },
+  "kudalasangama": {
+   "n": "Kudalasangama",
+   "kind": "temple",
+   "country": "India",
+   "wiki": "Kudalasangama"
+  },
+  "basavakalyan": {
+   "n": "Basavakalyan (Kalyana)",
+   "kind": "city",
+   "country": "India",
+   "wiki": "Basavakalyan"
+  },
+  "alandi": {
+   "n": "Alandi",
+   "kind": "city",
+   "country": "India",
+   "wiki": "Alandi"
+  },
+  "kushtia": {
+   "n": "Kushtia (Cheuriya)",
+   "kind": "city",
+   "country": "Bangladesh",
+   "wiki": "Kushtia"
+  },
+  "kucha": {
+   "n": "Kucha",
+   "kind": "city",
+   "country": "China",
+   "wiki": "Kucha"
+  },
+  "chang-an": {
+   "n": "Chang'an (Xi'an)",
+   "kind": "city",
+   "country": "China",
+   "wiki": "Chang'an"
+  },
+  "chion-in": {
+   "n": "Chion-in",
+   "kind": "temple",
+   "country": "Japan",
+   "wiki": "Chion-in"
+  },
+  "daitokuji": {
+   "n": "Daitoku-ji",
+   "kind": "monastery",
+   "country": "Japan",
+   "wiki": "Daitoku-ji"
+  },
+  "izumozaki": {
+   "n": "Izumozaki, Echigo",
+   "kind": "city",
+   "country": "Japan",
+   "wiki": "Izumozaki, Niigata"
+  },
+  "demak": {
+   "n": "Great Mosque of Demak",
+   "kind": "temple",
+   "country": "Indonesia",
+   "wiki": "Great Mosque of Demak"
+  },
+  "valenciennes": {
+   "n": "Valenciennes",
+   "kind": "city",
+   "country": "France",
+   "wiki": "Valenciennes"
+  },
+  "inanda": {
+   "n": "Inanda",
+   "kind": "city",
+   "country": "South Africa",
+   "wiki": "Inanda, KwaZulu-Natal"
+  },
+  "nkamba": {
+   "n": "Nkamba",
+   "kind": "city",
+   "country": "DR Congo",
+   "wiki": "Nkamba"
+  },
+  "lubumbashi": {
+   "n": "Lubumbashi (Elisabethville)",
+   "kind": "city",
+   "country": "DR Congo",
+   "wiki": "Lubumbashi"
+  },
+  "elea": {
+   "n": "Elea (Velia)",
+   "kind": "site",
+   "country": "Italy",
+   "wiki": "Velia"
+  },
+  "akragas": {
+   "n": "Akragas (Agrigento)",
+   "kind": "city",
+   "country": "Italy",
+   "wiki": "Agrigento"
+  },
+  "etna": {
+   "n": "Mount Etna",
+   "kind": "mountain",
+   "country": "Italy",
+   "wiki": "Mount Etna"
+  },
+  "mexico-city": {
+   "n": "Mexico City",
+   "kind": "city",
+   "country": "Mexico",
+   "wiki": "Mexico City"
+  }
+ },
+ "outlooks": {
+  "sergius-of-radonezh": {
+   "cr": "The world is the work of one God, Father, Son and Holy Spirit; he went into the forest near Radonezh to live in it simply, by prayer and the labour of his own hands.",
+   "ol": "Humility and a shared life: he brought in the common rule, under which monks hold all things together, declined to become Metropolitan, and asked his brothers to be attentive to themselves and keep love without hypocrisy.",
+   "ideas": [
+    "love",
+    "silence",
+    "one"
+   ],
+   "c": [
+    "Russia"
+   ]
+  },
+  "nil-sorsky": {
+   "cr": "Creation belongs to God and the monk owns none of it: monasteries, he argued, should live by their own work rather than from estates.",
+   "ol": "Guard the heart against passing thoughts, pray with attention in stillness, work with your hands, and keep only what you need.",
+   "ideas": [
+    "silence",
+    "within"
+   ],
+   "c": [
+    "Russia"
+   ]
+  },
+  "paisius-velichkovsky": {
+   "cr": "The world is God's creation, read through the Fathers he spent his life copying and translating.",
+   "ol": "Obedience to an elder, unceasing prayer of the heart and careful study of the Fathers, lived in a large common brotherhood.",
+   "ideas": [
+    "silence",
+    "within",
+    "love"
+   ],
+   "c": [
+    "Ukraine",
+    "Greece",
+    "Romania",
+    "Russia"
+   ]
+  },
+  "tikhon-of-zadonsk": {
+   "cr": "The visible world is full of signs pointing to God: his Spiritual Treasury, Gathered from the World draws a lesson about God from everyday things.",
+   "ol": "Humility, patience and forgiveness: struck on the cheek by a holy fool, he thanked him and gave him three kopeks a day for the rest of his life.",
+   "ideas": [
+    "love",
+    "justice",
+    "within"
+   ],
+   "c": [
+    "Russia"
+   ]
+  },
+  "xenia-of-saint-petersburg": {
+   "cr": "She prayed through the night in a field outside the city, under the open sky, for the world she walked through by day.",
+   "ol": "After her husband's sudden death she gave her house to the poor, wore his clothes, answered to his name, and carried bricks at night, unseen, for a church being built in the Smolensk cemetery.",
+   "ideas": [
+    "love",
+    "justice",
+    "eternal"
+   ],
+   "c": [
+    "Russia"
+   ]
+  },
+  "theophan-the-recluse": {
+   "cr": "The world, for him, was where an attentive heart learns to stand before God at every moment, in ordinary work and duty.",
+   "ol": "Pray without ceasing: keep the heart's attention on God through the day, whatever your state of life.",
+   "ideas": [
+    "within",
+    "silence"
+   ],
+   "c": [
+    "Russia"
+   ]
+  },
+  "ambrose-of-optina": {
+   "cr": "He saw God's care in every life: the Lord, he said, had arranged for him to spend his whole life talking to people.",
+   "ol": "Live simply, judge no one, upset no one and honour everyone; he often taught with a joke, and founded the Shamordino convent for poor, sick and blind women.",
+   "ideas": [
+    "love",
+    "justice"
+   ],
+   "c": [
+    "Russia"
+   ]
+  },
+  "john-of-kronstadt": {
+   "cr": "God alone, he wrote, is eternal, boundless love embracing all creatures, uniting all living things by the laws of love.",
+   "ol": "Love every person in spite of their sins; he urged frequent confession and Communion, and opened a house of work, schooling and shelter for his town's poor.",
+   "ideas": [
+    "love",
+    "justice"
+   ],
+   "c": [
+    "Russia"
+   ]
+  },
+  "elizabeth-feodorovna": {
+   "cr": "What she owned she held in trust: she sold her jewels to build a house of prayer and care for the poor.",
+   "ol": "Forgiveness and service: she visited her husband's killer in prison, then left court life to nurse the sick and help Moscow's poor.",
+   "ideas": [
+    "love",
+    "justice"
+   ],
+   "c": [
+    "Germany",
+    "Russia"
+   ]
+  },
+  "silouan-the-athonite": {
+   "cr": "The whole world is held in God's love; he prayed and wept for it as for himself.",
+   "ol": "Love your enemies, for there is no surer proof that the Spirit dwells in us; in times of inner darkness, keep humility without despair.",
+   "ideas": [
+    "love",
+    "peace",
+    "within"
+   ],
+   "c": [
+    "Russia",
+    "Greece"
+   ]
+  },
+  "maria-skobtsova": {
+   "cr": "Her cloister was the city: the refugee, the sick and the lonely were where she looked for God.",
+   "ol": "Love the neighbour concretely: she ran open houses for the poor and, in wartime, gave Jews shelter and papers, seeing each person as the icon of God incarnate.",
+   "ideas": [
+    "love",
+    "justice"
+   ],
+   "c": [
+    "Latvia",
+    "Russia",
+    "France",
+    "Germany"
+   ]
+  },
+  "leo-tolstoy": {
+   "cr": "We are all children of one Father, he wrote, and subject to the one law of love planted by our common Father in our hearts.",
+   "ol": "Do not resist evil by force: love is the highest law of life, and any use of force is incompatible with it.",
+   "ideas": [
+    "love",
+    "peace",
+    "within",
+    "justice"
+   ],
+   "c": [
+    "Russia"
+   ]
+  },
+  "helena-blavatsky": {
+   "cr": "The universe appears and disappears again and again out of one boundless principle, in great cycles of manifestation.",
+   "ol": "Compare religion, philosophy and science, hold to the brotherhood of humanity, and master the restless mind that hides the real.",
+   "ideas": [
+    "one",
+    "cycle",
+    "unity",
+    "mind"
+   ],
+   "c": [
+    "Ukraine",
+    "Russia",
+    "United States",
+    "India",
+    "United Kingdom"
+   ]
+  },
+  "yared": {
+   "cr": "All creation joins in praise: tradition shows him with birds and beasts singing, and his three modes of chant are painted as three doves.",
+   "ol": "Worship as the work of a life: he gave the Church hymns for every day and season, then withdrew with his students to pray in the mountains.",
+   "ideas": [
+    "word",
+    "order"
+   ],
+   "c": [
+    "Ethiopia",
+    "Eritrea"
+   ]
+  },
+  "tekle-haymanot": {
+   "cr": "The land is a field for the Gospel: he travelled through Shewa preaching where Christian communities were few and small.",
+   "ol": "Discipline and teaching: long years of study under masters at Lake Hayq and Debre Damo, then a life of preaching and forming disciples who carried the faith further.",
+   "ideas": [
+    "one",
+    "silence"
+   ],
+   "c": [
+    "Ethiopia"
+   ]
+  },
+  "walatta-petros": {
+   "cr": "Her houses on the shores and islands of Lake Tana were refuges in God's world for those fleeing a hostile court.",
+   "ol": "Courage with gentleness: she rebuked the emperor, refused to convert, and gathered women and men into communities of prayer, reading and shared life.",
+   "ideas": [
+    "justice",
+    "peace",
+    "love"
+   ],
+   "c": [
+    "Ethiopia",
+    "Sudan"
+   ]
+  },
+  "moses-the-black": {
+   "cr": "He left no teaching on creation; for him the desert cell was school enough, since the cell itself teaches everything.",
+   "ol": "Repentance and humility: he bore insults without anger, and when raiders came he told the brothers to flee rather than fight, and stayed.",
+   "ideas": [
+    "peace",
+    "silence",
+    "justice"
+   ],
+   "c": [
+    "Egypt"
+   ]
+  },
+  "ahmad-al-tijani": {
+   "cr": "God, the One, creates all things; the disciple turns back to him each day by asking forgiveness, blessing the Prophet and declaring God's oneness.",
+   "ol": "Keep the daily wird received from an authorised teacher, join the group litany, and stay close to the Prophet's way.",
+   "ideas": [
+    "one",
+    "love"
+   ],
+   "c": [
+    "Algeria",
+    "Morocco",
+    "Senegal",
+    "Nigeria"
+   ]
+  },
+  "nana-asmau": {
+   "cr": "Creation is God's, known through study of the Qur'an and the example of the Prophet.",
+   "ol": "Seek knowledge and pass it on: her poems were lessons, carried by travelling women teachers into the homes of women who could not go out.",
+   "ideas": [
+    "one",
+    "justice"
+   ],
+   "c": [
+    "Nigeria"
+   ]
+  },
+  "nachman-of-breslov": {
+   "cr": "The Torah's deepest mysteries, he said, can be hidden in a simple story; the world is full of meaning for those who listen.",
+   "ol": "Be joyful, never despair, and set aside time each day for hitbodedut, speaking to God alone in your own words.",
+   "ideas": [
+    "within",
+    "love"
+   ],
+   "c": [
+    "Ukraine",
+    "Israel"
+   ]
+  },
+  "francis-de-sales": {
+   "cr": "All things come from God's love and are drawn back to him by it; in the Church, he wrote, all is love's.",
+   "ol": "Devotion belongs in every state of life, in the household, the workshop and the court as in the cloister, lived with gentleness and patience.",
+   "ideas": [
+    "love",
+    "within"
+   ],
+   "c": [
+    "France",
+    "Switzerland",
+    "Italy"
+   ]
+  },
+  "isaac-of-nineveh": {
+   "cr": "A merciful heart, he wrote, is ‘the burning of the heart unto the whole creation, man, fowls and beasts, demons and whatever exists’.",
+   "ol": "Let mercy rule all you do; stillness, prayer and tears lead to peace with God, and in his later writings he hoped that God would abandon no one.",
+   "ideas": [
+    "love",
+    "silence",
+    "eternal"
+   ],
+   "c": [
+    "Qatar",
+    "Iraq",
+    "Iran"
+   ]
+  },
+  "abdul-qadir-gilani": {
+   "cr": "God the Creator governs all things; the seeker keeps the law, teaches and serves the poor.",
+   "ol": "Hold to the sharia, preach and teach, and care for the needy: his ribat in Baghdad fed the poor from his followers' gifts.",
+   "ideas": [
+    "one",
+    "justice"
+   ],
+   "c": [
+    "Iran",
+    "Iraq"
+   ]
+  },
+  "mencius": {
+   "cr": "Heaven gives every person a heart that cannot bear the suffering of others; whoever fully develops this heart knows their own nature, and in knowing it knows Heaven.",
+   "ol": "Human nature is good, as water flows downhill. Compassion, shame, deference and a sense of right and wrong are four sprouts in everyone: tend them patiently, neither neglecting nor forcing them. A ruler who governs with compassion wins the people, and the people matter more than the ruler.",
+   "ideas": [
+    "within",
+    "justice",
+    "order"
+   ],
+   "c": [
+    "China"
+   ]
+  },
+  "xuanzang": {
+   "cr": "There is no creator: the world we experience arises from seeds held in the storehouse consciousness, and external objects have no existence apart from consciousness.",
+   "ol": "Study the original texts and translate them faithfully, so the teaching arrives whole. Through practice the defiled mind is transformed, until consciousness turns into wisdom.",
+   "ideas": [
+    "mind",
+    "empty",
+    "cycle"
+   ],
+   "c": [
+    "China",
+    "India"
+   ]
+  },
+  "zhiyi": {
+   "cr": "There is no creator: all realms, from hell to Buddhahood, are interfused and present in one moment of thought, and the single reality is the inconceivable mind.",
+   "ol": "Practise calming and insight (zhiguan) together, in sitting and in every activity. Study and practice support each other: understanding purifies practice, and practice deepens understanding.",
+   "ideas": [
+    "mind",
+    "empty",
+    "one"
+   ],
+   "c": [
+    "China",
+    "Japan"
+   ]
+  },
+  "linji-yixuan": {
+   "cr": "There is nothing to seek outside: Buddhas are born from the realm that leans on nothing, which is your own mind here and now.",
+   "ol": "Stop chasing after Buddhas, patriarchs and holy states. Trust the true person of no rank who sees and hears through you, and be ordinary; even a Buddha met on the road is not to be clung to.",
+   "ideas": [
+    "within",
+    "mind",
+    "empty"
+   ],
+   "c": [
+    "China",
+    "Japan",
+    "South Korea",
+    "Vietnam"
+   ]
+  },
+  "wang-chongyang": {
+   "cr": "All things come forth from the Tao, and each person carries a true nature that cultivation brings back to it.",
+   "ol": "Leave worldly ambition behind, sit in stillness and refine essence, breath and spirit through inner alchemy. Read the Tao Te Ching, the Heart Sutra and the Classic of Filial Piety side by side, for the three teachings are one family.",
+   "ideas": [
+    "one",
+    "within",
+    "unity"
+   ],
+   "c": [
+    "China"
+   ]
+  },
+  "zhu-xi": {
+   "cr": "Heaven and earth arise from principle (li) and vital energy (qi) together; the Supreme Ultimate is the principle of all things, realised fully in each of them.",
+   "ol": "Investigate things to grasp their principle and extend your knowledge; hold the mind in reverent attentiveness (jing); then learning becomes goodness in family, school and state.",
+   "ideas": [
+    "order",
+    "one",
+    "within"
+   ],
+   "c": [
+    "China",
+    "South Korea",
+    "Japan",
+    "Vietnam"
+   ]
+  },
+  "xuyun": {
+   "cr": "There is no creator: all things appear in the one mind, which is fundamentally empty and luminous.",
+   "ol": "Keep the precepts and hold the huatou, a single question such as 'who is mindful of the Buddha?', day and night without a gap. Do not cling even to visions of light; restore what is ruined and serve the community.",
+   "ideas": [
+    "mind",
+    "empty",
+    "silence"
+   ],
+   "c": [
+    "China"
+   ]
+  },
+  "wei-huacun": {
+   "cr": "Above the realm of Jade Purity lies the Highest Clarity, home of the perfected; the human body is a small cosmos holding the same powers.",
+   "ol": "Meditate, breathe and visualise the deities within the body, as the Yellow Court Classic teaches, and recite the sacred texts; inner vision matters more than herbs and elixirs.",
+   "ideas": [
+    "within",
+    "spirits",
+    "word"
+   ],
+   "c": [
+    "China"
+   ]
+  },
+  "mazu": {
+   "cr": "Heaven, sea and ancestors form one living order, in which a compassionate soul can go on watching over the living after death.",
+   "ol": "Help those in danger, keep faith with family and village, and call on Mazu with simple trust. She is honoured with incense, pilgrimage and two great temple festivals each year.",
+   "ideas": [
+    "spirits",
+    "feminine",
+    "justice"
+   ],
+   "c": [
+    "China",
+    "Taiwan"
+   ]
+  },
+  "kukai": {
+   "cr": "The universe is the body of the cosmic Buddha Mahavairocana, and all its sounds and forms are his teaching.",
+   "ol": "Through mudra, mantra and mandala, one's body, speech and mind join those of the Buddha; awakening is possible in this very body, in this life.",
+   "ideas": [
+    "one",
+    "word",
+    "within"
+   ],
+   "c": [
+    "Japan"
+   ]
+  },
+  "shinran": {
+   "cr": "Amida, the Buddha of boundless light and life, vowed to bring all beings to awakening in the Pure Land; that compassion is already at work in the world.",
+   "ol": "Give up the idea of earning awakening by your own power and simply entrust yourself to Amida's Vow. The nembutsu, Namu Amida Butsu, then becomes an expression of gratitude; even the worst person is embraced.",
+   "ideas": [
+    "love",
+    "eternal"
+   ],
+   "c": [
+    "Japan"
+   ]
+  },
+  "nichiren": {
+   "cr": "Each moment of life holds all realms from hell to Buddhahood, as Zhiyi taught; the eternal Buddha of the Lotus Sutra is present in this very world.",
+   "ol": "Chant the title of the Lotus Sutra, Namu Myoho Renge Kyo, with faith, and work to change society as well as yourself, for peace in the land follows right teaching.",
+   "ideas": [
+    "word",
+    "within",
+    "justice"
+   ],
+   "c": [
+    "Japan"
+   ]
+  },
+  "mugai-nyodai": {
+   "cr": "There is no creator: in Zen all things appear within the original mind, empty and clear.",
+   "ol": "Sit, inquire and see your own nature directly, under a true teacher; then open the way of practice to others, as she did for the women who followed her.",
+   "ideas": [
+    "mind",
+    "empty",
+    "silence"
+   ],
+   "c": [
+    "Japan"
+   ]
+  },
+  "wonhyo": {
+   "cr": "All beings originate from the One Mind and ultimately return to it; it is inherently pure and beyond the reach of words.",
+   "ol": "Reconcile the disputes between schools (hwajaeng), for each grasps part of the truth like blind men touching an elephant. Those who cannot read can simply recite Amitabha's name; awakening is for everyone.",
+   "ideas": [
+    "mind",
+    "one",
+    "within"
+   ],
+   "c": [
+    "South Korea"
+   ]
+  },
+  "jinul": {
+   "cr": "The sublime essence of nirvana is complete in everyone from the beginning; there is no need to search for it elsewhere.",
+   "ol": "Sudden awakening, then gradual cultivation: first recognise your own nature, then patiently wear away old habits, as a newborn is complete yet must still grow. Investigate the hwadu, the critical phrase, with your whole being.",
+   "ideas": [
+    "within",
+    "mind",
+    "silence"
+   ],
+   "c": [
+    "South Korea"
+   ]
+  },
+  "atisha": {
+   "cr": "There is no creator: all things arise in dependence and are empty of fixed nature, as Nagarjuna and Chandrakirti taught.",
+   "ol": "Climb the path in stages: first turn from concern with this life alone, then from your own liberation alone, and finally act wholly for others. Train the mind to exchange self for others, joining compassion with wisdom.",
+   "ideas": [
+    "empty",
+    "love",
+    "cycle"
+   ],
+   "c": [
+    "Bangladesh",
+    "India",
+    "Indonesia",
+    "Tibet (China)"
+   ]
+  },
+  "tsongkhapa": {
+   "cr": "There is no creator: phenomena exist only interdependently and by convention, devoid of any intrinsic nature, which he called mere existence.",
+   "ol": "Join study, rigorous reasoning and meditation. Follow the stages of the path from renunciation through compassion to the view of emptiness, keep monastic discipline, and practise tantra on that foundation.",
+   "ideas": [
+    "empty",
+    "mind",
+    "cycle"
+   ],
+   "c": [
+    "Tibet (China)",
+    "Mongolia",
+    "India"
+   ]
+  },
+  "sera-khandro": {
+   "cr": "The ground of all is the mind's own nature, empty and luminous, from which visions and hidden teachings arise.",
+   "ol": "Follow the guru with devotion, rest in the nature of mind, and reveal and teach the treasures; she wrote frankly of the obstacles a woman met on that path.",
+   "ideas": [
+    "mind",
+    "within",
+    "feminine"
+   ],
+   "c": [
+    "Tibet (China)"
+   ]
+  },
+  "ajahn-mun": {
+   "cr": "There is no creator: body and mind arise and pass away, and the Dhamma is the way things are.",
+   "ol": "Keep the discipline strictly: one meal a day, alms round, patched robes, solitude in forest and cave. Calm the mind by repeating buddho, then investigate body and mind until the heart lets go.",
+   "ideas": [
+    "empty",
+    "silence",
+    "cycle"
+   ],
+   "c": [
+    "Thailand",
+    "Laos"
+   ]
+  },
+  "mae-chee-kaew": {
+   "cr": "There is no creator: every experience, even the brightest vision, arises and passes away.",
+   "ol": "Repeat buddho silently until it fills awareness, train under a true teacher, and let go even of visions and of the mind's own radiance.",
+   "ideas": [
+    "empty",
+    "silence",
+    "within"
+   ],
+   "c": [
+    "Thailand"
+   ]
+  },
+  "mahasi-sayadaw": {
+   "cr": "There is no creator and no lasting self: mind and matter arise and pass in a process of causes.",
+   "ol": "Keep the precepts, then note each experience plainly: the rising and falling of the abdomen, 'hearing', 'thinking', without elaborating, until insight into impermanence, suffering and not-self ripens.",
+   "ideas": [
+    "empty",
+    "mind",
+    "silence"
+   ],
+   "c": [
+    "Myanmar"
+   ]
+  },
+  "tran-nhan-tong": {
+   "cr": "There is no creator: all things arise in the mind, whose true nature is the Buddha.",
+   "ol": "Serve family and country while living by the Dharma, then let go; awakening does not require leaving the world, but it asks for discipline and simplicity.",
+   "ideas": [
+    "within",
+    "mind"
+   ],
+   "c": [
+    "Vietnam"
+   ]
+  },
+  "dipa-ma": {
+   "cr": "There is no creator: body and mind arise and pass moment by moment, and seeing this clearly ends suffering.",
+   "ol": "Practise wherever you are: be mindful while cooking, caring for children or working; keep the five precepts, and let practice fill the whole day.",
+   "ideas": [
+    "empty",
+    "within",
+    "silence"
+   ],
+   "c": [
+    "Bangladesh",
+    "Myanmar",
+    "India",
+    "United States"
+   ]
+  },
+  "enheduanna": {
+   "cr": "Heaven and earth are ordered by the gods: An of heaven, the moon god Nanna, and Inana, who holds the divine powers (me) that give the world its shape.",
+   "ol": "Serve the temple faithfully, bring both grief and praise to the divine in song, and trust that a prayer spoken at night can be heard.",
+   "ideas": [
+    "spirits",
+    "order",
+    "feminine"
+   ],
+   "c": [
+    "Iraq"
+   ]
+  },
+  "abraham": {
+   "cr": "One God made heaven and earth and calls each person by name; the stars of the night sky stand for his promise.",
+   "ol": "Leave what is familiar when called, welcome strangers as guests, plead for mercy for others, and trust that God will provide.",
+   "ideas": [
+    "one",
+    "justice"
+   ],
+   "c": [
+    "Iraq",
+    "Turkey",
+    "Palestine",
+    "Israel"
+   ]
+  },
+  "ali-ibn-abi-talib": {
+   "cr": "God is one and beyond description: he made creation without need of it, and whatever the mind pictures, he is other than that.",
+   "ol": "Rule with justice and mercy, see every person as a brother in faith or an equal in creation, pardon the enemy you overcome, and prefer knowledge to wealth.",
+   "ideas": [
+    "one",
+    "justice"
+   ],
+   "c": [
+    "Saudi Arabia",
+    "Iraq"
+   ]
+  },
+  "fatima-al-zahra": {
+   "cr": "God is one; he made faith a purification of the heart, and set prayer, alms and fasting as ways to purify the soul.",
+   "ol": "Give first to the neighbour, then to your own house; care for the poor; keep to the truth even in grief.",
+   "ideas": [
+    "one",
+    "justice"
+   ],
+   "c": [
+    "Saudi Arabia"
+   ]
+  },
+  "attar-of-nishapur": {
+   "cr": "All things are masks and symbols of the One: heaven and earth would be only names if God did not pervade them.",
+   "ol": "Set out through the seven valleys of the Way, seeking, love, knowledge, detachment, unity, wonder, and poverty and annihilation, and lose yourself as lovers do.",
+   "ideas": [
+    "one",
+    "love",
+    "within"
+   ],
+   "c": [
+    "Iran"
+   ]
+  },
+  "suhrawardi": {
+   "cr": "All that is flows from the Light of Lights in an order of lights, each lit by the one above it; darkness is only the absence of light.",
+   "ol": "Seek knowledge by illumination as well as by argument: purify the soul by ascetic practice so that the light can be seen directly.",
+   "ideas": [
+    "one",
+    "word"
+   ],
+   "c": [
+    "Iran",
+    "Syria"
+   ]
+  },
+  "basava": {
+   "cr": "Shiva is the one lord, present in all; the body that moves is his true temple, more lasting than one of stone.",
+   "ol": "Work honestly and share what you earn; treat no one as low by birth; do not steal, kill, lie or scorn another.",
+   "ideas": [
+    "one",
+    "within",
+    "justice"
+   ],
+   "c": [
+    "India"
+   ]
+  },
+  "jnaneshwar": {
+   "cr": "Shiva and Shakti, the one reality and its play, appear together as the whole world; nothing stands apart from the Self.",
+   "ol": "Walk the way of devotion and of knowledge together, and pray, as in his Pasaydan, for the good of all beings rather than for yourself.",
+   "ideas": [
+    "one",
+    "mind",
+    "love"
+   ],
+   "c": [
+    "India"
+   ]
+  },
+  "lalon-fakir": {
+   "cr": "The divine dwells within the human body as the unseen 'Man of the Heart'; caste and creed are human marks, not God's.",
+   "ol": "Seek the Man of the Heart within; refuse divisions of caste, class and creed; sing, and keep company with seekers.",
+   "ideas": [
+    "within",
+    "unity"
+   ],
+   "c": [
+    "Bangladesh",
+    "India"
+   ]
+  },
+  "kumarajiva": {
+   "cr": "Nothing exists by itself: all things arise in dependence and are empty of a fixed nature, like a dream, an illusion, a bubble or a shadow.",
+   "ol": "Study and hand on the teaching faithfully, and use skilful means to bring it to people in their own words.",
+   "ideas": [
+    "empty"
+   ],
+   "c": [
+    "China",
+    "India"
+   ]
+  },
+  "honen": {
+   "cr": "The Buddha Amida vowed long ago to receive into his Pure Land all who call his name; his compassion makes no distinction between people.",
+   "ol": "Recite 'Namu Amida Butsu' with trust, just as you are and in any walk of life; set aside difficult practices and rely on the vow.",
+   "ideas": [
+    "love"
+   ],
+   "c": [
+    "Japan"
+   ]
+  },
+  "ikkyu": {
+   "cr": "Original mind is wordless and was never born; all things come and go within it.",
+   "ol": "Do not cling to texts or forms; let the rain be rain and the wind be wind, and meet the Way in ordinary life.",
+   "ideas": [
+    "mind",
+    "empty"
+   ],
+   "c": [
+    "Japan"
+   ]
+  },
+  "ryokan": {
+   "cr": "This world is like a fading mountain echo; things come and go, and the moon still shines at the window.",
+   "ol": "Live simply with one robe and one bowl; be kind to those who suffer; do not chase after many things.",
+   "ideas": [
+    "empty",
+    "justice"
+   ],
+   "c": [
+    "Japan"
+   ]
+  },
+  "sunan-kalijaga": {
+   "cr": "God is one, and his message can dwell within the arts and customs a people already love.",
+   "ol": "Teach gently, through the culture people know: puppets, music and song.",
+   "ideas": [
+    "one"
+   ],
+   "c": [
+    "Indonesia"
+   ]
+  },
+  "marguerite-porete": {
+   "cr": "God is Love, near and far at once, who gives himself; in that love the soul's own will falls away.",
+   "ol": "Let go of your own will entirely, beyond works and virtues, until the soul is 'annihilated' and free in love.",
+   "ideas": [
+    "love",
+    "empty"
+   ],
+   "c": [
+    "France",
+    "Belgium"
+   ]
+  },
+  "isaiah-shembe": {
+   "cr": "God speaks and heals today, and calls his people to keep his sabbath and gather on the holy mountain.",
+   "ol": "Keep the sabbath, worship in song and sacred dance, keep the laws of purity, and go up to the mountain each year.",
+   "ideas": [
+    "word"
+   ],
+   "c": [
+    "South Africa"
+   ]
+  },
+  "simon-kimbangu": {
+   "cr": "God heals and frees his people, and calls them to give up fetishes and violence.",
+   "ol": "Live by love, the commandments and work; renounce violence, drink and fetishes; pray and help the sick.",
+   "ideas": [
+    "peace",
+    "justice"
+   ],
+   "c": [
+    "DR Congo"
+   ]
+  },
+  "parmenides": {
+   "cr": "What is cannot come from what is not: being is ungenerated and imperishable, one and complete.",
+   "ol": "Judge by reason, not by habit, eye and ear; follow the road of truth, and learn also the opinions of mortals.",
+   "ideas": [
+    "one"
+   ],
+   "c": [
+    "Italy"
+   ]
+  },
+  "empedocles": {
+   "cr": "There is no birth or death, only the mixing and parting of four eternal roots, moved by Love and Strife in a great cycle.",
+   "ol": "Do not kill living beings, for souls pass through many bodies; seek purity, and learning that strengthens the spirit.",
+   "ideas": [
+    "cycle",
+    "love",
+    "peace"
+   ],
+   "c": [
+    "Italy"
+   ]
+  },
+  "sor-juana-ines-de-la-cruz": {
+   "cr": "God gave reason to women and men alike, and all of creation, from a spinning top to the stars, invites wonder and study.",
+   "ol": "Study and ask; put beauty and riches into your understanding rather than your understanding into them; know that your knowledge is finite.",
+   "ideas": [
+    "justice"
+   ],
+   "c": [
+    "Mexico"
+   ]
+  }
+ }
+}

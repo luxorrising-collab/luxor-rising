@@ -1,0 +1,1934 @@
+{
+ "lanes": {
+  "eg": {
+   "adversaries": [
+    {
+     "k": "isfet",
+     "n": "Disorder",
+     "native": "isfet",
+     "line": "Injustice, violence and the lie: the opposite of maat, which Egyptian thought held to arise from choice rather than from the nature of the world.",
+     "remedy": {
+      "practice": null,
+      "n": "Living maat",
+      "how": "Speak truth, act justly and keep balance; a Middle Kingdom tale says that those who destroy the lie promote maat, and the Book of the Dead pictures the heart weighed against the feather of Maat."
+     },
+     "ally": "a heart in balance, 'true of voice' (maa-kheru, the tradition's own word for the vindicated)",
+     "src": {
+      "t": "Wikipedia: Isfet (Egyptian mythology)",
+      "u": "https://en.wikipedia.org/wiki/Isfet_(Egyptian_mythology)"
+     }
+    },
+    {
+     "k": "heated-heart",
+     "n": "The heated heart",
+     "native": "the heated man (Instruction of Amenemope)",
+     "line": "The hot-tempered one who makes a nuisance of himself and presses every petty grievance; Amenemope says he goes to ruin.",
+     "remedy": {
+      "practice": null,
+      "n": "The silent one",
+      "how": "Amenemope's ideal is the truly silent person, who goes about their work without noise or demands; the text holds that this one receives the divine blessing."
+     },
+     "ally": "quiet strength (our reading)",
+     "src": {
+      "t": "Wikipedia: Instruction of Amenemope",
+      "u": "https://en.wikipedia.org/wiki/Instruction_of_Amenemope"
+     }
+    },
+    {
+     "k": "trust-in-riches",
+     "n": "Trust in riches",
+     "native": "Maxims of Ptahhotep",
+     "line": "Setting the heart's confidence on piling up wealth, which Ptahhotep warns against; he also says that whoever obeys the stomach obeys the enemy.",
+     "remedy": {
+      "practice": null,
+      "n": "Holding wealth lightly",
+      "how": "Do not put your trust in what you have gathered, Ptahhotep counsels; live by maat and let possessions serve life rather than rule it."
+     },
+     "ally": "an open hand (our reading)",
+     "src": {
+      "t": "Wikipedia: The Maxims of Ptahhotep",
+      "u": "https://en.wikipedia.org/wiki/The_Maxims_of_Ptahhotep"
+     }
+    },
+    {
+     "k": "vain-knowing",
+     "n": "Pride in what you know",
+     "native": "Maxims of Ptahhotep",
+     "line": "A heart made vain by its own learning.",
+     "remedy": {
+      "practice": null,
+      "n": "Counsel from everyone",
+      "how": "Ptahhotep asks that the heart never be vain because of what it knows, and that counsel be taken from the ignorant as well as the wise."
+     },
+     "ally": "a teachable heart (our reading)",
+     "src": {
+      "t": "Wikipedia: The Maxims of Ptahhotep",
+      "u": "https://en.wikipedia.org/wiki/The_Maxims_of_Ptahhotep"
+     }
+    },
+    {
+     "k": "apep",
+     "n": "The serpent of chaos",
+     "native": "Apep (Apophis)",
+     "line": "The great serpent of the night who tries to halt the sun's boat; in myth, the embodiment of isfet.",
+     "remedy": {
+      "practice": null,
+      "n": "The nightly repelling",
+      "how": "In myth Ra's company drives Apep back every night, and priests supported the sun with prayers and rites so that it would rise again; the struggle is renewed each night, never finished."
+     },
+     "ally": "the dawn renewed (our reading)",
+     "src": {
+      "t": "Wikipedia: Apep",
+      "u": "https://en.wikipedia.org/wiki/Apep"
+     }
+    }
+   ],
+   "gift": {
+    "item": "the ankh",
+    "line": "The hieroglyph for life; in temple art the gods hold it to the king's nose, giving him the breath of life.",
+    "src": {
+     "t": "Wikipedia: Ankh",
+     "u": "https://en.wikipedia.org/wiki/Ankh"
+    }
+   }
+  },
+  "he": {
+   "adversaries": [
+    {
+     "k": "yetzer-hara",
+     "n": "The evil inclination",
+     "native": "yetzer hara",
+     "line": "The inborn pull towards selfishness and wrong; the rabbis saw it not as a demon but as part of every person, set beside the good inclination (yetzer hatov).",
+     "remedy": {
+      "practice": null,
+      "n": "Torah and self-mastery",
+      "how": "In the Talmud (Kiddushin 30b) God says that He created the evil inclination and created Torah as its antidote; Ben Zoma adds that the mighty one is the one who masters their own inclination (Avot 4:1)."
+     },
+     "ally": "the drive that builds a house, marries and does business; the Midrash says that without it no one would (Genesis Rabbah 9:7), and the Mishnah asks us to love God with both inclinations (Berakhot 9:5)",
+     "src": {
+      "t": "Babylonian Talmud, Kiddushin 30b (Sefaria)",
+      "u": "https://www.sefaria.org/Kiddushin.30b"
+     }
+    },
+    {
+     "k": "anger",
+     "n": "Anger",
+     "native": "ka'as",
+     "line": "One of two traits where, Maimonides teaches, the middle path is not enough.",
+     "remedy": {
+      "practice": null,
+      "n": "Going to the far side",
+      "how": "Train yourself not to grow angry even when anger seems justified; if you must show anger to correct your household or community, show it outwardly while staying calm within (Mishneh Torah, Human Dispositions 2:3)."
+     },
+     "ally": "calm that can still correct (our reading)",
+     "src": {
+      "t": "Maimonides, Mishneh Torah, Human Dispositions 2:3 (Sefaria)",
+      "u": "https://www.sefaria.org/Mishneh_Torah,_Human_Dispositions.2.3"
+     }
+    },
+    {
+     "k": "pride",
+     "n": "Pride",
+     "native": "gaavah",
+     "line": "Haughtiness of heart, the other trait Maimonides sets apart from the middle way.",
+     "remedy": {
+      "practice": null,
+      "n": "Deep humility",
+      "how": "Do not stop at modesty: hold yourself very lowly, Maimonides writes, as Moses was called exceedingly humble."
+     },
+     "ally": "humility that can learn from everyone (our reading, after Ben Zoma)",
+     "src": {
+      "t": "Maimonides, Mishneh Torah, Human Dispositions 2:3 (Sefaria)",
+      "u": "https://www.sefaria.org/Mishneh_Torah,_Human_Dispositions.2.3"
+     }
+    },
+    {
+     "k": "gloom",
+     "n": "Gloom",
+     "native": "atzvut",
+     "line": "Heaviness of spirit, which Hasidic teachers saw as a barrier to serving God.",
+     "remedy": {
+      "practice": null,
+      "n": "Joy",
+      "how": "Rebbe Nachman of Breslov, great-grandson of the Baal Shem Tov, taught that it is a great mitzvah to be joyful always and to push gloom away with determined effort."
+     },
+     "ally": "joy that serves",
+     "src": {
+      "t": "Rebbe Nachman, Likutei Moharan II 24 (Sefaria)",
+      "u": "https://www.sefaria.org/Likutei_Moharan,_Part_II.24.1"
+     }
+    },
+    {
+     "k": "slumber",
+     "n": "Spiritual sleep",
+     "native": "sleep and slumber (Maimonides on the shofar)",
+     "line": "Drifting through the year in habit and vanity, forgetting what matters.",
+     "remedy": {
+      "practice": null,
+      "n": "Teshuvah, return",
+      "how": "Maimonides hears in the shofar a call to wake from sleep, search your deeds and return."
+     },
+     "ally": "a waking heart",
+     "src": {
+      "t": "Maimonides, Mishneh Torah, Repentance 3:4 (Sefaria)",
+      "u": "https://www.sefaria.org/Mishneh_Torah,_Repentance.3.4"
+     }
+    }
+   ],
+   "gift": {
+    "item": "the shofar",
+    "line": "The ram's horn blown at the New Year; Maimonides hears in it the call to wake up and return.",
+    "src": {
+     "t": "Maimonides, Mishneh Torah, Repentance 3:4 (Sefaria)",
+     "u": "https://www.sefaria.org/Mishneh_Torah,_Repentance.3.4"
+    }
+   }
+  },
+  "zo": {
+   "adversaries": [
+    {
+     "k": "druj",
+     "n": "The Lie",
+     "native": "druj",
+     "line": "Deceit and falsehood, the chief opponent of asha, truth and right order.",
+     "remedy": {
+      "practice": null,
+      "n": "The threefold path of asha",
+      "how": "Every person chooses freely between asha and druj; choose asha through good thoughts, good words and good deeds (humata, hukhta, huvarshta)."
+     },
+     "ally": "truth chosen and lived (asha)",
+     "src": {
+      "t": "Wikipedia: Zoroastrianism",
+      "u": "https://en.wikipedia.org/wiki/Zoroastrianism"
+     }
+    },
+    {
+     "k": "aeshma",
+     "n": "Wrath",
+     "native": "Aēšma (Middle Persian Xešm)",
+     "line": "The demon of fury 'of the bloody mace', linked in the Avesta with violence and drunkenness.",
+     "remedy": {
+      "practice": null,
+      "n": "Sraosha, attentive hearing",
+      "how": "In the Avesta, Sraosha, whose name means hearing and obedience and who stands for devotion and discipline, was created to counter Aeshma, and protects the faithful from his assault."
+     },
+     "ally": "disciplined attention (Sraosha)",
+     "src": {
+      "t": "Wikipedia: Aeshma",
+      "u": "https://en.wikipedia.org/wiki/Aeshma"
+     }
+    },
+    {
+     "k": "akem-manah",
+     "n": "Evil mind",
+     "native": "Akem Manah (Akoman)",
+     "line": "Bad purpose that blurs good and evil and sows discord; in the Vendidad it tests Zoroaster with questions to shake his faith.",
+     "remedy": {
+      "practice": null,
+      "n": "Good mind",
+      "how": "Vohu Manah, good purpose, is its eternal opponent; Zoroaster held to his faith and was not moved."
+     },
+     "ally": "good mind (Vohu Manah)",
+     "src": {
+      "t": "Wikipedia: Akem Manah",
+      "u": "https://en.wikipedia.org/wiki/Akem_Manah"
+     }
+    }
+   ],
+   "gift": {
+    "item": "the kusti, the sacred cord",
+    "line": "A cord of 72 white woollen threads tied around the waist and retied several times a day with prayers that praise Ahura Mazda and reject the Evil Spirit.",
+    "src": {
+     "t": "Wikipedia: Kushti",
+     "u": "https://en.wikipedia.org/wiki/Kushti"
+    }
+   }
+  },
+  "hi": {
+   "adversaries": [
+    {
+     "k": "kama",
+     "n": "Desire",
+     "native": "kāma",
+     "line": "Craving for sense pleasure; the Gita names desire, which turns into anger, as the enemy here in this world (3.37). First of the six enemies (shadripu).",
+     "remedy": {
+      "practice": "ashtanga-yoga",
+      "n": "Steady practice and detachment",
+      "how": "Krishna agrees the mind is restless and hard to hold, but says it is held by steady practice (abhyasa) and detachment (vairagya) (Gita 6.35)."
+     },
+     "ally": "desire gathered into one aim (our reading)",
+     "src": {
+      "t": "Bhagavad Gita 3.37 (holy-bhagavad-gita.org)",
+      "u": "https://www.holy-bhagavad-gita.org/chapter/3/verse/37"
+     }
+    },
+    {
+     "k": "krodha",
+     "n": "Anger",
+     "native": "krodha",
+     "line": "Anger, which the Gita traces back through desire to attachment and dwelling on sense objects (2.62).",
+     "remedy": {
+      "practice": null,
+      "n": "Forgiveness",
+      "how": "Among the divine qualities the Gita lists forgiveness (kshama) and freedom from malice (adroha): bearing an offence without striking back (16.1 to 16.3)."
+     },
+     "ally": "patience, which is clear strength",
+     "src": {
+      "t": "Bhagavad Gita 2.62 (holy-bhagavad-gita.org)",
+      "u": "https://www.holy-bhagavad-gita.org/chapter/2/verse/62"
+     }
+    },
+    {
+     "k": "lobha",
+     "n": "Greed",
+     "native": "lobha",
+     "line": "Greed, which with desire and anger the Gita calls one of three doorways to a self-destroying hell (16.21).",
+     "remedy": {
+      "practice": null,
+      "n": "Giving and freedom from craving",
+      "how": "Give up all three, says the Gita (16.21); its divine qualities include charity (dana), self-control (dama) and absence of covetousness (aloluptva)."
+     },
+     "ally": "open hands (our reading)",
+     "src": {
+      "t": "Bhagavad Gita 16.21 (holy-bhagavad-gita.org)",
+      "u": "https://www.holy-bhagavad-gita.org/chapter/16/verse/21"
+     }
+    },
+    {
+     "k": "moha",
+     "n": "Delusion",
+     "native": "moha",
+     "line": "Confusion and clinging that mistake the passing for the lasting, and the body and mind for the Self.",
+     "remedy": {
+      "practice": "self-inquiry",
+      "n": "Discernment and self-inquiry",
+      "how": "Advaita teachers counsel discerning the lasting from the passing; Ramana Maharshi's question 'Who am I?' traces the sense of 'I' back to its source."
+     },
+     "ally": "clear seeing (viveka)",
+     "src": {
+      "t": "Ramana Maharshi, Who Am I? (Nan Yar), tr. T.M.P. Mahadevan",
+      "u": "https://www.archive.arunachala.org/docs/who-ai"
+     }
+    },
+    {
+     "k": "mada",
+     "n": "Pride",
+     "native": "mada",
+     "line": "Intoxication with oneself: status, learning, looks or power.",
+     "remedy": {
+      "practice": null,
+      "n": "Absence of pride",
+      "how": "The Gita counts absence of pride (natimanita) among the divine qualities: no boasting or show, and gratitude for whatever good one has."
+     },
+     "ally": "humble strength",
+     "src": {
+      "t": "Bhagavad Gita 16.1 to 16.3 (holy-bhagavad-gita.org)",
+      "u": "https://www.holy-bhagavad-gita.org/chapter/16/verse/1-3"
+     }
+    },
+    {
+     "k": "matsarya",
+     "n": "Envy",
+     "native": "mātsarya",
+     "line": "Jealousy at another person's good fortune or goodness.",
+     "remedy": {
+      "practice": "ashtanga-yoga",
+      "n": "Gladness for others",
+      "how": "Patanjali's Yoga Sutra 1.33 asks for friendliness towards the happy, compassion for the suffering and gladness at the good, so that the mind settles into calm."
+     },
+     "ally": "shared joy (mudita)",
+     "src": {
+      "t": "Patanjali, Yoga Sutras, tr. Charles Johnston (Project Gutenberg)",
+      "u": "https://www.gutenberg.org/cache/epub/2526/pg2526.txt"
+     }
+    }
+   ],
+   "gift": {
+    "item": "the mala",
+    "line": "A loop of 108 beads, of rudraksha for devotees of Shiva or tulsi wood for devotees of Vishnu, for counting the repetition of a mantra or a divine name.",
+    "src": {
+     "t": "Wikipedia: Japamala",
+     "u": "https://en.wikipedia.org/wiki/Japamala"
+    }
+   }
+  },
+  "ja": {
+   "adversaries": [
+    {
+     "k": "krodha",
+     "n": "Anger",
+     "native": "krodha (Prakrit koha)",
+     "line": "One of the four kashayas, the sticky passions that Jains teach bind karma to the soul.",
+     "remedy": {
+      "practice": "samayika",
+      "n": "Calm",
+      "how": "Overcome anger by calm (uvasama), says the Dasavaikalika Sutra (8.39); samayika is a set time each day for practising that equanimity."
+     },
+     "ally": "forgiving calm (kshama)",
+     "src": {
+      "t": "Dasaveyaliya Sutta 8.39 (jainqq.org)",
+      "u": "https://jainqq.org/booktext/Dasaveyaliya_Suttam_Romanized/022603"
+     }
+    },
+    {
+     "k": "mana",
+     "n": "Pride",
+     "native": "māna",
+     "line": "Ego and conceit, the second kashaya.",
+     "remedy": {
+      "practice": null,
+      "n": "Softness",
+      "how": "Conquer pride by softness and humility (maddava), the same verse teaches."
+     },
+     "ally": "gentleness",
+     "src": {
+      "t": "Dasaveyaliya Sutta 8.39 (jainqq.org)",
+      "u": "https://jainqq.org/booktext/Dasaveyaliya_Suttam_Romanized/022603"
+     }
+    },
+    {
+     "k": "maya",
+     "n": "Deceit",
+     "native": "māyā",
+     "line": "Crookedness and pretence, the third kashaya.",
+     "remedy": {
+      "practice": null,
+      "n": "Straightforwardness",
+      "how": "Overcome deceit by straightforwardness (ajjava): honesty in every condition."
+     },
+     "ally": "an upright heart",
+     "src": {
+      "t": "Dasaveyaliya Sutta 8.39 (jainqq.org)",
+      "u": "https://jainqq.org/booktext/Dasaveyaliya_Suttam_Romanized/022603"
+     }
+    },
+    {
+     "k": "lobha",
+     "n": "Greed",
+     "native": "lobha",
+     "line": "Greed, the fourth kashaya, which Jain teaching calls the hardest of the four to overcome.",
+     "remedy": {
+      "practice": null,
+      "n": "Contentment",
+      "how": "Conquer greed by contentment (santosa), says Dasavaikalika 8.39; Jain teachers also commend giving (dana)."
+     },
+     "ally": "contentment",
+     "src": {
+      "t": "Wikipedia: Kashaya (Jainism)",
+      "u": "https://en.wikipedia.org/wiki/Kashaya_(Jainism)"
+     }
+    }
+   ],
+   "gift": {
+    "item": "the open hand of ahimsa",
+    "line": "The raised palm bearing a wheel and the word ahimsa, non-violence: fearlessness and care towards every living being, chosen for the Jain emblem in 1975.",
+    "src": {
+     "t": "Wikipedia: Jain symbols",
+     "u": "https://en.wikipedia.org/wiki/Jain_symbols"
+    }
+   }
+  },
+  "bu": {
+   "adversaries": [
+    {
+     "k": "sensual-desire",
+     "n": "Sensual desire",
+     "native": "kāmacchanda",
+     "line": "The first of the five hindrances; in the Buddha's simile, water in a bowl dyed with lac and turmeric, so no true reflection shows (SN 46.55).",
+     "remedy": {
+      "practice": null,
+      "n": "Concentration and reflection",
+      "how": "The commentaries suppress it by reflecting on the body's unattractiveness and by gathering the mind in one-pointed concentration."
+     },
+     "ally": "one-pointedness (ekaggatā), the concentration factor the commentaries set against it",
+     "src": {
+      "t": "Wikipedia: Five hindrances",
+      "u": "https://en.wikipedia.org/wiki/Five_hindrances"
+     }
+    },
+    {
+     "k": "ill-will",
+     "n": "Ill will",
+     "native": "byāpāda",
+     "line": "Aversion and hostility; in the simile, water boiling on the fire.",
+     "remedy": {
+      "practice": "metta",
+      "n": "Loving-kindness",
+      "how": "Meditation on loving-kindness (metta) is the commentaries' way to suppress it: wishing well to oneself, to others and to all beings."
+     },
+     "ally": "goodwill, and the joy (pīti) the commentaries set against it",
+     "src": {
+      "t": "Wikipedia: Five hindrances",
+      "u": "https://en.wikipedia.org/wiki/Five_hindrances"
+     }
+    },
+    {
+     "k": "sloth-torpor",
+     "n": "Sloth and torpor",
+     "native": "thīna-middha",
+     "line": "Dullness of mind and heaviness of body; in the simile, water overgrown with weeds and algae.",
+     "remedy": {
+      "practice": null,
+      "n": "The perception of light",
+      "how": "The commentaries counter it with the perception of light and with energy; applied thought (vitakka) is the concentration factor that opposes it."
+     },
+     "ally": "a bright, applied mind (vitakka)",
+     "src": {
+      "t": "Wikipedia: Five hindrances",
+      "u": "https://en.wikipedia.org/wiki/Five_hindrances"
+     }
+    },
+    {
+     "k": "restlessness-worry",
+     "n": "Restlessness and worry",
+     "native": "uddhacca-kukkucca",
+     "line": "Agitation and remorse; in the simile, water whipped up by the wind.",
+     "remedy": {
+      "practice": "mindfulness",
+      "n": "Serenity",
+      "how": "Calm (samatha) settles it; in the Satipatthana Sutta one simply knows when restlessness is present, how it arises and how it is let go."
+     },
+     "ally": "ease (sukha)",
+     "src": {
+      "t": "Wikipedia: Five hindrances",
+      "u": "https://en.wikipedia.org/wiki/Five_hindrances"
+     }
+    },
+    {
+     "k": "doubt",
+     "n": "Doubt",
+     "native": "vicikicchā",
+     "line": "Wavering uncertainty that will not commit to the path; in the simile, muddy water set in the dark.",
+     "remedy": {
+      "practice": "vipassana",
+      "n": "Clear investigation",
+      "how": "The commentaries counter it by defining phenomena clearly (dhammavavatthāna), looking directly at what arises and passes; stream-entry is said to end it."
+     },
+     "ally": "sustained inquiry (vicāra) that becomes confidence",
+     "src": {
+      "t": "Wikipedia: Five hindrances",
+      "u": "https://en.wikipedia.org/wiki/Five_hindrances"
+     }
+    },
+    {
+     "k": "delusion",
+     "n": "Delusion",
+     "native": "moha",
+     "line": "Ignorance of how things are, one of the three poisons, drawn as a pig at the hub of the wheel of life beside the bird of greed and the snake of hatred.",
+     "remedy": {
+      "practice": "vipassana",
+      "n": "Wisdom",
+      "how": "Its antidote is non-delusion (amoha), wisdom (paññā); as greed is met by generosity and hatred by loving-kindness."
+     },
+     "ally": "wisdom (paññā)",
+     "src": {
+      "t": "Wikipedia: Three poisons",
+      "u": "https://en.wikipedia.org/wiki/Three_poisons"
+     }
+    },
+    {
+     "k": "mara",
+     "n": "Mara's army",
+     "native": "Māra",
+     "line": "The tempter, whose armies the Padhana Sutta names: sensual passion, discontent, hunger and thirst, craving, sloth, terror, uncertainty, hypocrisy and stubbornness, and gain and fame wrongly won.",
+     "remedy": {
+      "practice": "zazen",
+      "n": "Not moving from the seat",
+      "how": "The Bodhisatta refuses to yield, stays in his seat and breaks the army with discernment, as a stone breaks an unfired pot."
+     },
+     "ally": "each army seen clearly becomes a teacher (our reading)",
+     "src": {
+      "t": "Padhana Sutta, Sn 3.2, tr. Thanissaro Bhikkhu (Access to Insight)",
+      "u": "https://www.accesstoinsight.org/tipitaka/kn/snp/snp.3.02.than.html"
+     }
+    }
+   ],
+   "gift": {
+    "item": "a bowl of clear water",
+    "line": "The Buddha's image of the mind: dyed, boiling, weed-choked, wind-whipped or muddy, it shows nothing; clear and still, it reflects your own face (SN 46.55).",
+    "src": {
+     "t": "Wikipedia: Five hindrances",
+     "u": "https://en.wikipedia.org/wiki/Five_hindrances"
+    }
+   }
+  },
+  "cn": {
+   "adversaries": [
+    {
+     "k": "discontent",
+     "n": "Never enough",
+     "native": "不知足 bù zhī zú",
+     "line": "Not knowing contentment; Daodejing 46 says there is no calamity greater than to be discontented with one's lot.",
+     "remedy": {
+      "practice": null,
+      "n": "Knowing enough",
+      "how": "The same chapter's answer is the sufficiency of contentment: want little, and what you have is enough."
+     },
+     "ally": "simplicity that is rich (our reading)",
+     "src": {
+      "t": "Daodejing, tr. James Legge (Project Gutenberg)",
+      "u": "https://www.gutenberg.org/cache/epub/216/pg216.txt"
+     }
+    },
+    {
+     "k": "contention",
+     "n": "Contention",
+     "native": "爭 zhēng",
+     "line": "Striving and wrangling to be first and to be right.",
+     "remedy": {
+      "practice": null,
+      "n": "Be like water",
+      "how": "Daodejing 8 likens the highest excellence to water, which benefits all and takes the low place; because it does not wrangle, no one finds fault with it."
+     },
+     "ally": "soft strength that wears down stone (our reading)",
+     "src": {
+      "t": "Daodejing, tr. James Legge (Project Gutenberg)",
+      "u": "https://www.gutenberg.org/cache/epub/216/pg216.txt"
+     }
+    },
+    {
+     "k": "three-worms",
+     "n": "The Three Worms",
+     "native": "三尸 sānshī, the Three Corpses",
+     "line": "In Daoist lore, three inner parasites living in the head, chest and belly, said to rise to heaven on gengshen nights to report a person's faults.",
+     "remedy": {
+      "practice": "neidan",
+      "n": "The gengshen vigil",
+      "how": "Stay awake the whole gengshen day and night so they cannot leave to report; later Daoists held that inner alchemy (neidan) finally dissolves them."
+     },
+     "ally": "wakeful self-honesty (our reading)",
+     "src": {
+      "t": "Wikipedia: Three Corpses",
+      "u": "https://en.wikipedia.org/wiki/Three_Corpses"
+     }
+    },
+    {
+     "k": "three-cautions",
+     "n": "Lust, quarrelsomeness, covetousness",
+     "native": "色 sè, 鬥 dòu, 得 dé (Analects 16.7)",
+     "line": "Confucius says the gentleman guards against lust in youth, quarrelsomeness in his prime and covetousness in old age.",
+     "remedy": {
+      "practice": null,
+      "n": "Guarding each season",
+      "how": "Know which pull belongs to your stage of life and stand guard against it, as Confucius describes."
+     },
+     "ally": "a life lived in season (our reading)",
+     "src": {
+      "t": "Confucius, Analects, tr. James Legge (Project Gutenberg)",
+      "u": "https://www.gutenberg.org/cache/epub/3330/pg3330.txt"
+     }
+    },
+    {
+     "k": "unyielding-self",
+     "n": "The self that will not yield",
+     "native": "克己 kè jǐ, subduing the self (Analects 12.1)",
+     "line": "Self-centredness that puts one's own wants before the right relation to others.",
+     "remedy": {
+      "practice": null,
+      "n": "Returning to ritual propriety",
+      "how": "Confucius tells Yan Yuan that to subdue the self and return to propriety (li) is perfect virtue (ren)."
+     },
+     "ally": "humaneness (ren)",
+     "src": {
+      "t": "Confucius, Analects, tr. James Legge (Project Gutenberg)",
+      "u": "https://www.gutenberg.org/cache/epub/3330/pg3330.txt"
+     }
+    },
+    {
+     "k": "selfish-desire",
+     "n": "Selfish desire",
+     "native": "私欲 sīyù",
+     "line": "Desire pursued without regard for others, which in Neo-Confucian thought keeps a person from heeding their innate moral sense.",
+     "remedy": {
+      "practice": null,
+      "n": "Extending pure knowing",
+      "how": "Wang Yangming taught to extend the pure knowing of one's own mind and act on it at once, since knowing and acting are one."
+     },
+     "ally": "pure knowing in action (liangzhi)",
+     "src": {
+      "t": "Stanford Encyclopedia of Philosophy: Wang Yangming",
+      "u": "https://plato.stanford.edu/entries/wang-yangming/"
+     }
+    }
+   ],
+   "gift": {
+    "item": "the uncarved block",
+    "line": "Unworked wood (pu), the Daodejing's image of simple, whole human nature before desire carves it.",
+    "src": {
+     "t": "Wikipedia: Pu (Taoism)",
+     "u": "https://en.wikipedia.org/wiki/Pu_(Taoism)"
+    }
+   }
+  },
+  "gr": {
+   "adversaries": [
+    {
+     "k": "distress",
+     "n": "Distress",
+     "native": "λύπη lupē",
+     "line": "One of the four Stoic passions: a present thing judged to be bad; the Stoics gave the sage no good feeling in its place.",
+     "remedy": {
+      "practice": "stoic-exercises",
+      "n": "Correcting the judgement",
+      "how": "Epictetus teaches that people are disturbed not by things but by the views they take of them; sort what is in your power from what is not."
+     },
+     "ally": "equanimity (our reading)",
+     "src": {
+      "t": "Epictetus, Enchiridion, tr. T. W. Higginson (Project Gutenberg)",
+      "u": "https://www.gutenberg.org/cache/epub/45109/pg45109.txt"
+     }
+    },
+    {
+     "k": "fear",
+     "n": "Fear",
+     "native": "φόβος phobos",
+     "line": "A coming thing judged to be bad, held as a passion that carries the mind past reason.",
+     "remedy": {
+      "practice": "stoic-exercises",
+      "n": "Caution",
+      "how": "The Stoics set caution (eulabeia), a rational avoidance, against fear, for the wise person is never afraid (Diogenes Laertius, Lives 7)."
+     },
+     "ally": "caution, wise watchfulness (eulabeia)",
+     "src": {
+      "t": "Diogenes Laertius, Lives, Book VII (Fordham Ancient History Sourcebook)",
+      "u": "https://sourcebooks.web.fordham.edu/ancient/diogeneslaertius-book7-stoics.asp"
+     }
+    },
+    {
+     "k": "appetite",
+     "n": "Appetite",
+     "native": "ἐπιθυμία epithumia",
+     "line": "Craving for a coming thing judged to be good.",
+     "remedy": {
+      "practice": "stoic-exercises",
+      "n": "Rational wishing",
+      "how": "Its good counterpart is wishing (boulēsis), a reasoned desire for what is truly good."
+     },
+     "ally": "rational wish (boulēsis)",
+     "src": {
+      "t": "Diogenes Laertius, Lives, Book VII (Fordham Ancient History Sourcebook)",
+      "u": "https://sourcebooks.web.fordham.edu/ancient/diogeneslaertius-book7-stoics.asp"
+     }
+    },
+    {
+     "k": "pleasure",
+     "n": "Pleasure",
+     "native": "ἡδονή hēdonē",
+     "line": "Elation at a present thing judged to be good, when it is in truth indifferent.",
+     "remedy": {
+      "practice": "stoic-exercises",
+      "n": "Joy",
+      "how": "Its good counterpart is joy (chara), a rational elation at what is truly good: virtue and virtuous friends."
+     },
+     "ally": "joy (chara)",
+     "src": {
+      "t": "Diogenes Laertius, Lives, Book VII (Fordham Ancient History Sourcebook)",
+      "u": "https://sourcebooks.web.fordham.edu/ancient/diogeneslaertius-book7-stoics.asp"
+     }
+    },
+    {
+     "k": "unruly-horse",
+     "n": "The unruly horse",
+     "native": "Plato, Phaedrus 253 to 254",
+     "line": "In Plato's image the soul is a charioteer with two horses; one is noble and led by a word, the other crooked and unruly, pulling towards appetite.",
+     "remedy": {
+      "practice": "contemplation-one",
+      "n": "The charioteer's rein",
+      "how": "Reason, the charioteer, reins it back again and again until it is tamed and humbled, and the whole soul follows the beloved in reverence."
+     },
+     "ally": "the tamed horse, pulling with the soul towards beauty (our reading of the Phaedrus)",
+     "src": {
+      "t": "Plato, Phaedrus, tr. Benjamin Jowett (Project Gutenberg)",
+      "u": "https://www.gutenberg.org/cache/epub/1636/pg1636.txt"
+     }
+    }
+   ],
+   "gift": {
+    "item": "the Delphic words 'Know thyself'",
+    "line": "Carved at Apollo's temple at Delphi: the seeker's first task is to look within.",
+    "src": {
+     "t": "Wikipedia: Know thyself",
+     "u": "https://en.wikipedia.org/wiki/Know_thyself"
+    }
+   }
+  },
+  "ch": {
+   "adversaries": [
+    {
+     "k": "wandering-thoughts",
+     "n": "The wandering mind",
+     "native": "λογισμοί logismoi",
+     "line": "Tempting thoughts that come unbidden; Evagrius says we cannot stop them troubling us, only whether they linger and stir the passions (Praktikos 6).",
+     "remedy": {
+      "practice": "hesychasm",
+      "n": "Reading, vigil and prayer",
+      "how": "Reading, vigils and prayer make the wandering mind stable (Praktikos 15); the hesychasts join a short prayer to the breath."
+     },
+     "ally": "stillness (hesychia)",
+     "src": {
+      "t": "Evagrius, Praktikos, tr. Luke Dysinger",
+      "u": "https://www.ldysinger.com/Evagrius/01_Prak/01_Praktikos.htm"
+     }
+    },
+    {
+     "k": "gluttony",
+     "n": "Gluttony",
+     "native": "γαστριμαργία gastrimargia",
+     "line": "First of Evagrius's eight thoughts, the pull of the belly.",
+     "remedy": {
+      "practice": null,
+      "n": "Hunger, toil and solitude",
+      "how": "Burning desire is quenched by hunger, toil and solitude, used at the proper time and in proper measure (Praktikos 15)."
+     },
+     "ally": "sobriety, which defeats Indulgence in Prudentius's Psychomachia",
+     "src": {
+      "t": "Evagrius, Praktikos, tr. Luke Dysinger",
+      "u": "https://www.ldysinger.com/Evagrius/01_Prak/01_Praktikos.htm"
+     }
+    },
+    {
+     "k": "lust",
+     "n": "Lust",
+     "native": "πορνεία porneia",
+     "line": "Second of the eight thoughts, desire that uses others.",
+     "remedy": {
+      "practice": null,
+      "n": "Hunger, toil and solitude",
+      "how": "The same remedy as for gluttony, since both are fires of desire (Praktikos 15); in the Psychomachia it is Chastity who overcomes Lust."
+     },
+     "ally": "chastity, love made whole",
+     "src": {
+      "t": "Wikipedia: Psychomachia",
+      "u": "https://en.wikipedia.org/wiki/Psychomachia"
+     }
+    },
+    {
+     "k": "love-of-money",
+     "n": "Love of money",
+     "native": "φιλαργυρία philargyria",
+     "line": "Third of the eight thoughts, greed for possessions.",
+     "remedy": {
+      "practice": null,
+      "n": "Good works",
+      "how": "In Prudentius's Psychomachia, written around 400, Good Works overcomes Greed; the desert way was to own little and give."
+     },
+     "ally": "generosity",
+     "src": {
+      "t": "Wikipedia: Psychomachia",
+      "u": "https://en.wikipedia.org/wiki/Psychomachia"
+     }
+    },
+    {
+     "k": "anger",
+     "n": "Anger",
+     "native": "ὀργή orgē",
+     "line": "Fifth of the eight thoughts, the churning of indignation.",
+     "remedy": {
+      "practice": null,
+      "n": "Psalmody, patience and mercy",
+      "how": "Churning indignation is calmed by singing the psalms, patient endurance and mercy (Praktikos 15)."
+     },
+     "ally": "patience, which defeats Wrath in the Psychomachia",
+     "src": {
+      "t": "Evagrius, Praktikos, tr. Luke Dysinger",
+      "u": "https://www.ldysinger.com/Evagrius/01_Prak/01_Praktikos.htm"
+     }
+    },
+    {
+     "k": "acedia",
+     "n": "Sadness and listlessness",
+     "native": "λύπη lypē and ἀκηδία akēdia",
+     "line": "The noonday demon: the sun seems to stand still and the cell grows hateful (Praktikos 12). Gregory the Great later folded sadness and acedia into sloth.",
+     "remedy": {
+      "practice": null,
+      "n": "Staying, with tears",
+      "how": "Do not flee the cell; sit and persevere (Praktikos 28). Divide the soul in two with tears, one part encouraging the other with the psalm 'Why are you downcast, my soul?' (Praktikos 27)."
+     },
+     "ally": "the peaceful state and unspeakable joy Evagrius says follow the struggle (Praktikos 12)",
+     "src": {
+      "t": "Evagrius, Praktikos, tr. Luke Dysinger",
+      "u": "https://www.ldysinger.com/Evagrius/01_Prak/01_Praktikos.htm"
+     }
+    },
+    {
+     "k": "vainglory",
+     "n": "Vainglory",
+     "native": "κενοδοξία kenodoxia",
+     "line": "Seventh of the eight thoughts: doing good in order to be seen.",
+     "remedy": {
+      "practice": null,
+      "n": "Goodness in secret",
+      "how": "In Matthew 6 Jesus asks that alms be given so the left hand does not know what the right is doing, and that prayer be made behind a closed door."
+     },
+     "ally": "hidden goodness",
+     "src": {
+      "t": "Matthew 6:1 to 6, King James Version (Bible Gateway)",
+      "u": "https://www.biblegateway.com/passage/?search=Matthew+6%3A1-6&version=KJV"
+     }
+    },
+    {
+     "k": "pride",
+     "n": "Pride",
+     "native": "ὑπερηφανία hyperēphania",
+     "line": "Last of the eight thoughts; Gregory the Great later merged vainglory into it in his list of seven.",
+     "remedy": {
+      "practice": null,
+      "n": "Humility",
+      "how": "In the Psychomachia Humility overthrows Pride; the desert teachers kept their virtues hidden."
+     },
+     "ally": "humility",
+     "src": {
+      "t": "Wikipedia: Logismoi",
+      "u": "https://en.wikipedia.org/wiki/Logismoi"
+     }
+    }
+   ],
+   "gift": {
+    "item": "the prayer rope",
+    "line": "A cord of knots, often 33, for counting the Jesus Prayer; it is said that Anthony tied knots in the sign of the cross that the devil could not undo.",
+    "src": {
+     "t": "Wikipedia: Prayer rope",
+     "u": "https://en.wikipedia.org/wiki/Prayer_rope"
+    }
+   }
+  },
+  "is": {
+   "adversaries": [
+    {
+     "k": "nafs-ammara",
+     "n": "The self that urges to evil",
+     "native": "al-nafs al-ammāra",
+     "line": "The lower self that, in Qur'an 12:53, is ever inclined to evil.",
+     "remedy": {
+      "practice": "dhikr",
+      "n": "The greater struggle (jihad al-nafs)",
+      "how": "Sufis call the struggle with the self the greater jihad: restrain the self from its passions (79:40 to 41), let the self-reproaching soul (75:2) wake, and turn to God in remembrance."
+     },
+     "ally": "the soul at peace (al-nafs al-mutma'inna, Qur'an 89:27), the tradition's own end of the path",
+     "src": {
+      "t": "Wikipedia: Nafs",
+      "u": "https://en.wikipedia.org/wiki/Nafs"
+     }
+    },
+    {
+     "k": "anger",
+     "n": "Anger",
+     "native": "ghaḍab",
+     "line": "Rage that overpowers judgement.",
+     "remedy": {
+      "practice": null,
+      "n": "Restraint and pardon",
+      "how": "The Qur'an praises those who give in plenty and in hardship, control their anger and pardon others (3:134)."
+     },
+     "ally": "forbearance that forgives",
+     "src": {
+      "t": "Qur'an 3:134 (Quran.com)",
+      "u": "https://quran.com/3/134"
+     }
+    },
+    {
+     "k": "whisperer",
+     "n": "The lurking whisperer",
+     "native": "al-waswās al-khannās",
+     "line": "The whisperer of Sura 114, who whispers into hearts and then slinks away.",
+     "remedy": {
+      "practice": "dhikr",
+      "n": "Refuge and remembrance",
+      "how": "Seek refuge in the Lord of humankind (114:1), and remember God, for in the remembrance of God hearts find rest (13:28)."
+     },
+     "ally": "a heart at rest",
+     "src": {
+      "t": "Qur'an, Sura 114 (Quran.com)",
+      "u": "https://quran.com/114"
+     }
+    },
+    {
+     "k": "ruinous-traits",
+     "n": "The ruinous traits",
+     "native": "al-muhlikāt",
+     "line": "Al-Ghazali's Revival of the Religious Sciences gives ten books to what ruins the heart: the two desires, faults of the tongue, rancour and envy, love of the world, of wealth and of status, pride and conceit, and self-delusion.",
+     "remedy": {
+      "practice": null,
+      "n": "The saving traits (al-munjiyāt)",
+      "how": "Its last ten books set against them repentance, patience and gratitude, fear and hope, trust in God, love, sincerity, vigil and self-examination, meditation and the remembrance of death."
+     },
+     "ally": "a polished heart (our reading)",
+     "src": {
+      "t": "Wikipedia: The Revival of the Religious Sciences",
+      "u": "https://en.wikipedia.org/wiki/The_Revival_of_the_Religious_Sciences"
+     }
+    }
+   ],
+   "gift": {
+    "item": "the tasbih (misbaha)",
+    "line": "A string of prayer beads, often 33 or 99, for dhikr: glorifying God after prayer, and for some, counting the 99 names.",
+    "src": {
+     "t": "Wikipedia: Misbaha",
+     "u": "https://en.wikipedia.org/wiki/Misbaha"
+    }
+   }
+  },
+  "in": {
+   "adversaries": [
+    {
+     "k": "twisted-mind",
+     "n": "The twisted mind",
+     "native": "Tadodaho (Haudenosaunee oral tradition)",
+     "line": "As the tradition tells it, the Onondaga leader Tadodaho ruled by fear; his mind was twisted, his hair matted and his body crooked, and he blocked the peace.",
+     "remedy": {
+      "practice": null,
+      "n": "Combing and soothing",
+      "how": "The Peacemaker and Hiawatha soothed him with a ceremony: Hiawatha combed out his hair and the Peacemaker smoothed the crooks of his body with herbs and wampum."
+     },
+     "ally": "the firekeeper of the Great Peace: in the tradition, Tadodaho joined the League and chaired its council",
+     "src": {
+      "t": "Wikipedia: Tadodaho",
+      "u": "https://en.wikipedia.org/wiki/Tadodaho"
+     }
+    },
+    {
+     "k": "grief",
+     "n": "Grief that darkens the mind",
+     "native": "the downcast (Haudenosaunee Condolence ceremony)",
+     "line": "Loss so heavy that a person cannot see or think clearly, as with Hiawatha after his daughters died.",
+     "remedy": {
+      "practice": null,
+      "n": "Condolence",
+      "how": "In the Condolence ceremony the clear-minded console the grieving side; it recalls how the Peacemaker condoled Hiawatha, and opens the council before any other matter."
+     },
+     "ally": "a clear mind, ready to serve again (our reading)",
+     "src": {
+      "t": "Wikipedia: Condolence ceremony",
+      "u": "https://en.wikipedia.org/wiki/Condolence_ceremony"
+     }
+    },
+    {
+     "k": "strong-drink",
+     "n": "Strong drink",
+     "native": "Handsome Lake's Code (Gaihwi:io)",
+     "line": "Drunkenness, which the Seneca prophet Handsome Lake preached against, along with witchcraft and cruelty in the home.",
+     "remedy": {
+      "practice": null,
+      "n": "Refraining",
+      "how": "He stopped drinking after his first vision and told the people to refrain; his Code became a tradition recited each year."
+     },
+     "ally": "a clear life for family and people (our reading)",
+     "src": {
+      "t": "Wikipedia: Handsome Lake",
+      "u": "https://en.wikipedia.org/wiki/Handsome_Lake"
+     }
+    }
+   ],
+   "gift": {
+    "item": "a string of wampum",
+    "line": "Shell beads strung and woven into belts, such as the Hiawatha Belt, to record agreements and to make and renew peace between families and nations.",
+    "src": {
+     "t": "Wikipedia: Wampum",
+     "u": "https://en.wikipedia.org/wiki/Wampum"
+    }
+   }
+  },
+  "si": {
+   "adversaries": [
+    {
+     "k": "kaam",
+     "n": "Lust",
+     "native": "ਕਾਮ kaam",
+     "line": "First of the five thieves that, Guru Amar Das says, dwell in the body and plunder its nectar (Guru Granth Sahib, Ang 600).",
+     "remedy": {
+      "practice": "naam-simran",
+      "n": "The Name, and truthful living",
+      "how": "Remember the Name, which Sikh teaching holds controls the five; set against lust the virtue of sat, truthful and faithful living (our pairing, following common Sikh teaching)."
+     },
+     "ally": "truth lived (sat)",
+     "src": {
+      "t": "Guru Granth Sahib, Ang 600, tr. Sant Singh Khalsa (SriGranth)",
+      "u": "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=600"
+     }
+    },
+    {
+     "k": "krodh",
+     "n": "Anger",
+     "native": "ਕ੍ਰੋਧ krodh",
+     "line": "Wrath, second of the five thieves.",
+     "remedy": {
+      "practice": "naam-simran",
+      "n": "Compassion",
+      "how": "Remember the Name and grow daya, compassion, one of the five Sikh virtues (our pairing)."
+     },
+     "ally": "compassion (daya)",
+     "src": {
+      "t": "Wikipedia: Five Thieves",
+      "u": "https://en.wikipedia.org/wiki/Five_Thieves"
+     }
+    },
+    {
+     "k": "lobh",
+     "n": "Greed",
+     "native": "ਲੋਭ lobh",
+     "line": "Greed, third of the five thieves.",
+     "remedy": {
+      "practice": "naam-simran",
+      "n": "Contentment",
+      "how": "Earn honestly, share, and grow santokh, contentment (our pairing)."
+     },
+     "ally": "contentment (santokh)",
+     "src": {
+      "t": "Wikipedia: Five Thieves",
+      "u": "https://en.wikipedia.org/wiki/Five_Thieves"
+     }
+    },
+    {
+     "k": "moh",
+     "n": "Attachment",
+     "native": "ਮੋਹ moh",
+     "line": "Clinging to things and people, fourth of the five thieves.",
+     "remedy": {
+      "practice": "naam-simran",
+      "n": "Love",
+      "how": "Turn clinging into pyaar, love of the One that holds others freely (our pairing)."
+     },
+     "ally": "love (pyaar)",
+     "src": {
+      "t": "Wikipedia: Five Thieves",
+      "u": "https://en.wikipedia.org/wiki/Five_Thieves"
+     }
+    },
+    {
+     "k": "ahankar",
+     "n": "Ego",
+     "native": "ਅਹੰਕਾਰ ahankar, rooted in haumai",
+     "line": "Pride, fifth of the thieves; Sikh teaching traces all five to haumai, the sense of 'I, me'.",
+     "remedy": {
+      "practice": "naam-simran",
+      "n": "Humility, Name and service",
+      "how": "Haumai is overcome through meditation on the Name, simran and seva, and its opposite is humility (nimrata)."
+     },
+     "ally": "humility (nimrata)",
+     "src": {
+      "t": "Wikipedia: Haumai",
+      "u": "https://en.wikipedia.org/wiki/Haumai"
+     }
+    }
+   ],
+   "gift": {
+    "item": "the kirpan",
+    "line": "The blade every initiated Sikh carries, standing for divine power used only to protect the weak; in the game it is the sword of truth that cuts through the five thieves (our reading).",
+    "src": {
+     "t": "Wikipedia: Kirpan",
+     "u": "https://en.wikipedia.org/wiki/Kirpan"
+    }
+   }
+  },
+  "ba": {
+   "adversaries": [
+    {
+     "k": "self-and-passion",
+     "n": "Self and passion",
+     "native": "the dust of self and passion (Gleanings CLIII)",
+     "line": "The insistent self that clouds the heart, in Bahá'u'lláh's image a dust that hides its beauty.",
+     "remedy": {
+      "practice": null,
+      "n": "Daily reckoning",
+      "how": "The Hidden Words ask the seeker to bring themselves to account each day before they are called to account (Arabic 31)."
+     },
+     "ally": "a heart polished to reflect the light (our reading)",
+     "src": {
+      "t": "Bahá'u'lláh, Gleanings (Project Gutenberg)",
+      "u": "https://gutenberg.org/files/16940/16940-h/16940-h.html"
+     }
+    },
+    {
+     "k": "backbiting",
+     "n": "Backbiting",
+     "native": "backbiting (Gleanings CXXV)",
+     "line": "Speaking ill of others, which Bahá'u'lláh writes quenches the light of the heart and extinguishes the life of the soul (Gleanings CXXV).",
+     "remedy": {
+      "practice": null,
+      "n": "Looking to your own faults",
+      "how": "The Hidden Words ask how one could forget one's own faults and busy oneself with the faults of others (Arabic 26)."
+     },
+     "ally": "a kindly tongue",
+     "src": {
+      "t": "Bahá'u'lláh, The Hidden Words, Arabic 26 (Bahá'í Reference Library)",
+      "u": "https://reference.bahai.org/en/t/b/HW/hw-27.html"
+     }
+    },
+    {
+     "k": "borrowed-certainty",
+     "n": "Borrowed certainty",
+     "native": "the dust of acquired knowledge (Gleanings CXXV)",
+     "line": "Opinions taken over from others that stand between the seeker and the truth.",
+     "remedy": {
+      "practice": null,
+      "n": "The seeker's cleansing",
+      "how": "Bahá'u'lláh asks the true seeker, before all else, to cleanse the heart of the dust of all acquired knowledge and of idle fancies."
+     },
+     "ally": "the seeker's own clear sight",
+     "src": {
+      "t": "Bahá'u'lláh, Gleanings (Project Gutenberg)",
+      "u": "https://gutenberg.org/files/16940/16940-h/16940-h.html"
+     }
+    }
+   ],
+   "gift": {
+    "item": "the ringstone symbol",
+    "line": "Designed by 'Abdu'l-Bahá: three lines for the world of God, the world of revelation and the world of humanity, joined by one stroke, with two stars for Bahá'u'lláh and the Báb.",
+    "src": {
+     "t": "Wikipedia: Bahá'í symbols",
+     "u": "https://en.wikipedia.org/wiki/Bah%C3%A1'%C3%AD_symbols"
+    }
+   }
+  },
+  "fr": {
+   "adversaries": [
+    {
+     "k": "conformity",
+     "n": "Conformity",
+     "native": "Emerson, Self-Reliance (1841)",
+     "line": "Living by the crowd's opinion; Emerson calls imitation suicide and a foolish consistency the hobgoblin of little minds.",
+     "remedy": {
+      "practice": null,
+      "n": "Trust thyself",
+      "how": "Look for truth within rather than in history or institutions, insist on yourself, and act on your own values even when others disapprove."
+     },
+     "ally": "self-reliance",
+     "src": {
+      "t": "Wikipedia: Self-Reliance",
+      "u": "https://en.wikipedia.org/wiki/Self-Reliance"
+     }
+    },
+    {
+     "k": "fear-and-conditioning",
+     "n": "Fear and conditioning",
+     "native": "Jiddu Krishnamurti",
+     "line": "The fears and inherited images that, Krishnamurti taught, protect us but distort what we see.",
+     "remedy": {
+      "practice": null,
+      "n": "Observation without the observer",
+      "how": "Watch the self in action without choosing or distorting, he taught, until the self that watches falls away."
+     },
+     "ally": "freedom from fear (our reading)",
+     "src": {
+      "t": "Wikipedia: Jiddu Krishnamurti",
+      "u": "https://en.wikipedia.org/wiki/Jiddu_Krishnamurti"
+     }
+    }
+   ],
+   "gift": {
+    "item": "a lamp of your own",
+    "line": "Truth, Krishnamurti said in 1929 when he dissolved the order built around him, is a pathless land no religion, sect or guru can lead you to.",
+    "src": {
+     "t": "Wikipedia: Jiddu Krishnamurti",
+     "u": "https://en.wikipedia.org/wiki/Jiddu_Krishnamurti"
+    }
+   }
+  }
+ },
+ "lives": {
+  "imhotep": {
+   "gift": "A builder's patience: make what you do to last, and let it serve the living.",
+   "quality": "wonder"
+  },
+  "ptahhotep": {
+   "gift": "The habit of listening: learn from everyone, even the humblest.",
+   "quality": "insight"
+  },
+  "amenhotep-son-of-hapu": {
+   "gift": "A messenger's care: carry other people's hopes as faithfully as your own.",
+   "quality": "compassion"
+  },
+  "akhenaten": {
+   "gift": "Morning light: see one care shining on every creature and every land.",
+   "quality": "wonder"
+  },
+  "amenemope": {
+   "gift": "The quiet heart: stay cool when others grow heated, and leave the outcome to the divine.",
+   "quality": "stillness"
+  },
+  "hermes-trismegistus": {
+   "gift": "A mirror of mind: remember that you came from light and life.",
+   "quality": "insight"
+  },
+  "moses": {
+   "gift": "Freedom with a law of care: rest one day in seven and protect the stranger.",
+   "quality": "courage"
+  },
+  "elijah": {
+   "gift": "The still small voice: after wind, quake and fire, listen for the quiet.",
+   "quality": "stillness"
+  },
+  "isaiah": {
+   "gift": "A ploughshare: turn what was made for war into a tool for growing food.",
+   "quality": "compassion"
+  },
+  "hillel-the-elder": {
+   "gift": "The whole teaching on one foot: do not do to another what you hate.",
+   "quality": "compassion"
+  },
+  "philo-of-alexandria": {
+   "gift": "An inner reading: look beneath the story for the soul's ascent.",
+   "quality": "insight"
+  },
+  "rabbi-akiva": {
+   "gift": "A late beginning: it is never too late to start learning, and love can last to the last breath.",
+   "quality": "devotion"
+  },
+  "maimonides": {
+   "gift": "The middle path: walk between extremes, and give in a way that lets others stand.",
+   "quality": "insight"
+  },
+  "isaac-luria": {
+   "gift": "A spark to lift: every kind act helps mend the broken world.",
+   "quality": "wonder"
+  },
+  "baal-shem-tov": {
+   "gift": "Joy in plain things: pray in work and at meals, and turn gloom into love.",
+   "quality": "devotion"
+  },
+  "zoroaster": {
+   "gift": "A choice held in the hand: good thought, good word, good deed, chosen freely.",
+   "quality": "courage"
+  },
+  "yajnavalkya": {
+   "gift": "The Self within the beloved: love others for the one Self in them, and fear falls away.",
+   "quality": "insight"
+  },
+  "gargi-vachaknavi": {
+   "gift": "One more question: keep asking until you touch the ground of things.",
+   "quality": "courage"
+  },
+  "patanjali": {
+   "gift": "A still lake: when the mind's waves settle, the seer rests in itself.",
+   "quality": "stillness"
+  },
+  "avvaiyar": {
+   "gift": "Two eyes, letters and numbers: keep learning, and do good now, not later.",
+   "quality": "insight"
+  },
+  "karaikkal-ammaiyar": {
+   "gift": "Love without conditions: let beauty and status go and sing at the dancer's feet.",
+   "quality": "devotion"
+  },
+  "adi-shankara": {
+   "gift": "Discernment: tell the lasting from the passing, and recognise that you are that.",
+   "quality": "insight"
+  },
+  "andal": {
+   "gift": "A dawn song: rise early and go together, asking only to serve.",
+   "quality": "devotion"
+  },
+  "ramanuja": {
+   "gift": "A mantra called from the tower: grace is meant for everyone.",
+   "quality": "compassion"
+  },
+  "akka-mahadevi": {
+   "gift": "Freedom from opinion: love leaves no room for fear of what others think.",
+   "quality": "courage"
+  },
+  "lalla": {
+   "gift": "One light in all: turn inward and you will see it everywhere.",
+   "quality": "insight"
+  },
+  "kabir": {
+   "gift": "A loom and a Name: live simply and look within, beyond caste and empty ritual.",
+   "quality": "insight"
+  },
+  "chaitanya": {
+   "gift": "Humbler than grass: sing the names together and honour everyone you meet.",
+   "quality": "devotion"
+  },
+  "mirabai": {
+   "gift": "Fearless love: dance for the beloved, whatever people say.",
+   "quality": "devotion"
+  },
+  "tukaram": {
+   "gift": "A pilgrim's song: share what you have and walk with ordinary people.",
+   "quality": "devotion"
+  },
+  "ramakrishna": {
+   "gift": "Many paths, one summit: longing for the divine is the key.",
+   "quality": "devotion"
+  },
+  "sarada-devi": {
+   "gift": "Peace of mind: look for faults in yourself, not in others, and no one is a stranger.",
+   "quality": "compassion"
+  },
+  "swami-vivekananda": {
+   "gift": "Strength to serve: each soul is divine, so serve the poor as you would serve God.",
+   "quality": "courage"
+  },
+  "mahatma-gandhi": {
+   "gift": "Truth without violence: change yourself first, and hate no opponent.",
+   "quality": "courage"
+  },
+  "sri-aurobindo": {
+   "gift": "All life as yoga: offer each act, and let it change you through and through.",
+   "quality": "insight"
+  },
+  "ramana-maharshi": {
+   "gift": "Who am I: trace the 'I' to its source and rest there.",
+   "quality": "stillness"
+  },
+  "paramahansa-yogananda": {
+   "gift": "A daily sitting: life is a school for remembering who you are.",
+   "quality": "stillness"
+  },
+  "anandamayi-ma": {
+   "gift": "Whatever comes is for the best: keep some silence every day.",
+   "quality": "devotion"
+  },
+  "nisargadatta-maharaj": {
+   "gift": "I am: hold to that sense until it opens into love.",
+   "quality": "insight"
+  },
+  "neem-karoli-baba": {
+   "gift": "Love everyone, feed everyone, and hold nothing too tightly.",
+   "quality": "compassion"
+  },
+  "mata-amritanandamayi": {
+   "gift": "An embrace: compassion is love that acts.",
+   "quality": "compassion"
+  },
+  "parshvanatha": {
+   "gift": "Four restraints: no harm, no lies, no theft, no possessing.",
+   "quality": "stillness"
+  },
+  "mahavira": {
+   "gift": "Many-sidedness: truth has many sides, so conquer yourself, not others.",
+   "quality": "insight"
+  },
+  "mahapajapati-gotami": {
+   "gift": "An open door: freedom belongs to women as fully as to men.",
+   "quality": "courage"
+  },
+  "siddhartha-gautama-the-buddha": {
+   "gift": "The middle way: neither indulgence nor harshness, and see for yourself.",
+   "quality": "insight"
+  },
+  "nagarjuna": {
+   "gift": "Emptiness held lightly: let go of every fixed view, even this one.",
+   "quality": "insight"
+  },
+  "bodhidharma": {
+   "gift": "A wall to face: look straight at your own nature.",
+   "quality": "stillness"
+  },
+  "huineng": {
+   "gift": "Sudden clarity: awakening is open to anyone, in every activity.",
+   "quality": "insight"
+  },
+  "padmasambhava": {
+   "gift": "Obstacles as allies: what blocks the path can be tamed to guard it.",
+   "quality": "courage"
+  },
+  "yeshe-tsogyal": {
+   "gift": "Inner fire: keep practising through every hardship.",
+   "quality": "devotion"
+  },
+  "milarepa": {
+   "gift": "Now, not later: life is short, so turn past harm into practice.",
+   "quality": "courage"
+  },
+  "machig-labdron": {
+   "gift": "Go where you fear: offer the self, and fear turns into compassion.",
+   "quality": "courage"
+  },
+  "dogen": {
+   "gift": "Just sitting: practice and awakening are one, even at the stove.",
+   "quality": "stillness"
+  },
+  "hakuin-ekaku": {
+   "gift": "Great doubt: doubt deeply and break through, at work as on the cushion.",
+   "quality": "courage"
+  },
+  "shunryu-suzuki": {
+   "gift": "Beginner's mind: many possibilities, and each thing done completely.",
+   "quality": "wonder"
+  },
+  "ajahn-chah": {
+   "gift": "The broken glass: let go a little for a little peace, a lot for a lot.",
+   "quality": "stillness"
+  },
+  "thich-nhat-hanh": {
+   "gift": "Peace in every step: breathe and walk mindfully, for others and for the earth.",
+   "quality": "stillness"
+  },
+  "14th-dalai-lama": {
+   "gift": "Kindness as practice: be kind whenever you can.",
+   "quality": "compassion"
+  },
+  "laozi": {
+   "gift": "Water: soft and yielding, it still wears down stone.",
+   "quality": "stillness"
+  },
+  "confucius": {
+   "gift": "Reciprocity: what you do not want for yourself, do not do to others.",
+   "quality": "compassion"
+  },
+  "zhuangzi": {
+   "gift": "Free and easy wandering: follow the grain of things, like the cook's knife.",
+   "quality": "wonder"
+  },
+  "sun-buer": {
+   "gift": "A refined breath: quiet the mind and return to your original nature.",
+   "quality": "stillness"
+  },
+  "wang-yangming": {
+   "gift": "Knowing is doing: trust your innate sense of the good and act on it now.",
+   "quality": "insight"
+  },
+  "pythagoras": {
+   "gift": "A tuned string: order your day with silence, study, music and an evening review.",
+   "quality": "wonder"
+  },
+  "heraclitus": {
+   "gift": "Wake up: listen to the Logos, the one pattern beneath all change.",
+   "quality": "insight"
+  },
+  "socrates": {
+   "gift": "The examined life: admit what you do not know, and care for the soul first.",
+   "quality": "courage"
+  },
+  "diotima": {
+   "gift": "A ladder of love: climb from one beautiful thing to Beauty itself.",
+   "quality": "wonder"
+  },
+  "plato": {
+   "gift": "The turn from the cave: face the light of the Good.",
+   "quality": "insight"
+  },
+  "diogenes": {
+   "gift": "Freedom by needing little: drop what you do not need and speak frankly.",
+   "quality": "courage"
+  },
+  "apollonius-of-tyana": {
+   "gift": "Silence kept: live simply and purely, and travel to learn.",
+   "quality": "stillness"
+  },
+  "epictetus": {
+   "gift": "Two piles: what is up to you, and what is not.",
+   "quality": "stillness"
+  },
+  "marcus-aurelius": {
+   "gift": "The task in front of you: do it justly and kindly, as if it were your last.",
+   "quality": "courage"
+  },
+  "plotinus": {
+   "gift": "Your own statue: cut away what is not you until the inner light shows.",
+   "quality": "stillness"
+  },
+  "hypatia": {
+   "gift": "Mathematics as a path: let study lift the mind above passion.",
+   "quality": "insight"
+  },
+  "virgin-mary": {
+   "gift": "A yes kept in the heart: ponder quietly and stay beside those you love.",
+   "quality": "devotion"
+  },
+  "john-the-baptist": {
+   "gift": "A second coat: turn around, and give to whoever has none.",
+   "quality": "courage"
+  },
+  "jesus-of-nazareth": {
+   "gift": "Love without counting: love even the enemy, forgive, and serve the least.",
+   "quality": "compassion"
+  },
+  "peter": {
+   "gift": "Getting up again: failure can be where trust begins.",
+   "quality": "courage"
+  },
+  "andrew": {
+   "gift": "An introduction: bring someone to the source, then step back.",
+   "quality": "compassion"
+  },
+  "james-son-of-zebedee": {
+   "gift": "Thunder turned faithful: fire becomes steadiness.",
+   "quality": "courage"
+  },
+  "john-the-apostle": {
+   "gift": "Abide: rest in love and let it flow on to others.",
+   "quality": "devotion"
+  },
+  "thomas": {
+   "gift": "Honest doubt: ask to see, then give yourself wholly.",
+   "quality": "courage"
+  },
+  "mary-magdalene": {
+   "gift": "Stay when others flee: keep watch, then tell what you have seen.",
+   "quality": "devotion"
+  },
+  "mark-the-evangelist": {
+   "gift": "Straight away: follow now, and become servant of all.",
+   "quality": "courage"
+  },
+  "paul-of-tarsus": {
+   "gift": "Faith, hope and love: and love is the greatest, with no one left outside.",
+   "quality": "devotion"
+  },
+  "clement-of-alexandria": {
+   "gift": "Cheerful self-mastery: use life's gifts gracefully, without fear.",
+   "quality": "insight"
+  },
+  "origen": {
+   "gift": "A hidden sense: read slowly for what lies beneath the words.",
+   "quality": "insight"
+  },
+  "anthony-the-great": {
+   "gift": "The inner desert: face your thoughts alone until the struggle turns to peace.",
+   "quality": "stillness"
+  },
+  "amma-syncletica": {
+   "gift": "Solitude of the heart: keep your virtues hidden, as treasure is kept.",
+   "quality": "stillness"
+  },
+  "pachomius": {
+   "gift": "A shared rule: carry one another in work, meals and prayer.",
+   "quality": "compassion"
+  },
+  "macarius-of-egypt": {
+   "gift": "Free of praise and blame: learn from the tombs, which answer neither.",
+   "quality": "stillness"
+  },
+  "macrina-the-younger": {
+   "gift": "Equal at the table: turn a household into a community, and meet death unafraid.",
+   "quality": "compassion"
+  },
+  "evagrius-ponticus": {
+   "gift": "A map of thoughts: name the eight, and they lose their grip.",
+   "quality": "insight"
+  },
+  "augustine-of-hippo": {
+   "gift": "A restless heart: order your loves, and let it come to rest in God.",
+   "quality": "devotion"
+  },
+  "brigid-of-kildare": {
+   "gift": "An open door: give to whoever comes.",
+   "quality": "compassion"
+  },
+  "benedict-of-nursia": {
+   "gift": "The ear of the heart: listen, balance work and prayer, and begin again each day.",
+   "quality": "stillness"
+  },
+  "symeon-the-new-theologian": {
+   "gift": "First-hand faith: seek the living experience of God, not hearsay.",
+   "quality": "devotion"
+  },
+  "hildegard-of-bingen": {
+   "gift": "Greenness: live in tune with the green world, and sing.",
+   "quality": "wonder"
+  },
+  "francis-of-assisi": {
+   "gift": "Joy in poverty: own nothing, fear nothing, and greet every creature as kin.",
+   "quality": "compassion"
+  },
+  "clare-of-assisi": {
+   "gift": "A mirror: gaze on what you love, and become it.",
+   "quality": "devotion"
+  },
+  "hadewijch": {
+   "gift": "Faithful in absence: keep loving when the sweetness goes.",
+   "quality": "devotion"
+  },
+  "mechthild-of-magdeburg": {
+   "gift": "Longing as prayer: speak plainly to the divine, and to the powerful.",
+   "quality": "courage"
+  },
+  "thomas-aquinas": {
+   "gift": "Faith and reason together: grace perfects nature, and humility bows before mystery.",
+   "quality": "insight"
+  },
+  "meister-eckhart": {
+   "gift": "Without why: let go, even of your ideas of God.",
+   "quality": "stillness"
+  },
+  "gregory-palamas": {
+   "gift": "Mind into heart: join the prayer to the breath and stay still in the light.",
+   "quality": "stillness"
+  },
+  "julian-of-norwich": {
+   "gift": "All shall be well: you are held, so do not live in dread.",
+   "quality": "devotion"
+  },
+  "catherine-of-siena": {
+   "gift": "The cell of self-knowledge: know yourself in God, then act for peace.",
+   "quality": "courage"
+  },
+  "juan-diego": {
+   "gift": "Being seen: however small you feel, you are noticed.",
+   "quality": "devotion"
+  },
+  "ignatius-of-loyola": {
+   "gift": "Discernment: notice what brings consolation, and choose freely.",
+   "quality": "insight"
+  },
+  "teresa-of-avila": {
+   "gift": "Friendship as prayer: find God among the pots and pans.",
+   "quality": "devotion"
+  },
+  "john-of-the-cross": {
+   "gift": "A dark night: an unknown way leads to what you do not yet know.",
+   "quality": "devotion"
+  },
+  "jakob-bohme": {
+   "gift": "A vision at the workbench: read the divine in every living thing.",
+   "quality": "wonder"
+  },
+  "martin-de-porres": {
+   "gift": "Hands that serve: rank does not matter, care does.",
+   "quality": "compassion"
+  },
+  "rose-of-lima": {
+   "gift": "A hidden, full life: serve the poor from one small room.",
+   "quality": "devotion"
+  },
+  "george-fox": {
+   "gift": "That of God in everyone: wait in silence, then speak plainly.",
+   "quality": "stillness"
+  },
+  "kateri-tekakwitha": {
+   "gift": "Steady faith: an undivided life, kept under pressure.",
+   "quality": "devotion"
+  },
+  "kimpa-vita": {
+   "gift": "Reunion: faith should help a broken land become one again.",
+   "quality": "courage"
+  },
+  "emanuel-swedenborg": {
+   "gift": "Useful love: heaven begins now, as a life of service.",
+   "quality": "compassion"
+  },
+  "seraphim-of-sarov": {
+   "gift": "A peaceful spirit: gain it, and many around you find peace.",
+   "quality": "stillness"
+  },
+  "therese-of-lisieux": {
+   "gift": "The little way: small things done with great love.",
+   "quality": "devotion"
+  },
+  "edith-stein": {
+   "gift": "Empathy: truly enter another's experience, whatever it costs.",
+   "quality": "compassion"
+  },
+  "simone-weil": {
+   "gift": "Attention: at its height, it becomes prayer.",
+   "quality": "insight"
+  },
+  "mother-teresa": {
+   "gift": "The one in front of you: a bed, a name, and dignity.",
+   "quality": "compassion"
+  },
+  "thomas-merton": {
+   "gift": "The true self: a silence that opens you to everyone.",
+   "quality": "stillness"
+  },
+  "muhammad": {
+   "gift": "A trust: remember the One, give to the poor, and be gentle with the weak.",
+   "quality": "devotion"
+  },
+  "rabia-al-adawiyya": {
+   "gift": "Love for its own sake: not from fear of fire nor hope of reward.",
+   "quality": "devotion"
+  },
+  "dhul-nun-al-misri": {
+   "gift": "The humble heart: grow quiet enough to hear the One in all things.",
+   "quality": "stillness"
+  },
+  "bayazid-bastami": {
+   "gift": "Shedding the skin: let the separate self fall away like a snake's old skin.",
+   "quality": "insight"
+  },
+  "mansur-al-hallaj": {
+   "gift": "Love to the end: pray even for those who harm you.",
+   "quality": "courage"
+  },
+  "al-ghazali": {
+   "gift": "Tasted knowledge: purify the heart so outward acts flow from inner truth.",
+   "quality": "insight"
+  },
+  "moinuddin-chishti": {
+   "gift": "River, sun and earth: be generous, warm and hospitable.",
+   "quality": "compassion"
+  },
+  "ibn-arabi": {
+   "gift": "A heart open to every form: follow love wherever its caravans turn.",
+   "quality": "wonder"
+  },
+  "shams-tabrizi": {
+   "gift": "A true companion: someone who mirrors you back to yourself.",
+   "quality": "courage"
+  },
+  "rumi": {
+   "gift": "A house for guests: welcome every feeling, and let love lead.",
+   "quality": "devotion"
+  },
+  "hafez": {
+   "gift": "Joy over show: laugh at hypocrisy and trust grace.",
+   "quality": "wonder"
+  },
+  "bulleh-shah": {
+   "gift": "Beyond labels: look within, where no division holds.",
+   "quality": "courage"
+  },
+  "amadou-bamba": {
+   "gift": "Work as prayer: meet injustice with patience and learning, not weapons.",
+   "quality": "courage"
+  },
+  "topiltzin-quetzalcoatl": {
+   "gift": "Flowers, not blood: offer beauty instead of lives, as the chronicles tell.",
+   "quality": "compassion"
+  },
+  "deganawida": {
+   "gift": "The Tree of Peace: bury weapons and reason together with a good mind.",
+   "quality": "courage"
+  },
+  "nezahualcoyotl": {
+   "gift": "Song while it lasts: even jade cracks, so love friendship and beauty now.",
+   "quality": "wonder"
+  },
+  "handsome-lake": {
+   "gift": "A clear home: give up drink, keep the family together, and give thanks through the year.",
+   "quality": "courage"
+  },
+  "sitting-bull": {
+   "gift": "Giving for the people: generosity and courage, and faith with the land.",
+   "quality": "courage"
+  },
+  "wovoka": {
+   "gift": "The circle dance: hurt no one, and live in peace with everyone.",
+   "quality": "compassion"
+  },
+  "black-elk": {
+   "gift": "The centre is where you stand: walk the good red road.",
+   "quality": "wonder"
+  },
+  "maria-sabina": {
+   "gift": "A sacred trust: sing through the night for others, never for show.",
+   "quality": "devotion"
+  },
+  "pablo-amaringo": {
+   "gift": "Painting the forest: learn to see its life, and protect it.",
+   "quality": "wonder"
+  },
+  "davi-kopenawa": {
+   "gift": "Keeping the forest: dream, share with your kin, and stand against greed.",
+   "quality": "courage"
+  },
+  "guru-nanak": {
+   "gift": "Remember, work, share: one table where everyone sits side by side.",
+   "quality": "devotion"
+  },
+  "guru-arjan": {
+   "gift": "A sweet will: accept what comes, sing, and welcome every creed.",
+   "quality": "devotion"
+  },
+  "bahaullah": {
+   "gift": "One country: the earth is one, and humankind its citizens.",
+   "quality": "compassion"
+  },
+  "tahirih": {
+   "gift": "Truth spoken openly: the freeing of women cannot be stopped.",
+   "quality": "courage"
+  },
+  "bab": {
+   "gift": "A prepared heart: purity, courtesy, and a faith renewed in every age.",
+   "quality": "devotion"
+  },
+  "ralph-waldo-emerson": {
+   "gift": "Self-trust: listen to the voice within, which is the same in all.",
+   "quality": "courage"
+  },
+  "jiddu-krishnamurti": {
+   "gift": "Your own light: follow no one, and watch without judging.",
+   "quality": "insight"
+  },
+  "eduard-tomas": {
+   "gift": "Patient attention: test every path in your own practice.",
+   "quality": "stillness"
+  },
+  "mila-tomasova": {
+   "gift": "Unity already here: let the separate self fall away, quietly.",
+   "quality": "stillness"
+  },
+  "enheduanna": {
+   "gift": "A voice for grief: bring what is too full for you to the sacred, and sing it.",
+   "quality": "devotion"
+  },
+  "abraham": {
+   "gift": "A traveller's trust: set out when you are called, and keep your tent open to strangers.",
+   "quality": "courage"
+  },
+  "ali-ibn-abi-talib": {
+   "gift": "Mercy in strength: when you could strike, put down the sword.",
+   "quality": "courage"
+  },
+  "fatima-al-zahra": {
+   "gift": "The neighbour first: pray for those beside you before you pray for yourself.",
+   "quality": "compassion"
+  },
+  "attar-of-nishapur": {
+   "gift": "The thirtieth bird: keep going through the valleys, and you may find what you sought in yourself.",
+   "quality": "insight"
+  },
+  "suhrawardi": {
+   "gift": "A lamp turned inward: look for the light that lets you see.",
+   "quality": "insight"
+  },
+  "basava": {
+   "gift": "A temple that walks: let your own life, at work and at home, be the place of worship.",
+   "quality": "devotion"
+  },
+  "jnaneshwar": {
+   "gift": "A prayer for everyone: ask for the good of all beings before your own.",
+   "quality": "compassion"
+  },
+  "lalon-fakir": {
+   "gift": "A song without caste: look for the one within every body, and ask no one what they were born as.",
+   "quality": "devotion"
+  },
+  "kumarajiva": {
+   "gift": "A faithful bridge: carry what is true into words others can understand.",
+   "quality": "insight"
+  },
+  "honen": {
+   "gift": "Come as you are: one sincere call is enough to be received.",
+   "quality": "devotion"
+  },
+  "ikkyu": {
+   "gift": "A crow's cry: let any ordinary moment wake you up.",
+   "quality": "stillness"
+  },
+  "ryokan": {
+   "gift": "The moon at the window: keep what no thief can take.",
+   "quality": "stillness"
+  },
+  "sunan-kalijaga": {
+   "gift": "A shadow play: speak what is true in the language your listeners already love.",
+   "quality": "compassion"
+  },
+  "marguerite-porete": {
+   "gift": "Nothing held back: let love take even the wish to be good.",
+   "quality": "devotion"
+  },
+  "isaiah-shembe": {
+   "gift": "A mountain to climb together: keep one day and one place holy each year.",
+   "quality": "devotion"
+  },
+  "simon-kimbangu": {
+   "gift": "Faith that waits: keep to what is true, even through long years held captive.",
+   "quality": "courage"
+  },
+  "parmenides": {
+   "gift": "One road: follow a true thought all the way, even where the senses disagree.",
+   "quality": "insight"
+  },
+  "empedocles": {
+   "gift": "Love and Strife: notice what joins and what divides, and choose to join.",
+   "quality": "wonder"
+  },
+  "sor-juana-ines-de-la-cruz": {
+   "gift": "A finite mind: study with joy, and know how much you do not know.",
+   "quality": "wonder"
+  }
+ }
+}

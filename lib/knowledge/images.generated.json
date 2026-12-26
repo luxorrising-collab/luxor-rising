@@ -1,0 +1,3757 @@
+{
+ "generated": "2026-12-24",
+ "lives": {
+  "imhotep": {
+   "article": "Imhotep",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Imhotep%2C_donated_by_Padisu_MET_DP164134_%28cropped%29.jpg/500px-Imhotep%2C_donated_by_Padisu_MET_DP164134_%28cropped%29.jpg",
+   "w": 480,
+   "h": 689,
+   "page": "https://commons.wikimedia.org/wiki/File:Imhotep,_donated_by_Padisu_MET_DP164134_(cropped).jpg",
+   "artist": "Unknown author",
+   "licence": "CC0"
+  },
+  "ptahhotep": {
+   "article": "Ptahhotep",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Statuevizir095.jpg/500px-Statuevizir095.jpg",
+   "w": 480,
+   "h": 320,
+   "page": "https://commons.wikimedia.org/wiki/File:Statuevizir095.jpg",
+   "artist": "Kurohito",
+   "licence": "CC BY-SA 3.0"
+  },
+  "amenhotep-son-of-hapu": {
+   "article": "Amenhotep, son of Hapu",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Luxor_Museum_Statue_Amenophis_Sohn_des_Hapu_04.jpg/500px-Luxor_Museum_Statue_Amenophis_Sohn_des_Hapu_04.jpg",
+   "w": 480,
+   "h": 710,
+   "page": "https://commons.wikimedia.org/wiki/File:Luxor_Museum_Statue_Amenophis_Sohn_des_Hapu_04.jpg",
+   "artist": "Olaf Tausch",
+   "licence": "CC BY 3.0"
+  },
+  "akhenaten": {
+   "article": "Akhenaten",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/GD-EG-Caire-Mus%C3%A9e061.JPG/500px-GD-EG-Caire-Mus%C3%A9e061.JPG",
+   "w": 480,
+   "h": 640,
+   "page": "https://commons.wikimedia.org/wiki/File:GD-EG-Caire-Mus%C3%A9e061.JPG",
+   "artist": "Unknown author",
+   "licence": "CC BY-SA 2.5"
+  },
+  "amenemope": {
+   "article": "Instruction of Amenemope",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Hieratic_Ostracon_with_the_beginning_of_%22The_Wisdom_of_Amenemope%22_MET_LC-26_3_165_EGDP027774.jpg/500px-Hieratic_Ostracon_with_the_beginning_of_%22The_Wisdom_of_Amenemope%22_MET_LC-26_3_165_EGDP027774.jpg",
+   "w": 480,
+   "h": 320,
+   "page": "https://commons.wikimedia.org/wiki/File:Hieratic_Ostracon_with_the_beginning_of_%22The_Wisdom_of_Amenemope%22_MET_LC-26_3_165_EGDP027774.jpg",
+   "artist": "Unknown author",
+   "licence": "CC0"
+  },
+  "hermes-trismegistus": {
+   "article": "Hermes Trismegistus",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Hermes_Trismegistus_Sienna_Cathedral_Mosaic.jpg/500px-Hermes_Trismegistus_Sienna_Cathedral_Mosaic.jpg",
+   "w": 480,
+   "h": 478,
+   "page": "https://commons.wikimedia.org/wiki/File:Hermes_Trismegistus_Sienna_Cathedral_Mosaic.jpg",
+   "artist": "Giovanni di Stefano",
+   "licence": "Public domain"
+  },
+  "moses": {
+   "article": "Moses",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Rembrandt_Harmensz._van_Rijn_079.jpg/500px-Rembrandt_Harmensz._van_Rijn_079.jpg",
+   "w": 480,
+   "h": 631,
+   "page": "https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz._van_Rijn_079.jpg",
+   "artist": "Rembrandt",
+   "licence": "Public domain"
+  },
+  "elijah": {
+   "article": "Elijah",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Giovanni_Girolamo_Savoldo%2C_Elijah_Fed_by_the_Raven%2C_c._1510%2C_NGA_46134.jpg/500px-Giovanni_Girolamo_Savoldo%2C_Elijah_Fed_by_the_Raven%2C_c._1510%2C_NGA_46134.jpg",
+   "w": 480,
+   "h": 597,
+   "page": "https://commons.wikimedia.org/wiki/File:Giovanni_Girolamo_Savoldo,_Elijah_Fed_by_the_Raven,_c._1510,_NGA_46134.jpg",
+   "artist": "Giovanni Girolamo Savoldo",
+   "licence": "CC0"
+  },
+  "isaiah": {
+   "article": "Isaiah",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Jesaja_%28Michelangelo%29.jpg/500px-Jesaja_%28Michelangelo%29.jpg",
+   "w": 480,
+   "h": 698,
+   "page": "https://commons.wikimedia.org/wiki/File:Jesaja_(Michelangelo).jpg",
+   "artist": "Michelangelo",
+   "licence": "Public domain"
+  },
+  "hillel-the-elder": {
+   "article": "Hillel the Elder",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Hillel22.jpg/500px-Hillel22.jpg",
+   "w": 480,
+   "h": 653,
+   "page": "https://commons.wikimedia.org/wiki/File:Hillel22.jpg",
+   "artist": "Tamar HaYardeni",
+   "licence": "Attribution"
+  },
+  "philo-of-alexandria": {
+   "article": "Philo",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/PhiloThevet.jpg/500px-PhiloThevet.jpg",
+   "w": 480,
+   "h": 582,
+   "page": "https://commons.wikimedia.org/wiki/File:PhiloThevet.jpg",
+   "artist": "André Thévet",
+   "licence": "Public domain"
+  },
+  "rabbi-akiva": {
+   "article": "Rabbi Akiva",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/0/05/Akiva.png",
+   "w": 432,
+   "h": 646,
+   "page": "https://commons.wikimedia.org/wiki/File:Akiva.png",
+   "artist": "Unknown authorUnknown author",
+   "licence": "Public domain"
+  },
+  "maimonides": {
+   "article": "Maimonides",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Portrait_of_Moses_Maimonides_in_Thesaurus_antiquitatum_sacrarum.tif/lossy-page1-500px-Portrait_of_Moses_Maimonides_in_Thesaurus_antiquitatum_sacrarum.tif.jpg",
+   "w": 480,
+   "h": 272,
+   "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Moses_Maimonides_in_Thesaurus_antiquitatum_sacrarum.tif",
+   "artist": "Blaisio Ugolino",
+   "licence": "Public domain"
+  },
+  "isaac-luria": {
+   "article": "Isaac Luria",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/%D7%A8%D7%91%D7%99_%D7%9E%D7%A9%D7%94.JPG/500px-%D7%A8%D7%91%D7%99_%D7%9E%D7%A9%D7%94.JPG",
+   "w": 480,
+   "h": 640,
+   "page": "https://commons.wikimedia.org/wiki/File:%D7%A8%D7%91%D7%99_%D7%9E%D7%A9%D7%94.JPG",
+   "artist": "Louski1",
+   "licence": "CC BY-SA 3.0"
+  },
+  "baal-shem-tov": {
+   "article": "Baal Shem Tov"
+  },
+  "zoroaster": {
+   "article": "Zoroaster",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Yazd%2C_Templo_del_Fuego_%282000%29_02_%28cropped%29.jpg",
+   "w": 479,
+   "h": 716,
+   "page": "https://commons.wikimedia.org/wiki/File:Yazd,_Templo_del_Fuego_(2000)_02_(cropped).jpg",
+   "artist": "LBM1948",
+   "licence": "CC BY-SA 4.0"
+  },
+  "yajnavalkya": {
+   "article": "Yajnavalkya",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Yajnavalkya_and_Janaka.jpg/500px-Yajnavalkya_and_Janaka.jpg",
+   "w": 480,
+   "h": 360,
+   "page": "https://commons.wikimedia.org/wiki/File:Yajnavalkya_and_Janaka.jpg",
+   "artist": "எஸ். பி. கிருஷ்ணமூர்த்தி",
+   "licence": "CC BY-SA 3.0"
+  },
+  "gargi-vachaknavi": {
+   "article": "Gārgī Vāchaknavī",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Gargi_Vachaknavi.jpg/500px-Gargi_Vachaknavi.jpg",
+   "w": 480,
+   "h": 270,
+   "page": "https://commons.wikimedia.org/wiki/File:Gargi_Vachaknavi.jpg",
+   "artist": "Sntshkumar750",
+   "licence": "CC BY-SA 4.0"
+  },
+  "patanjali": {
+   "article": "Patanjali"
+  },
+  "avvaiyar": {
+   "article": "Avvaiyar"
+  },
+  "karaikkal-ammaiyar": {
+   "article": "Karaikkal Ammaiyar",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/MET_DT7391.jpg/500px-MET_DT7391.jpg",
+   "w": 480,
+   "h": 600,
+   "page": "https://commons.wikimedia.org/wiki/File:MET_DT7391.jpg",
+   "artist": "Unknown author",
+   "licence": "CC0"
+  },
+  "adi-shankara": {
+   "article": "Adi Shankara",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Raja_Ravi_Varma_-_Sankaracharya.jpg/500px-Raja_Ravi_Varma_-_Sankaracharya.jpg",
+   "w": 480,
+   "h": 677,
+   "page": "https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma_-_Sankaracharya.jpg",
+   "artist": "Raja Ravi Varma",
+   "licence": "Public domain"
+  },
+  "andal": {
+   "article": "Andal",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Andal-painting.jpg",
+   "w": 299,
+   "h": 403,
+   "page": "https://commons.wikimedia.org/wiki/File:Andal-painting.jpg",
+   "artist": "https://www.ramanuja.org/sv/alvars/andal/tiruppavai.html",
+   "licence": "Public domain"
+  },
+  "ramanuja": {
+   "article": "Ramanuja",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Shri_Ramanujar_pics_2.jpg/500px-Shri_Ramanujar_pics_2.jpg",
+   "w": 480,
+   "h": 577,
+   "page": "https://commons.wikimedia.org/wiki/File:Shri_Ramanujar_pics_2.jpg",
+   "artist": "Todayindian",
+   "licence": "CC BY-SA 3.0"
+  },
+  "akka-mahadevi": {
+   "article": "Akka Mahadevi",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/4/48/%E0%B2%85%E0%B2%95%E0%B3%8D%E0%B2%95_%E0%B2%AE%E0%B2%B9%E0%B2%BE%E0%B2%A6%E0%B3%87%E0%B2%B5%E0%B2%BF.jpg",
+   "w": 255,
+   "h": 311,
+   "page": "https://commons.wikimedia.org/wiki/File:%E0%B2%85%E0%B2%95%E0%B3%8D%E0%B2%95_%E0%B2%AE%E0%B2%B9%E0%B2%BE%E0%B2%A6%E0%B3%87%E0%B2%B5%E0%B2%BF.jpg",
+   "artist": "Kannadiga",
+   "licence": "CC BY-SA 4.0"
+  },
+  "lalla": {
+   "article": "Lalleshwari"
+  },
+  "kabir": {
+   "article": "Kabir",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Kabir004.jpg",
+   "w": 402,
+   "h": 600,
+   "page": "https://commons.wikimedia.org/wiki/File:Kabir004.jpg",
+   "artist": "Unknown authorUnknown author",
+   "licence": "Public domain"
+  },
+  "chaitanya": {
+   "article": "Chaitanya Mahaprabhu",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Chaitanya_dances_with_followers.jpg/500px-Chaitanya_dances_with_followers.jpg",
+   "w": 480,
+   "h": 426,
+   "page": "https://commons.wikimedia.org/wiki/File:Chaitanya_dances_with_followers.jpg",
+   "artist": "Unknown authorUnknown author",
+   "licence": "Public domain"
+  },
+  "mirabai": {
+   "article": "Mirabai",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Kangra_painting_of_Mirabai%2C_the_female_Bhakti_saint.jpg/500px-Kangra_painting_of_Mirabai%2C_the_female_Bhakti_saint.jpg",
+   "w": 480,
+   "h": 656,
+   "page": "https://commons.wikimedia.org/wiki/File:Kangra_painting_of_Mirabai,_the_female_Bhakti_saint.jpg",
+   "artist": "Unknown authorUnknown author",
+   "licence": "Public domain"
+  },
+  "tukaram": {
+   "article": "Tukaram",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Tukaram_by_Raja_Ravi_Varma.jpg",
+   "w": 448,
+   "h": 640,
+   "page": "https://commons.wikimedia.org/wiki/File:Tukaram_by_Raja_Ravi_Varma.jpg",
+   "artist": "Anant Shivaji Desai, Ravi Varma Press",
+   "licence": "Public domain"
+  },
+  "ramakrishna": {
+   "article": "Ramakrishna",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Ramakrishna.jpg/500px-Ramakrishna.jpg",
+   "w": 480,
+   "h": 600,
+   "page": "https://commons.wikimedia.org/wiki/File:Ramakrishna.jpg",
+   "artist": "Abinash Chandra Dna",
+   "licence": "Public domain"
+  },
+  "sarada-devi": {
+   "article": "Sarada Devi",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Sri_Ma_Sarada_Devi.jpg/500px-Sri_Ma_Sarada_Devi.jpg",
+   "w": 480,
+   "h": 638,
+   "page": "https://commons.wikimedia.org/wiki/File:Sri_Ma_Sarada_Devi.jpg",
+   "artist": "RKM ARCHIVES",
+   "licence": "CC BY-SA 2.5"
+  },
+  "swami-vivekananda": {
+   "article": "Swami Vivekananda",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Swami_Vivekananda-1893-09-signed.jpg/500px-Swami_Vivekananda-1893-09-signed.jpg",
+   "w": 480,
+   "h": 659,
+   "page": "https://commons.wikimedia.org/wiki/File:Swami_Vivekananda-1893-09-signed.jpg",
+   "artist": "The original uploader was Dziewa at English Wikipedia.",
+   "licence": "Public domain"
+  },
+  "mahatma-gandhi": {
+   "article": "Mahatma Gandhi",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Mahatma-Gandhi%2C_studio%2C_1931.jpg/500px-Mahatma-Gandhi%2C_studio%2C_1931.jpg",
+   "w": 480,
+   "h": 599,
+   "page": "https://commons.wikimedia.org/wiki/File:Mahatma-Gandhi,_studio,_1931.jpg",
+   "artist": "Elliott &amp; Fry",
+   "licence": "Public domain"
+  },
+  "sri-aurobindo": {
+   "article": "Sri Aurobindo",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Sri_aurobindo.jpg/500px-Sri_aurobindo.jpg",
+   "w": 480,
+   "h": 640,
+   "page": "https://commons.wikimedia.org/wiki/File:Sri_aurobindo.jpg",
+   "artist": "Rudolf 1922",
+   "licence": "Public domain"
+  },
+  "ramana-maharshi": {
+   "article": "Ramana Maharshi",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Sri_Ramana_Maharshi_-_Portrait_-_G._G_Welling_-_1948.jpg/500px-Sri_Ramana_Maharshi_-_Portrait_-_G._G_Welling_-_1948.jpg",
+   "w": 480,
+   "h": 710,
+   "page": "https://commons.wikimedia.org/wiki/File:Sri_Ramana_Maharshi_-_Portrait_-_G._G_Welling_-_1948.jpg",
+   "artist": "G. G. Welling",
+   "licence": "Public domain"
+  },
+  "paramahansa-yogananda": {
+   "article": "Paramahansa Yogananda",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Paramahansa_Yogananda_Standard_Pose.jpg",
+   "w": 478,
+   "h": 640,
+   "page": "https://commons.wikimedia.org/wiki/File:Paramahansa_Yogananda_Standard_Pose.jpg",
+   "artist": "Unknown authorUnknown author",
+   "licence": "Public domain"
+  },
+  "anandamayi-ma": {
+   "article": "Anandamayi Ma",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Sri_Anandamayi_Ma.jpg/500px-Sri_Anandamayi_Ma.jpg",
+   "w": 480,
+   "h": 724,
+   "page": "https://commons.wikimedia.org/wiki/File:Sri_Anandamayi_Ma.jpg",
+   "artist": "Anonymous follower",
+   "licence": "Public domain"
+  },
+  "nisargadatta-maharaj": {
+   "article": "Nisargadatta Maharaj",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Nisargadatta_Maharaj.jpg/500px-Nisargadatta_Maharaj.jpg",
+   "w": 480,
+   "h": 598,
+   "page": "https://commons.wikimedia.org/wiki/File:Nisargadatta_Maharaj.jpg",
+   "artist": "Shree Nisargadatta Adhyatma Kendra",
+   "licence": "Attribution"
+  },
+  "neem-karoli-baba": {
+   "article": "Neem Karoli Baba",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/6/66/Neemkaroli_14.jpg",
+   "w": 453,
+   "h": 640,
+   "page": "https://commons.wikimedia.org/wiki/File:Neemkaroli_14.jpg",
+   "artist": "Prabhard",
+   "licence": "Public domain"
+  },
+  "mata-amritanandamayi": {
+   "article": "Mata Amritanandamayi",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/M%C4%81t%C4%81_Amrit%C4%81nandamay%C4%AB_Dev%C4%AB.jpg/500px-M%C4%81t%C4%81_Amrit%C4%81nandamay%C4%AB_Dev%C4%AB.jpg",
+   "w": 480,
+   "h": 320,
+   "page": "https://commons.wikimedia.org/wiki/File:M%C4%81t%C4%81_Amrit%C4%81nandamay%C4%AB_Dev%C4%AB.jpg",
+   "artist": "Unknown author",
+   "licence": "CC BY-SA 4.0"
+  },
+  "parshvanatha": {
+   "article": "Pārśvanātha",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Jirawala_Parshwanath.png/500px-Jirawala_Parshwanath.png",
+   "w": 480,
+   "h": 551,
+   "page": "https://commons.wikimedia.org/wiki/File:Jirawala_Parshwanath.png",
+   "artist": "Fawks3107",
+   "licence": "CC0"
+  },
+  "mahavira": {
+   "article": "Mahavira",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Mahavir.jpg/500px-Mahavir.jpg",
+   "w": 480,
+   "h": 727,
+   "page": "https://commons.wikimedia.org/wiki/File:Mahavir.jpg",
+   "artist": "Dayodaya",
+   "licence": "CC BY-SA 3.0"
+  },
+  "mahapajapati-gotami": {
+   "article": "Mahāprajāpatī Gautamī",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Prince_Siddhartha_with_his_maternal_aunt_Queen_Mahaprajapati_Gotami.JPG/500px-Prince_Siddhartha_with_his_maternal_aunt_Queen_Mahaprajapati_Gotami.JPG",
+   "w": 480,
+   "h": 710,
+   "page": "https://commons.wikimedia.org/wiki/File:Prince_Siddhartha_with_his_maternal_aunt_Queen_Mahaprajapati_Gotami.JPG",
+   "artist": "Painting by Maligawage Sarlis. Photo by MediaJet, 2009",
+   "licence": "Public domain"
+  },
+  "siddhartha-gautama-the-buddha": {
+   "article": "The Buddha",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Buddha_in_Sarnath_Museum_%28Dhammajak_Mutra%29.jpg/500px-Buddha_in_Sarnath_Museum_%28Dhammajak_Mutra%29.jpg",
+   "w": 480,
+   "h": 615,
+   "page": "https://commons.wikimedia.org/wiki/File:Buddha_in_Sarnath_Museum_(Dhammajak_Mutra).jpg",
+   "artist": "พระมหาเทวประภาส วชิรญาณเมธี (ผู้ถ่าย-ปล่อยสัญญาอนุญาตภาพให้นำไปใช้ได้เพื่อการศึกษาโดยอยู่ภา่ยใต้ cc-by-sa-3.0) ผู้สร้างส",
+   "licence": "CC BY-SA 3.0"
+  },
+  "nagarjuna": {
+   "article": "Nagarjuna",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Nagarjuna_with_84_mahasiddha_cropped.jpg/500px-Nagarjuna_with_84_mahasiddha_cropped.jpg",
+   "w": 480,
+   "h": 600,
+   "page": "https://commons.wikimedia.org/wiki/File:Nagarjuna_with_84_mahasiddha_cropped.jpg",
+   "artist": "Unknown | Recovered from Himalayan Art Resources",
+   "licence": "Public domain"
+  },
+  "bodhidharma": {
+   "article": "Bodhidharma",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/BodhidharmaYoshitoshi1887.jpg/500px-BodhidharmaYoshitoshi1887.jpg",
+   "w": 480,
+   "h": 692,
+   "page": "https://commons.wikimedia.org/wiki/File:BodhidharmaYoshitoshi1887.jpg",
+   "artist": "Yoshitoshi",
+   "licence": "Public domain"
+  },
+  "huineng": {
+   "article": "Huineng",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/1/14/Huineng.jpg",
+   "w": 233,
+   "h": 321,
+   "page": "https://commons.wikimedia.org/wiki/File:Huineng.jpg",
+   "artist": "Unknown author",
+   "licence": "Public domain"
+  },
+  "padmasambhava": {
+   "article": "Padmasambhava",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Guru_Rinpoche_in_mist_2.jpg/500px-Guru_Rinpoche_in_mist_2.jpg",
+   "w": 480,
+   "h": 360,
+   "page": "https://commons.wikimedia.org/wiki/File:Guru_Rinpoche_in_mist_2.jpg",
+   "artist": "John Hill",
+   "licence": "CC BY-SA 3.0"
+  },
+  "yeshe-tsogyal": {
+   "article": "Yeshe Tsogyal",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Yeshe_Tsogyal_detail.jpg/500px-Yeshe_Tsogyal_detail.jpg",
+   "w": 480,
+   "h": 270,
+   "page": "https://commons.wikimedia.org/wiki/File:Yeshe_Tsogyal_detail.jpg",
+   "artist": "Ignutius",
+   "licence": "CC BY-SA 4.0"
+  },
+  "milarepa": {
+   "article": "Milarepa",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Bhutanese_painted_thanka_of_Milarepa_%281052-1135%29%2C_Late_19th-early_20th_Century%2C_Dhodeydrag_Gonpa%2C_Thimphu%2C_Bhutan.jpg/500px-Bhutanese_painted_thanka_of_Milarepa_%281052-1135%29%2C_Late_19th-early_20th_Century%2C_Dhodeydrag_Gonpa%2C_Thimphu%2C_Bhutan.jpg",
+   "w": 480,
+   "h": 692,
+   "page": "https://commons.wikimedia.org/wiki/File:Bhutanese_painted_thanka_of_Milarepa_(1052-1135),_Late_19th-early_20th_Century,_Dhodeydrag_Gonpa,_Thimphu,_Bhutan.jpg",
+   "artist": "Unknown authorUnknown author",
+   "licence": "Public domain"
+  },
+  "machig-labdron": {
+   "article": "Machig Labdrön",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Machig_Labdron%2C_the_Tibetan_Yogini_-_Google_Art_Project.jpg/500px-Machig_Labdron%2C_the_Tibetan_Yogini_-_Google_Art_Project.jpg",
+   "w": 480,
+   "h": 701,
+   "page": "https://commons.wikimedia.org/wiki/File:Machig_Labdron,_the_Tibetan_Yogini_-_Google_Art_Project.jpg",
+   "artist": "Unknown authorUnknown author",
+   "licence": "Public domain"
+  },
+  "dogen": {
+   "article": "Dōgen",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Soto-Zen-Master-Dogen-Zenji-Portrait.png/500px-Soto-Zen-Master-Dogen-Zenji-Portrait.png",
+   "w": 480,
+   "h": 1032,
+   "page": "https://commons.wikimedia.org/wiki/File:Soto-Zen-Master-Dogen-Zenji-Portrait.png",
+   "artist": "Unknown authorUnknown author",
+   "licence": "Public domain"
+  },
+  "hakuin-ekaku": {
+   "article": "Hakuin Ekaku",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Zen-Master-Hakuin-Ekaku-Self-Portrait-1767.png/500px-Zen-Master-Hakuin-Ekaku-Self-Portrait-1767.png",
+   "w": 480,
+   "h": 778,
+   "page": "https://commons.wikimedia.org/wiki/File:Zen-Master-Hakuin-Ekaku-Self-Portrait-1767.png",
+   "artist": "Hakuin Ekaku (self-portrait)",
+   "licence": "Public domain"
+  },
+  "shunryu-suzuki": {
+   "article": "Shunryū Suzuki",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Shunryu_Suzuki_at_Zen_Mountain_Center_%28cropped%29.png/500px-Shunryu_Suzuki_at_Zen_Mountain_Center_%28cropped%29.png",
+   "w": 480,
+   "h": 640,
+   "page": "https://commons.wikimedia.org/wiki/File:Shunryu_Suzuki_at_Zen_Mountain_Center_(cropped).png",
+   "artist": "Tim Buckley, Lynn Good, or Robert Boni",
+   "licence": "Public domain"
+  },
+  "ajahn-chah": {
+   "article": "Ajahn Chah",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Statue_of_Luang_Poh_Chah_Subhaddo%2C_Thai_Human_Imagery_Museum_%282%29.jpg/500px-Statue_of_Luang_Poh_Chah_Subhaddo%2C_Thai_Human_Imagery_Museum_%282%29.jpg",
+   "w": 480,
+   "h": 640,
+   "page": "https://commons.wikimedia.org/wiki/File:Statue_of_Luang_Poh_Chah_Subhaddo,_Thai_Human_Imagery_Museum_(2).jpg",
+   "artist": "Xiengyod~commonswiki",
+   "licence": "CC BY-SA 4.0"
+  },
+  "thich-nhat-hanh": {
+   "article": "Thích Nhất Hạnh",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Thich_Nhat_Hanh_12_%28cropped%29.jpg/500px-Thich_Nhat_Hanh_12_%28cropped%29.jpg",
+   "w": 480,
+   "h": 551,
+   "page": "https://commons.wikimedia.org/wiki/File:Thich_Nhat_Hanh_12_(cropped).jpg",
+   "artist": "Duc (pixiduc) from Paris, France.",
+   "licence": "CC BY-SA 2.0"
+  },
+  "14th-dalai-lama": {
+   "article": "14th Dalai Lama",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Tenzin_Gyatso_-_Trento_2013_01.JPG/500px-Tenzin_Gyatso_-_Trento_2013_01.JPG",
+   "w": 480,
+   "h": 671,
+   "page": "https://commons.wikimedia.org/wiki/File:Tenzin_Gyatso_-_Trento_2013_01.JPG",
+   "artist": "Niccolò Caranti",
+   "licence": "CC BY-SA 3.0"
+  },
+  "laozi": {
+   "article": "Laozi",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Laozi_%28Chinese_characters%29.svg/500px-Laozi_%28Chinese_characters%29.svg.png",
+   "w": 480,
+   "h": 590,
+   "page": "https://commons.wikimedia.org/wiki/File:Laozi_(Chinese_characters).svg",
+   "artist": "White whirlwind",
+   "licence": "Public domain"
+  },
+  "confucius": {
+   "article": "Confucius",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Confucius%2C_fresco_from_a_Western_Han_tomb_of_Dongping_County%2C_Shandong_province%2C_China_%28cropped%29.jpg",
+   "w": 345,
+   "h": 322,
+   "page": "https://commons.wikimedia.org/wiki/File:Confucius,_fresco_from_a_Western_Han_tomb_of_Dongping_County,_Shandong_province,_China_(cropped).jpg",
+   "artist": "Anonymous Chinese painter of the Western Han period",
+   "licence": "Public domain"
+  },
+  "zhuangzi": {
+   "article": "Zhuang Zhou",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/%E7%8E%84%E9%96%80%E5%8D%81%E5%AD%90%E5%9C%96_%E8%8E%8A%E5%AD%90.jpg/500px-%E7%8E%84%E9%96%80%E5%8D%81%E5%AD%90%E5%9C%96_%E8%8E%8A%E5%AD%90.jpg",
+   "w": 480,
+   "h": 691,
+   "page": "https://commons.wikimedia.org/wiki/File:%E7%8E%84%E9%96%80%E5%8D%81%E5%AD%90%E5%9C%96_%E8%8E%8A%E5%AD%90.jpg",
+   "artist": "Hua Zili (華祖立)",
+   "licence": "Public domain"
+  },
+  "sun-buer": {
+   "article": "Sun Bu'er",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/8/83/Changchun-Temple-Master-and-disciples-painting-0316_%28%E5%AD%99%E4%B8%8D%E4%BA%8C%29.jpg",
+   "w": 284,
+   "h": 436,
+   "page": "https://commons.wikimedia.org/wiki/File:Changchun-Temple-Master-and-disciples-painting-0316_(%E5%AD%99%E4%B8%8D%E4%BA%8C).jpg",
+   "artist": "Photo taken by User:Vmenkov. Painter's name is not known to the photographer. Although there is a fair amount of signage",
+   "licence": "Public domain"
+  },
+  "wang-yangming": {
+   "article": "Wang Yangming",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/%E7%8E%8B%E5%AE%88%E4%BB%81.jpg/500px-%E7%8E%8B%E5%AE%88%E4%BB%81.jpg",
+   "w": 480,
+   "h": 575,
+   "page": "https://commons.wikimedia.org/wiki/File:%E7%8E%8B%E5%AE%88%E4%BB%81.jpg",
+   "artist": "Shen Junhui (沈俊繪)",
+   "licence": "Public domain"
+  },
+  "pythagoras": {
+   "article": "Pythagoras",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Pythagoras_in_the_Roman_Forum%2C_Colosseum.jpg/500px-Pythagoras_in_the_Roman_Forum%2C_Colosseum.jpg",
+   "w": 480,
+   "h": 694,
+   "page": "https://commons.wikimedia.org/wiki/File:Pythagoras_in_the_Roman_Forum,_Colosseum.jpg",
+   "artist": "Unknown authorUnknown author",
+   "licence": "Public domain"
+  },
+  "heraclitus": {
+   "article": "Heraclitus",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Heraclitus_b_4_compressed.jpg/500px-Heraclitus_b_4_compressed.jpg",
+   "w": 480,
+   "h": 602,
+   "page": "https://commons.wikimedia.org/wiki/File:Heraclitus_b_4_compressed.jpg",
+   "artist": "RoyFokker",
+   "licence": "CC BY-SA 4.0"
+  },
+  "socrates": {
+   "article": "Socrates",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Socrates_Louvre.jpg/500px-Socrates_Louvre.jpg",
+   "w": 480,
+   "h": 640,
+   "page": "https://commons.wikimedia.org/wiki/File:Socrates_Louvre.jpg",
+   "artist": "Copy of Lysippos (?)",
+   "licence": "Public domain"
+  },
+  "diotima": {
+   "article": "Diotima of Mantinea",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Simmler-Deotyma.jpg/500px-Simmler-Deotyma.jpg",
+   "w": 480,
+   "h": 723,
+   "page": "https://commons.wikimedia.org/wiki/File:Simmler-Deotyma.jpg",
+   "artist": "Józef Simmler",
+   "licence": "Public domain"
+  },
+  "plato": {
+   "article": "Plato",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Plato_Silanion_Musei_Capitolini_MC1377.png/500px-Plato_Silanion_Musei_Capitolini_MC1377.png",
+   "w": 480,
+   "h": 720,
+   "page": "https://commons.wikimedia.org/wiki/File:Plato_Silanion_Musei_Capitolini_MC1377.png",
+   "artist": "Marie-Lan Nguyen",
+   "licence": "Public domain"
+  },
+  "diogenes": {
+   "article": "Diogenes",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Diogenes_Mosaic_R%C3%B6misch-Germanisches_Museum.jpg/500px-Diogenes_Mosaic_R%C3%B6misch-Germanisches_Museum.jpg",
+   "w": 480,
+   "h": 516,
+   "page": "https://commons.wikimedia.org/wiki/File:Diogenes_Mosaic_R%C3%B6misch-Germanisches_Museum.jpg",
+   "artist": "Unknown authorUnknown author",
+   "licence": "Public domain"
+  },
+  "apollonius-of-tyana": {
+   "article": "Apollonius of Tyana",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Philosopher%2C_probably_Apollonius_of_Tyana%2C_marble%2C_ca_200_AD%2C_from_Gortys%2C_AMH%2C_145418.jpg/500px-Philosopher%2C_probably_Apollonius_of_Tyana%2C_marble%2C_ca_200_AD%2C_from_Gortys%2C_AMH%2C_145418.jpg",
+   "w": 480,
+   "h": 720,
+   "page": "https://commons.wikimedia.org/wiki/File:Philosopher,_probably_Apollonius_of_Tyana,_marble,_ca_200_AD,_from_Gortys,_AMH,_145418.jpg",
+   "artist": "Zde",
+   "licence": "CC BY-SA 4.0"
+  },
+  "epictetus": {
+   "article": "Epictetus",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Epicteti_Enchiridion_Latinis_versibus_adumbratum_%28Oxford_1715%29_frontispiece_%28cropped%29.jpg/500px-Epicteti_Enchiridion_Latinis_versibus_adumbratum_%28Oxford_1715%29_frontispiece_%28cropped%29.jpg",
+   "w": 480,
+   "h": 705,
+   "page": "https://commons.wikimedia.org/wiki/File:Epicteti_Enchiridion_Latinis_versibus_adumbratum_(Oxford_1715)_frontispiece_(cropped).jpg",
+   "artist": "William Sonmans / Michael Burghers",
+   "licence": "Public domain"
+  },
+  "marcus-aurelius": {
+   "article": "Marcus Aurelius",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/MSR-ra-61-b-1-DM.jpg/500px-MSR-ra-61-b-1-DM.jpg",
+   "w": 480,
+   "h": 640,
+   "page": "https://commons.wikimedia.org/wiki/File:MSR-ra-61-b-1-DM.jpg",
+   "artist": "Daniel Martin",
+   "licence": "CC BY-SA 4.0"
+  },
+  "plotinus": {
+   "article": "Plotinus",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Plotinos.jpg/500px-Plotinos.jpg",
+   "w": 480,
+   "h": 574,
+   "page": "https://commons.wikimedia.org/wiki/File:Plotinos.jpg",
+   "artist": "AnonymousUnknown author",
+   "licence": "Public domain"
+  },
+  "hypatia": {
+   "article": "Hypatia"
+  },
+  "virgin-mary": {
+   "article": "Mary, mother of Jesus",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Madonna_Advocata.png/500px-Madonna_Advocata.png",
+   "w": 480,
+   "h": 803,
+   "page": "https://commons.wikimedia.org/wiki/File:Madonna_Advocata.png",
+   "artist": "Asia",
+   "licence": "CC BY-SA 4.0"
+  },
+  "john-the-baptist": {
+   "article": "John the Baptist",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Saint_John_the_Baptist_in_the_Wilderness_LACMA_47.8.29.jpg/500px-Saint_John_the_Baptist_in_the_Wilderness_LACMA_47.8.29.jpg",
+   "w": 480,
+   "h": 797,
+   "page": "https://commons.wikimedia.org/wiki/File:Saint_John_the_Baptist_in_the_Wilderness_LACMA_47.8.29.jpg",
+   "artist": "José Leonardo (Spain, 1601-before 1653)",
+   "licence": "Public domain"
+  },
+  "jesus-of-nazareth": {
+   "article": "Jesus",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Spas_vsederzhitel_sinay_%28cropped1%29.jpg/500px-Spas_vsederzhitel_sinay_%28cropped1%29.jpg",
+   "w": 480,
+   "h": 933,
+   "page": "https://commons.wikimedia.org/wiki/File:Spas_vsederzhitel_sinay_(cropped1).jpg",
+   "artist": "Unknown artistUnknown artist",
+   "licence": "Public domain"
+  },
+  "peter": {
+   "article": "Saint Peter",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/St._Peter_%28portrayed_as_a_Roman_consul%29.jpg/500px-St._Peter_%28portrayed_as_a_Roman_consul%29.jpg",
+   "w": 480,
+   "h": 829,
+   "page": "https://commons.wikimedia.org/wiki/File:St._Peter_(portrayed_as_a_Roman_consul).jpg",
+   "artist": "Unknown authorUnknown author",
+   "licence": "Public domain"
+  },
+  "andrew": {
+   "article": "Andrew the Apostle",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Rubens_apostel_andreas_grt.jpg/500px-Rubens_apostel_andreas_grt.jpg",
+   "w": 480,
+   "h": 627,
+   "page": "https://commons.wikimedia.org/wiki/File:Rubens_apostel_andreas_grt.jpg",
+   "artist": "Peter Paul Rubens",
+   "licence": "Public domain"
+  },
+  "james-son-of-zebedee": {
+   "article": "James the Great",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Peter_Paul_Rubens_-_St_James_the_Apostle_-_WGA20192.jpg/500px-Peter_Paul_Rubens_-_St_James_the_Apostle_-_WGA20192.jpg",
+   "w": 480,
+   "h": 630,
+   "page": "https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_-_St_James_the_Apostle_-_WGA20192.jpg",
+   "artist": "Peter Paul Rubens",
+   "licence": "Public domain"
+  },
+  "john-the-apostle": {
+   "article": "John the Apostle",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Rubens_apostel_johannes_grt.jpg/500px-Rubens_apostel_johannes_grt.jpg",
+   "w": 480,
+   "h": 641,
+   "page": "https://commons.wikimedia.org/wiki/File:Rubens_apostel_johannes_grt.jpg",
+   "artist": "Peter Paul Rubens",
+   "licence": "Public domain"
+  },
+  "thomas": {
+   "article": "Thomas the Apostle",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Thomas_the_Apostle._Detail_of_the_mosaic_in_the_Basilica_of_San_Vitale._Ravena%2C_Italy.jpg/500px-Thomas_the_Apostle._Detail_of_the_mosaic_in_the_Basilica_of_San_Vitale._Ravena%2C_Italy.jpg",
+   "w": 480,
+   "h": 425,
+   "page": "https://commons.wikimedia.org/wiki/File:Thomas_the_Apostle._Detail_of_the_mosaic_in_the_Basilica_of_San_Vitale._Ravena,_Italy.jpg",
+   "artist": "Richard Mortel",
+   "licence": "CC BY 2.0"
+  },
+  "mary-magdalene": {
+   "article": "Mary Magdalene",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/TINTORETTO_-_Magdalena_penitente_%28Musei_Capitolini%2C_Roma%2C_1598-1602%29_-_copia.jpg/500px-TINTORETTO_-_Magdalena_penitente_%28Musei_Capitolini%2C_Roma%2C_1598-1602%29_-_copia.jpg",
+   "w": 480,
+   "h": 593,
+   "page": "https://commons.wikimedia.org/wiki/File:TINTORETTO_-_Magdalena_penitente_(Musei_Capitolini,_Roma,_1598-1602)_-_copia.jpg",
+   "artist": "Domenico Tintoretto",
+   "licence": "Public domain"
+  },
+  "mark-the-evangelist": {
+   "article": "Mark the Evangelist",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Codexaureus_21.jpg/500px-Codexaureus_21.jpg",
+   "w": 480,
+   "h": 672,
+   "page": "https://commons.wikimedia.org/wiki/File:Codexaureus_21.jpg",
+   "artist": "Scriptorium of the Lorsch Abbey (Hofschule Karls des Großen), Germany",
+   "licence": "Public domain"
+  },
+  "paul-of-tarsus": {
+   "article": "Paul the Apostle",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Fresco_of_Saint_Paul_at_Ephesus.jpg/500px-Fresco_of_Saint_Paul_at_Ephesus.jpg",
+   "w": 480,
+   "h": 569,
+   "page": "https://commons.wikimedia.org/wiki/File:Fresco_of_Saint_Paul_at_Ephesus.jpg",
+   "artist": "Unknown authorUnknown author",
+   "licence": "Public domain"
+  },
+  "clement-of-alexandria": {
+   "article": "Clement of Alexandria",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Clement_alexandrin.jpg/500px-Clement_alexandrin.jpg",
+   "w": 480,
+   "h": 586,
+   "page": "https://commons.wikimedia.org/wiki/File:Clement_alexandrin.jpg",
+   "artist": "André Thévet",
+   "licence": "Public domain"
+  },
+  "origen": {
+   "article": "Origen",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Origen3.jpg",
+   "w": 220,
+   "h": 343,
+   "page": "https://commons.wikimedia.org/wiki/File:Origen3.jpg",
+   "artist": "Unknown author",
+   "licence": "Public domain"
+  },
+  "anthony-the-great": {
+   "article": "Anthony the Great",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Saint_Anthony_%28Damaskinos%29.png/500px-Saint_Anthony_%28Damaskinos%29.png",
+   "w": 480,
+   "h": 616,
+   "page": "https://commons.wikimedia.org/wiki/File:Saint_Anthony_(Damaskinos).png",
+   "artist": "Michael Damaskinos",
+   "licence": "Public domain"
+  },
+  "amma-syncletica": {
+   "article": "Syncletica of Alexandria",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Righteous_Syncletica_of_Alexandria_%28Menologion_of_Basil_II%29.jpg/500px-Righteous_Syncletica_of_Alexandria_%28Menologion_of_Basil_II%29.jpg",
+   "w": 480,
+   "h": 327,
+   "page": "https://commons.wikimedia.org/wiki/File:Righteous_Syncletica_of_Alexandria_(Menologion_of_Basil_II).jpg",
+   "artist": "Authors of Menologion of Basil II (circa 985 AC, Constantinople), Byzantine manuscript illuminators[1]: Pantoleon with G",
+   "licence": "Public domain"
+  },
+  "pachomius": {
+   "article": "Pachomius the Great",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/3/39/StPakhom.jpg",
+   "w": 273,
+   "h": 400,
+   "page": "https://commons.wikimedia.org/wiki/File:StPakhom.jpg",
+   "artist": "Unknown author",
+   "licence": "Public domain"
+  },
+  "macarius-of-egypt": {
+   "article": "Macarius of Egypt",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Saint_Macarius_the_Egyptian.jpg",
+   "w": 151,
+   "h": 203,
+   "page": "https://commons.wikimedia.org/wiki/File:Saint_Macarius_the_Egyptian.jpg",
+   "artist": "Unknown (reedited by uploader)",
+   "licence": "Public domain"
+  },
+  "macrina-the-younger": {
+   "article": "Macrina the Younger",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/2/27/Macrina_the_Younger.jpg",
+   "w": 320,
+   "h": 768,
+   "page": "https://commons.wikimedia.org/wiki/File:Macrina_the_Younger.jpg",
+   "artist": "AnonymousUnknown author",
+   "licence": "Public domain"
+  },
+  "evagrius-ponticus": {
+   "article": "Evagrius Ponticus",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/9/94/Evagrius.jpg",
+   "w": 281,
+   "h": 400,
+   "page": "https://commons.wikimedia.org/wiki/File:Evagrius.jpg",
+   "artist": "Davidfmurphy at English Wikipedia",
+   "licence": "Public domain"
+  },
+  "augustine-of-hippo": {
+   "article": "Augustine of Hippo",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Saint_Augustine_by_Philippe_de_Champaigne.jpg/500px-Saint_Augustine_by_Philippe_de_Champaigne.jpg",
+   "w": 480,
+   "h": 612,
+   "page": "https://commons.wikimedia.org/wiki/File:Saint_Augustine_by_Philippe_de_Champaigne.jpg",
+   "artist": "Philippe de Champaigne",
+   "licence": "Public domain"
+  },
+  "brigid-of-kildare": {
+   "article": "Brigid of Kildare",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Cong_St._Mary_of_the_Rosary_Window_St._Brigid_Detail_St._Brigid_holding_her_Lamp_II_2019_09_04.jpg/500px-Cong_St._Mary_of_the_Rosary_Window_St._Brigid_Detail_St._Brigid_holding_her_Lamp_II_2019_09_04.jpg",
+   "w": 480,
+   "h": 697,
+   "page": "https://commons.wikimedia.org/wiki/File:Cong_St._Mary_of_the_Rosary_Window_St._Brigid_Detail_St._Brigid_holding_her_Lamp_II_2019_09_04.jpg",
+   "artist": "Andreas F. Borchert",
+   "licence": "CC BY-SA 4.0"
+  },
+  "benedict-of-nursia": {
+   "article": "Benedict of Nursia",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Memling%2C_Trittico_di_Benedetto_Portinari%2C_San_Benedetto.jpg/500px-Memling%2C_Trittico_di_Benedetto_Portinari%2C_San_Benedetto.jpg",
+   "w": 480,
+   "h": 671,
+   "page": "https://commons.wikimedia.org/wiki/File:Memling,_Trittico_di_Benedetto_Portinari,_San_Benedetto.jpg",
+   "artist": "Hans Memling",
+   "licence": "Public domain"
+  },
+  "symeon-the-new-theologian": {
+   "article": "Symeon the New Theologian",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Symeon_the_New_Theologian.jpg",
+   "w": 365,
+   "h": 600,
+   "page": "https://commons.wikimedia.org/wiki/File:Symeon_the_New_Theologian.jpg",
+   "artist": "Unknown authorUnknown author",
+   "licence": "Public domain"
+  },
+  "hildegard-of-bingen": {
+   "article": "Hildegard of Bingen",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Hildegard_von_Bingen.jpg/500px-Hildegard_von_Bingen.jpg",
+   "w": 480,
+   "h": 702,
+   "page": "https://commons.wikimedia.org/wiki/File:Hildegard_von_Bingen.jpg",
+   "artist": "Unknown authorUnknown author",
+   "licence": "Public domain"
+  },
+  "francis-of-assisi": {
+   "article": "Francis of Assisi",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/StFrancis_part.jpg/500px-StFrancis_part.jpg",
+   "w": 480,
+   "h": 669,
+   "page": "https://commons.wikimedia.org/wiki/File:StFrancis_part.jpg",
+   "artist": "Parzi",
+   "licence": "Public domain"
+  },
+  "clare-of-assisi": {
+   "article": "Clare of Assisi",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/SDamiano-Clara.jpg/500px-SDamiano-Clara.jpg",
+   "w": 480,
+   "h": 419,
+   "page": "https://commons.wikimedia.org/wiki/File:SDamiano-Clara.jpg",
+   "artist": "Gunnar Bach Pedersen",
+   "licence": "Public domain"
+  },
+  "hadewijch": {
+   "article": "Hadewijch",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Hadewijch_gedicht1_HsGent_f49r.jpg/500px-Hadewijch_gedicht1_HsGent_f49r.jpg",
+   "w": 480,
+   "h": 695,
+   "page": "https://commons.wikimedia.org/wiki/File:Hadewijch_gedicht1_HsGent_f49r.jpg",
+   "artist": "Hadewijch (afschrift)",
+   "licence": "Public domain"
+  },
+  "mechthild-of-magdeburg": {
+   "article": "Mechthild of Magdeburg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Merazhofen_Pfarrkirche_Chorgest%C3%BChl_links_Mechthild.jpg/500px-Merazhofen_Pfarrkirche_Chorgest%C3%BChl_links_Mechthild.jpg",
+   "w": 480,
+   "h": 672,
+   "page": "https://commons.wikimedia.org/wiki/File:Merazhofen_Pfarrkirche_Chorgest%C3%BChl_links_Mechthild.jpg",
+   "artist": "Photo: Andreas Praefcke",
+   "licence": "CC BY 3.0"
+  },
+  "thomas-aquinas": {
+   "article": "Thomas Aquinas",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/St-thomas-aquinasFXD.jpg/500px-St-thomas-aquinasFXD.jpg",
+   "w": 480,
+   "h": 719,
+   "page": "https://commons.wikimedia.org/wiki/File:St-thomas-aquinasFXD.jpg",
+   "artist": "Carlo Crivelli",
+   "licence": "Public domain"
+  },
+  "meister-eckhart": {
+   "article": "Meister Eckhart",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Meister_Eckhart_base_copie.jpg/500px-Meister_Eckhart_base_copie.jpg",
+   "w": 480,
+   "h": 647,
+   "page": "https://commons.wikimedia.org/wiki/File:Meister_Eckhart_base_copie.jpg",
+   "artist": "Andrea di Bonaiuto",
+   "licence": "CC BY-SA 4.0"
+  },
+  "gregory-palamas": {
+   "article": "Gregory Palamas",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/%D0%93%D1%80%D0%B8%D0%B3%D0%BE%D1%80%D0%B8%D0%B9_%D0%9F%D0%B0%D0%BB%D0%B0%D0%BC%D0%B0_14%D0%B2.jpg/500px-%D0%93%D1%80%D0%B8%D0%B3%D0%BE%D1%80%D0%B8%D0%B9_%D0%9F%D0%B0%D0%BB%D0%B0%D0%BC%D0%B0_14%D0%B2.jpg",
+   "w": 480,
+   "h": 630,
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%93%D1%80%D0%B8%D0%B3%D0%BE%D1%80%D0%B8%D0%B9_%D0%9F%D0%B0%D0%BB%D0%B0%D0%BC%D0%B0_14%D0%B2.jpg",
+   "artist": "Unknown",
+   "licence": "Public domain"
+  },
+  "julian-of-norwich": {
+   "article": "Julian of Norwich",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Statue_of_Dame_Julian_crop.jpg/500px-Statue_of_Dame_Julian_crop.jpg",
+   "w": 480,
+   "h": 501,
+   "page": "https://commons.wikimedia.org/wiki/File:Statue_of_Dame_Julian_crop.jpg",
+   "artist": "User:Poliphilo",
+   "licence": "CC0"
+  },
+  "catherine-of-siena": {
+   "article": "Catherine of Siena",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Giovanni_Battista_Tiepolo_096.jpg/500px-Giovanni_Battista_Tiepolo_096.jpg",
+   "w": 480,
+   "h": 614,
+   "page": "https://commons.wikimedia.org/wiki/File:Giovanni_Battista_Tiepolo_096.jpg",
+   "artist": "Giovanni Battista Tiepolo",
+   "licence": "Public domain"
+  },
+  "juan-diego": {
+   "article": "Juan Diego",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/b/bc/MIguel_Cabrera_-_Fiel_retrato_do_vener%C3%A1vel_Juan_Diego.jpg",
+   "w": 434,
+   "h": 661,
+   "page": "https://commons.wikimedia.org/wiki/File:MIguel_Cabrera_-_Fiel_retrato_do_vener%C3%A1vel_Juan_Diego.jpg",
+   "artist": "Miguel Cabrera",
+   "licence": "Public domain"
+  },
+  "ignatius-of-loyola": {
+   "article": "Ignatius of Loyola",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Ignatius_Loyola.jpg",
+   "w": 249,
+   "h": 300,
+   "page": "https://commons.wikimedia.org/wiki/File:Ignatius_Loyola.jpg",
+   "artist": "AnonymousUnknown author",
+   "licence": "Public domain"
+  },
+  "teresa-of-avila": {
+   "article": "Teresa of Ávila",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Santa_Teresa_de_Jes%C3%BAs_%28Museo_del_Prado%29.jpg/500px-Santa_Teresa_de_Jes%C3%BAs_%28Museo_del_Prado%29.jpg",
+   "w": 480,
+   "h": 643,
+   "page": "https://commons.wikimedia.org/wiki/File:Santa_Teresa_de_Jes%C3%BAs_(Museo_del_Prado).jpg",
+   "artist": "Eduardo Balaca",
+   "licence": "Public domain"
+  },
+  "john-of-the-cross": {
+   "article": "John of the Cross",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Zurbar%C3%A1n_%28atribuido%29-John_of_the_Cross-1656.jpg/500px-Zurbar%C3%A1n_%28atribuido%29-John_of_the_Cross-1656.jpg",
+   "w": 480,
+   "h": 612,
+   "page": "https://commons.wikimedia.org/wiki/File:Zurbar%C3%A1n_(atribuido)-John_of_the_Cross-1656.jpg",
+   "artist": "Unknown authorUnknown author",
+   "licence": "Public domain"
+  },
+  "jakob-bohme": {
+   "article": "Jakob Böhme",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Jacob-B%C3%B6hme.jpg/500px-Jacob-B%C3%B6hme.jpg",
+   "w": 480,
+   "h": 515,
+   "page": "https://commons.wikimedia.org/wiki/File:Jacob-B%C3%B6hme.jpg",
+   "artist": "Christoph Gottlob Glymann",
+   "licence": "Public domain"
+  },
+  "martin-de-porres": {
+   "article": "Martin de Porres",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/2/29/San_Martin_de_Porres_huaycan.jpg",
+   "w": 260,
+   "h": 350,
+   "page": "https://commons.wikimedia.org/wiki/File:San_Martin_de_Porres_huaycan.jpg",
+   "artist": "AnonymousUnknown author",
+   "licence": "Public domain"
+  },
+  "rose-of-lima": {
+   "article": "Rose of Lima",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Sta_Rosa_de_Lima_por_Claudio_Coello.jpg/500px-Sta_Rosa_de_Lima_por_Claudio_Coello.jpg",
+   "w": 480,
+   "h": 721,
+   "page": "https://commons.wikimedia.org/wiki/File:Sta_Rosa_de_Lima_por_Claudio_Coello.jpg",
+   "artist": "Claudio Coello",
+   "licence": "Public domain"
+  },
+  "george-fox": {
+   "article": "George Fox",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Fox_by_Lely_2.jpg/500px-Fox_by_Lely_2.jpg",
+   "w": 480,
+   "h": 630,
+   "page": "https://commons.wikimedia.org/wiki/File:Fox_by_Lely_2.jpg",
+   "artist": "attributed to Peter Lely",
+   "licence": "Public domain"
+  },
+  "kateri-tekakwitha": {
+   "article": "Kateri Tekakwitha",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/f/ff/CatherinaeTekakwithaVirginis1690.jpg",
+   "w": 375,
+   "h": 626,
+   "page": "https://commons.wikimedia.org/wiki/File:CatherinaeTekakwithaVirginis1690.jpg",
+   "artist": "Father Claude Chauchetière, S.J.",
+   "licence": "Public domain"
+  },
+  "kimpa-vita": {
+   "article": "Kimpa Vita",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Kimpa_Vita_%C2%B4s_statue_in_Angola.jpg/500px-Kimpa_Vita_%C2%B4s_statue_in_Angola.jpg",
+   "w": 480,
+   "h": 640,
+   "page": "https://commons.wikimedia.org/wiki/File:Kimpa_Vita_%C2%B4s_statue_in_Angola.jpg",
+   "artist": "Somebody040404",
+   "licence": "CC BY-SA 4.0"
+  },
+  "emanuel-swedenborg": {
+   "article": "Emanuel Swedenborg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Emanuel_Swedenborg.PNG/500px-Emanuel_Swedenborg.PNG",
+   "w": 480,
+   "h": 576,
+   "page": "https://commons.wikimedia.org/wiki/File:Emanuel_Swedenborg.PNG",
+   "artist": "Carl Frederik von Breda",
+   "licence": "Public domain"
+  },
+  "seraphim-of-sarov": {
+   "article": "Seraphim of Sarov",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Seraphim_of_Sarov_%28after_1903%2C_priv.coll%29.jpg/500px-Seraphim_of_Sarov_%28after_1903%2C_priv.coll%29.jpg",
+   "w": 480,
+   "h": 579,
+   "page": "https://commons.wikimedia.org/wiki/File:Seraphim_of_Sarov_(after_1903,_priv.coll).jpg",
+   "artist": "Anonymous Russian icon painter (before 1917)Public domain image (according to PD-Russia-expired)",
+   "licence": "Public domain"
+  },
+  "therese-of-lisieux": {
+   "article": "Thérèse of Lisieux",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Teresa-de-Lisieux.jpg/500px-Teresa-de-Lisieux.jpg",
+   "w": 480,
+   "h": 612,
+   "page": "https://commons.wikimedia.org/wiki/File:Teresa-de-Lisieux.jpg",
+   "artist": "Céline Martin",
+   "licence": "Public domain"
+  },
+  "edith-stein": {
+   "article": "Edith Stein",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Edith_Stein_%28ca._1938-1939%29.jpg/500px-Edith_Stein_%28ca._1938-1939%29.jpg",
+   "w": 480,
+   "h": 545,
+   "page": "https://commons.wikimedia.org/wiki/File:Edith_Stein_(ca._1938-1939).jpg",
+   "artist": "Unknown authorUnknown author",
+   "licence": "Public domain"
+  },
+  "simone-weil": {
+   "article": "Simone Weil",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Simone_Weil_1943.jpg/500px-Simone_Weil_1943.jpg",
+   "w": 480,
+   "h": 534,
+   "page": "https://commons.wikimedia.org/wiki/File:Simone_Weil_1943.jpg",
+   "artist": "Unknown",
+   "licence": "Public domain"
+  },
+  "mother-teresa": {
+   "article": "Mother Teresa",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Mother_Teresa_1.jpg/500px-Mother_Teresa_1.jpg",
+   "w": 480,
+   "h": 661,
+   "page": "https://commons.wikimedia.org/wiki/File:Mother_Teresa_1.jpg",
+   "artist": "Kingkongphoto &amp; www.celebrity-photos.com from Laurel Maryland, USA",
+   "licence": "CC BY-SA 2.0"
+  },
+  "thomas-merton": {
+   "article": "Thomas Merton"
+  },
+  "muhammad": {
+   "article": "Muhammad",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Al-Masjid_AL-Nabawi_Door800x600x300.jpg/500px-Al-Masjid_AL-Nabawi_Door800x600x300.jpg",
+   "w": 480,
+   "h": 360,
+   "page": "https://commons.wikimedia.org/wiki/File:Al-Masjid_AL-Nabawi_Door800x600x300.jpg",
+   "artist": "بلال الدويك",
+   "licence": "CC BY-SA 3.0"
+  },
+  "rabia-al-adawiyya": {
+   "article": "Rabia Basri",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/4/45/Rabia_al-Adawiyya.jpg",
+   "w": 400,
+   "h": 221,
+   "page": "https://commons.wikimedia.org/wiki/File:Rabia_al-Adawiyya.jpg",
+   "artist": "Unknown authorUnknown author",
+   "licence": "Public domain"
+  },
+  "dhul-nun-al-misri": {
+   "article": "Dhu'l-Nun al-Misri",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Sufi_reunion_in_the_Jami%60s_Nafahat_al-Uns_-_Google_Art_Project.jpg/500px-Sufi_reunion_in_the_Jami%60s_Nafahat_al-Uns_-_Google_Art_Project.jpg",
+   "w": 480,
+   "h": 736,
+   "page": "https://commons.wikimedia.org/wiki/File:Sufi_reunion_in_the_Jami%60s_Nafahat_al-Uns_-_Google_Art_Project.jpg",
+   "artist": "Unknown authorUnknown author",
+   "licence": "Public domain"
+  },
+  "bayazid-bastami": {
+   "article": "Bayazid Bastami",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/A_polychrome_lacquer_mirror_case%2C_attributed_to_Muhammad_Isma%27il%2C_Persia%2C_Qajar%2C_second_half_19th_century.jpg/500px-A_polychrome_lacquer_mirror_case%2C_attributed_to_Muhammad_Isma%27il%2C_Persia%2C_Qajar%2C_second_half_19th_century.jpg",
+   "w": 480,
+   "h": 723,
+   "page": "https://commons.wikimedia.org/wiki/File:A_polychrome_lacquer_mirror_case,_attributed_to_Muhammad_Isma%27il,_Persia,_Qajar,_second_half_19th_century.jpg",
+   "artist": "Sotheby's",
+   "licence": "Public domain"
+  },
+  "mansur-al-hallaj": {
+   "article": "Al-Hallaj",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Hallaj.jpg/500px-Hallaj.jpg",
+   "w": 480,
+   "h": 698,
+   "page": "https://commons.wikimedia.org/wiki/File:Hallaj.jpg",
+   "artist": "Unknown",
+   "licence": "Public domain"
+  },
+  "al-ghazali": {
+   "article": "Al-Ghazali",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Al-Ghaz%C4%81l%C4%AB%2C_Sayr_mulhimah_min_al-Sharq_wa-al-Gharb.png/500px-Al-Ghaz%C4%81l%C4%AB%2C_Sayr_mulhimah_min_al-Sharq_wa-al-Gharb.png",
+   "w": 480,
+   "h": 641,
+   "page": "https://commons.wikimedia.org/wiki/File:Al-Ghaz%C4%81l%C4%AB,_Sayr_mulhimah_min_al-Sharq_wa-al-Gharb.png",
+   "artist": "Unknown authorUnknown author",
+   "licence": "Public domain"
+  },
+  "moinuddin-chishti": {
+   "article": "Mu'in al-Din Chishti",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Medieval_image_of_Muinuddin_Chishti.tif/lossless-page1-500px-Medieval_image_of_Muinuddin_Chishti.tif.png",
+   "w": 480,
+   "h": 704,
+   "page": "https://commons.wikimedia.org/wiki/File:Medieval_image_of_Muinuddin_Chishti.tif",
+   "artist": "Bichitr",
+   "licence": "Public domain"
+  },
+  "ibn-arabi": {
+   "article": "Ibn Arabi",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Ibn_%CA%BFArabi%2C_Sayr_mulhimah_min_al-Sharq_wa-al-Gharb.png/500px-Ibn_%CA%BFArabi%2C_Sayr_mulhimah_min_al-Sharq_wa-al-Gharb.png",
+   "w": 480,
+   "h": 580,
+   "page": "https://commons.wikimedia.org/wiki/File:Ibn_%CA%BFArabi,_Sayr_mulhimah_min_al-Sharq_wa-al-Gharb.png",
+   "artist": "Unknown authorUnknown author",
+   "licence": "Public domain"
+  },
+  "shams-tabrizi": {
+   "article": "Shams Tabrizi",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Miniature_of_Shams_Tabrizi_by_Hossein_Behzad%2C_dated_1963.jpg/500px-Miniature_of_Shams_Tabrizi_by_Hossein_Behzad%2C_dated_1963.jpg",
+   "w": 480,
+   "h": 626,
+   "page": "https://commons.wikimedia.org/wiki/File:Miniature_of_Shams_Tabrizi_by_Hossein_Behzad,_dated_1963.jpg",
+   "artist": "Hossein Behzad",
+   "licence": "Public domain"
+  },
+  "rumi": {
+   "article": "Rumi",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/%D9%85%D9%88%D9%84%D8%A7%D9%86%D8%A7_%D8%A7%D8%AB%D8%B1_%D8%AD%D8%B3%DB%8C%D9%86_%D8%A8%D9%87%D8%B2%D8%A7%D8%AF_%28cropped%29.jpg/500px-%D9%85%D9%88%D9%84%D8%A7%D9%86%D8%A7_%D8%A7%D8%AB%D8%B1_%D8%AD%D8%B3%DB%8C%D9%86_%D8%A8%D9%87%D8%B2%D8%A7%D8%AF_%28cropped%29.jpg",
+   "w": 480,
+   "h": 536,
+   "page": "https://commons.wikimedia.org/wiki/File:%D9%85%D9%88%D9%84%D8%A7%D9%86%D8%A7_%D8%A7%D8%AB%D8%B1_%D8%AD%D8%B3%DB%8C%D9%86_%D8%A8%D9%87%D8%B2%D8%A7%D8%AF_(cropped).jpg",
+   "artist": "Hossein Behzad",
+   "licence": "Public domain"
+  },
+  "hafez": {
+   "article": "Hafez",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Hafiz_at_a_party_%28detail%29._Divan_of_Hafez%2C_1570%2C_Shiraz_%28BNF_Suppl._persan_1477%29.jpg/500px-Hafiz_at_a_party_%28detail%29._Divan_of_Hafez%2C_1570%2C_Shiraz_%28BNF_Suppl._persan_1477%29.jpg",
+   "w": 480,
+   "h": 651,
+   "page": "https://commons.wikimedia.org/wiki/File:Hafiz_at_a_party_(detail)._Divan_of_Hafez,_1570,_Shiraz_(BNF_Suppl._persan_1477).jpg",
+   "artist": "1570 author, Shiraz",
+   "licence": "Public domain"
+  },
+  "bulleh-shah": {
+   "article": "Bulleh Shah",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Depiction_of_the_Punjabi_Sufi_poet_Bulleh_Shah_%28right%29%2C_detail_from_the_title-page_of_%27Siharfi_Bulleh_Shah%27%2C_published_by_the_Mufid-i-Am_Press%2C_Munshi_Gulab_Singh_%26_Sons%2C_Lahore%2C_circa_late_19th_century_%28cropped%29.jpg/500px-thumbnail.jpg",
+   "w": 480,
+   "h": 712,
+   "page": "https://commons.wikimedia.org/wiki/File:Depiction_of_the_Punjabi_Sufi_poet_Bulleh_Shah_(right),_detail_from_the_title-page_of_%27Siharfi_Bulleh_Shah%27,_published_by_the_Mufid-i-Am_Press,_Munshi_Gulab_Singh_%26_Sons,_Lahore,_circa_late_19th_century_(cropped).jpg",
+   "artist": "Mufid-i-Am Press (also spelled Mufidam Press), Munshi Gulab Singh &amp; Sons, Lahore",
+   "licence": "Public domain"
+  },
+  "amadou-bamba": {
+   "article": "Amadou Bamba",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/AhmaduBamba.jpg/500px-AhmaduBamba.jpg",
+   "w": 480,
+   "h": 760,
+   "page": "https://commons.wikimedia.org/wiki/File:AhmaduBamba.jpg",
+   "artist": "Unknown author",
+   "licence": "Public domain"
+  },
+  "topiltzin-quetzalcoatl": {
+   "article": "Cē Ācatl Topiltzin",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Quetzalcoatl_1.jpg",
+   "w": 319,
+   "h": 479,
+   "page": "https://commons.wikimedia.org/wiki/File:Quetzalcoatl_1.jpg",
+   "artist": "author unknown",
+   "licence": "Public domain"
+  },
+  "deganawida": {
+   "article": "Great Peacemaker"
+  },
+  "nezahualcoyotl": {
+   "article": "Nezahualcoyotl (tlatoani)",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Codex_Ixtlilxochitl_-_folio_106r.png/500px-Codex_Ixtlilxochitl_-_folio_106r.png",
+   "w": 480,
+   "h": 678,
+   "page": "https://commons.wikimedia.org/wiki/File:Codex_Ixtlilxochitl_-_folio_106r.png",
+   "artist": "Unknown authorUnknown author",
+   "licence": "Public domain"
+  },
+  "handsome-lake": {
+   "article": "Handsome Lake",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Handsome_Lake_cropped_portrait.jpg",
+   "w": 369,
+   "h": 591,
+   "page": "https://commons.wikimedia.org/wiki/File:Handsome_Lake_cropped_portrait.jpg",
+   "artist": "Jesse Cornplanter",
+   "licence": "No restrictions"
+  },
+  "sitting-bull": {
+   "article": "Sitting Bull",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Sitting_Bull_by_D_F_Barry_ca_1883_Dakota_Territory.jpg/500px-Sitting_Bull_by_D_F_Barry_ca_1883_Dakota_Territory.jpg",
+   "w": 480,
+   "h": 662,
+   "page": "https://commons.wikimedia.org/wiki/File:Sitting_Bull_by_D_F_Barry_ca_1883_Dakota_Territory.jpg",
+   "artist": "David F. Barry, Photographer, Bismarck, Dakota Territory",
+   "licence": "Public domain"
+  },
+  "wovoka": {
+   "article": "Wovoka",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Wovoka_Paiute_Shaman.jpg",
+   "w": 229,
+   "h": 365,
+   "page": "https://commons.wikimedia.org/wiki/File:Wovoka_Paiute_Shaman.jpg",
+   "artist": "Unknown author",
+   "licence": "Public domain"
+  },
+  "black-elk": {
+   "article": "Black Elk",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Black_Elk.jpg/500px-Black_Elk.jpg",
+   "w": 480,
+   "h": 756,
+   "page": "https://commons.wikimedia.org/wiki/File:Black_Elk.jpg",
+   "artist": "Unknown authorUnknown author",
+   "licence": "Public domain"
+  },
+  "maria-sabina": {
+   "article": "María Sabina",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/6/69/Sabina002.jpg",
+   "w": 318,
+   "h": 432,
+   "page": "https://commons.wikimedia.org/wiki/File:Sabina002.jpg",
+   "artist": "Juan Carlos Rangel",
+   "licence": "Public domain"
+  },
+  "pablo-amaringo": {
+   "article": "Pablo Amaringo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/7/77/Hanna_jon_2002_amaringo_pablo.jpg",
+   "w": 429,
+   "h": 642,
+   "page": "https://commons.wikimedia.org/wiki/File:Hanna_jon_2002_amaringo_pablo.jpg",
+   "artist": "Jon Hanna",
+   "licence": "CC BY-SA 3.0"
+  },
+  "davi-kopenawa": {
+   "article": "Davi Kopenawa Yanomami",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Davi_Kopenawa_Yanomami_at_2024_Cannes_Film_Festival_for_The_Falling_Sky_%28cropped%29.jpg/500px-Davi_Kopenawa_Yanomami_at_2024_Cannes_Film_Festival_for_The_Falling_Sky_%28cropped%29.jpg",
+   "w": 480,
+   "h": 719,
+   "page": "https://commons.wikimedia.org/wiki/File:Davi_Kopenawa_Yanomami_at_2024_Cannes_Film_Festival_for_The_Falling_Sky_(cropped).jpg",
+   "artist": "Kevin Payravi",
+   "licence": "CC BY-SA 4.0"
+  },
+  "guru-nanak": {
+   "article": "Guru Nanak",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Mural_painting_of_Guru_Nanak_from_Gurdwara_Baba_Atal_Rai.jpg/500px-Mural_painting_of_Guru_Nanak_from_Gurdwara_Baba_Atal_Rai.jpg",
+   "w": 480,
+   "h": 720,
+   "page": "https://commons.wikimedia.org/wiki/File:Mural_painting_of_Guru_Nanak_from_Gurdwara_Baba_Atal_Rai.jpg",
+   "artist": "Amritpal Singh Mann. Painted by Jaimal Singh Naqqash (1860–1916), Mehtab Singh Naqqash (1871–1940), and Hukum Singh.",
+   "licence": "CC BY-SA 4.0"
+  },
+  "guru-arjan": {
+   "article": "Guru Arjan",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Guru_Arjan.jpg",
+   "w": 410,
+   "h": 600,
+   "page": "https://commons.wikimedia.org/wiki/File:Guru_Arjan.jpg",
+   "artist": "Family workshop of Purkhu of Kangra",
+   "licence": "Public domain"
+  },
+  "bahaullah": {
+   "article": "Baháʼu'lláh",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Bah%C3%A1%27u%27ll%C3%A1h_%28M%C3%ADrz%C3%A1_%E1%B8%A4usayn-%60Al%C3%AD_N%C3%BAr%C3%AD%29_in_1868.jpg/500px-Bah%C3%A1%27u%27ll%C3%A1h_%28M%C3%ADrz%C3%A1_%E1%B8%A4usayn-%60Al%C3%AD_N%C3%BAr%C3%AD%29_in_1868.jpg",
+   "w": 480,
+   "h": 669,
+   "page": "https://commons.wikimedia.org/wiki/File:Bah%C3%A1%27u%27ll%C3%A1h_(M%C3%ADrz%C3%A1_%E1%B8%A4usayn-%60Al%C3%AD_N%C3%BAr%C3%AD)_in_1868.jpg",
+   "artist": "passport photo taken in Adrianople (present day-Edirne) when He was under house arrest, published in William Miller’s Ba",
+   "licence": "Public domain"
+  },
+  "tahirih": {
+   "article": "Táhirih"
+  },
+  "bab": {
+   "article": "Báb",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Shrine_Bab_North_West.jpg/500px-Shrine_Bab_North_West.jpg",
+   "w": 480,
+   "h": 720,
+   "page": "https://commons.wikimedia.org/wiki/File:Shrine_Bab_North_West.jpg",
+   "artist": "This picture has been taken, uploaded and the copyright owned by Tom Habibi, but released in the licences below. Shrine ",
+   "licence": "CC BY-SA 3.0"
+  },
+  "ralph-waldo-emerson": {
+   "article": "Ralph Waldo Emerson",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Ralph_Waldo_Emerson_by_Josiah_Johnson_Hawes_1857.jpg/500px-Ralph_Waldo_Emerson_by_Josiah_Johnson_Hawes_1857.jpg",
+   "w": 480,
+   "h": 650,
+   "page": "https://commons.wikimedia.org/wiki/File:Ralph_Waldo_Emerson_by_Josiah_Johnson_Hawes_1857.jpg",
+   "artist": "Josiah Johnson Hawes",
+   "licence": "Public domain"
+  },
+  "jiddu-krishnamurti": {
+   "article": "Jiddu Krishnamurti",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Jiddu_Krishnamurti_01.jpg/500px-Jiddu_Krishnamurti_01.jpg",
+   "w": 480,
+   "h": 654,
+   "page": "https://commons.wikimedia.org/wiki/File:Jiddu_Krishnamurti_01.jpg",
+   "artist": "Unknown authorUnknown author",
+   "licence": "Public domain"
+  },
+  "sergius-of-radonezh": {
+   "article": "Sergius of Radonezh",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Sergius_of_Radonezh_vita_icon_%2817_c.%2C_Yaroslavl_museum%29_2.jpg/500px-Sergius_of_Radonezh_vita_icon_%2817_c.%2C_Yaroslavl_museum%29_2.jpg",
+   "w": 480,
+   "h": 750,
+   "page": "https://commons.wikimedia.org/wiki/File:Sergius_of_Radonezh_vita_icon_(17_c.,_Yaroslavl_museum)_2.jpg",
+   "artist": "AnonymousUnknown author",
+   "licence": "Public domain"
+  },
+  "nil-sorsky": {
+   "article": "Nilus of Sora",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Sv_nil_sorski.jpg",
+   "w": 321,
+   "h": 450,
+   "page": "https://commons.wikimedia.org/wiki/File:Sv_nil_sorski.jpg",
+   "artist": "Ikonopisac",
+   "licence": "Public domain"
+  },
+  "paisius-velichkovsky": {
+   "article": "Paisius Velichkovsky",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Paisius.jpg/500px-Paisius.jpg",
+   "w": 480,
+   "h": 597,
+   "page": "https://commons.wikimedia.org/wiki/File:Paisius.jpg",
+   "artist": "Unknown author",
+   "licence": "Public domain"
+  },
+  "tikhon-of-zadonsk": {
+   "article": "Tikhon of Zadonsk",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/NH-TihonZadonsky-sait.JPG/500px-NH-TihonZadonsky-sait.JPG",
+   "w": 480,
+   "h": 662,
+   "page": "https://commons.wikimedia.org/wiki/File:NH-TihonZadonsky-sait.JPG",
+   "artist": "Unknown authorUnknown author",
+   "licence": "Public domain"
+  },
+  "xenia-of-saint-petersburg": {
+   "article": "Xenia of Saint Petersburg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/%D0%91%D0%BB%D0%B0%D0%B6%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F_%D0%9A%D1%81%D0%B5%D0%BD%D0%B8%D1%8F_%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D1%81%D0%BA%D0%B0%D1%8F_%28%D0%B8%D0%BA%D0%BE%D0%BD%D0%BE%D0%BF%D0%B8%D1%81%D0%BD%D0%B0%D1%8F_%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80%D1%81%D0%BA%D0%B0%D1%8F_%D0%95%D0%BB%D0%B5%D0%BE%D0%BD%29.jpg/500px-%D0%91%D0%BB%D0%B0%D0%B6%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F_%D0%9A%D1%81%D0%B5%D0%BD%D0%B8%D1%8F_%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D1%81%D0%BA%D0%B0%D1%8F_%28%D0%B8%D0%BA%D0%BE%D0%BD%D0%BE%D0%BF%D0%B8%D1%81%D0%BD%D0%B0%D1%8F_%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80%D1%81%D0%BA%D0%B0%D1%8F_%D0%95%D0%BB%D0%B5%D0%BE%D0%BD%29.jpg",
+   "w": 480,
+   "h": 655,
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%BB%D0%B0%D0%B6%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F_%D0%9A%D1%81%D0%B5%D0%BD%D0%B8%D1%8F_%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D1%81%D0%BA%D0%B0%D1%8F_(%D0%B8%D0%BA%D0%BE%D0%BD%D0%BE%D0%BF%D0%B8%D1%81%D0%BD%D0%B0%D1%8F_%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80%D1%81%D0%BA%D0%B0%D1%8F_%D0%95%D0%BB%D0%B5%D0%BE%D0%BD).jpg",
+   "artist": "Иконописная мастерская Елеон",
+   "licence": "CC BY 2.0"
+  },
+  "theophan-the-recluse": {
+   "article": "Theophan the Recluse",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Theophan_the_Recluse.jpg/500px-Theophan_the_Recluse.jpg",
+   "w": 480,
+   "h": 646,
+   "page": "https://commons.wikimedia.org/wiki/File:Theophan_the_Recluse.jpg",
+   "artist": "P.F. Borel",
+   "licence": "Public domain"
+  },
+  "ambrose-of-optina": {
+   "article": "Ambrose of Optina",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Ambrosius_of_Optina.jpg",
+   "w": 324,
+   "h": 450,
+   "page": "https://commons.wikimedia.org/wiki/File:Ambrosius_of_Optina.jpg",
+   "artist": "Original uploader was ru:Участник:Lozman at ru.wikipedia",
+   "licence": "Public domain"
+  },
+  "john-of-kronstadt": {
+   "article": "John of Kronstadt",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/%D0%98%D0%BE%D0%B0%D0%BD%D0%BD_%D0%9A%D1%80%D0%BE%D0%BD%D1%88%D1%82%D0%B0%D0%B4%D1%82%D1%81%D0%BA%D0%B8%D0%B9._%D0%A4%D0%BE%D1%82%D0%BE%D0%BF%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82.jpg/500px-%D0%98%D0%BE%D0%B0%D0%BD%D0%BD_%D0%9A%D1%80%D0%BE%D0%BD%D1%88%D1%82%D0%B0%D0%B4%D1%82%D1%81%D0%BA%D0%B8%D0%B9._%D0%A4%D0%BE%D1%82%D0%BE%D0%BF%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82.jpg",
+   "w": 480,
+   "h": 636,
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%98%D0%BE%D0%B0%D0%BD%D0%BD_%D0%9A%D1%80%D0%BE%D0%BD%D1%88%D1%82%D0%B0%D0%B4%D1%82%D1%81%D0%BA%D0%B8%D0%B9._%D0%A4%D0%BE%D1%82%D0%BE%D0%BF%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82.jpg",
+   "artist": "Unknown authorUnknown author",
+   "licence": "Public domain"
+  },
+  "elizabeth-feodorovna": {
+   "article": "Princess Elisabeth of Hesse and by Rhine",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Grand_Duchess_Elisabeth_Fedorovna_in_1885.jpg/500px-Grand_Duchess_Elisabeth_Fedorovna_in_1885.jpg",
+   "w": 480,
+   "h": 761,
+   "page": "https://commons.wikimedia.org/wiki/File:Grand_Duchess_Elisabeth_Fedorovna_in_1885.jpg",
+   "artist": "Charles Bergamasco",
+   "licence": "Public domain"
+  },
+  "silouan-the-athonite": {
+   "article": "Silouan the Athonite",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/%D0%A1%D0%B8%D0%BB%D1%83%D0%B0%D0%BD_%D0%90%D1%84%D0%BE%D0%BD%D1%81%D0%BA%D0%B8%D0%B9._1930-%D0%B5.jpg/500px-%D0%A1%D0%B8%D0%BB%D1%83%D0%B0%D0%BD_%D0%90%D1%84%D0%BE%D0%BD%D1%81%D0%BA%D0%B8%D0%B9._1930-%D0%B5.jpg",
+   "w": 480,
+   "h": 592,
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B8%D0%BB%D1%83%D0%B0%D0%BD_%D0%90%D1%84%D0%BE%D0%BD%D1%81%D0%BA%D0%B8%D0%B9._1930-%D0%B5.jpg",
+   "artist": "Unknown authorUnknown author",
+   "licence": "Public domain"
+  },
+  "maria-skobtsova": {
+   "article": "Maria Skobtsova",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/e/ef/NikolayBerdyaev_with_Maria_Skobtzeva.jpg",
+   "w": 493,
+   "h": 692,
+   "page": "https://commons.wikimedia.org/wiki/File:NikolayBerdyaev_with_Maria_Skobtzeva.jpg",
+   "artist": "Unknown authorUnknown author",
+   "licence": "Public domain"
+  },
+  "leo-tolstoy": {
+   "article": "Leo Tolstoy",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Leo_Tolstoy_1908_Portrait_%283x4_cropped%29.jpg/500px-Leo_Tolstoy_1908_Portrait_%283x4_cropped%29.jpg",
+   "w": 480,
+   "h": 636,
+   "page": "https://commons.wikimedia.org/wiki/File:Leo_Tolstoy_1908_Portrait_(3x4_cropped).jpg",
+   "artist": "Sergei Prokudin-Gorskii",
+   "licence": "Public domain"
+  },
+  "helena-blavatsky": {
+   "article": "Helena Blavatsky",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Helena_Petrovna_Blavatsky.jpg",
+   "w": 295,
+   "h": 438,
+   "page": "https://commons.wikimedia.org/wiki/File:Helena_Petrovna_Blavatsky.jpg",
+   "artist": "Unsure",
+   "licence": "Public domain"
+  },
+  "yared": {
+   "article": "Yared",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Yared_sings_before_Meskel.jpg/500px-Yared_sings_before_Meskel.jpg",
+   "w": 480,
+   "h": 722,
+   "page": "https://commons.wikimedia.org/wiki/File:Yared_sings_before_Meskel.jpg",
+   "artist": "Unknown authorUnknown author",
+   "licence": "Public domain"
+  },
+  "tekle-haymanot": {
+   "article": "Tekle Haymanot",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Abune_Tekele_Haymanot.png/500px-Abune_Tekele_Haymanot.png",
+   "w": 480,
+   "h": 679,
+   "page": "https://commons.wikimedia.org/wiki/File:Abune_Tekele_Haymanot.png",
+   "artist": "Unknown authorUnknown author",
+   "licence": "Public domain"
+  },
+  "walatta-petros": {
+   "article": "Walatta Petros",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Portrait_of_Ethiopian_Saint_Walatta_Petros%2C_painted_in_1721.tif/lossy-page1-500px-Portrait_of_Ethiopian_Saint_Walatta_Petros%2C_painted_in_1721.tif.jpg",
+   "w": 480,
+   "h": 386,
+   "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Ethiopian_Saint_Walatta_Petros,_painted_in_1721.tif",
+   "artist": "Unknown authorUnknown author",
+   "licence": "Public domain"
+  },
+  "moses-the-black": {
+   "article": "Moses the Black",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/3/3b/St_Moses_the_Black.jpg",
+   "w": 284,
+   "h": 525,
+   "page": "https://commons.wikimedia.org/wiki/File:St_Moses_the_Black.jpg",
+   "artist": "Unknown authorUnknown author",
+   "licence": "Public domain"
+  },
+  "ahmad-al-tijani": {
+   "article": "Ahmad al-Tijani",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Ain_Madhi_-_panoramio.jpg/500px-Ain_Madhi_-_panoramio.jpg",
+   "w": 480,
+   "h": 640,
+   "page": "https://commons.wikimedia.org/wiki/File:Ain_Madhi_-_panoramio.jpg",
+   "artist": "Philippe Truillet",
+   "licence": "CC BY-SA 3.0"
+  },
+  "nana-asmau": {
+   "article": "Nana Asmaʼu"
+  },
+  "nachman-of-breslov": {
+   "article": "Nachman of Breslov",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Rabbi_Nahman_Tomb_%28Uman%2C_Ukraine%29.JPG/500px-Rabbi_Nahman_Tomb_%28Uman%2C_Ukraine%29.JPG",
+   "w": 480,
+   "h": 360,
+   "page": "https://commons.wikimedia.org/wiki/File:Rabbi_Nahman_Tomb_(Uman,_Ukraine).JPG",
+   "artist": "Lord Mountbatten",
+   "licence": "Public domain"
+  },
+  "francis-de-sales": {
+   "article": "Francis de Sales",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Ch%C3%A2teau_de_Bussy-Rabutin_-_Saint_Fran%C3%A7ois_de_Sales%2C_%C3%A9v%C3%AAque_de_Gen%C3%A8ve_%28bgw19_0375%29_%28cropped%29.jpg/500px-Ch%C3%A2teau_de_Bussy-Rabutin_-_Saint_Fran%C3%A7ois_de_Sales%2C_%C3%A9v%C3%AAque_de_Gen%C3%A8ve_%28bgw19_0375%29_%28cropped%29.jpg",
+   "w": 480,
+   "h": 603,
+   "page": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Bussy-Rabutin_-_Saint_Fran%C3%A7ois_de_Sales,_%C3%A9v%C3%AAque_de_Gen%C3%A8ve_(bgw19_0375)_(cropped).jpg",
+   "artist": "Benjamin Gavaudo",
+   "licence": "Public domain"
+  },
+  "isaac-of-nineveh": {
+   "article": "Isaac the Syrian",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Issac_Syrus_1389.jpg/500px-Issac_Syrus_1389.jpg",
+   "w": 480,
+   "h": 892,
+   "page": "https://commons.wikimedia.org/wiki/File:Issac_Syrus_1389.jpg",
+   "artist": "Unknown authorUnknown author",
+   "licence": "Public domain"
+  },
+  "abdul-qadir-gilani": {
+   "article": "Abdul Qadir Gilani",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Shaykh_%27Abd_al_Qadir_Jalani.jpg/500px-Shaykh_%27Abd_al_Qadir_Jalani.jpg",
+   "w": 480,
+   "h": 728,
+   "page": "https://commons.wikimedia.org/wiki/File:Shaykh_%27Abd_al_Qadir_Jalani.jpg",
+   "artist": "Christies.com",
+   "licence": "Public domain"
+  },
+  "mencius": {
+   "article": "Mencius",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Half_Portraits_of_the_Great_Sage_and_Virtuous_Men_of_Old_-_Meng_Ke_%28%E5%AD%9F%E8%BB%BB%29.jpg/500px-Half_Portraits_of_the_Great_Sage_and_Virtuous_Men_of_Old_-_Meng_Ke_%28%E5%AD%9F%E8%BB%BB%29.jpg",
+   "w": 480,
+   "h": 650,
+   "page": "https://commons.wikimedia.org/wiki/File:Half_Portraits_of_the_Great_Sage_and_Virtuous_Men_of_Old_-_Meng_Ke_(%E5%AD%9F%E8%BB%BB).jpg",
+   "artist": "anonymous",
+   "licence": "Public domain"
+  },
+  "xuanzang": {
+   "article": "Xuanzang",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Xuanzang_w.jpg/500px-Xuanzang_w.jpg",
+   "w": 480,
+   "h": 1074,
+   "page": "https://commons.wikimedia.org/wiki/File:Xuanzang_w.jpg",
+   "artist": "Unknown authorUnknown author",
+   "licence": "Public domain"
+  },
+  "zhiyi": {
+   "article": "Zhiyi",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Sanjusangendo_Thousand-armed_Kannon.JPG/500px-Sanjusangendo_Thousand-armed_Kannon.JPG",
+   "w": 480,
+   "h": 722,
+   "page": "https://commons.wikimedia.org/wiki/File:Sanjusangendo_Thousand-armed_Kannon.JPG",
+   "artist": "Bamse",
+   "licence": "CC BY-SA 3.0"
+  },
+  "linji-yixuan": {
+   "article": "Linji Yixuan",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/e/e8/RinzaiGigen.jpg",
+   "w": 413,
+   "h": 600,
+   "page": "https://commons.wikimedia.org/wiki/File:RinzaiGigen.jpg",
+   "artist": "曾我蛇足 Soga Jasoku (fl. c. 1300)",
+   "licence": "Public domain"
+  },
+  "wang-chongyang": {
+   "article": "Wang Chongyang",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Wang_Chongyang.jpg/500px-Wang_Chongyang.jpg",
+   "w": 480,
+   "h": 767,
+   "page": "https://commons.wikimedia.org/wiki/File:Wang_Chongyang.jpg",
+   "artist": "Phoenix Darshan",
+   "licence": "CC BY-SA 4.0"
+  },
+  "zhu-xi": {
+   "article": "Zhu Xi",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/%E5%94%AF%E4%B8%80%E5%8F%AF%E9%9D%A0%E7%9A%84%E6%9C%B1%E7%86%B9%E7%94%BB%E5%83%8F.jpg/500px-%E5%94%AF%E4%B8%80%E5%8F%AF%E9%9D%A0%E7%9A%84%E6%9C%B1%E7%86%B9%E7%94%BB%E5%83%8F.jpg",
+   "w": 480,
+   "h": 540,
+   "page": "https://commons.wikimedia.org/wiki/File:%E5%94%AF%E4%B8%80%E5%8F%AF%E9%9D%A0%E7%9A%84%E6%9C%B1%E7%86%B9%E7%94%BB%E5%83%8F.jpg",
+   "artist": "向史公哲曰",
+   "licence": "CC BY-SA 4.0"
+  },
+  "xuyun": {
+   "article": "Xuyun",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Xuyun.jpg",
+   "w": 368,
+   "h": 502,
+   "page": "https://commons.wikimedia.org/wiki/File:Xuyun.jpg",
+   "artist": "Unknown authorUnknown author",
+   "licence": "Public domain"
+  },
+  "wei-huacun": {
+   "article": "Wei Huacun"
+  },
+  "mazu": {
+   "article": "Mazu",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Wood_Statue_of_Mazu_Late_19th_century_CE_Qing_Dynasty_%281644-1911_CE%29_China.jpg/500px-Wood_Statue_of_Mazu_Late_19th_century_CE_Qing_Dynasty_%281644-1911_CE%29_China.jpg",
+   "w": 480,
+   "h": 757,
+   "page": "https://commons.wikimedia.org/wiki/File:Wood_Statue_of_Mazu_Late_19th_century_CE_Qing_Dynasty_(1644-1911_CE)_China.jpg",
+   "artist": "Mary Harrsch",
+   "licence": "CC BY-SA 4.0"
+  },
+  "kukai": {
+   "article": "Kūkai",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Eight_Patriarchs_of_the_Shingon_Sect_of_Buddhism_Kukai_Cropped.jpg/500px-Eight_Patriarchs_of_the_Shingon_Sect_of_Buddhism_Kukai_Cropped.jpg",
+   "w": 480,
+   "h": 559,
+   "page": "https://commons.wikimedia.org/wiki/File:Eight_Patriarchs_of_the_Shingon_Sect_of_Buddhism_Kukai_Cropped.jpg",
+   "artist": "Unknown authorUnknown author",
+   "licence": "CC BY 4.0"
+  },
+  "shinran": {
+   "article": "Shinran",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Shinran_%28Nara_National_Museum%29.jpg/500px-Shinran_%28Nara_National_Museum%29.jpg",
+   "w": 480,
+   "h": 716,
+   "page": "https://commons.wikimedia.org/wiki/File:Shinran_(Nara_National_Museum).jpg",
+   "artist": "Nanbokucho-period artist",
+   "licence": "Public domain"
+  },
+  "nichiren": {
+   "article": "Nichiren",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Nichiren_Daishonin_Hakii_Portrait.jpg/500px-Nichiren_Daishonin_Hakii_Portrait.jpg",
+   "w": 480,
+   "h": 490,
+   "page": "https://commons.wikimedia.org/wiki/File:Nichiren_Daishonin_Hakii_Portrait.jpg",
+   "artist": "Fujiwara-no Chikayasu",
+   "licence": "Public domain"
+  },
+  "mugai-nyodai": {
+   "article": "Mugai Nyodai",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Yoshitoshi_-_100_Aspects_of_the_Moon_-_74.jpg/500px-Yoshitoshi_-_100_Aspects_of_the_Moon_-_74.jpg",
+   "w": 480,
+   "h": 666,
+   "page": "https://commons.wikimedia.org/wiki/File:Yoshitoshi_-_100_Aspects_of_the_Moon_-_74.jpg",
+   "artist": "Yoshitoshi",
+   "licence": "Public domain"
+  },
+  "wonhyo": {
+   "article": "Wonhyo",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Korea-Joseon_Dynasty-Gilt-bronze_seated_Avalokitesvara_at_Beopjusa_Temple-01.jpg/500px-Korea-Joseon_Dynasty-Gilt-bronze_seated_Avalokitesvara_at_Beopjusa_Temple-01.jpg",
+   "w": 480,
+   "h": 714,
+   "page": "https://commons.wikimedia.org/wiki/File:Korea-Joseon_Dynasty-Gilt-bronze_seated_Avalokitesvara_at_Beopjusa_Temple-01.jpg",
+   "artist": "kernbeisser (a flickr user)",
+   "licence": "CC BY-SA 2.0"
+  },
+  "jinul": {
+   "article": "Jinul",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/9/93/Jinul.jpg",
+   "w": 449,
+   "h": 800,
+   "page": "https://commons.wikimedia.org/wiki/File:Jinul.jpg",
+   "artist": "Unknown authorUnknown author",
+   "licence": "Public domain"
+  },
+  "atisha": {
+   "article": "Atiśa",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Atisha.jpg/500px-Atisha.jpg",
+   "w": 480,
+   "h": 663,
+   "page": "https://commons.wikimedia.org/wiki/File:Atisha.jpg",
+   "artist": "Unknown不具名 [Tibet (a Kadampa monastery)]",
+   "licence": "Public domain"
+  },
+  "tsongkhapa": {
+   "article": "Je Tsongkhapa",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Tsonkapa%2C_16th_century%2C_Collection_of_Rubin_Museum_of_Art.jpg/500px-Tsonkapa%2C_16th_century%2C_Collection_of_Rubin_Museum_of_Art.jpg",
+   "w": 480,
+   "h": 781,
+   "page": "https://commons.wikimedia.org/wiki/File:Tsonkapa,_16th_century,_Collection_of_Rubin_Museum_of_Art.jpg",
+   "artist": "AnonymousUnknown author",
+   "licence": "Public domain"
+  },
+  "sera-khandro": {
+   "article": "Kunzang Dekyong Wangmo",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Sera_Khandro_Kunzang_Dekyong_Wangmo.jpeg/500px-Sera_Khandro_Kunzang_Dekyong_Wangmo.jpeg",
+   "w": 480,
+   "h": 640,
+   "page": "https://commons.wikimedia.org/wiki/File:Sera_Khandro_Kunzang_Dekyong_Wangmo.jpeg",
+   "artist": "www.treasuryoflives.org",
+   "licence": "Public domain"
+  },
+  "ajahn-mun": {
+   "article": "Ajahn Mun",
+   "src": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/ff/Portrait_of_Ajahn_Mun.jpg/500px-Portrait_of_Ajahn_Mun.jpg",
+   "w": 480,
+   "h": 729,
+   "page": "https://en.wikipedia.org/wiki/File:Portrait_of_Ajahn_Mun.jpg",
+   "artist": "Unknown (Life time: Unknown)",
+   "licence": "PD-US"
+  },
+  "mahasi-sayadaw": {
+   "article": "Mahasi Sayadaw",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Mahasi_Sayadaw.jpg/500px-Mahasi_Sayadaw.jpg",
+   "w": 480,
+   "h": 662,
+   "page": "https://commons.wikimedia.org/wiki/File:Mahasi_Sayadaw.jpg",
+   "artist": "Unknown authorUnknown author",
+   "licence": "Public domain"
+  },
+  "tran-nhan-tong": {
+   "article": "Trần Nhân Tông",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Portrait_of_Emperor_Tr%E1%BA%A7n_Nh%C3%A2n_T%C3%B4ng.png",
+   "w": 415,
+   "h": 415,
+   "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Emperor_Tr%E1%BA%A7n_Nh%C3%A2n_T%C3%B4ng.png",
+   "artist": "Unknown authorUnknown author",
+   "licence": "Public domain"
+  },
+  "dipa-ma": {
+   "article": "Dipa Ma",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Dipa_Ma_IMS.png",
+   "w": 474,
+   "h": 354,
+   "page": "https://commons.wikimedia.org/wiki/File:Dipa_Ma_IMS.png",
+   "artist": "KellyPhD",
+   "licence": "CC BY-SA 3.0"
+  },
+  "mae-chee-kaew": {
+   "article": "Hyphen-minus"
+  },
+  "enheduanna": {
+   "article": "Enheduanna",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Enheduanna%2C_daughter_of_Sargon_of_Akkad.jpg/500px-Enheduanna%2C_daughter_of_Sargon_of_Akkad.jpg",
+   "w": 480,
+   "h": 862,
+   "page": "https://commons.wikimedia.org/wiki/File:Enheduanna,_daughter_of_Sargon_of_Akkad.jpg",
+   "artist": "Mefman00",
+   "licence": "CC0"
+  },
+  "abraham": {
+   "article": "Abraham",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Guercino_Abramo_ripudia_Agar_%28cropped_2%29.jpg/500px-Guercino_Abramo_ripudia_Agar_%28cropped_2%29.jpg",
+   "w": 480,
+   "h": 601,
+   "page": "https://commons.wikimedia.org/wiki/File:Guercino_Abramo_ripudia_Agar_(cropped_2).jpg",
+   "artist": "Guercino",
+   "licence": "Public domain"
+  },
+  "ali-ibn-abi-talib": {
+   "article": "Ali",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Istanbul_-_Santa_Sofia_-_Medall%C3%B3_%28cropped%29.JPG/500px-Istanbul_-_Santa_Sofia_-_Medall%C3%B3_%28cropped%29.JPG",
+   "w": 480,
+   "h": 501,
+   "page": "https://commons.wikimedia.org/wiki/File:Istanbul_-_Santa_Sofia_-_Medall%C3%B3_(cropped).JPG",
+   "artist": "Josep Renalias",
+   "licence": "CC BY-SA 3.0"
+  },
+  "fatima-al-zahra": {
+   "article": "Fatima",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/FatimaalZahra_%28cropped%29.jpg/500px-FatimaalZahra_%28cropped%29.jpg",
+   "w": 480,
+   "h": 273,
+   "page": "https://commons.wikimedia.org/wiki/File:FatimaalZahra_(cropped).jpg",
+   "artist": "کانون هنر شیعی",
+   "licence": "CC BY-SA 4.0"
+  },
+  "attar-of-nishapur": {
+   "article": "Attar of Nishapur",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Miniature_of_Attar_by_Hossein_Behzad.jpg/500px-Miniature_of_Attar_by_Hossein_Behzad.jpg",
+   "w": 480,
+   "h": 682,
+   "page": "https://commons.wikimedia.org/wiki/File:Miniature_of_Attar_by_Hossein_Behzad.jpg",
+   "artist": "Hossein Behzad",
+   "licence": "Public domain"
+  },
+  "suhrawardi": {
+   "article": "Shihab al-Din Yahya ibn Habash Suhrawardi",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Shihab_al-Din_Abu_al-Futuh_Ahmad_bin_Habbash_%28Ya%27ish%29_bin_Amirak_al-Suhrawardi_al-Maqtuli_%28d._1191-92%29%3B_Hikmat_al-Ishraq%2C_copied_by_Shams_bin_Jamal_al-Hatani%2C_post-Seljuq_Iran%2C_dated_Tuesday_13_October_1220.jpg/500px-thumbnail.jpg",
+   "w": 480,
+   "h": 404,
+   "page": "https://commons.wikimedia.org/wiki/File:Shihab_al-Din_Abu_al-Futuh_Ahmad_bin_Habbash_(Ya%27ish)_bin_Amirak_al-Suhrawardi_al-Maqtuli_(d._1191-92);_Hikmat_al-Ishraq,_copied_by_Shams_bin_Jamal_al-Hatani,_post-Seljuq_Iran,_dated_Tuesday_13_October_1220.jpg",
+   "artist": "Christies.com",
+   "licence": "Public domain"
+  },
+  "basava": {
+   "article": "Basava",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Basava_Gaint_Statue_108_feet%2C_Basava_Kalyana.JPG/500px-Basava_Gaint_Statue_108_feet%2C_Basava_Kalyana.JPG",
+   "w": 480,
+   "h": 543,
+   "page": "https://commons.wikimedia.org/wiki/File:Basava_Gaint_Statue_108_feet,_Basava_Kalyana.JPG",
+   "artist": "Sscheral",
+   "licence": "CC BY-SA 3.0"
+  },
+  "jnaneshwar": {
+   "article": "Dnyaneshwar",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Dnyaneshwar2.jpg/500px-Dnyaneshwar2.jpg",
+   "w": 480,
+   "h": 605,
+   "page": "https://commons.wikimedia.org/wiki/File:Dnyaneshwar2.jpg",
+   "artist": "Swapniladitya",
+   "licence": "CC BY-SA 4.0"
+  },
+  "lalon-fakir": {
+   "article": "Lalon",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Fakir_Lalon_Shah.jpg/500px-Fakir_Lalon_Shah.jpg",
+   "w": 480,
+   "h": 480,
+   "page": "https://commons.wikimedia.org/wiki/File:Fakir_Lalon_Shah.jpg",
+   "artist": "Jyotirindranath Tagore",
+   "licence": "Public domain"
+  },
+  "kumarajiva": {
+   "article": "Kumārajīva",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Kumarajiva_at_Kizil_Caves%2C_Kuqa_%28cropped%29.jpg/500px-Kumarajiva_at_Kizil_Caves%2C_Kuqa_%28cropped%29.jpg",
+   "w": 480,
+   "h": 686,
+   "page": "https://commons.wikimedia.org/wiki/File:Kumarajiva_at_Kizil_Caves,_Kuqa_(cropped).jpg",
+   "artist": "Yoshi Canopus",
+   "licence": "CC BY-SA 3.0"
+  },
+  "honen": {
+   "article": "Hōnen",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Takanobu-no-miei.jpg",
+   "w": 420,
+   "h": 512,
+   "page": "https://commons.wikimedia.org/wiki/File:Takanobu-no-miei.jpg",
+   "artist": "Fujiwara, Takanobu (1142-1205)",
+   "licence": "Public domain"
+  },
+  "ikkyu": {
+   "article": "Ikkyū",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/4/40/Portrait_of_Ikky%C5%AB_by_Bokusai.jpg",
+   "w": 224,
+   "h": 268,
+   "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Ikky%C5%AB_by_Bokusai.jpg",
+   "artist": "Bokusai",
+   "licence": "Public domain"
+  },
+  "ryokan": {
+   "article": "Ryōkan"
+  },
+  "sunan-kalijaga": {
+   "article": "Sunan Kalijaga"
+  },
+  "marguerite-porete": {
+   "article": "Marguerite Porete"
+  },
+  "isaiah-shembe": {
+   "article": "Isaiah Shembe",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Isaiah_Shembe_001.jpg",
+   "w": 232,
+   "h": 260,
+   "page": "https://commons.wikimedia.org/wiki/File:Isaiah_Shembe_001.jpg",
+   "artist": "Unknown authorUnknown author",
+   "licence": "Public domain"
+  },
+  "simon-kimbangu": {
+   "article": "Simon Kimbangu",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Simon_Kibangu.jpg",
+   "w": 400,
+   "h": 600,
+   "page": "https://commons.wikimedia.org/wiki/File:Simon_Kibangu.jpg",
+   "artist": "Unknown authorUnknown author",
+   "licence": "Public domain"
+  },
+  "parmenides": {
+   "article": "Parmenides",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Busto_di_Parmenide_%28cropped%29.jpg/500px-Busto_di_Parmenide_%28cropped%29.jpg",
+   "w": 480,
+   "h": 583,
+   "page": "https://commons.wikimedia.org/wiki/File:Busto_di_Parmenide_(cropped).jpg",
+   "artist": "Sergio Spolti",
+   "licence": "CC BY-SA 4.0"
+  },
+  "empedocles": {
+   "article": "Empedocles",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/7/79/Empedokles.jpeg",
+   "w": 400,
+   "h": 618,
+   "page": "https://commons.wikimedia.org/wiki/File:Empedokles.jpeg",
+   "artist": "Unknown authorUnknown author",
+   "licence": "Public domain"
+  },
+  "sor-juana-ines-de-la-cruz": {
+   "article": "Juana Inés de la Cruz",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Sor_Juana_by_Miguel_Cabrera_%28cropped%29.jpg",
+   "w": 500,
+   "h": 556,
+   "page": "https://commons.wikimedia.org/wiki/File:Sor_Juana_by_Miguel_Cabrera_(cropped).jpg",
+   "artist": "Miguel Cabrera",
+   "licence": "Public domain"
+  }
+ },
+ "places": {
+  "saqqara": {
+   "article": "Saqqara",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Saqqara_pyramid_ver_2.jpg/500px-Saqqara_pyramid_ver_2.jpg",
+   "w": 480,
+   "h": 320,
+   "page": "https://commons.wikimedia.org/wiki/File:Saqqara_pyramid_ver_2.jpg",
+   "artist": "Charles J. Sharp",
+   "licence": "CC BY-SA 3.0"
+  },
+  "heliopolis": {
+   "article": "Heliopolis (ancient Egypt)",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/CairoObeliskSesostris1.jpg/500px-CairoObeliskSesostris1.jpg",
+   "w": 480,
+   "h": 720,
+   "page": "https://commons.wikimedia.org/wiki/File:CairoObeliskSesostris1.jpg",
+   "artist": "Roland Unger",
+   "licence": "CC BY-SA 3.0"
+  },
+  "deir-el-bahari": {
+   "article": "Deir el-Bahari",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Tempel_der_Hatschepsut_%28Deir_el-Bahari%29.jpg/500px-Tempel_der_Hatschepsut_%28Deir_el-Bahari%29.jpg",
+   "w": 480,
+   "h": 351,
+   "page": "https://commons.wikimedia.org/wiki/File:Tempel_der_Hatschepsut_(Deir_el-Bahari).jpg",
+   "artist": "Nowic talk",
+   "licence": "CC BY-SA 3.0"
+  },
+  "karnak": {
+   "article": "Karnak",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Temple_de_Louxor_68.jpg/500px-Temple_de_Louxor_68.jpg",
+   "w": 480,
+   "h": 360,
+   "page": "https://commons.wikimedia.org/wiki/File:Temple_de_Louxor_68.jpg",
+   "artist": "René Hourdry",
+   "licence": "CC BY-SA 4.0"
+  },
+  "medinet-habu": {
+   "article": "Medinet Habu",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Templo_funerario_de_Rams%C3%A9s_III%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_22.jpg/500px-Templo_funerario_de_Rams%C3%A9s_III%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_22.jpg",
+   "w": 480,
+   "h": 320,
+   "page": "https://commons.wikimedia.org/wiki/File:Templo_funerario_de_Rams%C3%A9s_III,_Luxor,_Egipto,_2022-04-03,_DD_22.jpg",
+   "artist": "Diego Delso",
+   "licence": "CC BY-SA 4.0"
+  },
+  "amarna": {
+   "article": "Amarna",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Small_aten_temple.jpg/500px-Small_aten_temple.jpg",
+   "w": 480,
+   "h": 315,
+   "page": "https://commons.wikimedia.org/wiki/File:Small_aten_temple.jpg",
+   "artist": "en:User:Markh",
+   "licence": "CC BY-SA 3.0"
+  },
+  "akhmim": {
+   "article": "Akhmim",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/New_Akhmim_City_3.jpg/500px-New_Akhmim_City_3.jpg",
+   "w": 480,
+   "h": 360,
+   "page": "https://commons.wikimedia.org/wiki/File:New_Akhmim_City_3.jpg",
+   "artist": "أبو الدهب",
+   "licence": "CC BY-SA 4.0"
+  },
+  "hermopolis": {
+   "article": "Hermopolis",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/AshmuneinBasilica.jpg/500px-AshmuneinBasilica.jpg",
+   "w": 480,
+   "h": 318,
+   "page": "https://commons.wikimedia.org/wiki/File:AshmuneinBasilica.jpg",
+   "artist": "Roland Unger",
+   "licence": "CC BY-SA 3.0"
+  },
+  "alexandria": {
+   "article": "Alexandria",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/San_Stefano_Grand_Plaza.JPG/500px-San_Stefano_Grand_Plaza.JPG",
+   "w": 480,
+   "h": 224,
+   "page": "https://commons.wikimedia.org/wiki/File:San_Stefano_Grand_Plaza.JPG",
+   "artist": "TheEgyptian",
+   "licence": "CC BY-SA 3.0"
+  },
+  "cairo": {
+   "article": "Cairo",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Cairo_From_Tower_%28cropped%29.jpg/500px-Cairo_From_Tower_%28cropped%29.jpg",
+   "w": 480,
+   "h": 232,
+   "page": "https://commons.wikimedia.org/wiki/File:Cairo_From_Tower_(cropped).jpg",
+   "artist": "Wael El Sisi",
+   "licence": "CC BY-SA 3.0"
+  },
+  "lycopolis": {
+   "article": "Asyut",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/AsyutSalamTaggatLibrary.jpg/500px-AsyutSalamTaggatLibrary.jpg",
+   "w": 480,
+   "h": 320,
+   "page": "https://commons.wikimedia.org/wiki/File:AsyutSalamTaggatLibrary.jpg",
+   "artist": "Roland Unger",
+   "licence": "CC BY-SA 3.0"
+  },
+  "holy-family-egypt": {
+   "article": "Flight into Egypt",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Flight_into_Egypt_-_Capella_dei_Scrovegni_-_Padua_2016.jpg/500px-Flight_into_Egypt_-_Capella_dei_Scrovegni_-_Padua_2016.jpg",
+   "w": 480,
+   "h": 488,
+   "page": "https://commons.wikimedia.org/wiki/File:Flight_into_Egypt_-_Capella_dei_Scrovegni_-_Padua_2016.jpg",
+   "artist": "José Luiz",
+   "licence": "CC BY-SA 4.0"
+  },
+  "st-anthony": {
+   "article": "Monastery of Saint Anthony",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/MonasteroAntonio2.jpg/500px-MonasteroAntonio2.jpg",
+   "w": 480,
+   "h": 360,
+   "page": "https://commons.wikimedia.org/wiki/File:MonasteroAntonio2.jpg",
+   "artist": "The original uploader was LorisRomito at Italian Wikipedia.",
+   "licence": "CC BY-SA 3.0"
+  },
+  "tabennisi": {
+   "article": "Tabenna"
+  },
+  "wadi-natrun": {
+   "article": "Wadi El Natrun",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Deir_as_Suriani.jpg/500px-Deir_as_Suriani.jpg",
+   "w": 480,
+   "h": 360,
+   "page": "https://commons.wikimedia.org/wiki/File:Deir_as_Suriani.jpg",
+   "artist": "Lumen roma",
+   "licence": "CC BY 3.0"
+  },
+  "kellia": {
+   "article": "Kellia",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Kellia.jpg/500px-Kellia.jpg",
+   "w": 480,
+   "h": 322,
+   "page": "https://commons.wikimedia.org/wiki/File:Kellia.jpg",
+   "artist": "Geo24",
+   "licence": "CC BY-SA 3.0"
+  },
+  "sinai": {
+   "article": "Mount Sinai",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Mount_Sinai_from_the_southwest.jpg/500px-Mount_Sinai_from_the_southwest.jpg",
+   "w": 480,
+   "h": 320,
+   "page": "https://commons.wikimedia.org/wiki/File:Mount_Sinai_from_the_southwest.jpg",
+   "artist": "Gerd Eichmann",
+   "licence": "CC BY-SA 4.0"
+  },
+  "jerusalem": {
+   "article": "Jerusalem",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Dome_of_the_Rock_seen_from_the_Mount_of_Olives_%2812395649153%29_%28cropped%29.jpg/500px-Dome_of_the_Rock_seen_from_the_Mount_of_Olives_%2812395649153%29_%28cropped%29.jpg",
+   "w": 480,
+   "h": 243,
+   "page": "https://commons.wikimedia.org/wiki/File:Dome_of_the_Rock_seen_from_the_Mount_of_Olives_(12395649153)_(cropped).jpg",
+   "artist": "askii",
+   "licence": "CC BY-SA 2.0"
+  },
+  "bethlehem": {
+   "article": "Bethlehem",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Church_of_the_Nativity_%287703592746%29.jpg/500px-Church_of_the_Nativity_%287703592746%29.jpg",
+   "w": 480,
+   "h": 319,
+   "page": "https://commons.wikimedia.org/wiki/File:Church_of_the_Nativity_(7703592746).jpg",
+   "artist": "Neil Ward",
+   "licence": "CC BY 2.0"
+  },
+  "nazareth": {
+   "article": "Nazareth",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Nazareth_Panorama_Dafna_Tal_IMOT_%2814532097313%29.jpg/500px-Nazareth_Panorama_Dafna_Tal_IMOT_%2814532097313%29.jpg",
+   "w": 480,
+   "h": 320,
+   "page": "https://commons.wikimedia.org/wiki/File:Nazareth_Panorama_Dafna_Tal_IMOT_(14532097313).jpg",
+   "artist": "Israel_photo_gallery",
+   "licence": "CC BY-SA 2.0"
+  },
+  "galilee": {
+   "article": "Sea of Galilee",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Kinneret_cropped.jpg/500px-Kinneret_cropped.jpg",
+   "w": 480,
+   "h": 293,
+   "page": "https://commons.wikimedia.org/wiki/File:Kinneret_cropped.jpg",
+   "artist": "Zachi Evenor and User:MathKnight",
+   "licence": "CC BY 2.0"
+  },
+  "magdala": {
+   "article": "Magdala",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/%D7%9E%D7%92%D7%93%D7%9C%D7%90_%D7%AA%D7%A6%D7%9C%D7%95%D7%9D_%D7%90%D7%95%D7%99%D7%A8.JPG/500px-%D7%9E%D7%92%D7%93%D7%9C%D7%90_%D7%AA%D7%A6%D7%9C%D7%95%D7%9D_%D7%90%D7%95%D7%99%D7%A8.JPG",
+   "w": 480,
+   "h": 531,
+   "page": "https://commons.wikimedia.org/wiki/File:%D7%9E%D7%92%D7%93%D7%9C%D7%90_%D7%AA%D7%A6%D7%9C%D7%95%D7%9D_%D7%90%D7%95%D7%99%D7%A8.JPG",
+   "artist": "AVRAM GRAICER",
+   "licence": "CC BY-SA 3.0"
+  },
+  "jordan-river": {
+   "article": "Al-Maghtas",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Bethany_%285%29.JPG/500px-Bethany_%285%29.JPG",
+   "w": 480,
+   "h": 360,
+   "page": "https://commons.wikimedia.org/wiki/File:Bethany_(5).JPG",
+   "artist": "Producer (talk)",
+   "licence": "CC BY 2.5"
+  },
+  "carmel": {
+   "article": "Mount Carmel",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Caiobadner_-_mount_carmel.JPG/500px-Caiobadner_-_mount_carmel.JPG",
+   "w": 480,
+   "h": 360,
+   "page": "https://commons.wikimedia.org/wiki/File:Caiobadner_-_mount_carmel.JPG",
+   "artist": "Chadner",
+   "licence": "Public domain"
+  },
+  "safed": {
+   "article": "Safed",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Safed1.jpg/500px-Safed1.jpg",
+   "w": 480,
+   "h": 360,
+   "page": "https://commons.wikimedia.org/wiki/File:Safed1.jpg",
+   "artist": "No machine-readable author provided. Beny Shlevich assumed (based on copyright claims).",
+   "licence": "CC BY-SA 3.0"
+  },
+  "haifa": {
+   "article": "Baháʼí World Centre buildings",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/2/29/CarmelArc.jpg",
+   "w": 460,
+   "h": 295,
+   "page": "https://commons.wikimedia.org/wiki/File:CarmelArc.jpg",
+   "artist": "Nafisto at English Wikipedia",
+   "licence": "Public domain"
+  },
+  "acre": {
+   "article": "Acre, Israel",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Acre_-_Akko_6_-_the_fishing_port_%286658890981%29.jpg/500px-Acre_-_Akko_6_-_the_fishing_port_%286658890981%29.jpg",
+   "w": 480,
+   "h": 321,
+   "page": "https://commons.wikimedia.org/wiki/File:Acre_-_Akko_6_-_the_fishing_port_(6658890981).jpg",
+   "artist": "israeltourism from Israel",
+   "licence": "CC BY 2.0"
+  },
+  "damascus": {
+   "article": "Damascus",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Damascus_Azem_Palace_reception_hall_%28qa%27a%29_5104.jpg/500px-Damascus_Azem_Palace_reception_hall_%28qa%27a%29_5104.jpg",
+   "w": 480,
+   "h": 319,
+   "page": "https://commons.wikimedia.org/wiki/File:Damascus_Azem_Palace_reception_hall_(qa%27a)_5104.jpg",
+   "artist": "Dosseman",
+   "licence": "CC BY-SA 4.0"
+  },
+  "mecca": {
+   "article": "Mecca",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Great_Mosque_of_Mecca1.jpg/500px-Great_Mosque_of_Mecca1.jpg",
+   "w": 480,
+   "h": 323,
+   "page": "https://commons.wikimedia.org/wiki/File:Great_Mosque_of_Mecca1.jpg",
+   "artist": "Saudipics.com",
+   "licence": "CC BY-SA 4.0"
+  },
+  "medina": {
+   "article": "Medina",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Al-Masjid_An-Nabawi_%28Bird%27s_Eye_View%29.jpg/500px-Al-Masjid_An-Nabawi_%28Bird%27s_Eye_View%29.jpg",
+   "w": 480,
+   "h": 320,
+   "page": "https://commons.wikimedia.org/wiki/File:Al-Masjid_An-Nabawi_(Bird%27s_Eye_View).jpg",
+   "artist": "Konevi",
+   "licence": "CC0"
+  },
+  "baghdad": {
+   "article": "Baghdad",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/5628442718_b10fc2c47f_o.jpg/500px-5628442718_b10fc2c47f_o.jpg",
+   "w": 480,
+   "h": 315,
+   "page": "https://commons.wikimedia.org/wiki/File:5628442718_b10fc2c47f_o.jpg",
+   "artist": "USACE HQ , JIM GORDAN, CIV, USACE",
+   "licence": "Public domain"
+  },
+  "basra": {
+   "article": "Basra",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Basra_city.jpg/500px-Basra_city.jpg",
+   "w": 480,
+   "h": 360,
+   "page": "https://commons.wikimedia.org/wiki/File:Basra_city.jpg",
+   "artist": "File:Basra city.jpg",
+   "licence": "Public domain"
+  },
+  "yazd": {
+   "article": "Fire Temple of Yazd",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Zoroastrian_Fire_Temple_in_Yazd.JPG/500px-Zoroastrian_Fire_Temple_in_Yazd.JPG",
+   "w": 480,
+   "h": 321,
+   "page": "https://commons.wikimedia.org/wiki/File:Zoroastrian_Fire_Temple_in_Yazd.JPG",
+   "artist": "Zenith210",
+   "licence": "CC BY-SA 3.0"
+  },
+  "bastam": {
+   "article": "Bastam",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Tomb_Shahrood.jpg/500px-Tomb_Shahrood.jpg",
+   "w": 480,
+   "h": 360,
+   "page": "https://commons.wikimedia.org/wiki/File:Tomb_Shahrood.jpg",
+   "artist": "Babak Gholizadeh",
+   "licence": "Public domain"
+  },
+  "tus": {
+   "article": "Tus, Iran",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Tomb-of-Ferdowsi_%D8%A2%D8%B1%D8%A7%D9%85%DA%AF%D8%A7%D9%87-%D9%81%D8%B1%D8%AF%D9%88%D8%B3%DB%8C_Davoud-Davoudi_1.jpg/500px-Tomb-of-Ferdowsi_%D8%A2%D8%B1%D8%A7%D9%85%DA%AF%D8%A7%D9%87-%D9%81%D8%B1%D8%AF%D9%88%D8%B3%DB%8C_Davoud-Davoudi_1.jpg",
+   "w": 480,
+   "h": 320,
+   "page": "https://commons.wikimedia.org/wiki/File:Tomb-of-Ferdowsi_%D8%A2%D8%B1%D8%A7%D9%85%DA%AF%D8%A7%D9%87-%D9%81%D8%B1%D8%AF%D9%88%D8%B3%DB%8C_Davoud-Davoudi_1.jpg",
+   "artist": "DavoudDavoudi",
+   "licence": "CC BY-SA 4.0"
+  },
+  "tabriz": {
+   "article": "Tabriz",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Tabriz_Municipality_Sa%27at_Tower.jpg/500px-Tabriz_Municipality_Sa%27at_Tower.jpg",
+   "w": 480,
+   "h": 354,
+   "page": "https://commons.wikimedia.org/wiki/File:Tabriz_Municipality_Sa%27at_Tower.jpg",
+   "artist": "user:Elmju",
+   "licence": "CC BY-SA 3.0"
+  },
+  "shiraz": {
+   "article": "Tomb of Hafez",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Hafez_Tomb_hamidimehr.jpg/500px-Hafez_Tomb_hamidimehr.jpg",
+   "w": 480,
+   "h": 347,
+   "page": "https://commons.wikimedia.org/wiki/File:Hafez_Tomb_hamidimehr.jpg",
+   "artist": "Hamidimehr7100",
+   "licence": "CC BY 4.0"
+  },
+  "tehran": {
+   "article": "Tehran",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/North_of_Tehran_Skyline_view.jpg/500px-North_of_Tehran_Skyline_view.jpg",
+   "w": 480,
+   "h": 379,
+   "page": "https://commons.wikimedia.org/wiki/File:North_of_Tehran_Skyline_view.jpg",
+   "artist": "Ninara from Helsinki, Finland",
+   "licence": "CC BY-SA 3.0"
+  },
+  "qazvin": {
+   "article": "Qazvin",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Ghazvin_logo3.tif/lossy-page1-500px-Ghazvin_logo3.tif.jpg",
+   "w": 480,
+   "h": 960,
+   "page": "https://commons.wikimedia.org/wiki/File:Ghazvin_logo3.tif",
+   "artist": "See above. Compilation by Omid hendupur",
+   "licence": "CC BY-SA 3.0"
+  },
+  "konya": {
+   "article": "Mevlâna Museum",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Maulana_Jelaledin_Muhammad_Rumi_in_konya.jpg/500px-Maulana_Jelaledin_Muhammad_Rumi_in_konya.jpg",
+   "w": 480,
+   "h": 320,
+   "page": "https://commons.wikimedia.org/wiki/File:Maulana_Jelaledin_Muhammad_Rumi_in_konya.jpg",
+   "artist": "Emad Nemati",
+   "licence": "CC BY-SA 4.0"
+  },
+  "ephesus": {
+   "article": "Ephesus",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Ephesus_Celsus_Library_Fa%C3%A7ade.jpg/500px-Ephesus_Celsus_Library_Fa%C3%A7ade.jpg",
+   "w": 480,
+   "h": 372,
+   "page": "https://commons.wikimedia.org/wiki/File:Ephesus_Celsus_Library_Fa%C3%A7ade.jpg",
+   "artist": "Benh LIEU SONG",
+   "licence": "CC BY-SA 3.0"
+  },
+  "tarsus": {
+   "article": "Tarsus, Mersin",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Old_Town_of_Tarsus%2C_Mersin.jpg/500px-Old_Town_of_Tarsus%2C_Mersin.jpg",
+   "w": 480,
+   "h": 601,
+   "page": "https://commons.wikimedia.org/wiki/File:Old_Town_of_Tarsus,_Mersin.jpg",
+   "artist": "The Mersinli",
+   "licence": "CC BY-SA 4.0"
+  },
+  "tyana": {
+   "article": "Tyana",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Tyana%2C_Cappadocia%2C_Turkey_%2823777549058%29.jpg/500px-Tyana%2C_Cappadocia%2C_Turkey_%2823777549058%29.jpg",
+   "w": 480,
+   "h": 317,
+   "page": "https://commons.wikimedia.org/wiki/File:Tyana,_Cappadocia,_Turkey_(23777549058).jpg",
+   "artist": "Carole Raddato from FRANKFURT, Germany",
+   "licence": "CC BY-SA 2.0"
+  },
+  "constantinople": {
+   "article": "Constantinople",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Byzantine_Constantinople-en.png/500px-Byzantine_Constantinople-en.png",
+   "w": 480,
+   "h": 433,
+   "page": "https://commons.wikimedia.org/wiki/File:Byzantine_Constantinople-en.png",
+   "artist": "Cplakidas",
+   "licence": "CC BY-SA 3.0"
+  },
+  "samos": {
+   "article": "Samos",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Samos_049_2009.JPG/500px-Samos_049_2009.JPG",
+   "w": 480,
+   "h": 320,
+   "page": "https://commons.wikimedia.org/wiki/File:Samos_049_2009.JPG",
+   "artist": "Pe-sa",
+   "licence": "CC BY-SA 3.0"
+  },
+  "athens": {
+   "article": "Ancient Agora of Athens",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Agora_-_Ath%C3%A8nes_%28GRA1%29_-_2022-03-26_-_97.jpg/500px-Agora_-_Ath%C3%A8nes_%28GRA1%29_-_2022-03-26_-_97.jpg",
+   "w": 480,
+   "h": 360,
+   "page": "https://commons.wikimedia.org/wiki/File:Agora_-_Ath%C3%A8nes_(GRA1)_-_2022-03-26_-_97.jpg",
+   "artist": "Chabe01",
+   "licence": "CC BY-SA 4.0"
+  },
+  "delphi": {
+   "article": "Delphi",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Delphi%2C_Greece_-_panoramio.jpg/500px-Delphi%2C_Greece_-_panoramio.jpg",
+   "w": 480,
+   "h": 270,
+   "page": "https://commons.wikimedia.org/wiki/File:Delphi,_Greece_-_panoramio.jpg",
+   "artist": "tamara semina",
+   "licence": "CC BY-SA 3.0"
+  },
+  "corinth": {
+   "article": "Ancient Corinth",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Ravel_1008.2.jpg/500px-Ravel_1008.2.jpg",
+   "w": 480,
+   "h": 234,
+   "page": "https://commons.wikimedia.org/wiki/File:Ravel_1008.2.jpg",
+   "artist": "CNG",
+   "licence": "CC BY-SA 3.0"
+  },
+  "patmos": {
+   "article": "Patmos",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Chora-of-Patmos.JPG/500px-Chora-of-Patmos.JPG",
+   "w": 480,
+   "h": 360,
+   "page": "https://commons.wikimedia.org/wiki/File:Chora-of-Patmos.JPG",
+   "artist": "Chris Vlachos",
+   "licence": "CC BY 3.0"
+  },
+  "patras": {
+   "article": "Patras",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Patras_Montage_L.png/500px-Patras_Montage_L.png",
+   "w": 480,
+   "h": 794,
+   "page": "https://commons.wikimedia.org/wiki/File:Patras_Montage_L.png",
+   "artist": "SilentResident (compilation, sources to attribute see above; if any of the sources used in the Montage are removed from ",
+   "licence": "CC BY-SA 3.0"
+  },
+  "nicopolis": {
+   "article": "Nicopolis",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Nicopolis_nymphaeum.jpg/500px-Nicopolis_nymphaeum.jpg",
+   "w": 480,
+   "h": 284,
+   "page": "https://commons.wikimedia.org/wiki/File:Nicopolis_nymphaeum.jpg",
+   "artist": "No machine-readable author provided. Marsyas assumed (based on copyright claims).",
+   "licence": "CC BY 2.5"
+  },
+  "mount-athos": {
+   "article": "Mount Athos",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Mt._Athos_%283939757657%29.jpg/500px-Mt._Athos_%283939757657%29.jpg",
+   "w": 480,
+   "h": 360,
+   "page": "https://commons.wikimedia.org/wiki/File:Mt._Athos_(3939757657).jpg",
+   "artist": "Dave Proffer",
+   "licence": "CC BY 2.0"
+  },
+  "thessaloniki": {
+   "article": "Thessaloniki",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Tessaloniki_BW_2017-10-05_18-22-47.jpg/500px-Tessaloniki_BW_2017-10-05_18-22-47.jpg",
+   "w": 480,
+   "h": 297,
+   "page": "https://commons.wikimedia.org/wiki/File:Tessaloniki_BW_2017-10-05_18-22-47.jpg",
+   "artist": "Berthold Werner",
+   "licence": "CC BY-SA 3.0"
+  },
+  "croton": {
+   "article": "Crotone",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Crotone_vista_dal_volo_Ryanair_FR5116_%28BLQ-CRV%29.jpg/500px-Crotone_vista_dal_volo_Ryanair_FR5116_%28BLQ-CRV%29.jpg",
+   "w": 480,
+   "h": 360,
+   "page": "https://commons.wikimedia.org/wiki/File:Crotone_vista_dal_volo_Ryanair_FR5116_(BLQ-CRV).jpg",
+   "artist": "RennyT",
+   "licence": "CC BY-SA 4.0"
+  },
+  "rome": {
+   "article": "Rome",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Rom_%28IT%29%2C_Kolosseum_--_2024_--_0610.jpg/500px-Rom_%28IT%29%2C_Kolosseum_--_2024_--_0610.jpg",
+   "w": 480,
+   "h": 320,
+   "page": "https://commons.wikimedia.org/wiki/File:Rom_(IT),_Kolosseum_--_2024_--_0610.jpg",
+   "artist": "Anil Öztas",
+   "licence": "CC BY 4.0"
+  },
+  "assisi": {
+   "article": "Basilica of Saint Francis of Assisi",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Assisi_San_Francesco_BW_2.JPG/500px-Assisi_San_Francesco_BW_2.JPG",
+   "w": 480,
+   "h": 320,
+   "page": "https://commons.wikimedia.org/wiki/File:Assisi_San_Francesco_BW_2.JPG",
+   "artist": "Berthold Werner",
+   "licence": "Public domain"
+  },
+  "la-verna": {
+   "article": "La Verna",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/La_Verna-1.JPG/500px-La_Verna-1.JPG",
+   "w": 480,
+   "h": 359,
+   "page": "https://commons.wikimedia.org/wiki/File:La_Verna-1.JPG",
+   "artist": "Gunnar Bach Pedersen",
+   "licence": "Public domain"
+  },
+  "siena": {
+   "article": "Siena",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Siena_Cattedrale_nuova_Vista_su_la_Piazza_del_Campo_2.jpg/500px-Siena_Cattedrale_nuova_Vista_su_la_Piazza_del_Campo_2.jpg",
+   "w": 480,
+   "h": 321,
+   "page": "https://commons.wikimedia.org/wiki/File:Siena_Cattedrale_nuova_Vista_su_la_Piazza_del_Campo_2.jpg",
+   "artist": "Zairon",
+   "licence": "CC BY 4.0"
+  },
+  "monte-cassino": {
+   "article": "Monte Cassino",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/MonteCassino_Abbey.jpg/500px-MonteCassino_Abbey.jpg",
+   "w": 480,
+   "h": 386,
+   "page": "https://commons.wikimedia.org/wiki/File:MonteCassino_Abbey.jpg",
+   "artist": "Monticiano",
+   "licence": "CC BY-SA 4.0"
+  },
+  "naples": {
+   "article": "Naples",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Napoli_-_Maschio_Angioino_-_202209302342_3.jpg/500px-Napoli_-_Maschio_Angioino_-_202209302342_3.jpg",
+   "w": 480,
+   "h": 270,
+   "page": "https://commons.wikimedia.org/wiki/File:Napoli_-_Maschio_Angioino_-_202209302342_3.jpg",
+   "artist": "Richard Nevell",
+   "licence": "CC BY-SA 4.0"
+  },
+  "milan": {
+   "article": "Milan",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Milan_Cathedral_from_Piazza_del_Duomo.jpg/500px-Milan_Cathedral_from_Piazza_del_Duomo.jpg",
+   "w": 480,
+   "h": 361,
+   "page": "https://commons.wikimedia.org/wiki/File:Milan_Cathedral_from_Piazza_del_Duomo.jpg",
+   "artist": "Jiuguang Wang",
+   "licence": "CC BY-SA 3.0"
+  },
+  "hippo": {
+   "article": "Hippo Regius",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Hippo_Regius%2C_Africa_Proconsularis%2C_Algeria_-_52575435338.jpg/500px-Hippo_Regius%2C_Africa_Proconsularis%2C_Algeria_-_52575435338.jpg",
+   "w": 480,
+   "h": 320,
+   "page": "https://commons.wikimedia.org/wiki/File:Hippo_Regius,_Africa_Proconsularis,_Algeria_-_52575435338.jpg",
+   "artist": "Carole Raddato",
+   "licence": "CC BY-SA 2.0"
+  },
+  "cordoba": {
+   "article": "Córdoba, Spain",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/C%C3%B3rdoba_aerial_2.jpg/500px-C%C3%B3rdoba_aerial_2.jpg",
+   "w": 480,
+   "h": 443,
+   "page": "https://commons.wikimedia.org/wiki/File:C%C3%B3rdoba_aerial_2.jpg",
+   "artist": "kallerna",
+   "licence": "CC BY-SA 4.0"
+  },
+  "murcia": {
+   "article": "Murcia",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/S%C3%A1bado_Santo_en_Murcia_19-04-2014_edited.jpg/500px-S%C3%A1bado_Santo_en_Murcia_19-04-2014_edited.jpg",
+   "w": 480,
+   "h": 320,
+   "page": "https://commons.wikimedia.org/wiki/File:S%C3%A1bado_Santo_en_Murcia_19-04-2014_edited.jpg",
+   "artist": "nesimo",
+   "licence": "CC BY-SA 2.0"
+  },
+  "avila": {
+   "article": "Ávila",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Avila_001.jpg/500px-Avila_001.jpg",
+   "w": 480,
+   "h": 321,
+   "page": "https://commons.wikimedia.org/wiki/File:Avila_001.jpg",
+   "artist": "Anual",
+   "licence": "CC BY 3.0"
+  },
+  "manresa": {
+   "article": "Manresa",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Seu_Manresa_vista_general.JPG/500px-Seu_Manresa_vista_general.JPG",
+   "w": 480,
+   "h": 319,
+   "page": "https://commons.wikimedia.org/wiki/File:Seu_Manresa_vista_general.JPG",
+   "artist": "Josep Renalias",
+   "licence": "CC BY-SA 2.5"
+  },
+  "santiago": {
+   "article": "Santiago de Compostela Cathedral",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Santiago_cathedral_2021.jpg/500px-Santiago_cathedral_2021.jpg",
+   "w": 480,
+   "h": 600,
+   "page": "https://commons.wikimedia.org/wiki/File:Santiago_cathedral_2021.jpg",
+   "artist": "Fernando",
+   "licence": "CC BY-SA 4.0"
+  },
+  "lisieux": {
+   "article": "Basilica of Sainte-Thérèse, Lisieux",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Basilique_Sainte-Th%C3%A9r%C3%A8se_de_Lisieux-2876.jpg/500px-Basilique_Sainte-Th%C3%A9r%C3%A8se_de_Lisieux-2876.jpg",
+   "w": 480,
+   "h": 320,
+   "page": "https://commons.wikimedia.org/wiki/File:Basilique_Sainte-Th%C3%A9r%C3%A8se_de_Lisieux-2876.jpg",
+   "artist": "Raimond Spekking",
+   "licence": "CC BY-SA 4.0"
+  },
+  "plum-village": {
+   "article": "Plum Village Monastery"
+  },
+  "norwich": {
+   "article": "Norwich",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Norwich_Cathedral_-_panoramio_%285%29.jpg/500px-Norwich_Cathedral_-_panoramio_%285%29.jpg",
+   "w": 480,
+   "h": 360,
+   "page": "https://commons.wikimedia.org/wiki/File:Norwich_Cathedral_-_panoramio_(5).jpg",
+   "artist": "Tanya Dedyukhina",
+   "licence": "CC BY 3.0"
+  },
+  "kildare": {
+   "article": "Kildare",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Kildare_-_aerial_-_2025-06-29_05.jpg/500px-Kildare_-_aerial_-_2025-06-29_05.jpg",
+   "w": 480,
+   "h": 270,
+   "page": "https://commons.wikimedia.org/wiki/File:Kildare_-_aerial_-_2025-06-29_05.jpg",
+   "artist": "瑞丽江的河水",
+   "licence": "CC BY-SA 4.0"
+  },
+  "bingen": {
+   "article": "Bingen am Rhein",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Bingen_above.jpg/500px-Bingen_above.jpg",
+   "w": 480,
+   "h": 360,
+   "page": "https://commons.wikimedia.org/wiki/File:Bingen_above.jpg",
+   "artist": "Fourdee at English Wikipedia",
+   "licence": "Public domain"
+  },
+  "magdeburg": {
+   "article": "Magdeburg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Aerial_view_of_Magdeburg.jpg/500px-Aerial_view_of_Magdeburg.jpg",
+   "w": 480,
+   "h": 341,
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Magdeburg.jpg",
+   "artist": "Olivier Cleynen",
+   "licence": "CC BY 4.0"
+  },
+  "erfurt": {
+   "article": "Erfurt",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Kr%C3%A4merbr%C3%BCcke%2C_Erfurt_6.jpg/500px-Kr%C3%A4merbr%C3%BCcke%2C_Erfurt_6.jpg",
+   "w": 480,
+   "h": 320,
+   "page": "https://commons.wikimedia.org/wiki/File:Kr%C3%A4merbr%C3%BCcke,_Erfurt_6.jpg",
+   "artist": "Eremeev",
+   "licence": "CC BY-SA 3.0"
+  },
+  "cologne": {
+   "article": "Cologne",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Kranh%C3%A4user_Cologne%2C_April_2018_-01.jpg/500px-Kranh%C3%A4user_Cologne%2C_April_2018_-01.jpg",
+   "w": 480,
+   "h": 265,
+   "page": "https://commons.wikimedia.org/wiki/File:Kranh%C3%A4user_Cologne,_April_2018_-01.jpg",
+   "artist": "Martin Falbisoner",
+   "licence": "CC BY-SA 4.0"
+  },
+  "gorlitz": {
+   "article": "Görlitz",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/MKr361484_St._Peter_und_Paul_%28G%C3%B6rlitz%29.jpg/500px-MKr361484_St._Peter_und_Paul_%28G%C3%B6rlitz%29.jpg",
+   "w": 480,
+   "h": 300,
+   "page": "https://commons.wikimedia.org/wiki/File:MKr361484_St._Peter_und_Paul_(G%C3%B6rlitz).jpg",
+   "artist": "Martin Kraft",
+   "licence": "CC BY-SA 4.0"
+  },
+  "stockholm": {
+   "article": "Stockholm",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Munkbroleden_with_Kornhamstorg_at_Gamla_Stan%2C_Stockholm%2C_Sweden_01.jpg/500px-Munkbroleden_with_Kornhamstorg_at_Gamla_Stan%2C_Stockholm%2C_Sweden_01.jpg",
+   "w": 480,
+   "h": 320,
+   "page": "https://commons.wikimedia.org/wiki/File:Munkbroleden_with_Kornhamstorg_at_Gamla_Stan,_Stockholm,_Sweden_01.jpg",
+   "artist": "OleNeitzel",
+   "licence": "CC BY 4.0"
+  },
+  "sarov": {
+   "article": "Sarov Monastery",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/SarovskyMonasteryUspenskySobor.jpg/500px-SarovskyMonasteryUspenskySobor.jpg",
+   "w": 480,
+   "h": 324,
+   "page": "https://commons.wikimedia.org/wiki/File:SarovskyMonasteryUspenskySobor.jpg",
+   "artist": "Maxim Petrovich Dmitriev",
+   "licence": "Public domain"
+  },
+  "medzhybizh": {
+   "article": "Medzhybizh",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/%D0%9C%D0%B5%D0%B4%D0%B6%D0%B8%D0%B1%D1%96%D0%B7%D1%8C%D0%BA%D0%B8%D0%B9_%D0%B7%D0%B0%D0%BC%D0%BE%D0%BA_0448-1.jpg/500px-%D0%9C%D0%B5%D0%B4%D0%B6%D0%B8%D0%B1%D1%96%D0%B7%D1%8C%D0%BA%D0%B8%D0%B9_%D0%B7%D0%B0%D0%BC%D0%BE%D0%BA_0448-1.jpg",
+   "w": 480,
+   "h": 320,
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B5%D0%B4%D0%B6%D0%B8%D0%B1%D1%96%D0%B7%D1%8C%D0%BA%D0%B8%D0%B9_%D0%B7%D0%B0%D0%BC%D0%BE%D0%BA_0448-1.jpg",
+   "artist": "Kminfo",
+   "licence": "CC BY-SA 4.0"
+  },
+  "touba": {
+   "article": "Great Mosque of Touba",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Touba_%28senegal%29_2006.JPG/500px-Touba_%28senegal%29_2006.JPG",
+   "w": 480,
+   "h": 360,
+   "page": "https://commons.wikimedia.org/wiki/File:Touba_(senegal)_2006.JPG",
+   "artist": "zivax",
+   "licence": "CC BY-SA 3.0"
+  },
+  "mbanza-kongo": {
+   "article": "M'banza-Kongo",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/The_Bansa%2C_or_residence_of_the_King_of_Kongo%2C_called_St._Salvador_%28M%27Banza_Kongo%29%2C_Astley_1745.jpg/500px-The_Bansa%2C_or_residence_of_the_King_of_Kongo%2C_called_St._Salvador_%28M%27Banza_Kongo%29%2C_Astley_1745.jpg",
+   "w": 480,
+   "h": 320,
+   "page": "https://commons.wikimedia.org/wiki/File:The_Bansa,_or_residence_of_the_King_of_Kongo,_called_St._Salvador_(M%27Banza_Kongo),_Astley_1745.jpg",
+   "artist": "Thomas Astley",
+   "licence": "Public domain"
+  },
+  "mithila": {
+   "article": "Mithila (region)",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Vivah_Mandap%2C_Janakpur.jpg/500px-Vivah_Mandap%2C_Janakpur.jpg",
+   "w": 480,
+   "h": 339,
+   "page": "https://commons.wikimedia.org/wiki/File:Vivah_Mandap,_Janakpur.jpg",
+   "artist": "Ashutoshkarna18",
+   "licence": "CC BY-SA 4.0"
+  },
+  "varanasi": {
+   "article": "Varanasi",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Varanasi%2C_India%2C_Ghats%2C_Cremation_ceremony_in_progress.jpg/500px-Varanasi%2C_India%2C_Ghats%2C_Cremation_ceremony_in_progress.jpg",
+   "w": 480,
+   "h": 320,
+   "page": "https://commons.wikimedia.org/wiki/File:Varanasi,_India,_Ghats,_Cremation_ceremony_in_progress.jpg",
+   "artist": "Vyacheslav Argenberg",
+   "licence": "CC BY 4.0"
+  },
+  "kalady": {
+   "article": "Kalady",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Adi_Shankaracharya_%28%E0%B0%86%E0%B0%A6%E0%B0%BF_%E0%B0%B6%E0%B0%82%E0%B0%95%E0%B0%B0%E0%B0%BE%E0%B0%9A%E0%B0%BE%E0%B0%B0%E0%B1%8D%E0%B0%AF%29.jpg/500px-Adi_Shankaracharya_%28%E0%B0%86%E0%B0%A6%E0%B0%BF_%E0%B0%B6%E0%B0%82%E0%B0%95%E0%B0%B0%E0%B0%BE%E0%B0%9A%E0%B0%BE%E0%B0%B0%E0%B1%8D%E0%B0%AF%29.jpg",
+   "w": 480,
+   "h": 702,
+   "page": "https://commons.wikimedia.org/wiki/File:Adi_Shankaracharya_(%E0%B0%86%E0%B0%A6%E0%B0%BF_%E0%B0%B6%E0%B0%82%E0%B0%95%E0%B0%B0%E0%B0%BE%E0%B0%9A%E0%B0%BE%E0%B0%B0%E0%B1%8D%E0%B0%AF).jpg",
+   "artist": "డా. గన్నవరపు నరసింహమూర్తి",
+   "licence": "CC0"
+  },
+  "sringeri": {
+   "article": "Sringeri Sharada Peetham",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Vidyashankara_Temple_at_Shringeri.jpg/500px-Vidyashankara_Temple_at_Shringeri.jpg",
+   "w": 480,
+   "h": 353,
+   "page": "https://commons.wikimedia.org/wiki/File:Vidyashankara_Temple_at_Shringeri.jpg",
+   "artist": "Calvinkrishy",
+   "licence": "CC BY-SA 2.5"
+  },
+  "kedarnath": {
+   "article": "Kedarnath Temple",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Kedarnath_Temple_in_Rainy_season.jpg/500px-Kedarnath_Temple_in_Rainy_season.jpg",
+   "w": 480,
+   "h": 373,
+   "page": "https://commons.wikimedia.org/wiki/File:Kedarnath_Temple_in_Rainy_season.jpg",
+   "artist": "Shivam Kumar 766",
+   "licence": "CC BY-SA 4.0"
+  },
+  "srirangam": {
+   "article": "Ranganathaswamy Temple, Srirangam",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Ranganathaswamy_temple_tiruchirappalli.jpg/500px-Ranganathaswamy_temple_tiruchirappalli.jpg",
+   "w": 480,
+   "h": 360,
+   "page": "https://commons.wikimedia.org/wiki/File:Ranganathaswamy_temple_tiruchirappalli.jpg",
+   "artist": "RUPESH MAURYA",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sriperumbudur": {
+   "article": "Sriperumbudur",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Sriperumbudur-Sri-Adikesava-Perumal-Temple-4.JPG/500px-Sriperumbudur-Sri-Adikesava-Perumal-Temple-4.JPG",
+   "w": 480,
+   "h": 360,
+   "page": "https://commons.wikimedia.org/wiki/File:Sriperumbudur-Sri-Adikesava-Perumal-Temple-4.JPG",
+   "artist": "Destination8infinity",
+   "licence": "CC BY-SA 3.0"
+  },
+  "srivilliputhur": {
+   "article": "Srivilliputhur Andal Temple",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Srivilliputhur_Andal_temple_%2829%29.jpg/500px-Srivilliputhur_Andal_temple_%2829%29.jpg",
+   "w": 480,
+   "h": 854,
+   "page": "https://commons.wikimedia.org/wiki/File:Srivilliputhur_Andal_temple_(29).jpg",
+   "artist": "Ssriram mt",
+   "licence": "CC BY-SA 4.0"
+  },
+  "srisailam": {
+   "article": "Mallikarjuna Temple, Srisailam",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Srisailam-temple-entrance.jpg/500px-Srisailam-temple-entrance.jpg",
+   "w": 480,
+   "h": 360,
+   "page": "https://commons.wikimedia.org/wiki/File:Srisailam-temple-entrance.jpg",
+   "artist": "Chintohere",
+   "licence": "Public domain"
+  },
+  "nabadwip": {
+   "article": "Nabadwip",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Premises_of_Birth_place_of_Chaitanya_Mahaprabhu_at_Nabadwip_in_Nadia_district%2C_West_Bengal%2C_India_12.jpg/500px-Premises_of_Birth_place_of_Chaitanya_Mahaprabhu_at_Nabadwip_in_Nadia_district%2C_West_Bengal%2C_India_12.jpg",
+   "w": 480,
+   "h": 320,
+   "page": "https://commons.wikimedia.org/wiki/File:Premises_of_Birth_place_of_Chaitanya_Mahaprabhu_at_Nabadwip_in_Nadia_district,_West_Bengal,_India_12.jpg",
+   "artist": "Amitabha Gupta",
+   "licence": "CC BY 4.0"
+  },
+  "puri": {
+   "article": "Jagannath Temple, Puri",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Shri_Jagannath_temple.jpg/500px-Shri_Jagannath_temple.jpg",
+   "w": 480,
+   "h": 303,
+   "page": "https://commons.wikimedia.org/wiki/File:Shri_Jagannath_temple.jpg",
+   "artist": "Prachites",
+   "licence": "CC BY-SA 3.0"
+  },
+  "vrindavan": {
+   "article": "Vrindavan",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Iskon_Temple%2C_Vrindawan.jpg/500px-Iskon_Temple%2C_Vrindawan.jpg",
+   "w": 480,
+   "h": 354,
+   "page": "https://commons.wikimedia.org/wiki/File:Iskon_Temple,_Vrindawan.jpg",
+   "artist": "Rishabh gaur",
+   "licence": "CC BY-SA 4.0"
+  },
+  "chittorgarh": {
+   "article": "Chittor Fort",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Chittorgarh_fort.JPG/500px-Chittorgarh_fort.JPG",
+   "w": 480,
+   "h": 319,
+   "page": "https://commons.wikimedia.org/wiki/File:Chittorgarh_fort.JPG",
+   "artist": "Ssjoshi111",
+   "licence": "CC BY-SA 3.0"
+  },
+  "dwarka": {
+   "article": "Dwarkadhish Temple",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Dwarakadheesh_Temple%2C_2014.jpg/500px-Dwarakadheesh_Temple%2C_2014.jpg",
+   "w": 480,
+   "h": 360,
+   "page": "https://commons.wikimedia.org/wiki/File:Dwarakadheesh_Temple,_2014.jpg",
+   "artist": "Vishnupranay.k",
+   "licence": "CC BY-SA 4.0"
+  },
+  "pandharpur": {
+   "article": "Vithoba Temple",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Pandharpur_2013_Aashad_-_panoramio_%2810%29_%28cropped%29.jpg/500px-Pandharpur_2013_Aashad_-_panoramio_%2810%29_%28cropped%29.jpg",
+   "w": 480,
+   "h": 484,
+   "page": "https://commons.wikimedia.org/wiki/File:Pandharpur_2013_Aashad_-_panoramio_(10)_(cropped).jpg",
+   "artist": "Udaykumar PR",
+   "licence": "CC BY 3.0"
+  },
+  "dakshineswar": {
+   "article": "Dakshineswar Kali Temple",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Dakhineshwar_Temple_beside_the_Hoogly%2C_West_Bengal.JPG/500px-Dakhineshwar_Temple_beside_the_Hoogly%2C_West_Bengal.JPG",
+   "w": 480,
+   "h": 360,
+   "page": "https://commons.wikimedia.org/wiki/File:Dakhineshwar_Temple_beside_the_Hoogly,_West_Bengal.JPG",
+   "artist": "Knath",
+   "licence": "CC BY-SA 3.0"
+  },
+  "belur-math": {
+   "article": "Belur Math",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Belur_Math%2C_Howrah.jpg/500px-Belur_Math%2C_Howrah.jpg",
+   "w": 480,
+   "h": 313,
+   "page": "https://commons.wikimedia.org/wiki/File:Belur_Math,_Howrah.jpg",
+   "artist": "K.vishnupranay",
+   "licence": "CC BY-SA 4.0"
+  },
+  "kolkata": {
+   "article": "Kolkata",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Kolkata_maidan.jpg/500px-Kolkata_maidan.jpg",
+   "w": 480,
+   "h": 274,
+   "page": "https://commons.wikimedia.org/wiki/File:Kolkata_maidan.jpg",
+   "artist": "NalGup20",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sabarmati": {
+   "article": "Sabarmati Ashram",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/GANDHI_ASHRAM_03.jpg/500px-GANDHI_ASHRAM_03.jpg",
+   "w": 480,
+   "h": 360,
+   "page": "https://commons.wikimedia.org/wiki/File:GANDHI_ASHRAM_03.jpg",
+   "artist": "Umar",
+   "licence": "CC BY-SA 3.0"
+  },
+  "pondicherry": {
+   "article": "Sri Aurobindo Ashram",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/f/f3/The-Mothers-Symbol.png",
+   "w": 243,
+   "h": 244,
+   "page": "https://commons.wikimedia.org/wiki/File:The-Mothers-Symbol.png",
+   "artist": "The Mothers Symbol This PNG graphic was created with GIMP.",
+   "licence": "Public domain"
+  },
+  "arunachala": {
+   "article": "Arunachala",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Arunachala_Hill_view_from_Anna_Arch_junction_in_Turuvannamalai.jpg/500px-Arunachala_Hill_view_from_Anna_Arch_junction_in_Turuvannamalai.jpg",
+   "w": 480,
+   "h": 314,
+   "page": "https://commons.wikimedia.org/wiki/File:Arunachala_Hill_view_from_Anna_Arch_junction_in_Turuvannamalai.jpg",
+   "artist": "Adityamadhav83",
+   "licence": "CC BY 4.0"
+  },
+  "amritapuri": {
+   "article": "Amritapuri",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/1/15/Amritapuri.jpg",
+   "w": 312,
+   "h": 210,
+   "page": "https://commons.wikimedia.org/wiki/File:Amritapuri.jpg",
+   "artist": "Unknown author",
+   "licence": "Public domain"
+  },
+  "chennai": {
+   "article": "St. Thomas Cathedral Basilica, Chennai",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Santhome_Basilica.jpg/500px-Santhome_Basilica.jpg",
+   "w": 480,
+   "h": 554,
+   "page": "https://commons.wikimedia.org/wiki/File:Santhome_Basilica.jpg",
+   "artist": "w:user:PlaneMad",
+   "licence": "CC BY-SA 2.5"
+  },
+  "ajmer": {
+   "article": "Shrine of Mu'in al-Din Chishti",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Dargah_of_Sufi_saint_Moinuddin_Chishti_Ajmer_India_%285%29.JPG/500px-Dargah_of_Sufi_saint_Moinuddin_Chishti_Ajmer_India_%285%29.JPG",
+   "w": 480,
+   "h": 360,
+   "page": "https://commons.wikimedia.org/wiki/File:Dargah_of_Sufi_saint_Moinuddin_Chishti_Ajmer_India_(5).JPG",
+   "artist": "Shahnoor Habib Munmun",
+   "licence": "CC BY 3.0"
+  },
+  "amritsar": {
+   "article": "Golden Temple",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/The_Golden_Temple_of_Amrithsar_7.jpg/500px-The_Golden_Temple_of_Amrithsar_7.jpg",
+   "w": 480,
+   "h": 320,
+   "page": "https://commons.wikimedia.org/wiki/File:The_Golden_Temple_of_Amrithsar_7.jpg",
+   "artist": "Shagil Kannur",
+   "licence": "CC BY-SA 4.0"
+  },
+  "dharamsala": {
+   "article": "McLeod Ganj",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/McLeod_Ganj_Dharamkot_Dharmsala_Himachal_Pradesh_India_April_2014.jpg/500px-McLeod_Ganj_Dharamkot_Dharmsala_Himachal_Pradesh_India_April_2014.jpg",
+   "w": 480,
+   "h": 320,
+   "page": "https://commons.wikimedia.org/wiki/File:McLeod_Ganj_Dharamkot_Dharmsala_Himachal_Pradesh_India_April_2014.jpg",
+   "artist": "Rignam Wangkhang",
+   "licence": "CC BY 2.0"
+  },
+  "vaishali": {
+   "article": "Vaishali (ancient city)",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/N-BR-69_Raja_Vishal_Garh_%285%29.jpg/500px-N-BR-69_Raja_Vishal_Garh_%285%29.jpg",
+   "w": 480,
+   "h": 270,
+   "page": "https://commons.wikimedia.org/wiki/File:N-BR-69_Raja_Vishal_Garh_(5).jpg",
+   "artist": "Amaan Imam",
+   "licence": "CC BY-SA 4.0"
+  },
+  "pawapuri": {
+   "article": "Pawapuri",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Municipality_administration.png/500px-Municipality_administration.png",
+   "w": 480,
+   "h": 274,
+   "page": "https://commons.wikimedia.org/wiki/File:Municipality_administration.png",
+   "artist": "Yes.creayed with original pic",
+   "licence": "Public domain"
+  },
+  "shikharji": {
+   "article": "Shikharji",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Shikharji_Parasnath_Giridih.jpg/500px-Shikharji_Parasnath_Giridih.jpg",
+   "w": 480,
+   "h": 360,
+   "page": "https://commons.wikimedia.org/wiki/File:Shikharji_Parasnath_Giridih.jpg",
+   "artist": "CaptVijay",
+   "licence": "Public domain"
+  },
+  "bodh-gaya": {
+   "article": "Mahabodhi Temple",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Mahabodhitemple.jpg/500px-Mahabodhitemple.jpg",
+   "w": 480,
+   "h": 640,
+   "page": "https://commons.wikimedia.org/wiki/File:Mahabodhitemple.jpg",
+   "artist": "Bpilgrim",
+   "licence": "CC BY-SA 2.5"
+  },
+  "sarnath": {
+   "article": "Sarnath",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Ancient_Buddhist_monasteries_near_Dhamekh_Stupa_Monument_Site%2C_Sarnath.jpg/500px-Ancient_Buddhist_monasteries_near_Dhamekh_Stupa_Monument_Site%2C_Sarnath.jpg",
+   "w": 480,
+   "h": 360,
+   "page": "https://commons.wikimedia.org/wiki/File:Ancient_Buddhist_monasteries_near_Dhamekh_Stupa_Monument_Site,_Sarnath.jpg",
+   "artist": "Yusuke Kawasaki",
+   "licence": "CC BY 2.0"
+  },
+  "kushinagar": {
+   "article": "Kushinagar",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Kushinara1.jpg/500px-Kushinara1.jpg",
+   "w": 480,
+   "h": 300,
+   "page": "https://commons.wikimedia.org/wiki/File:Kushinara1.jpg",
+   "artist": "myself",
+   "licence": "CC BY-SA 2.5"
+  },
+  "nalanda": {
+   "article": "Nalanda mahavihara",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Temple_No.-_3%2C_Nalanda_Archaeological_Site.jpg/500px-Temple_No.-_3%2C_Nalanda_Archaeological_Site.jpg",
+   "w": 480,
+   "h": 303,
+   "page": "https://commons.wikimedia.org/wiki/File:Temple_No.-_3,_Nalanda_Archaeological_Site.jpg",
+   "artist": "Odantapuribs",
+   "licence": "CC BY-SA 4.0"
+  },
+  "lumbini": {
+   "article": "Lumbini",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/BRP_Lumbini_Mayadevi_temple.jpg/500px-BRP_Lumbini_Mayadevi_temple.jpg",
+   "w": 480,
+   "h": 251,
+   "page": "https://commons.wikimedia.org/wiki/File:BRP_Lumbini_Mayadevi_temple.jpg",
+   "artist": "Bibek Raj Pandeya",
+   "licence": "CC BY-SA 4.0"
+  },
+  "kapilavastu": {
+   "article": "Kapilavastu (ancient city)",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Procession_of_king_Suddhodana_from_Kapilavastu_in_full_Sanchi_Stupa_1_Eastern_Gateway.jpg/500px-Procession_of_king_Suddhodana_from_Kapilavastu_in_full_Sanchi_Stupa_1_Eastern_Gateway.jpg",
+   "w": 480,
+   "h": 1087,
+   "page": "https://commons.wikimedia.org/wiki/File:Procession_of_king_Suddhodana_from_Kapilavastu_in_full_Sanchi_Stupa_1_Eastern_Gateway.jpg",
+   "artist": "Bottom part: Claude&amp;Masako Top part: Biswarup Ganguly",
+   "licence": "CC BY 2.0"
+  },
+  "nankana-sahib": {
+   "article": "Gurdwara Janam Asthan",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Gurdwara_Janam_Asthan_%28151717%29.jpg/500px-Gurdwara_Janam_Asthan_%28151717%29.jpg",
+   "w": 480,
+   "h": 270,
+   "page": "https://commons.wikimedia.org/wiki/File:Gurdwara_Janam_Asthan_(151717).jpg",
+   "artist": "Shahzaib Damn Cruze",
+   "licence": "CC BY-SA 4.0"
+  },
+  "kartarpur": {
+   "article": "Gurdwara Darbar Sahib Kartarpur",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Gurdwara_Darbar_Sahib_Kartarpur_04.jpg/500px-Gurdwara_Darbar_Sahib_Kartarpur_04.jpg",
+   "w": 480,
+   "h": 360,
+   "page": "https://commons.wikimedia.org/wiki/File:Gurdwara_Darbar_Sahib_Kartarpur_04.jpg",
+   "artist": "Shahzaib Damn Cruze",
+   "licence": "CC BY-SA 4.0"
+  },
+  "kasur": {
+   "article": "Kasur"
+  },
+  "kailash": {
+   "article": "Mount Kailash",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Kailash_north.JPG/500px-Kailash_north.JPG",
+   "w": 480,
+   "h": 320,
+   "page": "https://commons.wikimedia.org/wiki/File:Kailash_north.JPG",
+   "artist": "Ondřej Žváček",
+   "licence": "CC BY 2.5"
+  },
+  "samye": {
+   "article": "Samye",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/A_grand_view_of_Samye.jpg/500px-A_grand_view_of_Samye.jpg",
+   "w": 480,
+   "h": 360,
+   "page": "https://commons.wikimedia.org/wiki/File:A_grand_view_of_Samye.jpg",
+   "artist": "Unknown author",
+   "licence": "CC BY-SA 2.0"
+  },
+  "lhasa": {
+   "article": "Potala Palace",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Potala.jpg/500px-Potala.jpg",
+   "w": 480,
+   "h": 320,
+   "page": "https://commons.wikimedia.org/wiki/File:Potala.jpg",
+   "artist": "Ondřej Žváček",
+   "licence": "CC BY 2.5"
+  },
+  "paro-taktsang": {
+   "article": "Paro Taktsang",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Paro_Taktsang%2C_Bhutan_%28edited%29.jpg/500px-Paro_Taktsang%2C_Bhutan_%28edited%29.jpg",
+   "w": 480,
+   "h": 314,
+   "page": "https://commons.wikimedia.org/wiki/File:Paro_Taktsang,_Bhutan_(edited).jpg",
+   "artist": "Original: Nina R from Africa Derivative work: UnpetitproleX",
+   "licence": "CC BY 2.0"
+  },
+  "shaolin": {
+   "article": "Shaolin Monastery",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Shaolin_Temple_%2810199450903%29.jpg/500px-Shaolin_Temple_%2810199450903%29.jpg",
+   "w": 480,
+   "h": 320,
+   "page": "https://commons.wikimedia.org/wiki/File:Shaolin_Temple_(10199450903).jpg",
+   "artist": "Gary Todd from Xinzheng, China",
+   "licence": "CC0"
+  },
+  "nanhua": {
+   "article": "Nanhua Temple",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Nanhua_Temple_gate.JPG/500px-Nanhua_Temple_gate.JPG",
+   "w": 480,
+   "h": 360,
+   "page": "https://commons.wikimedia.org/wiki/File:Nanhua_Temple_gate.JPG",
+   "artist": "CenkX",
+   "licence": "Public domain"
+  },
+  "qufu": {
+   "article": "Temple of Confucius, Qufu",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/%E6%9B%B2%E9%98%9C%E5%AD%94%E5%BB%9F%E5%A4%A7%E6%88%90%E6%AE%BF.jpg/500px-%E6%9B%B2%E9%98%9C%E5%AD%94%E5%BB%9F%E5%A4%A7%E6%88%90%E6%AE%BF.jpg",
+   "w": 480,
+   "h": 319,
+   "page": "https://commons.wikimedia.org/wiki/File:%E6%9B%B2%E9%98%9C%E5%AD%94%E5%BB%9F%E5%A4%A7%E6%88%90%E6%AE%BF.jpg",
+   "artist": "kanegen",
+   "licence": "CC BY 2.0"
+  },
+  "eiheiji": {
+   "article": "Eihei-ji",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Eiheiji08bs3200.jpg/500px-Eiheiji08bs3200.jpg",
+   "w": 480,
+   "h": 320,
+   "page": "https://commons.wikimedia.org/wiki/File:Eiheiji08bs3200.jpg",
+   "artist": "663highland",
+   "licence": "CC BY 2.5"
+  },
+  "wat-pah-pong": {
+   "article": "Wat Nong Pah Pong",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AB%E0%B8%99%E0%B8%AD%E0%B8%87%E0%B8%9B%E0%B9%88%E0%B8%B2%E0%B8%9E%E0%B8%87_-_panoramio_%285%29.jpg/500px-%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AB%E0%B8%99%E0%B8%AD%E0%B8%87%E0%B8%9B%E0%B9%88%E0%B8%B2%E0%B8%9E%E0%B8%87_-_panoramio_%285%29.jpg",
+   "w": 480,
+   "h": 721,
+   "page": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AB%E0%B8%99%E0%B8%AD%E0%B8%87%E0%B8%9B%E0%B9%88%E0%B8%B2%E0%B8%9E%E0%B8%87_-_panoramio_(5).jpg",
+   "artist": "Charin ninsu",
+   "licence": "CC BY 3.0"
+  },
+  "san-francisco": {
+   "article": "San Francisco Zen Center",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/e/e6/San_Francisco_Zen_Center.jpg",
+   "w": 500,
+   "h": 375,
+   "page": "https://commons.wikimedia.org/wiki/File:San_Francisco_Zen_Center.jpg",
+   "artist": "Unknown author",
+   "licence": "CC BY 2.0"
+  },
+  "chicago": {
+   "article": "Parliament of the World's Religions",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/1893parliament.jpg/500px-1893parliament.jpg",
+   "w": 480,
+   "h": 219,
+   "page": "https://commons.wikimedia.org/wiki/File:1893parliament.jpg",
+   "artist": "UnknownUnknown",
+   "licence": "Public domain"
+  },
+  "ojai": {
+   "article": "Ojai, California",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Ojai_Valley_Museum_2014_02.JPG/500px-Ojai_Valley_Museum_2014_02.JPG",
+   "w": 480,
+   "h": 343,
+   "page": "https://commons.wikimedia.org/wiki/File:Ojai_Valley_Museum_2014_02.JPG",
+   "artist": "Patrick Pelletier",
+   "licence": "CC BY-SA 3.0"
+  },
+  "gethsemani": {
+   "article": "Abbey of Our Lady of Gethsemani",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/The_Abbey_of_Our_Lady_of_Gethsemani.jpg/500px-The_Abbey_of_Our_Lady_of_Gethsemani.jpg",
+   "w": 480,
+   "h": 360,
+   "page": "https://commons.wikimedia.org/wiki/File:The_Abbey_of_Our_Lady_of_Gethsemani.jpg",
+   "artist": "Unknown author",
+   "licence": "CC BY 2.0"
+  },
+  "onondaga": {
+   "article": "Onondaga Nation"
+  },
+  "standing-rock": {
+   "article": "Standing Rock Sioux Reservation",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Standing_Rock_logo.png",
+   "w": 209,
+   "h": 212,
+   "page": "https://commons.wikimedia.org/wiki/File:Standing_Rock_logo.png",
+   "artist": "Entity's website",
+   "licence": "Public domain"
+  },
+  "black-hills": {
+   "article": "Black Hills",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Needles_Highway_05.jpg/500px-Needles_Highway_05.jpg",
+   "w": 480,
+   "h": 359,
+   "page": "https://commons.wikimedia.org/wiki/File:Needles_Highway_05.jpg",
+   "artist": "Runner1928",
+   "licence": "CC BY-SA 4.0"
+  },
+  "kahnawake": {
+   "article": "Kahnawake",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/0/03/Kahnawake_Quebec_location_diagram.png",
+   "w": 414,
+   "h": 285,
+   "page": "https://commons.wikimedia.org/wiki/File:Kahnawake_Quebec_location_diagram.png",
+   "artist": "MTLskyline",
+   "licence": "Public domain"
+  },
+  "tula": {
+   "article": "Tula (Mesoamerican site)",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/TulaSite81.JPG/500px-TulaSite81.JPG",
+   "w": 480,
+   "h": 318,
+   "page": "https://commons.wikimedia.org/wiki/File:TulaSite81.JPG",
+   "artist": "AlejandroLinaresGarcia",
+   "licence": "CC BY-SA 3.0"
+  },
+  "cholula": {
+   "article": "Great Pyramid of Cholula",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Gran_Pir%C3%A1mide_de_Cholula%2C_Puebla%2C_M%C3%A9xico%2C_2013-10-12%2C_DD_10.JPG/500px-Gran_Pir%C3%A1mide_de_Cholula%2C_Puebla%2C_M%C3%A9xico%2C_2013-10-12%2C_DD_10.JPG",
+   "w": 480,
+   "h": 306,
+   "page": "https://commons.wikimedia.org/wiki/File:Gran_Pir%C3%A1mide_de_Cholula,_Puebla,_M%C3%A9xico,_2013-10-12,_DD_10.JPG",
+   "artist": "Diego Delso",
+   "licence": "CC BY-SA 3.0"
+  },
+  "texcoco": {
+   "article": "Tetzcoco (altepetl)",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Lake_Texcoco_c_1519.png/500px-Lake_Texcoco_c_1519.png",
+   "w": 480,
+   "h": 647,
+   "page": "https://commons.wikimedia.org/wiki/File:Lake_Texcoco_c_1519.png",
+   "artist": "Madman2001",
+   "licence": "CC BY-SA 3.0"
+  },
+  "tepeyac": {
+   "article": "Basilica of Our Lady of Guadalupe",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Mexico_city_Insigne_y_Nacional_Bas%C3%ADlica_de_Santa_Mar%C3%ADa_de_Guadalupe.JPG/500px-Mexico_city_Insigne_y_Nacional_Bas%C3%ADlica_de_Santa_Mar%C3%ADa_de_Guadalupe.JPG",
+   "w": 480,
+   "h": 270,
+   "page": "https://commons.wikimedia.org/wiki/File:Mexico_city_Insigne_y_Nacional_Bas%C3%ADlica_de_Santa_Mar%C3%ADa_de_Guadalupe.JPG",
+   "artist": "Arne Müseler",
+   "licence": "CC BY-SA 3.0 de"
+  },
+  "huautla": {
+   "article": "Huautla de Jiménez",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Sistema_Huautla_2.jpg/500px-Sistema_Huautla_2.jpg",
+   "w": 480,
+   "h": 320,
+   "page": "https://commons.wikimedia.org/wiki/File:Sistema_Huautla_2.jpg",
+   "artist": "Kasia Biernacka",
+   "licence": "CC BY-SA 4.0"
+  },
+  "lima": {
+   "article": "Lima",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Bas%C3%ADlica_Catedral_Metropolitana_de_Lima_%28cropped%29.jpg/500px-Bas%C3%ADlica_Catedral_Metropolitana_de_Lima_%28cropped%29.jpg",
+   "w": 480,
+   "h": 324,
+   "page": "https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_Catedral_Metropolitana_de_Lima_(cropped).jpg",
+   "artist": "David Felipe Ruiz Hoyos",
+   "licence": "CC BY-SA 4.0"
+  },
+  "pucallpa": {
+   "article": "Pucallpa",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Catedral_de_la_Inmaculada_Concepci%C3%B3n-Pucallpa.jpg/500px-Catedral_de_la_Inmaculada_Concepci%C3%B3n-Pucallpa.jpg",
+   "w": 480,
+   "h": 271,
+   "page": "https://commons.wikimedia.org/wiki/File:Catedral_de_la_Inmaculada_Concepci%C3%B3n-Pucallpa.jpg",
+   "artist": "EdsonFuentesMera",
+   "licence": "CC BY-SA 4.0"
+  },
+  "yanomami": {
+   "article": "Yanomami",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Yanomami_Woman_%26_Child.jpg/500px-Yanomami_Woman_%26_Child.jpg",
+   "w": 480,
+   "h": 436,
+   "page": "https://commons.wikimedia.org/wiki/File:Yanomami_Woman_%26_Child.jpg",
+   "artist": "Cmacauley",
+   "licence": "CC BY-SA 3.0"
+  },
+  "prague": {
+   "article": "Prague",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Prague_%286365119737%29.jpg/500px-Prague_%286365119737%29.jpg",
+   "w": 480,
+   "h": 286,
+   "page": "https://commons.wikimedia.org/wiki/File:Prague_(6365119737).jpg",
+   "artist": "Moyan Brenn from Italy",
+   "licence": "CC BY 2.0"
+  },
+  "trinity-lavra": {
+   "article": "Trinity Lavra of St. Sergius",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/%D0%A1%D0%B5%D1%80%D0%B3%D0%B8%D0%B5%D0%B2_%D0%9F%D0%BE%D1%81%D0%B0%D0%B4._%D0%A2%D1%80%D0%BE%D0%B8%D1%86%D0%B5-%D0%A1%D0%B5%D1%80%D0%B3%D0%B8%D0%B5%D0%B2%D0%B0_%D0%BB%D0%B0%D0%B2%D1%80%D0%B0._1.jpg/500px-%D0%A1%D0%B5%D1%80%D0%B3%D0%B8%D0%B5%D0%B2_%D0%9F%D0%BE%D1%81%D0%B0%D0%B4._%D0%A2%D1%80%D0%BE%D0%B8%D1%86%D0%B5-%D0%A1%D0%B5%D1%80%D0%B3%D0%B8%D0%B5%D0%B2%D0%B0_%D0%BB%D0%B0%D0%B2%D1%80%D0%B0._1.jpg",
+   "w": 480,
+   "h": 356,
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B5%D1%80%D0%B3%D0%B8%D0%B5%D0%B2_%D0%9F%D0%BE%D1%81%D0%B0%D0%B4._%D0%A2%D1%80%D0%BE%D0%B8%D1%86%D0%B5-%D0%A1%D0%B5%D1%80%D0%B3%D0%B8%D0%B5%D0%B2%D0%B0_%D0%BB%D0%B0%D0%B2%D1%80%D0%B0._1.jpg",
+   "artist": "Александр Гришин",
+   "licence": "CC BY-SA 3.0"
+  },
+  "kirillo-belozersky": {
+   "article": "Kirillo-Belozersky Monastery",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/%D0%9A%D0%B8%D1%80%D0%B8%D0%BB%D0%BB%D0%BE-%D0%91%D0%B5%D0%BB%D0%BE%D0%B7%D0%B5%D1%80%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D0%BD%D0%B0%D1%81%D1%82%D1%8B%D1%80%D1%8C_%D0%BA%D0%BE%D0%BF%D1%82%D0%B5%D1%80.jpg/500px-%D0%9A%D0%B8%D1%80%D0%B8%D0%BB%D0%BB%D0%BE-%D0%91%D0%B5%D0%BB%D0%BE%D0%B7%D0%B5%D1%80%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D0%BD%D0%B0%D1%81%D1%82%D1%8B%D1%80%D1%8C_%D0%BA%D0%BE%D0%BF%D1%82%D0%B5%D1%80.jpg",
+   "w": 480,
+   "h": 270,
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B8%D1%80%D0%B8%D0%BB%D0%BB%D0%BE-%D0%91%D0%B5%D0%BB%D0%BE%D0%B7%D0%B5%D1%80%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D0%BD%D0%B0%D1%81%D1%82%D1%8B%D1%80%D1%8C_%D0%BA%D0%BE%D0%BF%D1%82%D0%B5%D1%80.jpg",
+   "artist": "Шелковников Евгений Анатольевич",
+   "licence": "CC BY-SA 4.0"
+  },
+  "neamt": {
+   "article": "Neamț Monastery",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Neamt_monastery_1.cristibur.jpg/500px-Neamt_monastery_1.cristibur.jpg",
+   "w": 480,
+   "h": 359,
+   "page": "https://commons.wikimedia.org/wiki/File:Neamt_monastery_1.cristibur.jpg",
+   "artist": "Cristibur (talk)",
+   "licence": "CC BY-SA 3.0"
+  },
+  "zadonsk": {
+   "article": "Zadonsk",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Zadonsk%2C_seen_from_M4_highway_in_Russia.jpg/500px-Zadonsk%2C_seen_from_M4_highway_in_Russia.jpg",
+   "w": 480,
+   "h": 310,
+   "page": "https://commons.wikimedia.org/wiki/File:Zadonsk,_seen_from_M4_highway_in_Russia.jpg",
+   "artist": "High Contrast",
+   "licence": "CC BY 2.0 de"
+  },
+  "saint-petersburg": {
+   "article": "Saint Petersburg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Spb_06-2017_img20_StMichael_Castle_%28cropped%29.jpg/500px-Spb_06-2017_img20_StMichael_Castle_%28cropped%29.jpg",
+   "w": 480,
+   "h": 249,
+   "page": "https://commons.wikimedia.org/wiki/File:Spb_06-2017_img20_StMichael_Castle_(cropped).jpg",
+   "artist": "A.Savin",
+   "licence": "FAL"
+  },
+  "optina": {
+   "article": "Optina Monastery",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/%D0%9C%D0%BE%D0%BD%D0%B0%D1%81%D1%82%D1%8B%D1%80%D1%8C_%D0%9E%D0%BF%D1%82%D0%B8%D0%BD%D0%B0_%D0%9F%D1%83%D1%81%D1%82%D1%8B%D0%BD%D1%8C.JPG/500px-%D0%9C%D0%BE%D0%BD%D0%B0%D1%81%D1%82%D1%8B%D1%80%D1%8C_%D0%9E%D0%BF%D1%82%D0%B8%D0%BD%D0%B0_%D0%9F%D1%83%D1%81%D1%82%D1%8B%D0%BD%D1%8C.JPG",
+   "w": 480,
+   "h": 319,
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%BE%D0%BD%D0%B0%D1%81%D1%82%D1%8B%D1%80%D1%8C_%D0%9E%D0%BF%D1%82%D0%B8%D0%BD%D0%B0_%D0%9F%D1%83%D1%81%D1%82%D1%8B%D0%BD%D1%8C.JPG",
+   "artist": "Annlogin",
+   "licence": "CC BY-SA 3.0"
+  },
+  "kronstadt": {
+   "article": "Kronstadt",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Naval_Cathedral_of_St_Nicholas_in_Kronstadt_03.jpg/500px-Naval_Cathedral_of_St_Nicholas_in_Kronstadt_03.jpg",
+   "w": 480,
+   "h": 559,
+   "page": "https://commons.wikimedia.org/wiki/File:Naval_Cathedral_of_St_Nicholas_in_Kronstadt_03.jpg",
+   "artist": "Florstein (Telegram:WikiPhoto.Space)",
+   "licence": "CC BY-SA 4.0"
+  },
+  "marfo-mariinsky-convent": {
+   "article": "Marfo-Mariinsky Convent",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Protection_of_the_Theotokos_Church_Marfo-Mariinsky_Convent_Ordynka_Bol_Str_34_str_13_2016-04-19_2595.jpg/500px-Protection_of_the_Theotokos_Church_Marfo-Mariinsky_Convent_Ordynka_Bol_Str_34_str_13_2016-04-19_2595.jpg",
+   "w": 480,
+   "h": 320,
+   "page": "https://commons.wikimedia.org/wiki/File:Protection_of_the_Theotokos_Church_Marfo-Mariinsky_Convent_Ordynka_Bol_Str_34_str_13_2016-04-19_2595.jpg",
+   "artist": "Mike1979 Russia",
+   "licence": "CC BY-SA 4.0"
+  },
+  "paris": {
+   "article": "Paris",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg/500px-La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg",
+   "w": 480,
+   "h": 300,
+   "page": "https://commons.wikimedia.org/wiki/File:La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques,_Paris_ao%C3%BBt_2014_(2).jpg",
+   "artist": "Yann Caradec from Paris, France",
+   "licence": "CC BY-SA 2.0"
+  },
+  "yasnaya-polyana": {
+   "article": "Yasnaya Polyana",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Tula_YasnayaPolyana_asv2019-09_img09_aerial_view_%28cropped%29.jpg/500px-Tula_YasnayaPolyana_asv2019-09_img09_aerial_view_%28cropped%29.jpg",
+   "w": 480,
+   "h": 300,
+   "page": "https://commons.wikimedia.org/wiki/File:Tula_YasnayaPolyana_asv2019-09_img09_aerial_view_(cropped).jpg",
+   "artist": "A.Savin",
+   "licence": "FAL"
+  },
+  "adyar": {
+   "article": "Theosophical Society Adyar",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Adyar_TG.jpg/500px-Adyar_TG.jpg",
+   "w": 480,
+   "h": 322,
+   "page": "https://commons.wikimedia.org/wiki/File:Adyar_TG.jpg",
+   "artist": "unklar",
+   "licence": "Public domain"
+  },
+  "aksum": {
+   "article": "Axum",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Aksum-107529.jpg/500px-Aksum-107529.jpg",
+   "w": 480,
+   "h": 360,
+   "page": "https://commons.wikimedia.org/wiki/File:Aksum-107529.jpg",
+   "artist": "Jim Williams",
+   "licence": "CC BY-SA 3.0 igo"
+  },
+  "debre-libanos": {
+   "article": "Debre Libanos",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Debre_Libanos_Monastery_Ethiopia_Oct19_D72_12186.jpg/500px-Debre_Libanos_Monastery_Ethiopia_Oct19_D72_12186.jpg",
+   "w": 480,
+   "h": 720,
+   "page": "https://commons.wikimedia.org/wiki/File:Debre_Libanos_Monastery_Ethiopia_Oct19_D72_12186.jpg",
+   "artist": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but please mention me as the author. I would m",
+   "licence": "CC BY-SA 4.0"
+  },
+  "lake-tana": {
+   "article": "Lake Tana",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Lake_tana.jpg/500px-Lake_tana.jpg",
+   "w": 480,
+   "h": 469,
+   "page": "https://commons.wikimedia.org/wiki/File:Lake_tana.jpg",
+   "artist": "NASA",
+   "licence": "Public domain"
+  },
+  "ain-madhi": {
+   "article": "Aïn Madhi",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Ain_Madhi_%D8%B9%D9%8A%D9%86_%D9%85%D8%A7%D8%B6%D9%8A_-_panoramio.jpg/500px-Ain_Madhi_%D8%B9%D9%8A%D9%86_%D9%85%D8%A7%D8%B6%D9%8A_-_panoramio.jpg",
+   "w": 480,
+   "h": 270,
+   "page": "https://commons.wikimedia.org/wiki/File:Ain_Madhi_%D8%B9%D9%8A%D9%86_%D9%85%D8%A7%D8%B6%D9%8A_-_panoramio.jpg",
+   "artist": "habib kaki",
+   "licence": "CC BY 3.0"
+  },
+  "fez-tijani": {
+   "article": "Zawiya of Sidi Ahmed al-Tijani",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/A_mosque_minaret_%285364435087%29.jpg/500px-A_mosque_minaret_%285364435087%29.jpg",
+   "w": 480,
+   "h": 723,
+   "page": "https://commons.wikimedia.org/wiki/File:A_mosque_minaret_(5364435087).jpg",
+   "artist": "Michal Osmenda from Brussels, Belgium",
+   "licence": "CC BY-SA 2.0"
+  },
+  "sokoto": {
+   "article": "Sokoto (city)",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Front_of_Sokoto_Sultan_Palce.jpg/500px-Front_of_Sokoto_Sultan_Palce.jpg",
+   "w": 480,
+   "h": 327,
+   "page": "https://commons.wikimedia.org/wiki/File:Front_of_Sokoto_Sultan_Palce.jpg",
+   "artist": "Sanijamilu2023",
+   "licence": "CC BY-SA 4.0"
+  },
+  "uman": {
+   "article": "Uman",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Sofiyivsky_Park.jpg/500px-Sofiyivsky_Park.jpg",
+   "w": 480,
+   "h": 320,
+   "page": "https://commons.wikimedia.org/wiki/File:Sofiyivsky_Park.jpg",
+   "artist": "AlexanderVovck",
+   "licence": "CC BY-SA 4.0"
+  },
+  "annecy": {
+   "article": "Annecy",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Pr%C3%A9fecture_de_Haute-Savoie_%28Annecy%29_%28cropped%29.JPG/500px-Pr%C3%A9fecture_de_Haute-Savoie_%28Annecy%29_%28cropped%29.JPG",
+   "w": 480,
+   "h": 324,
+   "page": "https://commons.wikimedia.org/wiki/File:Pr%C3%A9fecture_de_Haute-Savoie_(Annecy)_(cropped).JPG",
+   "artist": "Florian Pépellin",
+   "licence": "CC BY-SA 3.0"
+  },
+  "nineveh": {
+   "article": "Nineveh",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Nineveh_-_Mashki_Gate.jpg/500px-Nineveh_-_Mashki_Gate.jpg",
+   "w": 480,
+   "h": 328,
+   "page": "https://commons.wikimedia.org/wiki/File:Nineveh_-_Mashki_Gate.jpg",
+   "artist": "Omar Siddeeq Yousif",
+   "licence": "CC BY-SA 4.0"
+  },
+  "zoucheng": {
+   "article": "Zoucheng",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/%E9%84%92%E5%9F%8E%E5%AD%9F%E5%BB%9F%E5%85%A5%E5%8F%A3.jpg/500px-%E9%84%92%E5%9F%8E%E5%AD%9F%E5%BB%9F%E5%85%A5%E5%8F%A3.jpg",
+   "w": 480,
+   "h": 360,
+   "page": "https://commons.wikimedia.org/wiki/File:%E9%84%92%E5%9F%8E%E5%AD%9F%E5%BB%9F%E5%85%A5%E5%8F%A3.jpg",
+   "artist": "Vitsuha",
+   "licence": "CC0"
+  },
+  "wild-goose-pagoda": {
+   "article": "Giant Wild Goose Pagoda",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Giant_Wild_Goose_Pagoda.jpg/500px-Giant_Wild_Goose_Pagoda.jpg",
+   "w": 480,
+   "h": 360,
+   "page": "https://commons.wikimedia.org/wiki/File:Giant_Wild_Goose_Pagoda.jpg",
+   "artist": "Alex Kwok",
+   "licence": "CC BY-SA 3.0"
+  },
+  "guoqing-temple": {
+   "article": "Guoqing Temple",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Guoqing_Temple%2C_2014-12-27_23.JPG/500px-Guoqing_Temple%2C_2014-12-27_23.JPG",
+   "w": 480,
+   "h": 320,
+   "page": "https://commons.wikimedia.org/wiki/File:Guoqing_Temple,_2014-12-27_23.JPG",
+   "artist": "Siyuwj",
+   "licence": "CC BY-SA 4.0"
+  },
+  "linji-temple": {
+   "article": "Linji Temple",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Linji_monastery01.JPG/500px-Linji_monastery01.JPG",
+   "w": 480,
+   "h": 360,
+   "page": "https://commons.wikimedia.org/wiki/File:Linji_monastery01.JPG",
+   "artist": "Photo by and (c)2007 David Chen",
+   "licence": "CC BY 3.0"
+  },
+  "zhongnan": {
+   "article": "Zhongnan Mountains",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/South_View_of_Qinling_from_Crouching_Tiger_Mountain_Peak%2C_Oct_29_2023.jpg/500px-South_View_of_Qinling_from_Crouching_Tiger_Mountain_Peak%2C_Oct_29_2023.jpg",
+   "w": 480,
+   "h": 342,
+   "page": "https://commons.wikimedia.org/wiki/File:South_View_of_Qinling_from_Crouching_Tiger_Mountain_Peak,_Oct_29_2023.jpg",
+   "artist": "P. K. Koo",
+   "licence": "CC BY-SA 4.0"
+  },
+  "white-deer-grotto": {
+   "article": "White Deer Grotto Academy",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Lushan_White_Lotus_Grotto_Academy.JPG/500px-Lushan_White_Lotus_Grotto_Academy.JPG",
+   "w": 480,
+   "h": 307,
+   "page": "https://commons.wikimedia.org/wiki/File:Lushan_White_Lotus_Grotto_Academy.JPG",
+   "artist": "Gisling",
+   "licence": "CC BY 3.0"
+  },
+  "zhenru-temple": {
+   "article": "Zhenru Temple (Jiangxi)",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Xin-kong-chan-shi-ta001.JPG/500px-Xin-kong-chan-shi-ta001.JPG",
+   "w": 480,
+   "h": 640,
+   "page": "https://commons.wikimedia.org/wiki/File:Xin-kong-chan-shi-ta001.JPG",
+   "artist": "Shi.fachuang",
+   "licence": "CC BY-SA 3.0"
+  },
+  "meizhou": {
+   "article": "Meizhou Island",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/3/38/Mazu_Temple.jpg",
+   "w": 320,
+   "h": 469,
+   "page": "https://commons.wikimedia.org/wiki/File:Mazu_Temple.jpg",
+   "artist": "Jet.Xu",
+   "licence": "CC BY-SA 3.0"
+  },
+  "koyasan": {
+   "article": "Mount Kōya",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Danjogaran_Koyasan12n3200.jpg/500px-Danjogaran_Koyasan12n3200.jpg",
+   "w": 480,
+   "h": 320,
+   "page": "https://commons.wikimedia.org/wiki/File:Danjogaran_Koyasan12n3200.jpg",
+   "artist": "663highland",
+   "licence": "CC BY 2.5"
+  },
+  "nishi-hongan-ji": {
+   "article": "Nishi Hongan-ji",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/170216_Nishi_Honganji_Kyoto_Japan03s4.jpg/500px-170216_Nishi_Honganji_Kyoto_Japan03s4.jpg",
+   "w": 480,
+   "h": 320,
+   "page": "https://commons.wikimedia.org/wiki/File:170216_Nishi_Honganji_Kyoto_Japan03s4.jpg",
+   "artist": "663highland",
+   "licence": "CC BY-SA 4.0"
+  },
+  "kuon-ji": {
+   "article": "Kuon-ji",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/%E8%BA%AB%E5%BB%B6%E5%B1%B1%E4%B9%85%E9%81%A0%E5%AF%BA_-_panoramio_%285%29.jpg/500px-%E8%BA%AB%E5%BB%B6%E5%B1%B1%E4%B9%85%E9%81%A0%E5%AF%BA_-_panoramio_%285%29.jpg",
+   "w": 480,
+   "h": 263,
+   "page": "https://commons.wikimedia.org/wiki/File:%E8%BA%AB%E5%BB%B6%E5%B1%B1%E4%B9%85%E9%81%A0%E5%AF%BA_-_panoramio_(5).jpg",
+   "artist": "Yoshio Kohara",
+   "licence": "CC BY 3.0"
+  },
+  "kyoto": {
+   "article": "Kyoto",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Kiyomizu-dera%2C_Kyoto%2C_November_2016_-02.jpg/500px-Kiyomizu-dera%2C_Kyoto%2C_November_2016_-02.jpg",
+   "w": 480,
+   "h": 317,
+   "page": "https://commons.wikimedia.org/wiki/File:Kiyomizu-dera,_Kyoto,_November_2016_-02.jpg",
+   "artist": "Martin Falbisoner",
+   "licence": "CC BY-SA 4.0"
+  },
+  "bunhwangsa": {
+   "article": "Bunhwangsa",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Korea-Gyeongju-Bunhwangsa-Three_story_pagoda-02.jpg/500px-Korea-Gyeongju-Bunhwangsa-Three_story_pagoda-02.jpg",
+   "w": 480,
+   "h": 720,
+   "page": "https://commons.wikimedia.org/wiki/File:Korea-Gyeongju-Bunhwangsa-Three_story_pagoda-02.jpg",
+   "artist": "by Junho Jung at Flickr from South Korea",
+   "licence": "CC BY-SA 3.0"
+  },
+  "songgwangsa": {
+   "article": "Songgwangsa",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Korea-Songgwangsa-02.jpg/500px-Korea-Songgwangsa-02.jpg",
+   "w": 480,
+   "h": 360,
+   "page": "https://commons.wikimedia.org/wiki/File:Korea-Songgwangsa-02.jpg",
+   "artist": "by The Chosun Bimbo",
+   "licence": "CC BY 2.0"
+  },
+  "vikramashila": {
+   "article": "Vikramashila",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Vikramshila_2012-08-10-17.14.08.jpg/500px-Vikramshila_2012-08-10-17.14.08.jpg",
+   "w": 480,
+   "h": 360,
+   "page": "https://commons.wikimedia.org/wiki/File:Vikramshila_2012-08-10-17.14.08.jpg",
+   "artist": "Prataparya",
+   "licence": "CC BY-SA 3.0"
+  },
+  "ganden": {
+   "article": "Ganden Monastery",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Ganden_monastery.jpg/500px-Ganden_monastery.jpg",
+   "w": 480,
+   "h": 360,
+   "page": "https://commons.wikimedia.org/wiki/File:Ganden_monastery.jpg",
+   "artist": "Unknown author",
+   "licence": "CC BY-SA 3.0"
+  },
+  "golok": {
+   "article": "Golog Tibetan Autonomous Prefecture",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Golog_Prefecture.jpg",
+   "w": 384,
+   "h": 512,
+   "page": "https://commons.wikimedia.org/wiki/File:Golog_Prefecture.jpg",
+   "artist": "Martin",
+   "licence": "CC BY-SA 3.0"
+  },
+  "sakon-nakhon": {
+   "article": "Sakon Nakhon",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/THA_%E2%80%94_Sakon_Nakhon_province_%E2%80%94_Mueang_Sakon_Nakhon_district_%E2%80%94_Sakon_Nakhon_%28street_scene%29_2007-06-16_Mattes.jpg/500px-THA_%E2%80%94_Sakon_Nakhon_province_%E2%80%94_Mueang_Sakon_Nakhon_district_%E2%80%94_Sakon_Nakhon_%28street_scene%29_2007-06-16_Mattes.jpg",
+   "w": 480,
+   "h": 360,
+   "page": "https://commons.wikimedia.org/wiki/File:THA_%E2%80%94_Sakon_Nakhon_province_%E2%80%94_Mueang_Sakon_Nakhon_district_%E2%80%94_Sakon_Nakhon_(street_scene)_2007-06-16_Mattes.jpg",
+   "artist": "User:Mattes",
+   "licence": "CC BY-SA 4.0"
+  },
+  "yangon": {
+   "article": "Yangon",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/ShwedagonPagoda.jpg/500px-ShwedagonPagoda.jpg",
+   "w": 480,
+   "h": 320,
+   "page": "https://commons.wikimedia.org/wiki/File:ShwedagonPagoda.jpg",
+   "artist": "Jean-Marie Hullot",
+   "licence": "CC BY 3.0"
+  },
+  "yen-tu": {
+   "article": "Yên Tử Mountain",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/N%C3%BAi_Y%C3%AAn_T%E1%BB%AD.jpg/500px-N%C3%BAi_Y%C3%AAn_T%E1%BB%AD.jpg",
+   "w": 480,
+   "h": 360,
+   "page": "https://commons.wikimedia.org/wiki/File:N%C3%BAi_Y%C3%AAn_T%E1%BB%AD.jpg",
+   "artist": "Thang Nguyen from Nottingham, United Kingdom",
+   "licence": "CC BY-SA 2.0"
+  },
+  "ur": {
+   "article": "Ur",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Urimki_inscription.jpg/500px-Urimki_inscription.jpg",
+   "w": 480,
+   "h": 542,
+   "page": "https://commons.wikimedia.org/wiki/File:Urimki_inscription.jpg",
+   "artist": "Steve Harris",
+   "licence": "CC BY-SA 2.0"
+  },
+  "harran": {
+   "article": "Harran",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Harran_2015.jpg/500px-Harran_2015.jpg",
+   "w": 480,
+   "h": 320,
+   "page": "https://commons.wikimedia.org/wiki/File:Harran_2015.jpg",
+   "artist": "Hamdigumus",
+   "licence": "CC0"
+  },
+  "hebron": {
+   "article": "Hebron",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/BTS_Hebron_Tour_280215_24.jpg/500px-BTS_Hebron_Tour_280215_24.jpg",
+   "w": 480,
+   "h": 320,
+   "page": "https://commons.wikimedia.org/wiki/File:BTS_Hebron_Tour_280215_24.jpg",
+   "artist": "Oren Rozen",
+   "licence": "CC BY-SA 4.0"
+  },
+  "kufa": {
+   "article": "Kufa",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%B3%D9%87%D9%84%D8%A9.jpg/500px-%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%B3%D9%87%D9%84%D8%A9.jpg",
+   "w": 480,
+   "h": 318,
+   "page": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%B3%D9%87%D9%84%D8%A9.jpg",
+   "artist": "Ali sabih kadhim",
+   "licence": "CC BY-SA 4.0"
+  },
+  "najaf": {
+   "article": "Najaf",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Shrine_of_Imam_Ali_Najaf_August_2023.jpg/500px-Shrine_of_Imam_Ali_Najaf_August_2023.jpg",
+   "w": 480,
+   "h": 320,
+   "page": "https://commons.wikimedia.org/wiki/File:Shrine_of_Imam_Ali_Najaf_August_2023.jpg",
+   "artist": "Goudarz.memar",
+   "licence": "CC BY-SA 4.0"
+  },
+  "nishapur": {
+   "article": "Nishapur",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/%D8%A2%D8%B1%D8%A7%D9%85%DA%AF%D8%A7%D9%87_%D8%B9%D9%85%D8%B1_%D8%AE%DB%8C%D8%A7%D9%85.jpg/500px-%D8%A2%D8%B1%D8%A7%D9%85%DA%AF%D8%A7%D9%87_%D8%B9%D9%85%D8%B1_%D8%AE%DB%8C%D8%A7%D9%85.jpg",
+   "w": 480,
+   "h": 320,
+   "page": "https://commons.wikimedia.org/wiki/File:%D8%A2%D8%B1%D8%A7%D9%85%DA%AF%D8%A7%D9%87_%D8%B9%D9%85%D8%B1_%D8%AE%DB%8C%D8%A7%D9%85.jpg",
+   "artist": "Masoud Kameli",
+   "licence": "CC BY-SA 4.0"
+  },
+  "aleppo": {
+   "article": "Aleppo",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Aleppo_Citadel_entrance_-_seen_from_southeast_9933.jpg/500px-Aleppo_Citadel_entrance_-_seen_from_southeast_9933.jpg",
+   "w": 480,
+   "h": 319,
+   "page": "https://commons.wikimedia.org/wiki/File:Aleppo_Citadel_entrance_-_seen_from_southeast_9933.jpg",
+   "artist": "Dosseman",
+   "licence": "CC BY-SA 4.0"
+  },
+  "kudalasangama": {
+   "article": "Kudalasangama",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Kudalasangama.jpg/500px-Kudalasangama.jpg",
+   "w": 480,
+   "h": 360,
+   "page": "https://commons.wikimedia.org/wiki/File:Kudalasangama.jpg",
+   "artist": "Manjunath nikt at English Wikipedia",
+   "licence": "Public domain"
+  },
+  "basavakalyan": {
+   "article": "Basavakalyan",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Basava_Gaint_Statue_108_feet%2C_Basava_Kalyana.JPG/500px-Basava_Gaint_Statue_108_feet%2C_Basava_Kalyana.JPG",
+   "w": 480,
+   "h": 543,
+   "page": "https://commons.wikimedia.org/wiki/File:Basava_Gaint_Statue_108_feet,_Basava_Kalyana.JPG",
+   "artist": "Sscheral",
+   "licence": "CC BY-SA 3.0"
+  },
+  "alandi": {
+   "article": "Alandi",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Aalandi_sidew_view_from_insie.JPG/500px-Aalandi_sidew_view_from_insie.JPG",
+   "w": 480,
+   "h": 360,
+   "page": "https://commons.wikimedia.org/wiki/File:Aalandi_sidew_view_from_insie.JPG",
+   "artist": "Ketaki Pole",
+   "licence": "CC BY-SA 3.0"
+  },
+  "kushtia": {
+   "article": "Kushtia",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/%E0%A6%95%E0%A7%81%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE_%E0%A6%AA%E0%A7%8C%E0%A6%B0%E0%A6%B8%E0%A6%AD%E0%A6%BE%E0%A6%B0_%E0%A6%A6%E0%A6%BF%E0%A6%97%E0%A6%A8%E0%A7%8D%E0%A6%A4_%E0%A6%B0%E0%A7%87%E0%A6%96%E0%A6%BE_%28cropped%29.jpg/500px-%E0%A6%95%E0%A7%81%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE_%E0%A6%AA%E0%A7%8C%E0%A6%B0%E0%A6%B8%E0%A6%AD%E0%A6%BE%E0%A6%B0_%E0%A6%A6%E0%A6%BF%E0%A6%97%E0%A6%A8%E0%A7%8D%E0%A6%A4_%E0%A6%B0%E0%A7%87%E0%A6%96%E0%A6%BE_%28cropped%29.jpg",
+   "w": 480,
+   "h": 360,
+   "page": "https://commons.wikimedia.org/wiki/File:%E0%A6%95%E0%A7%81%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE_%E0%A6%AA%E0%A7%8C%E0%A6%B0%E0%A6%B8%E0%A6%AD%E0%A6%BE%E0%A6%B0_%E0%A6%A6%E0%A6%BF%E0%A6%97%E0%A6%A8%E0%A7%8D%E0%A6%A4_%E0%A6%B0%E0%A7%87%E0%A6%96%E0%A6%BE_(cropped).jpg",
+   "artist": "কুষ্টিয়া জেলা",
+   "licence": "CC BY 4.0"
+  },
+  "kucha": {
+   "article": "Kucha"
+  },
+  "chang-an": {
+   "article": "Chang'an",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Prince_Yide%27s_tomb%2C_towers.jpg/500px-Prince_Yide%27s_tomb%2C_towers.jpg",
+   "w": 480,
+   "h": 557,
+   "page": "https://commons.wikimedia.org/wiki/File:Prince_Yide%27s_tomb,_towers.jpg",
+   "artist": "Unknown Tang-era tomb artist",
+   "licence": "Public domain"
+  },
+  "chion-in": {
+   "article": "Chion-in",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Miei-d%C5%8D_%28Chion-in%29_20260922a.jpg/500px-Miei-d%C5%8D_%28Chion-in%29_20260922a.jpg",
+   "w": 480,
+   "h": 270,
+   "page": "https://commons.wikimedia.org/wiki/File:Miei-d%C5%8D_(Chion-in)_20260922a.jpg",
+   "artist": "掬茶",
+   "licence": "CC BY-SA 4.0"
+  },
+  "daitokuji": {
+   "article": "Daitoku-ji",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/090228_Daitoku-ji_Kyoto_Japan03s5.jpg/500px-090228_Daitoku-ji_Kyoto_Japan03s5.jpg",
+   "w": 480,
+   "h": 320,
+   "page": "https://commons.wikimedia.org/wiki/File:090228_Daitoku-ji_Kyoto_Japan03s5.jpg",
+   "artist": "663highland",
+   "licence": "CC BY-SA 4.0"
+  },
+  "izumozaki": {
+   "article": "Izumozaki",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Izumozaki_cityscape.jpg/500px-Izumozaki_cityscape.jpg",
+   "w": 480,
+   "h": 323,
+   "page": "https://commons.wikimedia.org/wiki/File:Izumozaki_cityscape.jpg",
+   "artist": "Nihongo1234",
+   "licence": "CC BY-SA 4.0"
+  },
+  "demak": {
+   "article": "Demak Great Mosque",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Masjid_demak.jpg/500px-Masjid_demak.jpg",
+   "w": 480,
+   "h": 273,
+   "page": "https://commons.wikimedia.org/wiki/File:Masjid_demak.jpg",
+   "artist": "Astayoga at English Wikipedia",
+   "licence": "Public domain"
+  },
+  "valenciennes": {
+   "article": "Valenciennes",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Valenciennes.JPG/500px-Valenciennes.JPG",
+   "w": 480,
+   "h": 360,
+   "page": "https://commons.wikimedia.org/wiki/File:Valenciennes.JPG",
+   "artist": "R59",
+   "licence": "FAL"
+  },
+  "inanda": {
+   "article": "Inanda, KwaZulu-Natal"
+  },
+  "nkamba": {
+   "article": "Nkamba",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/NKAMBA_2018.jpg/500px-NKAMBA_2018.jpg",
+   "w": 480,
+   "h": 332,
+   "page": "https://commons.wikimedia.org/wiki/File:NKAMBA_2018.jpg",
+   "artist": "Ratelki Amerique",
+   "licence": "CC BY-SA 4.0"
+  },
+  "lubumbashi": {
+   "article": "Lubumbashi",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Lubumbashi_Cathedral.jpg/500px-Lubumbashi_Cathedral.jpg",
+   "w": 480,
+   "h": 360,
+   "page": "https://commons.wikimedia.org/wiki/File:Lubumbashi_Cathedral.jpg",
+   "artist": "Nick Hobgood from Cap-Haitien, Haiti",
+   "licence": "CC BY 2.0"
+  },
+  "elea": {
+   "article": "Velia",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Velia_Excavation_and_Tower.jpg/500px-Velia_Excavation_and_Tower.jpg",
+   "w": 480,
+   "h": 360,
+   "page": "https://commons.wikimedia.org/wiki/File:Velia_Excavation_and_Tower.jpg",
+   "artist": "AlMare",
+   "licence": "CC BY-SA 2.5"
+  },
+  "akragas": {
+   "article": "Agrigento",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Agrigento_dalla_Valle_dei_Templi.jpg/500px-Agrigento_dalla_Valle_dei_Templi.jpg",
+   "w": 480,
+   "h": 320,
+   "page": "https://commons.wikimedia.org/wiki/File:Agrigento_dalla_Valle_dei_Templi.jpg",
+   "artist": "Tiziana Mercurio",
+   "licence": "CC BY-SA 4.0"
+  },
+  "etna": {
+   "article": "Mount Etna",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Mt_Etna_and_Catania1.jpg/500px-Mt_Etna_and_Catania1.jpg",
+   "w": 480,
+   "h": 195,
+   "page": "https://commons.wikimedia.org/wiki/File:Mt_Etna_and_Catania1.jpg",
+   "artist": "BenAveling",
+   "licence": "CC BY-SA 4.0"
+  },
+  "mexico-city": {
+   "article": "Mexico City",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Sobrevuelos_CDMX_HJ2A4913_%2825514321687%29_%28cropped%29.jpg/500px-Sobrevuelos_CDMX_HJ2A4913_%2825514321687%29_%28cropped%29.jpg",
+   "w": 480,
+   "h": 252,
+   "page": "https://commons.wikimedia.org/wiki/File:Sobrevuelos_CDMX_HJ2A4913_(25514321687)_(cropped).jpg",
+   "artist": "Gobierno CDMX",
+   "licence": "CC0"
+  }
+ }
+}

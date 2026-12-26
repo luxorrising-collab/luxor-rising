@@ -1,0 +1,178 @@
+{
+  "_about": "Neutral postcard lines (Timeline of Now). A postcard never names a religion or community, so anyone can send anyone's card. Keys are the vote keys (life id, practice:id, site:id, school:id). Checked by .assets/knowledge/postcard-neutral-check.ts.",
+  "hypatia": {
+    "wisdom": "Study is a path of the soul: mathematics, astronomy and philosophy train the mind to rise above passion towards what lasts. She taught openly, to students of every belief alike."
+  },
+  "practice:samayika": {
+    "sub": "c. 6th century BC, India"
+  },
+  "practice:dhikr": {
+    "sub": "7th century, Arabia; teaching circles from the 12th century"
+  },
+  "practice:japa": {
+    "sub": "Named in the Yoga Sutras (1.28); ancient roots, India"
+  },
+  "practice:muraqaba": {
+    "sub": "9th century, Baghdad"
+  },
+  "practice:pratikramana": {
+    "sub": "c. 6th century BC, India"
+  },
+  "site:temple-mount": {
+    "wisdom": "The hill in Jerusalem where the two Temples stood. People pray at the Western Wall below, and the same platform above is revered as al-Haram al-Sharif."
+  },
+  "site:pawapuri": {
+    "wisdom": "A white temple in a lotus pond in Bihar, marking where, by tradition, Mahavira was cremated after his passing at Pawapuri."
+  },
+  "site:kailash": {
+    "wisdom": "A peak held sacred by four traditions and never climbed. Pilgrims walk the path around it, the kora; Milarepa's contest with a master of the mountain is told here."
+  },
+  "site:bodh-gaya": {
+    "wisdom": "The temple beside the Bodhi tree, a descendant of the tree under which, it is held, Siddhartha Gautama awoke. Pilgrims have come here for over two thousand years."
+  },
+  "site:lumbini": {
+    "wisdom": "The garden in the Nepal Terai where, it is held, Queen Maya gave birth to Siddhartha Gautama. Ashoka's inscribed pillar names it as the Buddha's birthplace."
+  },
+  "site:nalanda": {
+    "wisdom": "A monastery and seat of learning in Bihar where monks from across Asia studied for some eight hundred years. Only its brick ruins remain."
+  },
+  "site:kushinagar": {
+    "wisdom": "The place where, it is held, the Buddha passed away between two sal trees. A reclining image of him lies in the temple; the Ramabhar Stupa marks his cremation."
+  },
+  "site:yazd-atash-behram": {
+    "wisdom": "A temple of the 'victorious fire' in Yazd, Iran. The flame is said to have burned since about AD 470, tended without break."
+  },
+  "site:st-catherines-monastery": {
+    "wisdom": "A monastery at the foot of Mount Sinai, enclosing what tradition holds is the burning bush seen by Moses. Monks have lived here without break since the 6th century."
+  },
+  "site:kaaba": {
+    "wisdom": "The cube at the centre of the Great Mosque of Mecca, the house toward which millions turn in prayer each day. Tradition holds that Abraham and Ishmael raised it."
+  },
+  "site:ellora-caves": {
+    "wisdom": "Thirty-four temples and monasteries side by side in one cliff, made by three traditions over four centuries. The Kailasa temple was carved downward out of a single rock."
+  },
+  "site:prophets-mosque": {
+    "wisdom": "The mosque Muhammad built beside his house in Medina, where he lies buried under the Green Dome. Visitors come to pray here and to greet him with peace."
+  },
+  "site:wudang": {
+    "wisdom": "A sacred mountain in Hubei, China, with palaces and temples to the Dark Warrior, Xuantian Shangdi. Inner practice and tai chi are taught here."
+  },
+  "site:dome-of-the-rock": {
+    "wisdom": "An octagonal shrine over the Foundation Stone in Jerusalem, linked with Muhammad's Night Journey. Built in the 7th century, it is among the first great domed shrines of its kind."
+  },
+  "site:samye": {
+    "wisdom": "The first monastery in Tibet, built under King Trisong Detsen. Tradition says Padmasambhava tamed the local spirits so that it could stand. Rebuilt after 1988."
+  },
+  "site:mashhad": {
+    "wisdom": "The tomb of Ali al-Rida, the eighth Imam, at the heart of Mashhad, Iran. Pilgrims come throughout the year to pray at his grave."
+  },
+  "site:koyasan": {
+    "wisdom": "A mountain basin of over a hundred temples, settled by Kukai in 819. It is held that he rests in meditation in his mausoleum at Okunoin."
+  },
+  "site:mount-athos": {
+    "wisdom": "A self-governing peninsula of twenty monasteries in Greece, home of the prayer of stillness, where Gregory Palamas lived and wrote. By law and tradition, only men may enter."
+  },
+  "site:shravanabelagola": {
+    "sub": "Bahubali statue c. 983; a holy hill by tradition far older",
+    "wisdom": "A pilgrimage town in Karnataka, where a monolithic statue of Bahubali, standing in meditation, is anointed every twelve years. Tradition says Chandragupta Maurya died here as a monk."
+  },
+  "site:palitana": {
+    "wisdom": "A dense city of shrines on the Shatrunjaya hill in Gujarat, where, it is held, Rishabha, the first Tirthankara, preached."
+  },
+  "site:angkor-wat": {
+    "sub": "built c. 1113–1150 for Vishnu; a monastery from the late 13th century",
+    "wisdom": "A temple-mountain built by King Suryavarman II as a home for Vishnu and a model of the cosmos. It later became a monastery and is still a place of worship."
+  },
+  "site:gilani": {
+    "wisdom": "The tomb of Abdul Qadir Gilani, founder of the Qadiriyya, in the Bab al-Sheikh quarter of Baghdad. Pilgrims from many lands come to pray at his grave."
+  },
+  "site:lalibela": {
+    "wisdom": "Eleven churches cut down into the living rock of the Ethiopian highlands, commissioned by King Lalibela as a new Jerusalem. Pilgrims still gather here."
+  },
+  "site:maimonides-tomb": {
+    "wisdom": "The tomb in Tiberias where, by tradition, Maimonides was laid to rest after his death in Egypt in 1204. Other sages lie in the same compound."
+  },
+  "site:trinity-lavra": {
+    "wisdom": "The monastery Sergius of Radonezh founded in the forest north-east of Moscow about 1337, where his relics rest. It is still a living centre of prayer."
+  },
+  "site:st-peters": {
+    "wisdom": "The basilica over the place where, by tradition, the apostle Peter was buried after his death in Rome. Pilgrims pray at his tomb beneath the high altar."
+  },
+  "site:nankana-sahib": {
+    "wisdom": "The gurdwara on the site where Guru Nanak was born in 1469, south-west of Lahore. Pilgrims from across the world come here for his birth anniversary."
+  },
+  "site:amritsar": {
+    "wisdom": "The Harmandir Sahib, set in its pool at Amritsar. Guru Arjan installed the Adi Granth here in 1604; its langar feeds all comers for free."
+  },
+  "site:kasur": {
+    "wisdom": "The tomb of the Punjabi poet Bulleh Shah in Kasur. Some clerics of his day called him a kafir; today his kafis are sung across Punjab."
+  },
+  "site:kashi-vishwanath": {
+    "wisdom": "Shiva's temple as Vishwanath, 'lord of the universe', in Varanasi, one of the twelve jyotirlingas. It is held that to die in Kashi is to be freed from rebirth."
+  },
+  "site:touba": {
+    "wisdom": "The holy city in Senegal founded by Amadou Bamba, who lies buried in its Great Mosque. Each year the Grand Magal brings pilgrims in very large numbers."
+  },
+  "site:shrine-of-bahaullah": {
+    "wisdom": "The tomb of Bahá'u'lláh at Bahjí, just north of Acre: the point turned to in daily prayer and the heart of pilgrimage."
+  },
+  "site:shrine-of-the-bab": {
+    "wisdom": "The golden-domed tomb of the Báb on Mount Carmel in Haifa, on the site Bahá'u'lláh chose, set among terraced gardens."
+  },
+  "site:annunciation": {
+    "wisdom": "The basilica in Nazareth over the grotto where, it is held, the angel Gabriel told Mary she would bear Jesus. Images of Mary given by many nations line its walls."
+  },
+  "school:rabbinic-judaism": {
+    "wisdom": "The way of the sages: the written Torah with the oral Torah of Mishnah and Talmud, prayer and study in place of sacrifice."
+  },
+  "school:neoplatonism": {
+    "wisdom": "All flows from the One through Mind and Soul; the soul can turn inward and return to its source. It shaped the mystics of three faiths."
+  },
+  "school:desert-monasticism": {
+    "wisdom": "Hermits and communities in the deserts of Egypt seeking God in prayer, work and watchfulness of the heart; the source of monastic life in the West and East."
+  },
+  "school:vajrayana": {
+    "wisdom": "A path of mantra, visualisation and the teacher, for swift awakening; carried to Tibet by Padmasambhava and others, and kept by the Nyingma, Kagyu, Sakya and Gelug."
+  },
+  "school:sufism": {
+    "wisdom": "The inward path of the heart: remembering God and loving Him until the self passes away in Him, handed on from teacher to student."
+  },
+  "school:parsi-zoroastrianism": {
+    "wisdom": "Keepers of the sacred fire who left Iran for western India, as the Qissa-i Sanjan remembers, and kept the navjote initiation and the prayers of the Avesta."
+  },
+  "school:chishti": {
+    "wisdom": "An order of love, music (qawwali) and open kitchens for all, spread across India by Moinuddin Chishti from Ajmer."
+  },
+  "school:neo-confucianism": {
+    "wisdom": "A revival in Song China that gave a full account of principle (li) and the mind; Wang Yangming taught that the mind itself is principle."
+  },
+  "school:qadiriyya": {
+    "wisdom": "One of the oldest and most widespread orders of the heart, from the teacher Abd al-Qadir al-Jilani; it reached from Morocco to India and West Africa."
+  },
+  "school:quanzhen": {
+    "wisdom": "The 'complete perfection' school of monks and nuns in China, joining inner alchemy with the teaching of three ways; still kept today."
+  },
+  "school:kabbalah": {
+    "wisdom": "Mystical teaching on the hidden God (Ein Sof) and the ten sefirot through which the world flows out; in Safed, Isaac Luria taught the repair of the world (tikkun)."
+  },
+  "school:hesychasm": {
+    "wisdom": "The prayer of stillness: the Jesus Prayer joined to the breath, so that the heart may see the uncreated light; defended by Gregory Palamas."
+  },
+  "school:khalsa": {
+    "wisdom": "The community of the initiated founded by Guru Gobind Singh in 1699: the amrit initiation, the five articles of faith, and the duty to stand for the weak."
+  },
+  "school:babi-movement": {
+    "wisdom": "In Persia in 1844 the Báb announced a new age and the coming of 'Him whom God shall make manifest'."
+  },
+  "school:plum-village": {
+    "wisdom": "Thich Nhat Hanh's way of mindfulness: the breath in daily life, interbeing, and practice for peace in the world."
+  },
+  "mother-teresa": {
+    "wisdom": "“God still loves the world and He sends you and me to be His love and His compassion to the poor.”",
+    "cite": "As quoted in her Vatican biography"
+  },
+  "practice:kusti": {
+    "wisdom": "To renew one's choice for good thoughts, good words and good deeds, and for Ahura Mazda against evil.",
+    "cite": "What it is kept for"
+  }
+}

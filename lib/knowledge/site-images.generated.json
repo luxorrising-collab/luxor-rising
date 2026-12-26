@@ -1,0 +1,816 @@
+{
+ "uluru": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/ULURU.jpg/960px-ULURU.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:ULURU.jpg",
+  "artist": "Ek2030372672",
+  "licence": "CC BY-SA 4.0"
+ },
+ "gobekli-tepe": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/G%C3%B6bekli_Tepe%2C_Urfa.jpg/960px-G%C3%B6bekli_Tepe%2C_Urfa.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:G%C3%B6bekli_Tepe,_Urfa.jpg",
+  "artist": "Teomancimit",
+  "licence": "CC BY-SA 3.0"
+ },
+ "bear-butte": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/BEAR_BUTTE.jpg/960px-BEAR_BUTTE.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:BEAR_BUTTE.jpg",
+  "artist": "JERRYE &amp; ROY KLOTZ MD",
+  "licence": "CC BY-SA 3.0"
+ },
+ "abydos": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/3/33/AbydosFacade.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:AbydosFacade.jpg",
+  "artist": "Roland Unger",
+  "licence": "CC BY-SA 3.0"
+ },
+ "newgrange": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Irelands_history.jpg/960px-Irelands_history.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Irelands_history.jpg",
+  "artist": "Tjp finn",
+  "licence": "CC BY-SA 4.0"
+ },
+ "stonehenge": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Stonehenge2007_07_30.jpg/960px-Stonehenge2007_07_30.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Stonehenge2007_07_30.jpg",
+  "artist": "garethwiscombe",
+  "licence": "CC BY 2.0"
+ },
+ "heliopolis": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/c/c8/CairoObeliskSesostris1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:CairoObeliskSesostris1.jpg",
+  "artist": "Roland Unger",
+  "licence": "CC BY-SA 3.0"
+ },
+ "saqqara": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Sakkara_01.jpg/960px-Sakkara_01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sakkara_01.jpg",
+  "artist": "Olaf Tausch",
+  "licence": "CC BY 3.0"
+ },
+ "ur-ziggurat": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Ziggarat_of_Ur_001.jpg/960px-Ziggarat_of_Ur_001.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ziggarat_of_Ur_001.jpg",
+  "artist": "Tla2006 at English Wikipedia",
+  "licence": "Public domain"
+ },
+ "deir-el-bahari": {
+  "src": "/images/cards/hatshepsut-temple.jpg",
+  "artist": "Luxor Rising",
+  "own": {
+   "slug": "hatshepsut-temple",
+   "place": "Deir el-Bahari"
+  }
+ },
+ "karnak": {
+  "src": "/images/cards/karnak-at-dawn.jpg",
+  "artist": "Luxor Rising",
+  "own": {
+   "slug": "karnak-at-dawn",
+   "place": "Karnak"
+  }
+ },
+ "eleusis": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/NAMA_Myst%C3%A8res_d%27Eleusis.jpg/960px-NAMA_Myst%C3%A8res_d%27Eleusis.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:NAMA_Myst%C3%A8res_d%27Eleusis.jpg",
+  "artist": "No machine-readable author provided. Marsyas assumed (based on copyright claims).",
+  "licence": "Public domain"
+ },
+ "medinet-habu": {
+  "src": "/images/cards/medinet-habu.jpg",
+  "artist": "Luxor Rising",
+  "own": {
+   "slug": "medinet-habu",
+   "place": "Medinet Habu"
+  }
+ },
+ "luxor-temple": {
+  "src": "/images/cards/luxor-temple.jpg",
+  "artist": "Luxor Rising",
+  "own": {
+   "slug": "luxor-temple",
+   "place": "Luxor Temple"
+  }
+ },
+ "abu-simbel": {
+  "src": "/images/cards/abu-simbel-private-road-trip.jpg",
+  "artist": "Luxor Rising",
+  "own": {
+   "slug": "abu-simbel-private-road-trip",
+   "place": "Abu Simbel"
+  }
+ },
+ "chavin-de-huantar": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Chav%C3%ADn_de_Hu%C3%A1ntar_-_51148191837.jpg/960px-Chav%C3%ADn_de_Hu%C3%A1ntar_-_51148191837.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Chav%C3%ADn_de_Hu%C3%A1ntar_-_51148191837.jpg",
+  "artist": "Apollo",
+  "licence": "CC BY 2.0"
+ },
+ "mount-tai": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/50304-Taishan_%2849055660366%29.jpg/960px-50304-Taishan_%2849055660366%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:50304-Taishan_(49055660366).jpg",
+  "artist": "xiquinhosilva",
+  "licence": "CC BY 2.0"
+ },
+ "temple-mount": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Jerusalem-2013%282%29-Aerial-Temple_Mount-%28south_exposure%29.jpg/960px-Jerusalem-2013%282%29-Aerial-Temple_Mount-%28south_exposure%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jerusalem-2013(2)-Aerial-Temple_Mount-(south_exposure).jpg",
+  "artist": "Godot13",
+  "licence": "CC BY-SA 4.0"
+ },
+ "delphi": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Delphi%2C_Greece_-_panoramio.jpg/960px-Delphi%2C_Greece_-_panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Delphi,_Greece_-_panoramio.jpg",
+  "artist": "tamara semina",
+  "licence": "CC BY-SA 3.0"
+ },
+ "vaishali": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/N-BR-69_Raja_Vishal_Garh_%285%29.jpg/960px-N-BR-69_Raja_Vishal_Garh_%285%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:N-BR-69_Raja_Vishal_Garh_(5).jpg",
+  "artist": "Amaan Imam",
+  "licence": "CC BY-SA 4.0"
+ },
+ "philae": {
+  "src": "/images/cards/philae-temple-aswan.jpg",
+  "artist": "Luxor Rising",
+  "own": {
+   "slug": "philae-temple-aswan",
+   "place": "Philae"
+  }
+ },
+ "pawapuri": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Jal_Mandir.The_Jain_Temple_at_Pawapur%2C.jpg/960px-Jal_Mandir.The_Jain_Temple_at_Pawapur%2C.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jal_Mandir.The_Jain_Temple_at_Pawapur,.jpg",
+  "artist": "Sukumar Sardar",
+  "licence": "CC BY-SA 3.0"
+ },
+ "rajgir-vulture-peak": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Vulturepeak1.jpg/960px-Vulturepeak1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Vulturepeak1.jpg",
+  "artist": "myself",
+  "licence": "CC BY-SA 2.5"
+ },
+ "qufu": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/%E6%9B%B2%E9%98%9C%E5%AD%94%E5%BB%9F%E5%A4%A7%E6%88%90%E6%AE%BF.jpg/960px-%E6%9B%B2%E9%98%9C%E5%AD%94%E5%BB%9F%E5%A4%A7%E6%88%90%E6%AE%BF.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%9B%B2%E9%98%9C%E5%AD%94%E5%BB%9F%E5%A4%A7%E6%88%90%E6%AE%BF.jpg",
+  "artist": "kanegen",
+  "licence": "CC BY 2.0"
+ },
+ "cholula": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Gran_Pir%C3%A1mide_de_Cholula%2C_Puebla%2C_M%C3%A9xico%2C_2013-10-12%2C_DD_10.JPG/960px-Gran_Pir%C3%A1mide_de_Cholula%2C_Puebla%2C_M%C3%A9xico%2C_2013-10-12%2C_DD_10.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Gran_Pir%C3%A1mide_de_Cholula,_Puebla,_M%C3%A9xico,_2013-10-12,_DD_10.JPG",
+  "artist": "Diego Delso",
+  "licence": "CC BY-SA 3.0"
+ },
+ "kailash": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Kailash_north.JPG/960px-Kailash_north.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Kailash_north.JPG",
+  "artist": "Ondřej Žváček",
+  "licence": "CC BY 2.5"
+ },
+ "taxila": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Dharmarajika_stupa%2CTaxila.jpg/960px-Dharmarajika_stupa%2CTaxila.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Dharmarajika_stupa,Taxila.jpg",
+  "artist": "Sasha Isachenko",
+  "licence": "CC BY-SA 3.0"
+ },
+ "barabar-caves": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Lomas_Rishi_entrance.jpg/960px-Lomas_Rishi_entrance.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lomas_Rishi_entrance.jpg",
+  "artist": "Photo Dharma from Penang, Malaysia",
+  "licence": "CC BY 2.0"
+ },
+ "bodh-gaya": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Mahabodhitemple.jpg/960px-Mahabodhitemple.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mahabodhitemple.jpg",
+  "artist": "Bpilgrim",
+  "licence": "CC BY-SA 2.5"
+ },
+ "sarnath": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Ancient_Buddhist_monasteries_near_Dhamekh_Stupa_Monument_Site%2C_Sarnath.jpg/960px-Ancient_Buddhist_monasteries_near_Dhamekh_Stupa_Monument_Site%2C_Sarnath.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ancient_Buddhist_monasteries_near_Dhamekh_Stupa_Monument_Site,_Sarnath.jpg",
+  "artist": "Yusuke Kawasaki",
+  "licence": "CC BY 2.0"
+ },
+ "lumbini": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/BRP_Lumbini_Mayadevi_temple.jpg/960px-BRP_Lumbini_Mayadevi_temple.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:BRP_Lumbini_Mayadevi_temple.jpg",
+  "artist": "Bibek Raj Pandeya",
+  "licence": "CC BY-SA 4.0"
+ },
+ "sanchi": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/East_Gateway_-_Stupa_1_-_Sanchi_Hill_2013-02-21_4398.JPG/960px-East_Gateway_-_Stupa_1_-_Sanchi_Hill_2013-02-21_4398.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:East_Gateway_-_Stupa_1_-_Sanchi_Hill_2013-02-21_4398.JPG",
+  "artist": "Biswarup Ganguly",
+  "licence": "CC BY 3.0"
+ },
+ "edfu": {
+  "src": "/images/cards/edfu-temple-of-horus.jpg",
+  "artist": "Luxor Rising",
+  "own": {
+   "slug": "edfu-temple-of-horus",
+   "place": "Edfu"
+  }
+ },
+ "dwarka": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Dwarakadheesh_Temple%2C_2014.jpg/960px-Dwarakadheesh_Temple%2C_2014.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Dwarakadheesh_Temple,_2014.jpg",
+  "artist": "Vishnupranay.k",
+  "licence": "CC BY-SA 4.0"
+ },
+ "ajanta-caves": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Ajanta_%2863%29.jpg/960px-Ajanta_%2863%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ajanta_(63).jpg",
+  "artist": "No machine-readable author provided. Soman assumed (based on copyright claims).",
+  "licence": "CC BY 2.5"
+ },
+ "teotihuacan": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/ZA77_Teotihuac%C3%A1n_edo_de_mex_Herberto_de_la_rosa.jpg/960px-ZA77_Teotihuac%C3%A1n_edo_de_mex_Herberto_de_la_rosa.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:ZA77_Teotihuac%C3%A1n_edo_de_mex_Herberto_de_la_rosa.jpg",
+  "artist": "Hdlrosa",
+  "licence": "CC BY-SA 4.0"
+ },
+ "qumran": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Kumeran4.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kumeran4.jpg",
+  "artist": "Tamarah",
+  "licence": "CC BY-SA 2.5"
+ },
+ "dendera": {
+  "src": "/images/cards/dendera-abydos.jpg",
+  "artist": "Luxor Rising",
+  "own": {
+   "slug": "dendera-abydos",
+   "place": "Dendera"
+  }
+ },
+ "haridwar": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Evening_view_of_Har-ki-Pauri%2C_Haridwar.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Evening_view_of_Har-ki-Pauri,_Haridwar.jpg",
+  "artist": "Sanatansociety Picture provided by Peter and Chris Marchand, provides free information for promotional purpose",
+  "licence": "CC BY-SA 2.5"
+ },
+ "hebron-cave-of-patriarchs": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Hebron_Cave_of_the_Patriarchs.jpg/960px-Hebron_Cave_of_the_Patriarchs.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hebron_Cave_of_the_Patriarchs.jpg",
+  "artist": "Utilisateur:Djampa - User:Djampa",
+  "licence": "CC BY-SA 4.0"
+ },
+ "ise": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Naiku_04.jpg/960px-Naiku_04.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Naiku_04.jpg",
+  "artist": "N yotarou",
+  "licence": "CC BY-SA 4.0"
+ },
+ "ephesus": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Ephesus_Celsus_Library_Fa%C3%A7ade.jpg/960px-Ephesus_Celsus_Library_Fa%C3%A7ade.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ephesus_Celsus_Library_Fa%C3%A7ade.jpg",
+  "artist": "Benh LIEU SONG",
+  "licence": "CC BY-SA 3.0"
+ },
+ "patmos": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Cave_of_the_Apocalypse.jpg/960px-Cave_of_the_Apocalypse.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cave_of_the_Apocalypse.jpg",
+  "artist": "Vladimir Boskovic at English Wikipedia",
+  "licence": "Public domain"
+ },
+ "srisailam": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Srisailam-temple-entrance.jpg/960px-Srisailam-temple-entrance.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Srisailam-temple-entrance.jpg",
+  "artist": "Chintohere",
+  "licence": "Public domain"
+ },
+ "holy-sepulchre": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Church_of_the_Holy_Sepulchre_by_Gerd_Eichmann_%28cropped%29.jpg/960px-Church_of_the_Holy_Sepulchre_by_Gerd_Eichmann_%28cropped%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Church_of_the_Holy_Sepulchre_by_Gerd_Eichmann_(cropped).jpg",
+  "artist": "Gerd Eichmann",
+  "licence": "CC BY-SA 4.0"
+ },
+ "nativity": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Church_of_the_Nativity_%287703592746%29.jpg/960px-Church_of_the_Nativity_%287703592746%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Church_of_the_Nativity_(7703592746).jpg",
+  "artist": "Neil Ward",
+  "licence": "CC BY 2.0"
+ },
+ "wadi-natrun": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Deir_as_Suriani.jpg/960px-Deir_as_Suriani.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Deir_as_Suriani.jpg",
+  "artist": "Lumen roma",
+  "licence": "CC BY 3.0"
+ },
+ "kellia": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Kellia.jpg/960px-Kellia.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kellia.jpg",
+  "artist": "Geo24",
+  "licence": "CC BY-SA 3.0"
+ },
+ "aksum-mary-of-zion": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/ET_Axum_asv2018-01_img31_StMary_of_Zion_Church.jpg/960px-ET_Axum_asv2018-01_img31_StMary_of_Zion_Church.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:ET_Axum_asv2018-01_img31_StMary_of_Zion_Church.jpg",
+  "artist": "A.Savin",
+  "licence": "FAL"
+ },
+ "st-anthony": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/MonasteroAntonio2.jpg/960px-MonasteroAntonio2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:MonasteroAntonio2.jpg",
+  "artist": "The original uploader was LorisRomito at Italian Wikipedia.",
+  "licence": "CC BY-SA 3.0"
+ },
+ "hagia-sophia": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Hagia_Sophia_%28228968325%29.jpeg/960px-Hagia_Sophia_%28228968325%29.jpeg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_(228968325).jpeg",
+  "artist": "Adli Wahid",
+  "licence": "CC BY-SA 3.0"
+ },
+ "nalanda": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Temple_No.-_3%2C_Nalanda_Archaeological_Site.jpg/960px-Temple_No.-_3%2C_Nalanda_Archaeological_Site.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Temple_No.-_3,_Nalanda_Archaeological_Site.jpg",
+  "artist": "Odantapuribs",
+  "licence": "CC BY-SA 4.0"
+ },
+ "kushinagar": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Kushinara1.jpg/960px-Kushinara1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kushinara1.jpg",
+  "artist": "myself",
+  "licence": "CC BY-SA 2.5"
+ },
+ "yazd-atash-behram": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Zoroastrian_Fire_Temple_in_Yazd.JPG/960px-Zoroastrian_Fire_Temple_in_Yazd.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Zoroastrian_Fire_Temple_in_Yazd.JPG",
+  "artist": "Zenith210",
+  "licence": "CC BY-SA 3.0"
+ },
+ "wutai-shan": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Mount_Wutai.JPG/960px-Mount_Wutai.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Mount_Wutai.JPG",
+  "artist": "Zcm11",
+  "licence": "CC BY-SA 3.0"
+ },
+ "kildare": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Kildare_Cathedral_-_aerial_-_2025-06-29.jpg/960px-Kildare_Cathedral_-_aerial_-_2025-06-29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kildare_Cathedral_-_aerial_-_2025-06-29.jpg",
+  "artist": "瑞丽江的河水",
+  "licence": "CC BY-SA 4.0"
+ },
+ "shaolin": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Shaolin_Temple_%2810199450903%29.jpg/960px-Shaolin_Temple_%2810199450903%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Shaolin_Temple_(10199450903).jpg",
+  "artist": "Gary Todd from Xinzheng, China",
+  "licence": "CC0"
+ },
+ "nanhua": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Nanhua_Temple_gate.JPG/960px-Nanhua_Temple_gate.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Nanhua_Temple_gate.JPG",
+  "artist": "CenkX",
+  "licence": "Public domain"
+ },
+ "monte-cassino": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/MonteCassino_Abbey.jpg/960px-MonteCassino_Abbey.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:MonteCassino_Abbey.jpg",
+  "artist": "Monticiano",
+  "licence": "CC BY-SA 4.0"
+ },
+ "st-catherines-monastery": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Katharinenkloster_Sinai_BW_2.jpg/960px-Katharinenkloster_Sinai_BW_2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Katharinenkloster_Sinai_BW_2.jpg",
+  "artist": "Berthold Werner",
+  "licence": "CC BY-SA 3.0"
+ },
+ "iona-abbey": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Iona_Abbey_%2845322644484%29.jpg/960px-Iona_Abbey_%2845322644484%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Iona_Abbey_(45322644484).jpg",
+  "artist": "Reading Tom from Reading, UK",
+  "licence": "CC BY 2.0"
+ },
+ "kaaba": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/The_Ka%27ba%2C_Great_Mosque_of_Mecca%2C_Saudi_Arabia_%284%29.jpg/960px-The_Ka%27ba%2C_Great_Mosque_of_Mecca%2C_Saudi_Arabia_%284%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Ka%27ba,_Great_Mosque_of_Mecca,_Saudi_Arabia_(4).jpg",
+  "artist": "Richard Mortel",
+  "licence": "CC BY 2.0"
+ },
+ "srirangam": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Ranganathaswamy_temple_tiruchirappalli.jpg/960px-Ranganathaswamy_temple_tiruchirappalli.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ranganathaswamy_temple_tiruchirappalli.jpg",
+  "artist": "RUPESH MAURYA",
+  "licence": "CC BY-SA 4.0"
+ },
+ "ellora-caves": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Ellora_Cave_16_si0300.jpg/960px-Ellora_Cave_16_si0300.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ellora_Cave_16_si0300.jpg",
+  "artist": "G41rn8",
+  "licence": "CC BY-SA 4.0"
+ },
+ "prophets-mosque": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Masjid_Nabawi_The_Prophet%27s_Mosque%2C_Madina.jpg/960px-Masjid_Nabawi_The_Prophet%27s_Mosque%2C_Madina.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Masjid_Nabawi_The_Prophet%27s_Mosque,_Madina.jpg",
+  "artist": "Muhammad Mahdi Karim",
+  "licence": "GFDL 1.2"
+ },
+ "wudang": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Wudang_Mountain_%2854131425234%29.jpg/960px-Wudang_Mountain_%2854131425234%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Wudang_Mountain_(54131425234).jpg",
+  "artist": "xiquinhosilva",
+  "licence": "CC BY 2.0"
+ },
+ "triveni-sangam": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/NorthIndiaCircuit_250.jpg/960px-NorthIndiaCircuit_250.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:NorthIndiaCircuit_250.jpg",
+  "artist": "L1CENSET0K1LL at English Wikipedia",
+  "licence": "Public domain"
+ },
+ "jokhang": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Jokhang_Temple_in_Tibet.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jokhang_Temple_in_Tibet.jpg",
+  "artist": "onwardtibet.org",
+  "licence": "CC BY-SA 2.0"
+ },
+ "arunachala": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Arunachala_Hill_view_from_Anna_Arch_junction_in_Turuvannamalai.jpg/960px-Arunachala_Hill_view_from_Anna_Arch_junction_in_Turuvannamalai.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Arunachala_Hill_view_from_Anna_Arch_junction_in_Turuvannamalai.jpg",
+  "artist": "Adityamadhav83",
+  "licence": "CC BY 4.0"
+ },
+ "karbala": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Karbala.j.jpg/960px-Karbala.j.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Karbala.j.jpg",
+  "artist": "Alhakeem.ali",
+  "licence": "CC BY-SA 4.0"
+ },
+ "dome-of-the-rock": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Jerusalem_DomeoftheRock_J65_%28cropped%29.JPG/960px-Jerusalem_DomeoftheRock_J65_%28cropped%29.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Jerusalem_DomeoftheRock_J65_(cropped).JPG",
+  "artist": "Ludvig14",
+  "licence": "CC BY-SA 4.0"
+ },
+ "kedarnath": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Kedarnath_Temple_in_Rainy_season.jpg/960px-Kedarnath_Temple_in_Rainy_season.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kedarnath_Temple_in_Rainy_season.jpg",
+  "artist": "Shivam Kumar 766",
+  "licence": "CC BY-SA 4.0"
+ },
+ "sringeri": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Vidyashankara_Temple_at_Shringeri.jpg/960px-Vidyashankara_Temple_at_Shringeri.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Vidyashankara_Temple_at_Shringeri.jpg",
+  "artist": "Calvinkrishy",
+  "licence": "CC BY-SA 2.5"
+ },
+ "samye": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/5/57/A_grand_view_of_Samye.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:A_grand_view_of_Samye.jpg",
+  "artist": "Unknown author",
+  "licence": "CC BY-SA 2.0"
+ },
+ "najaf-imam-ali": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Shrine_of_Imam_Ali_Najaf_August_2023.jpg/960px-Shrine_of_Imam_Ali_Najaf_August_2023.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Shrine_of_Imam_Ali_Najaf_August_2023.jpg",
+  "artist": "Goudarz.memar",
+  "licence": "CC BY-SA 4.0"
+ },
+ "enryakuji": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Enryakuji_Konponchudo02s5s3200.jpg/960px-Enryakuji_Konponchudo02s5s3200.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Enryakuji_Konponchudo02s5s3200.jpg",
+  "artist": "663highland",
+  "licence": "CC BY 2.5"
+ },
+ "borobudur": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Pradaksina.jpg/960px-Pradaksina.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pradaksina.jpg",
+  "artist": "Heri nugroho",
+  "licence": "CC BY-SA 4.0"
+ },
+ "mashhad": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/%D8%B5%D8%AD%D9%86_%D8%A7%DB%8C%D9%88%D8%A7%D9%86_%D8%B7%D9%84%D8%A7_%D9%88_%D8%B3%D9%82%D8%A7%D8%AE%D8%A7%D9%86%D9%87.jpg/960px-%D8%B5%D8%AD%D9%86_%D8%A7%DB%8C%D9%88%D8%A7%D9%86_%D8%B7%D9%84%D8%A7_%D9%88_%D8%B3%D9%82%D8%A7%D8%AE%D8%A7%D9%86%D9%87.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%D8%B5%D8%AD%D9%86_%D8%A7%DB%8C%D9%88%D8%A7%D9%86_%D8%B7%D9%84%D8%A7_%D9%88_%D8%B3%D9%82%D8%A7%D8%AE%D8%A7%D9%86%D9%87.jpg",
+  "artist": "AmirVarastehAhmadi",
+  "licence": "CC BY-SA 4.0"
+ },
+ "koyasan": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Danjogaran_Koyasan12n3200.jpg/960px-Danjogaran_Koyasan12n3200.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Danjogaran_Koyasan12n3200.jpg",
+  "artist": "663highland",
+  "licence": "CC BY 2.5"
+ },
+ "santiago": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Santiago_cathedral_2021.jpg/960px-Santiago_cathedral_2021.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Santiago_cathedral_2021.jpg",
+  "artist": "Fernando",
+  "licence": "CC BY-SA 4.0"
+ },
+ "tirumala": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Tirumala_090615.jpg/960px-Tirumala_090615.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tirumala_090615.jpg",
+  "artist": "Nikhilb239",
+  "licence": "CC BY-SA 4.0"
+ },
+ "srivilliputhur": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Srivilliputhur_Andal_temple_%2829%29.jpg/960px-Srivilliputhur_Andal_temple_%2829%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Srivilliputhur_Andal_temple_(29).jpg",
+  "artist": "Ssriram mt",
+  "licence": "CC BY-SA 4.0"
+ },
+ "mount-athos": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Mt._Athos_%283939757657%29.jpg/960px-Mt._Athos_%283939757657%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mt._Athos_(3939757657).jpg",
+  "artist": "Dave Proffer",
+  "licence": "CC BY 2.0"
+ },
+ "shravanabelagola": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Shravanabelagola_Hillview.jpg/960px-Shravanabelagola_Hillview.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Shravanabelagola_Hillview.jpg",
+  "artist": "Ananth H V",
+  "licence": "CC BY-SA 3.0"
+ },
+ "palitana": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/8/87/Palitana.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Palitana.jpg",
+  "artist": "Malaiya at en.wikipedia",
+  "licence": "GFDL"
+ },
+ "puri": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Shri_Jagannath_temple.jpg/960px-Shri_Jagannath_temple.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Shri_Jagannath_temple.jpg",
+  "artist": "Prachites",
+  "licence": "CC BY-SA 3.0"
+ },
+ "pandharpur": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Pandharpur_2013_Aashad_-_panoramio_%2810%29_%28cropped%29.jpg/960px-Pandharpur_2013_Aashad_-_panoramio_%2810%29_%28cropped%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pandharpur_2013_Aashad_-_panoramio_(10)_(cropped).jpg",
+  "artist": "Udaykumar PR",
+  "licence": "CC BY 3.0"
+ },
+ "angkor-wat": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Angkor_Wat.jpg/960px-Angkor_Wat.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Angkor_Wat.jpg",
+  "artist": "Bjørn Christian Tørrissen",
+  "licence": "CC BY-SA 4.0"
+ },
+ "gilani": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D8%A9_%D8%A7%D9%84%D9%82%D8%A7%D8%AF%D8%B1%D9%8A%D8%A9_%D9%85%D9%86%D8%B8%D8%B1_%D8%B9%D8%A7%D9%85.jpg/960px-%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D8%A9_%D8%A7%D9%84%D9%82%D8%A7%D8%AF%D8%B1%D9%8A%D8%A9_%D9%85%D9%86%D8%B8%D8%B1_%D8%B9%D8%A7%D9%85.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D8%A9_%D8%A7%D9%84%D9%82%D8%A7%D8%AF%D8%B1%D9%8A%D8%A9_%D9%85%D9%86%D8%B8%D8%B1_%D8%B9%D8%A7%D9%85.jpg",
+  "artist": "Mustafa Waad Saeed",
+  "licence": "CC BY-SA 4.0"
+ },
+ "lalibela": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Lalibela%2C_san_giorgio%2C_esterno_24.jpg/960px-Lalibela%2C_san_giorgio%2C_esterno_24.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lalibela,_san_giorgio,_esterno_24.jpg",
+  "artist": "Sailko",
+  "licence": "CC BY 3.0"
+ },
+ "maimonides-tomb": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Maimonides_Tomb_IMG_5904.JPG/960px-Maimonides_Tomb_IMG_5904.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Maimonides_Tomb_IMG_5904.JPG",
+  "artist": "Deror_avi",
+  "licence": "CC BY-SA 4.0"
+ },
+ "la-verna": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/La_Verna-1.JPG/960px-La_Verna-1.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:La_Verna-1.JPG",
+  "artist": "Gunnar Bach Pedersen",
+  "licence": "Public domain"
+ },
+ "assisi": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Assisi_San_Francesco_BW_2.JPG/960px-Assisi_San_Francesco_BW_2.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Assisi_San_Francesco_BW_2.JPG",
+  "artist": "Berthold Werner",
+  "licence": "Public domain"
+ },
+ "ajmer": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Dargah_of_Sufi_saint_Moinuddin_Chishti_Ajmer_India_%285%29.JPG/960px-Dargah_of_Sufi_saint_Moinuddin_Chishti_Ajmer_India_%285%29.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Dargah_of_Sufi_saint_Moinuddin_Chishti_Ajmer_India_(5).JPG",
+  "artist": "Shahnoor Habib Munmun",
+  "licence": "CC BY 3.0"
+ },
+ "eiheiji": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Eiheiji08bs3200.jpg/960px-Eiheiji08bs3200.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Eiheiji08bs3200.jpg",
+  "artist": "663highland",
+  "licence": "CC BY 2.5"
+ },
+ "mevlana-museum": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Maulana_Jelaledin_Muhammad_Rumi_in_konya.jpg/960px-Maulana_Jelaledin_Muhammad_Rumi_in_konya.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Maulana_Jelaledin_Muhammad_Rumi_in_konya.jpg",
+  "artist": "Emad Nemati",
+  "licence": "CC BY-SA 4.0"
+ },
+ "debre-libanos": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Debre_Libanos_Monastery_Ethiopia_Oct19_D72_12186.jpg/960px-Debre_Libanos_Monastery_Ethiopia_Oct19_D72_12186.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Debre_Libanos_Monastery_Ethiopia_Oct19_D72_12186.jpg",
+  "artist": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but please mention me as the author. I would m",
+  "licence": "CC BY-SA 4.0"
+ },
+ "trinity-lavra": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/8/8a/%D0%A1%D0%B5%D1%80%D0%B3%D0%B8%D0%B5%D0%B2_%D0%9F%D0%BE%D1%81%D0%B0%D0%B4._%D0%A2%D1%80%D0%BE%D0%B8%D1%86%D0%B5-%D0%A1%D0%B5%D1%80%D0%B3%D0%B8%D0%B5%D0%B2%D0%B0_%D0%BB%D0%B0%D0%B2%D1%80%D0%B0._1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B5%D1%80%D0%B3%D0%B8%D0%B5%D0%B2_%D0%9F%D0%BE%D1%81%D0%B0%D0%B4._%D0%A2%D1%80%D0%BE%D0%B8%D1%86%D0%B5-%D0%A1%D0%B5%D1%80%D0%B3%D0%B8%D0%B5%D0%B2%D0%B0_%D0%BB%D0%B0%D0%B2%D1%80%D0%B0._1.jpg",
+  "artist": "Александр Гришин",
+  "licence": "CC BY-SA 3.0"
+ },
+ "shwedagon": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Shwedagon_Pagoda_2017.jpg/960px-Shwedagon_Pagoda_2017.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Shwedagon_Pagoda_2017.jpg",
+  "artist": "Bjørn Christian Tørrissen",
+  "licence": "CC BY-SA 4.0"
+ },
+ "machu-picchu": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Machu_Picchu%2C_2023_%28012%29.jpg/960px-Machu_Picchu%2C_2023_%28012%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Machu_Picchu,_2023_(012).jpg",
+  "artist": "Draceane",
+  "licence": "CC BY-SA 4.0"
+ },
+ "isla-del-sol": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Isladelsol.jpg/960px-Isladelsol.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Isladelsol.jpg",
+  "artist": "Unknown author",
+  "licence": "CC BY-SA 3.0"
+ },
+ "safed": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Safed1.jpg/960px-Safed1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Safed1.jpg",
+  "artist": "No machine-readable author provided. Beny Shlevich assumed (based on copyright claims).",
+  "licence": "CC BY-SA 3.0"
+ },
+ "kartarpur": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Gurdwara_Darbar_Sahib_Kartarpur_04.jpg/960px-Gurdwara_Darbar_Sahib_Kartarpur_04.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Gurdwara_Darbar_Sahib_Kartarpur_04.jpg",
+  "artist": "Shahzaib Damn Cruze",
+  "licence": "CC BY-SA 4.0"
+ },
+ "st-peters": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg/960px-Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg",
+  "artist": "Alvesgaspar",
+  "licence": "CC BY-SA 4.0"
+ },
+ "vrindavan": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Iskon_Temple%2C_Vrindawan.jpg/960px-Iskon_Temple%2C_Vrindawan.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Iskon_Temple,_Vrindawan.jpg",
+  "artist": "Rishabh gaur",
+  "licence": "CC BY-SA 4.0"
+ },
+ "chennai": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Santhome_Basilica.jpg/960px-Santhome_Basilica.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Santhome_Basilica.jpg",
+  "artist": "w:user:PlaneMad",
+  "licence": "CC BY-SA 2.5"
+ },
+ "tepeyac": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Mexico_city_Insigne_y_Nacional_Bas%C3%ADlica_de_Santa_Mar%C3%ADa_de_Guadalupe.JPG/960px-Mexico_city_Insigne_y_Nacional_Bas%C3%ADlica_de_Santa_Mar%C3%ADa_de_Guadalupe.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Mexico_city_Insigne_y_Nacional_Bas%C3%ADlica_de_Santa_Mar%C3%ADa_de_Guadalupe.JPG",
+  "artist": "Arne Müseler",
+  "licence": "CC BY-SA 3.0 de"
+ },
+ "santo-domingo-lima": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Bas%C3%ADlica_y_convento_de_Santo_Domingo_2.jpg/960px-Bas%C3%ADlica_y_convento_de_Santo_Domingo_2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_y_convento_de_Santo_Domingo_2.jpg",
+  "artist": "Marco Carrasco",
+  "licence": "CC BY-SA 4.0"
+ },
+ "avila": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Avila_001.jpg/960px-Avila_001.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Avila_001.jpg",
+  "artist": "Anual",
+  "licence": "CC BY 3.0"
+ },
+ "nankana-sahib": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Gurdwara_Janam_Asthan_%28151717%29.jpg/960px-Gurdwara_Janam_Asthan_%28151717%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Gurdwara_Janam_Asthan_(151717).jpg",
+  "artist": "Shahzaib Damn Cruze",
+  "licence": "CC BY-SA 4.0"
+ },
+ "amritsar": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/The_Golden_Temple_of_Amrithsar_7.jpg/960px-The_Golden_Temple_of_Amrithsar_7.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Golden_Temple_of_Amrithsar_7.jpg",
+  "artist": "Shagil Kannur",
+  "licence": "CC BY-SA 4.0"
+ },
+ "osun-osogbo": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Osun_groove_Osogbo.jpg/960px-Osun_groove_Osogbo.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Osun_groove_Osogbo.jpg",
+  "artist": "ABORISADEADETONA",
+  "licence": "CC BY-SA 4.0"
+ },
+ "optina": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/%D0%9C%D0%BE%D0%BD%D0%B0%D1%81%D1%82%D1%8B%D1%80%D1%8C_%D0%9E%D0%BF%D1%82%D0%B8%D0%BD%D0%B0_%D0%9F%D1%83%D1%81%D1%82%D1%8B%D0%BD%D1%8C.JPG/960px-%D0%9C%D0%BE%D0%BD%D0%B0%D1%81%D1%82%D1%8B%D1%80%D1%8C_%D0%9E%D0%BF%D1%82%D0%B8%D0%BD%D0%B0_%D0%9F%D1%83%D1%81%D1%82%D1%8B%D0%BD%D1%8C.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%BE%D0%BD%D0%B0%D1%81%D1%82%D1%8B%D1%80%D1%8C_%D0%9E%D0%BF%D1%82%D0%B8%D0%BD%D0%B0_%D0%9F%D1%83%D1%81%D1%82%D1%8B%D0%BD%D1%8C.JPG",
+  "artist": "Annlogin",
+  "licence": "CC BY-SA 3.0"
+ },
+ "potala": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Potala.jpg/960px-Potala.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Potala.jpg",
+  "artist": "Ondřej Žváček",
+  "licence": "CC BY 2.5"
+ },
+ "paro-taktsang": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Paro_Taktsang%2C_Bhutan_%28edited%29.jpg/960px-Paro_Taktsang%2C_Bhutan_%28edited%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Paro_Taktsang,_Bhutan_(edited).jpg",
+  "artist": "Original: Nina R from Africa Derivative work: UnpetitproleX",
+  "licence": "CC BY 2.0"
+ },
+ "sarov": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/6/67/SarovskyMonasteryUspenskySobor.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:SarovskyMonasteryUspenskySobor.jpg",
+  "artist": "Maxim Petrovich Dmitriev",
+  "licence": "Public domain"
+ },
+ "kahnawake": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/0/03/Kahnawake_Quebec_location_diagram.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Kahnawake_Quebec_location_diagram.png",
+  "artist": "MTLskyline",
+  "licence": "Public domain"
+ },
+ "kasur": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Depiction_of_the_Punjabi_Sufi_poet_Bulleh_Shah_%28right%29%2C_detail_from_the_title-page_of_%27Siharfi_Bulleh_Shah%27%2C_published_by_the_Mufid-i-Am_Press%2C_Munshi_Gulab_Singh_%26_Sons%2C_Lahore%2C_circa_late_19th_century_%28cropped%29.jpg/960px-thumbnail.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Depiction_of_the_Punjabi_Sufi_poet_Bulleh_Shah_(right),_detail_from_the_title-page_of_%27Siharfi_Bulleh_Shah%27,_published_by_the_Mufid-i-Am_Press,_Munshi_Gulab_Singh_%26_Sons,_Lahore,_circa_late_19th_century_(cropped).jpg",
+  "artist": "Mufid-i-Am Press (also spelled Mufidam Press), Munshi Gulab Singh &amp; Sons, Lahore",
+  "licence": "Public domain"
+ },
+ "kashi-vishwanath": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Kashi_Vishwanath.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kashi_Vishwanath.jpg",
+  "artist": "Architkumar1234",
+  "licence": "CC BY-SA 4.0"
+ },
+ "uman": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Nahmantomb.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Nahmantomb.JPG",
+  "artist": "Nahoumsabban",
+  "licence": "CC BY-SA 3.0"
+ },
+ "dakshineswar": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Dakhineshwar_Temple_beside_the_Hoogly%2C_West_Bengal.JPG/960px-Dakhineshwar_Temple_beside_the_Hoogly%2C_West_Bengal.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Dakhineshwar_Temple_beside_the_Hoogly,_West_Bengal.JPG",
+  "artist": "Knath",
+  "licence": "CC BY-SA 3.0"
+ },
+ "gethsemani": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/The_Abbey_of_Our_Lady_of_Gethsemani.jpg/960px-The_Abbey_of_Our_Lady_of_Gethsemani.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Abbey_of_Our_Lady_of_Gethsemani.jpg",
+  "artist": "Unknown author",
+  "licence": "CC BY 2.0"
+ },
+ "lourdes": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Lourdes_basilique_vue_depuis_ch%C3%A2teau_%283%29.JPG/960px-Lourdes_basilique_vue_depuis_ch%C3%A2teau_%283%29.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Lourdes_basilique_vue_depuis_ch%C3%A2teau_(3).JPG",
+  "artist": "Père Igor",
+  "licence": "CC BY-SA 3.0"
+ },
+ "touba": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Touba_%28senegal%29_2006.JPG/960px-Touba_%28senegal%29_2006.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Touba_(senegal)_2006.JPG",
+  "artist": "zivax",
+  "licence": "CC BY-SA 3.0"
+ },
+ "shrine-of-bahaullah": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Shrine-of-Bahaullah.jpg/960px-Shrine-of-Bahaullah.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Shrine-of-Bahaullah.jpg",
+  "artist": "Marco Abrar",
+  "licence": "CC BY-SA 3.0"
+ },
+ "belur-math": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Belur_Math%2C_Howrah.jpg/960px-Belur_Math%2C_Howrah.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Belur_Math,_Howrah.jpg",
+  "artist": "K.vishnupranay",
+  "licence": "CC BY-SA 4.0"
+ },
+ "shrine-of-the-bab": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Shrine_Bab_North_West.jpg/960px-Shrine_Bab_North_West.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Shrine_Bab_North_West.jpg",
+  "artist": "This picture has been taken, uploaded and the copyright owned by Tom Habibi, but released in the licences below. Shrine ",
+  "licence": "CC BY-SA 3.0"
+ },
+ "fatima": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Panoramas_of_Santu%C3%A1rio_de_F%C3%A1tima_32.jpg/960px-Panoramas_of_Santu%C3%A1rio_de_F%C3%A1tima_32.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Panoramas_of_Santu%C3%A1rio_de_F%C3%A1tima_32.jpg",
+  "artist": "Kent Wang",
+  "licence": "CC BY 4.0"
+ },
+ "ojai": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Ojai_Valley_Museum_2014_02.JPG/960px-Ojai_Valley_Museum_2014_02.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Ojai_Valley_Museum_2014_02.JPG",
+  "artist": "Patrick Pelletier",
+  "licence": "CC BY-SA 3.0"
+ },
+ "aurobindo-ashram": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/f/f3/The-Mothers-Symbol.png",
+  "page": "https://commons.wikimedia.org/wiki/File:The-Mothers-Symbol.png",
+  "artist": "The Mothers Symbol This PNG graphic was created with GIMP.",
+  "licence": "Public domain"
+ },
+ "lisieux": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Basilique_Sainte-Th%C3%A9r%C3%A8se_de_Lisieux-2876.jpg/960px-Basilique_Sainte-Th%C3%A9r%C3%A8se_de_Lisieux-2876.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Basilique_Sainte-Th%C3%A9r%C3%A8se_de_Lisieux-2876.jpg",
+  "artist": "Raimond Spekking",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wat-pah-pong": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AB%E0%B8%99%E0%B8%AD%E0%B8%87%E0%B8%9B%E0%B9%88%E0%B8%B2%E0%B8%9E%E0%B8%87_-_panoramio_%285%29.jpg/960px-%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AB%E0%B8%99%E0%B8%AD%E0%B8%87%E0%B8%9B%E0%B9%88%E0%B8%B2%E0%B8%9E%E0%B8%87_-_panoramio_%285%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AB%E0%B8%99%E0%B8%AD%E0%B8%87%E0%B8%9B%E0%B9%88%E0%B8%B2%E0%B8%9E%E0%B8%87_-_panoramio_(5).jpg",
+  "artist": "Charin ninsu",
+  "licence": "CC BY 3.0"
+ },
+ "annunciation": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Nazareth_Verk%C3%BCndigungbasilika_Church_of_Annunciation_%2834257296024%29.jpg/960px-Nazareth_Verk%C3%BCndigungbasilika_Church_of_Annunciation_%2834257296024%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Nazareth_Verk%C3%BCndigungbasilika_Church_of_Annunciation_(34257296024).jpg",
+  "artist": "FLASHPACKER TRAVELGUIDE",
+  "licence": "CC BY-SA 2.0"
+ }
+}

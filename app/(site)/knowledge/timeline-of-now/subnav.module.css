@@ -1,0 +1,35 @@
+/* Knowledge: more air in the hero and the section tabs, and tabs that scroll
+   cleanly on phones. Paired with knowledge.module.css (.subNav, .nightHero,
+   .chipIndex); the doubled class only lifts these rules above those. */
+
+/* the section tabs: one strip of the night, right under the dark bar */
+.strip.strip { top: calc(var(--promo-offset, 0px) + var(--kn-bar, 66px) - 1px); background: rgba(20, 13, 7, 0.96); border-bottom: 1px solid rgba(201, 160, 99, 0.18); box-shadow: 0 14px 28px -24px rgba(0, 0, 0, 0.6); }
+.strip.strip .track { gap: 0.5rem; padding-block: 0.8rem; scroll-padding-inline: 1.2rem; scroll-behavior: smooth; }
+.strip.strip .track a { padding: 0.55rem 1.1rem; font-size: 0.9rem; letter-spacing: 0.01em; min-height: 40px; display: inline-flex; align-items: center; }
+.strip.strip .track a[aria-current="page"] { box-shadow: 0 0 22px rgba(229, 201, 138, 0.28); }
+.strip.strip .track a:focus-visible { outline: 2px solid #e5c98a; outline-offset: 2px; }
+/* fades on the edge that still has tabs */
+.strip.strip .track[data-left="1"] { mask-image: linear-gradient(90deg, transparent 0, #000 44px); -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 44px); }
+.strip.strip .track[data-right="1"] { mask-image: linear-gradient(90deg, #000 calc(100% - 44px), transparent); -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 44px), transparent); }
+.strip.strip .track[data-left="1"][data-right="1"] { mask-image: linear-gradient(90deg, transparent 0, #000 44px, #000 calc(100% - 44px), transparent); -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 44px, #000 calc(100% - 44px), transparent); }
+@media (min-width: 1100px) { .strip.strip .track { justify-content: center; } }
+
+/* hero rhythm: breadcrumb, eyebrow, title, lead, facts each get their own breath */
+.hero.hero { padding-bottom: clamp(2.4rem, 5vw, 3.4rem); }
+.hero.hero nav { margin-bottom: 1.6rem; }
+.hero.hero h1 { margin: 0.9rem auto 1.1rem; line-height: 1.04; text-wrap: balance; }
+.hero.hero p:last-of-type { line-height: 1.65; }
+.hero.hero ul { margin-top: 2rem; gap: 0.7rem 2rem; }
+@media (max-width: 600px) {
+  .hero.hero nav { margin-bottom: 1.2rem; font-size: 0.8rem; }
+  .hero.hero h1 { margin: 0.7rem auto 0.9rem; }
+  .hero.hero ul { gap: 0.6rem 1.3rem; }
+}
+
+/* the chip rows under the tabs: wider gaps, roomier chips */
+.chips.chips :global(.wrap) { gap: 0.6rem 0.55rem; padding-block: 1.3rem; }
+.chips.chips a { padding: 0.5rem 0.95rem; min-height: 38px; }
+
+/* the old 1px centre beam of .nightHero (knowledge.module.css) reads as a seam
+   under the dark bar; the hero glow alone carries the light now */
+.hero.hero::after { display: none; }

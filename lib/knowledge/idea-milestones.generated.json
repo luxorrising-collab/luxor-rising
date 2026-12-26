@@ -1,0 +1,157 @@
+{
+  "_note": "When each first idea appears in writing or in the record, earliest first. Dates are approximate (c.) or estimates (est.); where scholars disagree the range is given. Each milestone names one reference page (Stanford Encyclopedia of Philosophy, Internet Encyclopedia of Philosophy or a sourced Wikipedia article), checked to answer 200 on 2026-12-25.",
+  "milestones": {
+    "one": [
+      { "y": -1350, "when": "c. 1350 BC", "where": "Amarna, Egypt", "what": "The Great Hymn to the Aten", "line": "One god, the sole maker, 'whose like does not exist'.", "u": "https://en.wikipedia.org/wiki/Great_Hymn_to_the_Aten" },
+      { "y": -1200, "when": "c. 1500–1000 BC est.", "where": "North-west India", "what": "Rigveda 10.129, the hymn of creation", "line": "Before anything, 'that One' breathed, windless, by its own power.", "u": "https://en.wikipedia.org/wiki/Nasadiya_Sukta" },
+      { "y": -540, "when": "c. 6th century BC", "where": "Babylon and Judah", "what": "Second Isaiah (Isaiah 40–55)", "line": "'I am the first and I am the last; besides me there is no god.'", "u": "https://en.wikipedia.org/wiki/Deutero-Isaiah" },
+      { "y": -350, "when": "c. 4th century BC", "where": "China", "what": "The Tao Te Ching", "line": "The Tao gives birth to the One, and from it come the ten thousand things.", "u": "https://en.wikipedia.org/wiki/Tao_Te_Ching" },
+      { "y": 260, "when": "c. AD 250–270", "where": "Rome", "what": "Plotinus, the Enneads", "line": "All that is flows from the One, beyond being and beyond words.", "u": "https://plato.stanford.edu/entries/plotinus/" }
+    ],
+    "mind": [
+      { "y": -650, "when": "c. 700–500 BC", "where": "Videha, India", "what": "Brihadaranyaka Upanishad", "line": "The Self is the seer that is not seen, the knower that is not known.", "u": "https://en.wikipedia.org/wiki/Brihadaranyaka_Upanishad" },
+      { "y": 380, "when": "c. 4th century AD", "where": "Gandhara, India", "what": "Asanga and Vasubandhu, the Yogacara school", "line": "What we take for an outer world is known only as appearances in mind.", "u": "https://en.wikipedia.org/wiki/Yogachara" },
+      { "y": 750, "when": "c. 8th century", "where": "India", "what": "Shankara, Advaita Vedanta", "line": "Brahman is pure consciousness; the world appears within it.", "u": "https://en.wikipedia.org/wiki/Adi_Shankara" },
+      { "y": 1000, "when": "c. AD 1000", "where": "Kashmir", "what": "Abhinavagupta", "line": "Consciousness is the one reality, free and luminous, appearing as all things.", "u": "https://en.wikipedia.org/wiki/Abhinavagupta" },
+      { "y": 1710, "when": "1710", "where": "Dublin, Ireland", "what": "George Berkeley, Principles of Human Knowledge", "line": "For things we perceive, to be is to be perceived.", "u": "https://plato.stanford.edu/entries/berkeley/" }
+    ],
+    "within": [
+      { "y": -650, "when": "c. 700–500 BC", "where": "India", "what": "Chandogya Upanishad, 'tat tvam asi'", "line": "'You are that': the ground of all is found as one's own Self.", "u": "https://en.wikipedia.org/wiki/Tat_Tvam_Asi" },
+      { "y": 85, "when": "c. AD 80–110", "where": "Eastern Mediterranean", "what": "Gospel of Luke 17:21", "line": "'The kingdom of God is within you' (or 'among you', as many translate).", "u": "https://en.wikipedia.org/wiki/Luke_17" },
+      { "y": 398, "when": "c. AD 397–400", "where": "Hippo, North Africa", "what": "Augustine, Confessions", "line": "'You were within me, and I was outside.'", "u": "https://plato.stanford.edu/entries/augustine/" },
+      { "y": 1310, "when": "c. 1300–1328", "where": "Germany", "what": "Meister Eckhart, the German sermons", "line": "God is met in the ground of the soul, where God's ground and the soul's are one.", "u": "https://plato.stanford.edu/entries/meister-eckhart/" },
+      { "y": 1650, "when": "c. 1650", "where": "England", "what": "George Fox and the first Friends", "line": "There is 'that of God in every one', an inner light to wait upon.", "u": "https://en.wikipedia.org/wiki/Inner_light" }
+    ],
+    "spirits": [
+      { "y": -34000, "when": "c. 36,000–30,000 years ago est.", "where": "Chauvet, France", "what": "Cave paintings deep underground", "line": "Animals painted in the dark; many scholars read a spiritual purpose, though this is debated.", "u": "https://en.wikipedia.org/wiki/Chauvet_Cave" },
+      { "y": -2350, "when": "c. 2400–2300 BC", "where": "Saqqara, Egypt", "what": "The Pyramid Texts", "line": "The person has a ka and a ba, life-force and soul, that live on among the gods and ancestors.", "u": "https://en.wikipedia.org/wiki/Pyramid_Texts" },
+      { "y": -1200, "when": "c. 1250–1050 BC", "where": "Anyang, China", "what": "Shang oracle bones", "line": "Kings ask the ancestors and spirits for guidance before acting.", "u": "https://en.wikipedia.org/wiki/Oracle_bone" },
+      { "y": -585, "when": "c. 6th century BC", "where": "Miletus, Ionia", "what": "Thales, as Aristotle reports", "line": "'All things are full of gods.'", "u": "https://en.wikipedia.org/wiki/Thales_of_Miletus" },
+      { "y": 712, "when": "AD 712", "where": "Nara, Japan", "what": "The Kojiki", "line": "Mountains, rivers and ancestors are kami, sacred presences.", "u": "https://en.wikipedia.org/wiki/Kojiki" }
+    ],
+    "order": [
+      { "y": -2400, "when": "c. 2400 BC", "where": "Egypt", "what": "Maat in the Old Kingdom, and the Instruction of Ptahhotep", "line": "Truth, balance and right order hold the world; the wise live by them.", "u": "https://en.wikipedia.org/wiki/Maat" },
+      { "y": -1300, "when": "c. 1500–1000 BC est.", "where": "North-west India", "what": "Rigveda, rta", "line": "Rta, the true order, keeps the seasons, the sacrifice and right conduct in step.", "u": "https://en.wikipedia.org/wiki/%E1%B9%9Ata" },
+      { "y": -1100, "when": "c. 1500–1000 BC est.", "where": "Iran and Central Asia", "what": "The Gathas, asha", "line": "Asha, truth and right order, is to be chosen against the lie.", "u": "https://en.wikipedia.org/wiki/Asha" },
+      { "y": -500, "when": "c. 500 BC", "where": "Ephesus, Ionia", "what": "Heraclitus", "line": "One logos, a common measure, steers all things through change.", "u": "https://plato.stanford.edu/entries/heraclitus/" },
+      { "y": -300, "when": "c. 300 BC", "where": "Athens", "what": "Zeno and the Stoics", "line": "Live in agreement with nature, which is ordered by reason.", "u": "https://plato.stanford.edu/entries/stoicism/" }
+    ],
+    "word": [
+      { "y": -710, "when": "c. 710 BC copy, text perhaps older", "where": "Memphis, Egypt", "what": "The Memphite Theology, Shabaka Stone", "line": "Ptah creates by thought in the heart and command on the tongue.", "u": "https://en.wikipedia.org/wiki/Shabaka_Stone" },
+      { "y": -550, "when": "c. 6th century BC", "where": "Judah and Babylon", "what": "Genesis 1", "line": "'And God said, Let there be light: and there was light.'", "u": "https://en.wikipedia.org/wiki/Genesis_creation_narrative" },
+      { "y": -300, "when": "c. 500–200 BC est.", "where": "India", "what": "Mandukya Upanishad", "line": "Om is all that was, is and will be, and what lies beyond time.", "u": "https://en.wikipedia.org/wiki/Mandukya_Upanishad" },
+      { "y": 95, "when": "c. AD 90–110", "where": "Asia Minor", "what": "Gospel of John 1:1", "line": "'In the beginning was the Word.'", "u": "https://en.wikipedia.org/wiki/John_1:1" },
+      { "y": 475, "when": "c. 5th century", "where": "India", "what": "Bhartrhari, the Vakyapadiya", "line": "Reality itself is word, sabda-brahman, unfolding as the world.", "u": "https://plato.stanford.edu/entries/bhartrhari/" },
+      { "y": 1604, "when": "1604", "where": "Amritsar, Punjab", "what": "The Adi Granth compiled", "line": "The Shabad, the divine Word, is the Guru.", "u": "https://en.wikipedia.org/wiki/Shabad" }
+    ],
+    "love": [
+      { "y": -620, "when": "c. 7th century BC", "where": "Judah", "what": "Deuteronomy 6:5, the Shema", "line": "'Love the Lord your God with all your heart, soul and might.'", "u": "https://en.wikipedia.org/wiki/Shema_Yisrael" },
+      { "y": -430, "when": "c. 5th century BC", "where": "China", "what": "Mozi, jian ai", "line": "Care for all people alike, as for one's own.", "u": "https://plato.stanford.edu/entries/mohism/" },
+      { "y": -100, "when": "c. 2nd century BC – 2nd century AD est.", "where": "India", "what": "The Bhagavad Gita", "line": "Bhakti, loving devotion, as a path to the divine.", "u": "https://en.wikipedia.org/wiki/Bhagavad_Gita" },
+      { "y": 54, "when": "c. AD 53–55", "where": "Ephesus", "what": "Paul, 1 Corinthians 13", "line": "'Love is patient, love is kind… the greatest of these is love.'", "u": "https://en.wikipedia.org/wiki/1_Corinthians_13" },
+      { "y": 780, "when": "8th century", "where": "Basra, Iraq", "what": "Rabia al-Adawiyya", "line": "Love God for God's own sake, not from fear or hope of reward.", "u": "https://en.wikipedia.org/wiki/Rabia_of_Basra" },
+      { "y": 1260, "when": "c. 1258–1273", "where": "Konya, Anatolia", "what": "Rumi, the Masnavi", "line": "Love is the way, and the astrolabe of God's mysteries.", "u": "https://en.wikipedia.org/wiki/Rumi" }
+    ],
+    "empty": [
+      { "y": -500, "when": "c. 500 BC", "where": "Ephesus, Ionia", "what": "Heraclitus", "line": "Everything flows; you cannot step into the same river twice.", "u": "https://en.wikipedia.org/wiki/Heraclitus" },
+      { "y": -450, "when": "c. 5th century BC", "where": "Ganges plain, India", "what": "The Buddha's teaching of the three marks", "line": "All conditioned things are impermanent, unsatisfying and without a fixed self.", "u": "https://en.wikipedia.org/wiki/Three_marks_of_existence" },
+      { "y": -50, "when": "c. 1st century BC – 1st century AD", "where": "India", "what": "The Perfection of Wisdom sutras", "line": "Form is emptiness, emptiness is form.", "u": "https://en.wikipedia.org/wiki/Praj%C3%B1%C4%81p%C4%81ramit%C4%81" },
+      { "y": 175, "when": "c. 2nd century AD", "where": "South India", "what": "Nagarjuna", "line": "Nothing exists by itself; all arises in dependence, and so is empty.", "u": "https://plato.stanford.edu/entries/nagarjuna/" },
+      { "y": 1240, "when": "c. 1231–1253", "where": "Japan", "what": "Dogen, the Shobogenzo", "line": "Impermanence itself is Buddha-nature.", "u": "https://en.wikipedia.org/wiki/D%C5%8Dgen" }
+    ],
+    "silence": [
+      { "y": -530, "when": "c. 6th century BC, later accounts", "where": "Croton, Italy", "what": "The Pythagoreans", "line": "Newcomers kept a long silence before speaking, ancient sources say.", "u": "https://en.wikipedia.org/wiki/Pythagoreanism" },
+      { "y": -550, "when": "c. 6th century BC compilation", "where": "Israel", "what": "1 Kings 19, Elijah", "line": "God is not in the wind, the earthquake or the fire, but in 'a still small voice'.", "u": "https://en.wikipedia.org/wiki/Elijah" },
+      { "y": -350, "when": "c. 4th century BC", "where": "China", "what": "Tao Te Ching 56", "line": "'Those who know do not speak; those who speak do not know.'", "u": "https://en.wikipedia.org/wiki/Tao_Te_Ching" },
+      { "y": 350, "when": "4th century AD", "where": "Egyptian desert", "what": "The Desert Fathers and Mothers", "line": "Hesychia, inner stillness: 'Sit in your cell, and it will teach you everything.'", "u": "https://en.wikipedia.org/wiki/Hesychasm" },
+      { "y": 1375, "when": "c. 1375", "where": "England", "what": "The Cloud of Unknowing", "line": "God is reached not by thinking but by love, in a cloud beyond thought.", "u": "https://en.wikipedia.org/wiki/The_Cloud_of_Unknowing" },
+      { "y": 1652, "when": "1650s", "where": "England", "what": "The Friends' meeting for worship", "line": "A gathered silence, waiting on the light within.", "u": "https://en.wikipedia.org/wiki/Meeting_for_worship" }
+    ],
+    "cycle": [
+      { "y": -650, "when": "c. 700–500 BC", "where": "India", "what": "The early Upanishads", "line": "Samsara and karma: beings are reborn according to their deeds.", "u": "https://en.wikipedia.org/wiki/Sa%E1%B9%83s%C4%81ra" },
+      { "y": -530, "when": "c. 6th century BC", "where": "Croton, Italy", "what": "Pythagoras", "line": "The soul passes from body to body.", "u": "https://en.wikipedia.org/wiki/Metempsychosis" },
+      { "y": -500, "when": "c. 6th–5th century BC", "where": "Ganges plain, India", "what": "Mahavira and the Jain teaching of karma", "line": "Karma clings to the soul and binds it to rebirth until it is shed.", "u": "https://en.wikipedia.org/wiki/Karma_in_Jainism" },
+      { "y": -375, "when": "c. 375 BC", "where": "Athens", "what": "Plato, the Myth of Er", "line": "Souls choose their next lives and drink from the river of forgetting.", "u": "https://en.wikipedia.org/wiki/Myth_of_Er" },
+      { "y": -36, "when": "from the 1st century BC", "where": "Mesoamerica", "what": "The Long Count calendar", "line": "Time is counted in great cycles of days, reaching back to a creation date.", "u": "https://en.wikipedia.org/wiki/Mesoamerican_Long_Count_calendar" },
+      { "y": 1180, "when": "c. 1180", "where": "Provence", "what": "The Bahir, early Kabbalah", "line": "Gilgul: souls return to complete what was left undone.", "u": "https://en.wikipedia.org/wiki/Gilgul" }
+    ],
+    "eternal": [
+      { "y": -2350, "when": "c. 2400–2300 BC", "where": "Saqqara, Egypt", "what": "The Pyramid Texts", "line": "The king rises after death to live among the stars and gods.", "u": "https://en.wikipedia.org/wiki/Pyramid_Texts" },
+      { "y": -1550, "when": "from c. 1550 BC", "where": "Thebes, Egypt", "what": "The Book of the Dead", "line": "The heart is weighed against the feather of Maat; the true of voice live on.", "u": "https://en.wikipedia.org/wiki/Book_of_the_Dead" },
+      { "y": -1100, "when": "c. 1500–1000 BC est.", "where": "Iran and Central Asia", "what": "The Gathas, the Chinvat bridge", "line": "After death each soul crosses the bridge of the judge.", "u": "https://en.wikipedia.org/wiki/Chinvat_Bridge" },
+      { "y": -380, "when": "c. 380 BC", "where": "Athens", "what": "Plato, the Phaedo", "line": "Socrates' last day: the soul is deathless.", "u": "https://en.wikipedia.org/wiki/Phaedo" },
+      { "y": -165, "when": "c. 165 BC", "where": "Judea", "what": "Daniel 12:2", "line": "'Many of those who sleep in the dust shall awake.'", "u": "https://en.wikipedia.org/wiki/Book_of_Daniel" },
+      { "y": 620, "when": "c. AD 610–632", "where": "Mecca and Medina", "what": "The Qur'an, al-akhira", "line": "The life to come is the true life.", "u": "https://en.wikipedia.org/wiki/Akhirah" }
+    ],
+    "justice": [
+      { "y": -2350, "when": "c. 2350 BC", "where": "Lagash, Sumer", "what": "The reforms of Urukagina", "line": "Widows and orphans are protected from the powerful.", "u": "https://en.wikipedia.org/wiki/Urukagina" },
+      { "y": -1900, "when": "c. 2000–1800 BC", "where": "Egypt", "what": "The Tale of the Eloquent Peasant", "line": "A poor man pleads for justice, and Maat is shown in care for the weak.", "u": "https://en.wikipedia.org/wiki/The_Tale_of_the_Eloquent_Peasant" },
+      { "y": -1754, "when": "c. 1754 BC", "where": "Babylon", "what": "The Code of Hammurabi, prologue", "line": "Law is given 'so that the strong should not harm the weak'.", "u": "https://en.wikipedia.org/wiki/Code_of_Hammurabi" },
+      { "y": -760, "when": "c. 760 BC", "where": "Israel", "what": "The prophet Amos", "line": "'Let justice roll down like waters.'", "u": "https://en.wikipedia.org/wiki/Book_of_Amos" },
+      { "y": 624, "when": "7th century", "where": "Medina", "what": "Zakat", "line": "A set share of wealth is owed to the poor as an act of worship.", "u": "https://en.wikipedia.org/wiki/Zakat" },
+      { "y": 1510, "when": "early 16th century", "where": "Punjab", "what": "Guru Nanak's langar", "line": "A free shared kitchen where all sit together as equals.", "u": "https://en.wikipedia.org/wiki/Langar_(Sikhism)" }
+    ],
+    "peace": [
+      { "y": -800, "when": "c. 9th–8th century BC, by Jain tradition", "where": "Varanasi, India", "what": "Parshvanatha and early Jain teaching", "line": "Ahimsa: harm no living being, down to the smallest.", "u": "https://en.wikipedia.org/wiki/Ahimsa_in_Jainism" },
+      { "y": -600, "when": "c. 700–500 BC", "where": "India", "what": "Chandogya Upanishad 3.17", "line": "Ahimsa named among the virtues of a true life.", "u": "https://en.wikipedia.org/wiki/Ahimsa" },
+      { "y": -260, "when": "c. 260 BC", "where": "Maurya empire, India", "what": "The edicts of Ashoka", "line": "After the war of Kalinga, a king turns to non-violence and care for all life.", "u": "https://en.wikipedia.org/wiki/Edicts_of_Ashoka" },
+      { "y": 30, "when": "c. AD 30, written c. 80–90", "where": "Galilee", "what": "The Sermon on the Mount", "line": "'Love your enemies'; 'blessed are the peacemakers'.", "u": "https://en.wikipedia.org/wiki/Sermon_on_the_Mount" },
+      { "y": 1660, "when": "1660", "where": "England", "what": "The Friends' peace testimony", "line": "A refusal of all outward wars and fighting.", "u": "https://en.wikipedia.org/wiki/Peace_testimony" },
+      { "y": 1906, "when": "1906 onwards", "where": "South Africa and India", "what": "Gandhi's satyagraha", "line": "Truth-force: non-violent resistance as a way of life.", "u": "https://en.wikipedia.org/wiki/Satyagraha" }
+    ],
+    "feminine": [
+      { "y": -6000, "when": "c. 6000 BC", "where": "Çatalhöyük, Anatolia", "what": "The seated woman figure", "line": "A woman enthroned between two felines; read by some as a mother goddess, debated by others.", "u": "https://en.wikipedia.org/wiki/Seated_Woman_of_%C3%87atalh%C3%B6y%C3%BCk" },
+      { "y": -2400, "when": "from c. 2400 BC", "where": "Egypt", "what": "Isis", "line": "The great mother who restores life, later honoured from Britain to Afghanistan.", "u": "https://en.wikipedia.org/wiki/Isis" },
+      { "y": -2280, "when": "c. 2300 BC", "where": "Ur, Sumer", "what": "Enheduanna's hymns to Inanna", "line": "The first author known by name sings the power of the goddess.", "u": "https://en.wikipedia.org/wiki/Enheduanna" },
+      { "y": 431, "when": "AD 431", "where": "Ephesus", "what": "The Council of Ephesus", "line": "Mary is called Theotokos, the God-bearer.", "u": "https://en.wikipedia.org/wiki/Theotokos" },
+      { "y": 550, "when": "c. 5th–6th century", "where": "India", "what": "The Devi Mahatmya", "line": "The Goddess as the supreme power behind all the gods.", "u": "https://en.wikipedia.org/wiki/Devi_Mahatmya" },
+      { "y": 1280, "when": "c. 1280", "where": "Castile", "what": "The Zohar", "line": "The Shekhinah, God's indwelling presence, spoken of as feminine.", "u": "https://en.wikipedia.org/wiki/Shekhinah" }
+    ],
+    "unity": [
+      { "y": -1200, "when": "c. 1500–1000 BC est.", "where": "North-west India", "what": "Rigveda 1.164.46", "line": "'Truth is one; the wise call it by many names.'", "u": "https://en.wikipedia.org/wiki/Rigveda" },
+      { "y": -256, "when": "c. 256 BC", "where": "Maurya empire, India", "what": "Ashoka's twelfth rock edict", "line": "Honour other sects; whoever honours them honours their own.", "u": "https://en.wikipedia.org/wiki/Major_Rock_Edicts" },
+      { "y": 1575, "when": "1575", "where": "Fatehpur Sikri, India", "what": "Akbar's House of Worship", "line": "Scholars of many faiths meet to talk as equals.", "u": "https://en.wikipedia.org/wiki/Ibadat_Khana" },
+      { "y": 1604, "when": "1604", "where": "Amritsar, Punjab", "what": "The Adi Granth", "line": "Sikh scripture includes saints of other paths, Kabir, Namdev and Farid among them.", "u": "https://en.wikipedia.org/wiki/Bhagat_Bani" },
+      { "y": 1863, "when": "1863", "where": "Baghdad", "what": "Bahá'u'lláh's declaration", "line": "The great teachers as one unfolding light for humankind.", "u": "https://en.wikipedia.org/wiki/Bah%C3%A1%CA%BC%C3%AD_Faith" },
+      { "y": 1893, "when": "1893", "where": "Chicago", "what": "The first Parliament of the World's Religions", "line": "Vivekananda: 'all religions as true', many paths to one sea.", "u": "https://en.wikipedia.org/wiki/Parliament_of_the_World%27s_Religions" }
+    ],
+    "presence": [
+      { "y": -450, "when": "c. 5th century BC", "where": "Ganges plain, India", "what": "The Buddha's Satipatthana Sutta", "line": "Know the body, feeling and mind as they are, here and now.", "u": "https://en.wikipedia.org/wiki/Satipatthana_Sutta" },
+      { "y": 30, "when": "c. AD 30, written c. 80–90", "where": "Galilee", "what": "The Sermon on the Mount", "line": "'Do not worry about tomorrow… each day has enough of its own.'", "u": "https://en.wikipedia.org/wiki/Sermon_on_the_Mount" },
+      { "y": 175, "when": "c. AD 170–180", "where": "On campaign on the Danube", "what": "Marcus Aurelius, Meditations 2.14", "line": "The present moment is all anyone has, and all anyone can lose.", "u": "https://en.wikipedia.org/wiki/Meditations" },
+      { "y": 1240, "when": "1240", "where": "Japan", "what": "Dogen, 'Uji' (Being-time) in the Shobogenzo", "line": "Time is not apart from being: each moment is the whole of time.", "u": "https://en.wikipedia.org/wiki/Sh%C5%8Db%C5%8Dgenz%C5%8D" },
+      { "y": 1692, "when": "1692", "where": "Paris", "what": "Brother Lawrence, The Practice of the Presence of God", "line": "God is met among the pots and pans, moment by moment.", "u": "https://en.wikipedia.org/wiki/Brother_Lawrence" },
+      { "y": 1740, "when": "c. 1740, printed 1861", "where": "France", "what": "Jean-Pierre de Caussade, as attributed", "line": "'The sacrament of the present moment.'", "u": "https://en.wikipedia.org/wiki/Jean_Pierre_de_Caussade" },
+      { "y": 1975, "when": "1975", "where": "France", "what": "Thich Nhat Hanh, The Miracle of Mindfulness", "line": "Life is available only in the present moment.", "u": "https://en.wikipedia.org/wiki/Th%C3%ADch_Nh%E1%BA%A5t_H%E1%BA%A1nh" }
+    ],
+    "surrender": [
+      { "y": -1200, "when": "c. 1300–1075 BC", "where": "Egypt", "what": "The Instruction of Amenemope", "line": "'Sit in the arms of the god': leave the outcome in divine hands.", "u": "https://en.wikipedia.org/wiki/Instruction_of_Amenemope" },
+      { "y": -500, "when": "c. 6th–5th century BC compilation", "where": "Israel", "what": "The Psalms", "line": "'Commit your way to the Lord; trust in him.'", "u": "https://en.wikipedia.org/wiki/Psalms" },
+      { "y": -350, "when": "c. 4th century BC", "where": "China", "what": "Wu wei in the Tao Te Ching and Zhuangzi", "line": "Act without forcing, in step with the Way.", "u": "https://en.wikipedia.org/wiki/Wu_wei" },
+      { "y": -100, "when": "c. 2nd century BC – 2nd century AD est.", "where": "India", "what": "Bhagavad Gita 18.66", "line": "'Let go of every duty and take refuge in me alone.'", "u": "https://en.wikipedia.org/wiki/Bhagavad_Gita" },
+      { "y": 620, "when": "c. AD 610–632", "where": "Mecca and Medina", "what": "Islam, 'submission'", "line": "The name of the way itself means giving oneself wholly to God.", "u": "https://en.wikipedia.org/wiki/Islam" },
+      { "y": 1100, "when": "c. 11th–12th century", "where": "South India", "what": "Ramanuja and prapatti", "line": "Self-surrender as a complete way to the divine.", "u": "https://en.wikipedia.org/wiki/Prapatti" }
+    ],
+    "self": [
+      { "y": -650, "when": "c. 700–500 BC", "where": "India", "what": "The early Upanishads", "line": "Know the Self, atman, and you know the ground of all.", "u": "https://en.wikipedia.org/wiki/%C4%80tman_(Hinduism)" },
+      { "y": -550, "when": "c. 6th century BC, by later report", "where": "Delphi, Greece", "what": "'Know thyself' at the temple of Apollo", "line": "A maxim carved at the forecourt of the oracle.", "u": "https://en.wikipedia.org/wiki/Know_thyself" },
+      { "y": -399, "when": "399 BC", "where": "Athens", "what": "Socrates, in Plato's Apology", "line": "'The unexamined life is not worth living.'", "u": "https://en.wikipedia.org/wiki/The_unexamined_life_is_not_worth_living" },
+      { "y": -350, "when": "c. 4th century BC", "where": "China", "what": "Tao Te Ching 33", "line": "'Knowing others is wisdom; knowing yourself is enlightenment.'", "u": "https://en.wikipedia.org/wiki/Tao_Te_Ching" },
+      { "y": 1902, "when": "c. 1902, printed later", "where": "Tiruvannamalai, India", "what": "Ramana Maharshi, 'Who am I?'", "line": "Turn attention to the sense of 'I' and ask what it is.", "u": "https://en.wikipedia.org/wiki/Self-enquiry" }
+    ],
+    "freedom": [
+      { "y": -1000, "when": "c. 6th century BC compilation, story set much earlier", "where": "Israel", "what": "The Exodus", "line": "A people led out of slavery: freedom as God's gift, remembered each Passover.", "u": "https://en.wikipedia.org/wiki/The_Exodus" },
+      { "y": -650, "when": "c. 700–500 BC", "where": "India", "what": "The Upanishads, moksha", "line": "Release from the round of birth and death.", "u": "https://en.wikipedia.org/wiki/Moksha" },
+      { "y": -500, "when": "c. 6th–5th century BC", "where": "Ganges plain, India", "what": "Mahavira and Jain moksha", "line": "The soul freed of karma rises to rest in pure knowing.", "u": "https://en.wikipedia.org/wiki/Moksha_(Jainism)" },
+      { "y": -450, "when": "c. 5th century BC", "where": "Ganges plain, India", "what": "The Buddha, nirvana", "line": "The fire of craving goes out; the heart is free.", "u": "https://en.wikipedia.org/wiki/Nirvana_(Buddhism)" },
+      { "y": 52, "when": "c. AD 48–55", "where": "Asia Minor", "what": "Paul, Galatians 5:1", "line": "'For freedom Christ has set us free.'", "u": "https://en.wikipedia.org/wiki/Epistle_to_the_Galatians" },
+      { "y": 108, "when": "c. AD 108", "where": "Nicopolis, Greece", "what": "Epictetus, the Discourses", "line": "No one can enslave the will; freedom lies in what is up to us.", "u": "https://iep.utm.edu/epictetu/" }
+    ]
+  },
+  "proposed": [
+    { "k": "gratitude", "n": "Gratitude and blessing", "why": "Thanksgiving as a spiritual root appears in Egyptian hymns, the Psalms, Christian eucharist (thanksgiving), Islamic shukr and Indigenous thanksgiving addresses. It may overlap with love and surrender, so it is proposed, not added." },
+    { "k": "truth", "n": "Truthfulness", "why": "Satya in Indian ethics, Maat and Asha as truth, 'the truth will make you free', Gandhi's 'truth is God'. Strongly attested, but today it is folded into cosmic order and justice." },
+    { "k": "interdependence", "n": "All things are connected", "why": "Dependent origination, Indra's net, Indigenous kinship with all relations, the Stoic sympatheia. Currently split between one source, impermanence and the ensouled world." },
+    { "k": "grace", "n": "Grace, the gift not earned", "why": "Prasada, Pure Land trust in Amida, Christian and Sikh grace (nadar). Close to surrender; worth adding if lives can be tagged without stretching." }
+  ]
+}

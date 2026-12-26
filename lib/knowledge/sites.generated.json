@@ -1,0 +1,3618 @@
+{
+ "sites": [
+  {
+   "id": "deir-el-bahari",
+   "place": "deir-el-bahari",
+   "n": "Deir el-Bahari",
+   "lane": "eg",
+   "kind": "temple",
+   "built": -2050,
+   "builtLabel": "from c. 2050 BC (Mentuhotep II); Hatshepsut's temple c. 1470 BC",
+   "country": "Egypt",
+   "lat": 25.7375,
+   "lng": 32.6075,
+   "line": "Terraced temples under the Theban cliffs facing Luxor across the Nile, sacred to Hathor and Amun. In Ptolemaic times a shrine of Imhotep and Amenhotep son of Hapu drew pilgrims who slept there hoping for a dream.",
+   "lives": [
+    "imhotep",
+    "amenhotep-son-of-hapu"
+   ],
+   "active": false,
+   "unesco": true,
+   "wiki": "Deir el-Bahari",
+   "src": [
+    {
+     "t": "Wikipedia: Deir el-Bahari",
+     "u": "https://en.wikipedia.org/wiki/Deir_el-Bahari"
+    }
+   ]
+  },
+  {
+   "id": "karnak",
+   "place": "karnak",
+   "n": "Karnak",
+   "lane": "eg",
+   "kind": "temple",
+   "built": -1971,
+   "builtLabel": "from c. 1971 BC (Senusret I), enlarged for some 2,000 years",
+   "country": "Egypt",
+   "lat": 25.7183,
+   "lng": 32.6583,
+   "line": "Ipet-isut, 'the most select of places': the house of Amun, king of the gods, at Luxor. Pharaohs added pylons, halls and obelisks here from the Middle Kingdom to the Ptolemies.",
+   "lives": [
+    "amenhotep-son-of-hapu",
+    "akhenaten"
+   ],
+   "active": false,
+   "unesco": true,
+   "wiki": "Karnak",
+   "src": [
+    {
+     "t": "Wikipedia: Karnak",
+     "u": "https://en.wikipedia.org/wiki/Karnak"
+    }
+   ]
+  },
+  {
+   "id": "medinet-habu",
+   "place": "medinet-habu",
+   "n": "Medinet Habu",
+   "lane": "eg",
+   "kind": "temple",
+   "built": -1470,
+   "builtLabel": "small Amun temple c. 1470 BC; Ramesses III's temple 12th century BC",
+   "country": "Egypt",
+   "lat": 25.7197,
+   "lng": 32.6008,
+   "line": "Held to be the mound where Amun first arose. Hatshepsut and Thutmose III rebuilt its small temple; Ramesses III raised his great mortuary temple beside it, on Luxor's side of the Nile facing the hills.",
+   "lives": [
+    "amenhotep-son-of-hapu"
+   ],
+   "active": false,
+   "unesco": true,
+   "wiki": "Medinet Habu",
+   "src": [
+    {
+     "t": "Wikipedia: Medinet Habu",
+     "u": "https://en.wikipedia.org/wiki/Medinet_Habu"
+    },
+    {
+     "t": "Wikipedia: Mortuary Temple of Ramesses III",
+     "u": "https://en.wikipedia.org/wiki/Mortuary_Temple_of_Ramesses_III"
+    }
+   ]
+  },
+  {
+   "id": "st-anthony",
+   "place": "st-anthony",
+   "n": "Monastery of Saint Anthony",
+   "lane": "ch",
+   "kind": "monastery",
+   "built": 356,
+   "builtLabel": "c. 356, settled by Anthony's followers after his death",
+   "country": "Egypt",
+   "lat": 28.9239,
+   "lng": 32.35,
+   "line": "A Coptic monastery in the Red Sea mountains, beneath the cave where Anthony the Great lived as a hermit. Monks have prayed here since the 4th century; its cells from that time were found in 2005.",
+   "lives": [
+    "anthony-the-great"
+   ],
+   "active": true,
+   "unesco": false,
+   "wiki": "Monastery of Saint Anthony",
+   "src": [
+    {
+     "t": "Wikipedia: Monastery of Saint Anthony",
+     "u": "https://en.wikipedia.org/wiki/Monastery_of_Saint_Anthony"
+    },
+    {
+     "t": "Wikipedia: Anthony the Great (died 356)",
+     "u": "https://en.wikipedia.org/wiki/Anthony_the_Great"
+    }
+   ]
+  },
+  {
+   "id": "tabennisi",
+   "place": "tabennisi",
+   "n": "Tabennisi (Tabenna)",
+   "lane": "ch",
+   "kind": "monastery",
+   "built": 320,
+   "builtLabel": "c. 320, founded by Pachomius",
+   "country": "Egypt",
+   "lat": 26.0997,
+   "lng": 32.3802,
+   "line": "The village in Upper Egypt where Pachomius gathered monks to live, work and pray in common: the first great model of community monastic life. Its exact site is uncertain and little survives.",
+   "lives": [
+    "pachomius"
+   ],
+   "active": false,
+   "unesco": false,
+   "wiki": "Tabenna",
+   "src": [
+    {
+     "t": "Wikipedia: Tabenna",
+     "u": "https://en.wikipedia.org/wiki/Tabenna"
+    }
+   ]
+  },
+  {
+   "id": "wadi-natrun",
+   "place": "wadi-natrun",
+   "n": "Wadi el-Natrun (Scetis)",
+   "lane": "ch",
+   "kind": "monastery",
+   "built": 330,
+   "builtLabel": "c. 330, when Macarius of Egypt settled in Scetis",
+   "country": "Egypt",
+   "lat": 30.4167,
+   "lng": 30.3333,
+   "line": "The desert valley of Scetis, where Macarius of Egypt and the Desert Fathers sought God in silence. Four Coptic monasteries still keep the rule of prayer here.",
+   "lives": [
+    "macarius-of-egypt"
+   ],
+   "active": true,
+   "unesco": false,
+   "wiki": "Wadi El Natrun",
+   "src": [
+    {
+     "t": "Wikipedia: Wadi El Natrun",
+     "u": "https://en.wikipedia.org/wiki/Wadi_El_Natrun"
+    }
+   ]
+  },
+  {
+   "id": "kellia",
+   "place": "kellia",
+   "n": "Kellia",
+   "lane": "ch",
+   "kind": "monastery",
+   "built": 338,
+   "builtLabel": "c. 338; inhabited until the 9th century",
+   "country": "Egypt",
+   "lat": 30.776,
+   "lng": 30.3689,
+   "line": "'The Cells': a scattered settlement of hermits in the Nitrian desert, where Evagrius Ponticus wrote on prayer and the passions. Only archaeological remains are left.",
+   "lives": [
+    "evagrius-ponticus"
+   ],
+   "active": false,
+   "unesco": false,
+   "wiki": "Kellia",
+   "src": [
+    {
+     "t": "Wikipedia: Kellia",
+     "u": "https://en.wikipedia.org/wiki/Kellia"
+    }
+   ]
+  },
+  {
+   "id": "delphi",
+   "place": "delphi",
+   "n": "Delphi",
+   "lane": "gr",
+   "kind": "temple",
+   "built": -800,
+   "builtLabel": "Apollo's sanctuary from c. 800 BC; closed by AD 390",
+   "country": "Greece",
+   "lat": 38.4823,
+   "lng": 22.5013,
+   "line": "The sanctuary of Apollo on Mount Parnassus, held by the Greeks to be the navel of the world. The Pythia spoke the god's oracle here; 'Know thyself' was carved at the temple.",
+   "lives": [
+    "socrates"
+   ],
+   "active": false,
+   "unesco": true,
+   "wiki": "Delphi",
+   "src": [
+    {
+     "t": "Wikipedia: Delphi",
+     "u": "https://en.wikipedia.org/wiki/Delphi"
+    }
+   ]
+  },
+  {
+   "id": "mount-athos",
+   "place": "mount-athos",
+   "n": "Mount Athos",
+   "lane": "ch",
+   "kind": "monastery",
+   "built": 963,
+   "builtLabel": "hermits from the 9th century; Great Lavra founded 963",
+   "country": "Greece",
+   "lat": 40.1583,
+   "lng": 24.3272,
+   "line": "A self-governing peninsula of twenty Orthodox monasteries, home of hesychast prayer, where Gregory Palamas lived and wrote. By law and tradition, only men may enter.",
+   "lives": [
+    "gregory-palamas"
+   ],
+   "active": true,
+   "unesco": true,
+   "wiki": "Mount Athos",
+   "src": [
+    {
+     "t": "Wikipedia: Mount Athos",
+     "u": "https://en.wikipedia.org/wiki/Mount_Athos"
+    }
+   ]
+  },
+  {
+   "id": "la-verna",
+   "place": "la-verna",
+   "n": "La Verna",
+   "lane": "ch",
+   "kind": "monastery",
+   "built": 1213,
+   "builtLabel": "given to Francis in 1213",
+   "country": "Italy",
+   "lat": 43.707,
+   "lng": 11.931,
+   "line": "A Franciscan sanctuary on a crag in the Tuscan Apennines, given to Francis of Assisi by Count Orlando. Tradition holds that Francis received the stigmata here on 14 September 1224.",
+   "lives": [
+    "francis-of-assisi"
+   ],
+   "active": true,
+   "unesco": false,
+   "wiki": "La Verna",
+   "src": [
+    {
+     "t": "Wikipedia: La Verna",
+     "u": "https://en.wikipedia.org/wiki/La_Verna"
+    }
+   ]
+  },
+  {
+   "id": "monte-cassino",
+   "place": "monte-cassino",
+   "n": "Monte Cassino",
+   "lane": "ch",
+   "kind": "monastery",
+   "built": 529,
+   "builtLabel": "c. 529, founded by Benedict; rebuilt after 1944",
+   "country": "Italy",
+   "lat": 41.49,
+   "lng": 13.8139,
+   "line": "The first house of the Benedictines, on a hill between Rome and Naples, where Benedict wrote his Rule. Sacked, rebuilt and bombed in 1944, it is a working abbey again.",
+   "lives": [
+    "benedict-of-nursia"
+   ],
+   "active": true,
+   "unesco": false,
+   "wiki": "Monte Cassino",
+   "src": [
+    {
+     "t": "Wikipedia: Monte Cassino",
+     "u": "https://en.wikipedia.org/wiki/Monte_Cassino"
+    }
+   ]
+  },
+  {
+   "id": "santiago",
+   "place": "santiago",
+   "n": "Santiago de Compostela Cathedral",
+   "lane": "ch",
+   "kind": "church",
+   "built": 829,
+   "builtLabel": "first church 829; present cathedral begun 1075",
+   "country": "Spain",
+   "lat": 42.8806,
+   "lng": -8.5444,
+   "line": "The reputed tomb of the apostle James, goal of the Camino de Santiago. By legend the tomb was found in 814; pilgrims have walked here from across Europe ever since.",
+   "lives": [
+    "james-son-of-zebedee"
+   ],
+   "active": true,
+   "unesco": true,
+   "wiki": "Santiago de Compostela Cathedral",
+   "src": [
+    {
+     "t": "Wikipedia: Santiago de Compostela Cathedral",
+     "u": "https://en.wikipedia.org/wiki/Santiago_de_Compostela_Cathedral"
+    }
+   ]
+  },
+  {
+   "id": "lisieux",
+   "place": "lisieux",
+   "n": "Basilica of Sainte-Thérèse, Lisieux",
+   "lane": "ch",
+   "kind": "church",
+   "built": 1929,
+   "builtLabel": "begun 1929, consecrated 1954",
+   "country": "France",
+   "lat": 49.1396,
+   "lng": 0.2366,
+   "line": "The basilica raised after Thérèse of Lisieux was canonised in 1925. Pilgrims come to it and to the Carmel nearby, where she lived her 'little way' and died in 1897.",
+   "lives": [
+    "therese-of-lisieux"
+   ],
+   "active": true,
+   "unesco": false,
+   "wiki": "Basilica of Sainte-Thérèse, Lisieux",
+   "src": [
+    {
+     "t": "Wikipedia: Basilica of Sainte-Thérèse, Lisieux",
+     "u": "https://en.wikipedia.org/wiki/Basilica_of_Sainte-Th%C3%A9r%C3%A8se,_Lisieux"
+    },
+    {
+     "t": "Sanctuary of Lisieux: The Basilica",
+     "u": "https://www.therese-de-lisieux.catholique.fr/en/decouvrir-le-sanctuaire/la-basilique/"
+    }
+   ]
+  },
+  {
+   "id": "plum-village",
+   "place": "plum-village",
+   "n": "Plum Village",
+   "lane": "bu",
+   "kind": "monastery",
+   "built": 1982,
+   "builtLabel": "founded 1982",
+   "country": "France",
+   "lat": 44.7436,
+   "lng": 0.3433,
+   "line": "The monastery in the Dordogne founded by Thich Nhat Hanh and Sister Chan Khong, where monks, nuns and lay guests practise mindful breathing, walking and work together.",
+   "lives": [
+    "thich-nhat-hanh"
+   ],
+   "active": true,
+   "unesco": false,
+   "wiki": "Plum Village Monastery",
+   "src": [
+    {
+     "t": "Wikipedia: Plum Village Monastery",
+     "u": "https://en.wikipedia.org/wiki/Plum_Village_Monastery"
+    },
+    {
+     "t": "Plum Village: About",
+     "u": "https://plumvillage.org/about/plum-village"
+    }
+   ]
+  },
+  {
+   "id": "kildare",
+   "place": "kildare",
+   "n": "St Brigid's Cathedral, Kildare",
+   "lane": "ch",
+   "kind": "church",
+   "built": 480,
+   "builtLabel": "Brigid's abbey traditionally c. 480; cathedral rebuilt from 1223",
+   "country": "Ireland",
+   "lat": 53.1579,
+   "lng": -6.9114,
+   "line": "Built in the 13th century on the site of the abbey that tradition says Brigid founded with her nuns about 480. It is a Church of Ireland cathedral today.",
+   "lives": [
+    "brigid-of-kildare"
+   ],
+   "active": true,
+   "unesco": false,
+   "wiki": "Kildare Cathedral",
+   "src": [
+    {
+     "t": "Wikipedia: Kildare Cathedral",
+     "u": "https://en.wikipedia.org/wiki/Kildare_Cathedral"
+    }
+   ]
+  },
+  {
+   "id": "sarov",
+   "place": "sarov",
+   "n": "Sarov Monastery",
+   "lane": "ch",
+   "kind": "monastery",
+   "built": 1706,
+   "builtLabel": "hermits from 1664; monastery founded 1706",
+   "country": "Russia",
+   "lat": 54.9254,
+   "lng": 43.3276,
+   "line": "The Dormition monastery by the Sarov river, where Seraphim of Sarov lived from 1778 to 1833. Closed in 1927, it became part of a closed nuclear town; monastic life resumed in 2006.",
+   "lives": [
+    "seraphim-of-sarov"
+   ],
+   "active": true,
+   "unesco": false,
+   "wiki": "Sarov Monastery",
+   "src": [
+    {
+     "t": "Wikipedia: Sarov Monastery",
+     "u": "https://en.wikipedia.org/wiki/Sarov_Monastery"
+    }
+   ]
+  },
+  {
+   "id": "touba",
+   "place": "touba",
+   "n": "Great Mosque of Touba",
+   "lane": "is",
+   "kind": "mosque",
+   "built": 1887,
+   "builtLabel": "Touba founded 1887; Great Mosque completed 1963",
+   "country": "Senegal",
+   "lat": 14.8635,
+   "lng": -15.8748,
+   "line": "The holy city of the Mouride Sufi order, founded by Amadou Bamba, who lies buried in its Great Mosque. Each year the Grand Magal brings pilgrims in very large numbers.",
+   "lives": [
+    "amadou-bamba"
+   ],
+   "active": true,
+   "unesco": false,
+   "wiki": "Great Mosque of Touba",
+   "src": [
+    {
+     "t": "Wikipedia: Great Mosque of Touba",
+     "u": "https://en.wikipedia.org/wiki/Great_Mosque_of_Touba"
+    }
+   ]
+  },
+  {
+   "id": "sringeri",
+   "place": "sringeri",
+   "n": "Sringeri Sharada Peetham",
+   "lane": "hi",
+   "kind": "monastery",
+   "built": 725,
+   "builtLabel": "traditionally founded by Adi Shankara, 8th century",
+   "country": "India",
+   "lat": 13.4165,
+   "lng": 75.252,
+   "line": "The southern of the four mathas that tradition credits to Adi Shankara, on the Tunga river in Karnataka, a seat of Advaita Vedanta teaching. Its history before the 14th century is little known.",
+   "lives": [
+    "adi-shankara"
+   ],
+   "active": true,
+   "unesco": false,
+   "wiki": "Sringeri Sharada Peetham",
+   "src": [
+    {
+     "t": "Wikipedia: Sringeri Sharada Peetham",
+     "u": "https://en.wikipedia.org/wiki/Sringeri_Sharada_Peetham"
+    }
+   ]
+  },
+  {
+   "id": "kedarnath",
+   "place": "kedarnath",
+   "n": "Kedarnath Temple",
+   "lane": "hi",
+   "kind": "temple",
+   "built": 700,
+   "builtLabel": "named in the Skanda Purana (c. 7th–8th century)",
+   "country": "India",
+   "lat": 30.7333,
+   "lng": 79.0667,
+   "line": "A Himalayan temple of Shiva, one of the twelve jyotirlingas, open only from spring to autumn. Tradition says the Pandavas built it and that Adi Shankara attained mahasamadhi here.",
+   "lives": [
+    "adi-shankara"
+   ],
+   "active": true,
+   "unesco": false,
+   "wiki": "Kedarnath Temple",
+   "src": [
+    {
+     "t": "Wikipedia: Kedarnath Temple",
+     "u": "https://en.wikipedia.org/wiki/Kedarnath_Temple"
+    }
+   ]
+  },
+  {
+   "id": "srirangam",
+   "place": "srirangam",
+   "n": "Ranganathaswamy Temple, Srirangam",
+   "lane": "hi",
+   "kind": "temple",
+   "built": 600,
+   "builtLabel": "praised by the Alvars (6th–9th century); rebuilt late 14th century",
+   "country": "India",
+   "lat": 10.8621,
+   "lng": 78.6901,
+   "line": "A vast island temple of Vishnu as Ranganatha on the Kaveri, first of the 108 Divya Desams. Andal is said to have merged with the deity here; Ramanuja led its worship.",
+   "lives": [
+    "andal",
+    "ramanuja"
+   ],
+   "active": true,
+   "unesco": false,
+   "wiki": "Ranganathaswamy Temple, Srirangam",
+   "src": [
+    {
+     "t": "Wikipedia: Ranganathaswamy Temple, Srirangam",
+     "u": "https://en.wikipedia.org/wiki/Ranganathaswamy_Temple,_Srirangam"
+    }
+   ]
+  },
+  {
+   "id": "srivilliputhur",
+   "place": "srivilliputhur",
+   "n": "Srivilliputhur Andal Temple",
+   "lane": "hi",
+   "kind": "temple",
+   "built": 900,
+   "builtLabel": "inscriptions from the 10th century; tower 15th century",
+   "country": "India",
+   "lat": 9.5083,
+   "lng": 77.6304,
+   "line": "Held to be the birthplace of Andal, whom, tradition says, Periyalvar found as an infant under a tulasi plant in the temple garden. Her birthday, Aadipooram, is its main festival.",
+   "lives": [
+    "andal"
+   ],
+   "active": true,
+   "unesco": false,
+   "wiki": "Srivilliputhur Andal Temple",
+   "src": [
+    {
+     "t": "Wikipedia: Srivilliputhur Andal Temple",
+     "u": "https://en.wikipedia.org/wiki/Srivilliputhur_Andal_Temple"
+    }
+   ]
+  },
+  {
+   "id": "srisailam",
+   "place": "srisailam",
+   "n": "Mallikarjuna Temple, Srisailam",
+   "lane": "hi",
+   "kind": "temple",
+   "built": 150,
+   "builtLabel": "inscriptions suggest a temple by the 2nd century",
+   "country": "India",
+   "lat": 16.0741,
+   "lng": 78.8681,
+   "line": "A hill temple of Shiva and Parvati in the Nallamala forest, both a jyotirlinga and a Shakti pitha. Akka Mahadevi came to the hills of Srisailam at the end of her life.",
+   "lives": [
+    "akka-mahadevi"
+   ],
+   "active": true,
+   "unesco": false,
+   "wiki": "Mallikarjuna Temple, Srisailam",
+   "src": [
+    {
+     "t": "Wikipedia: Mallikarjuna Temple, Srisailam",
+     "u": "https://en.wikipedia.org/wiki/Mallikarjuna_Temple,_Srisailam"
+    }
+   ]
+  },
+  {
+   "id": "puri",
+   "place": "puri",
+   "n": "Jagannath Temple, Puri",
+   "lane": "hi",
+   "kind": "temple",
+   "built": 1100,
+   "builtLabel": "present temple from the early 12th century",
+   "country": "India",
+   "lat": 19.8047,
+   "lng": 85.8183,
+   "line": "The temple of Jagannath, 'lord of the universe', on the Odisha coast, famed for the Ratha Yatra chariot festival. Chaitanya spent his last years in Puri singing the divine names.",
+   "lives": [
+    "chaitanya"
+   ],
+   "active": true,
+   "unesco": false,
+   "wiki": "Jagannath Temple, Puri",
+   "src": [
+    {
+     "t": "Wikipedia: Jagannath Temple, Puri",
+     "u": "https://en.wikipedia.org/wiki/Jagannath_Temple,_Puri"
+    }
+   ]
+  },
+  {
+   "id": "dwarka",
+   "place": "dwarka",
+   "n": "Dwarkadhish Temple",
+   "lane": "hi",
+   "kind": "temple",
+   "built": -200,
+   "builtLabel": "c. 200 BC at the earliest; rebuilt 15th–16th century",
+   "country": "India",
+   "lat": 22.2379,
+   "lng": 68.9676,
+   "line": "Krishna's temple as king of Dwarka, on the Gujarat coast, one of the four Char Dham. Tradition says Mirabai spent her last years here and merged into Krishna's image.",
+   "lives": [
+    "mirabai"
+   ],
+   "active": true,
+   "unesco": false,
+   "wiki": "Dwarkadhish Temple",
+   "src": [
+    {
+     "t": "Wikipedia: Dwarkadhish Temple",
+     "u": "https://en.wikipedia.org/wiki/Dwarkadhish_Temple"
+    }
+   ]
+  },
+  {
+   "id": "pandharpur",
+   "place": "pandharpur",
+   "n": "Vithoba Temple, Pandharpur",
+   "lane": "hi",
+   "kind": "temple",
+   "built": 1108,
+   "builtLabel": "traditionally 1108–52 (Hoysala); inscription of 1237",
+   "country": "India",
+   "lat": 17.67,
+   "lng": 75.33,
+   "line": "The temple of Vithoba on the Bhima river, goal of the Warkari pilgrims who walk here singing the abhangas of Tukaram and the Marathi saints.",
+   "lives": [
+    "tukaram",
+    "jnaneshwar"
+   ],
+   "active": true,
+   "unesco": false,
+   "wiki": "Vithoba Temple",
+   "src": [
+    {
+     "t": "Wikipedia: Vithoba Temple",
+     "u": "https://en.wikipedia.org/wiki/Vithoba_Temple"
+    }
+   ]
+  },
+  {
+   "id": "dakshineswar",
+   "place": "dakshineswar",
+   "n": "Dakshineswar Kali Temple",
+   "lane": "hi",
+   "kind": "temple",
+   "built": 1847,
+   "builtLabel": "built 1847–55 by Rani Rashmoni",
+   "country": "India",
+   "lat": 22.655,
+   "lng": 88.3578,
+   "line": "A nine-spired temple of Kali on the Hooghly north of Kolkata, where Ramakrishna served as priest and Sarada Devi lived beside him.",
+   "lives": [
+    "ramakrishna",
+    "sarada-devi"
+   ],
+   "active": true,
+   "unesco": false,
+   "wiki": "Dakshineswar Kali Temple",
+   "src": [
+    {
+     "t": "Wikipedia: Dakshineswar Kali Temple",
+     "u": "https://en.wikipedia.org/wiki/Dakshineswar_Kali_Temple"
+    }
+   ]
+  },
+  {
+   "id": "belur-math",
+   "place": "belur-math",
+   "n": "Belur Math",
+   "lane": "hi",
+   "kind": "monastery",
+   "built": 1898,
+   "builtLabel": "consecrated 9 December 1898",
+   "country": "India",
+   "lat": 22.6325,
+   "lng": 88.3564,
+   "line": "Headquarters of the Ramakrishna Math and Mission, founded by Swami Vivekananda on the Hooghly, where he enshrined Ramakrishna's relics.",
+   "lives": [
+    "swami-vivekananda",
+    "ramakrishna",
+    "sarada-devi"
+   ],
+   "active": true,
+   "unesco": false,
+   "wiki": "Belur Math",
+   "src": [
+    {
+     "t": "Wikipedia: Belur Math",
+     "u": "https://en.wikipedia.org/wiki/Belur_Math"
+    }
+   ]
+  },
+  {
+   "id": "chennai",
+   "place": "chennai",
+   "n": "San Thome Basilica, Chennai",
+   "lane": "ch",
+   "kind": "church",
+   "built": 1523,
+   "builtLabel": "built by the Portuguese 1523; rebuilt 1896",
+   "country": "India",
+   "lat": 13.0336,
+   "lng": 80.2778,
+   "line": "A basilica in Mylapore raised over the tomb that tradition gives to Thomas the Apostle, who is said to have been martyred near Chennai.",
+   "lives": [
+    "thomas"
+   ],
+   "active": true,
+   "unesco": false,
+   "wiki": "St. Thomas Cathedral Basilica, Chennai",
+   "src": [
+    {
+     "t": "Wikipedia: St. Thomas Cathedral Basilica, Chennai",
+     "u": "https://en.wikipedia.org/wiki/St._Thomas_Cathedral_Basilica,_Chennai"
+    }
+   ]
+  },
+  {
+   "id": "ajmer",
+   "place": "ajmer",
+   "n": "Ajmer Sharif Dargah",
+   "lane": "is",
+   "kind": "shrine",
+   "built": 1236,
+   "builtLabel": "venerated since Chishti's death in 1236",
+   "country": "India",
+   "lat": 26.4573,
+   "lng": 74.6272,
+   "line": "The tomb of Moinuddin Chishti, founder of the Chishti order in India. People of every faith come to pray here, and many more at his urs each year.",
+   "lives": [
+    "moinuddin-chishti"
+   ],
+   "active": true,
+   "unesco": false,
+   "wiki": "Shrine of Mu'in al-Din Chishti",
+   "src": [
+    {
+     "t": "Wikipedia: Shrine of Mu'in al-Din Chishti",
+     "u": "https://en.wikipedia.org/wiki/Shrine_of_Mu'in_al-Din_Chishti"
+    }
+   ]
+  },
+  {
+   "id": "amritsar",
+   "place": "amritsar",
+   "n": "Golden Temple (Harmandir Sahib)",
+   "lane": "si",
+   "kind": "temple",
+   "built": 1577,
+   "builtLabel": "pool dug by 1577; scripture installed 1604",
+   "country": "India",
+   "lat": 31.62,
+   "lng": 74.8767,
+   "line": "The Harmandir Sahib, set in its pool at Amritsar, the central shrine of Sikhism. Guru Arjan installed the Adi Granth here in 1604; its langar feeds all comers for free.",
+   "lives": [
+    "guru-arjan"
+   ],
+   "active": true,
+   "unesco": false,
+   "wiki": "Golden Temple",
+   "src": [
+    {
+     "t": "Wikipedia: Golden Temple",
+     "u": "https://en.wikipedia.org/wiki/Golden_Temple"
+    },
+    {
+     "t": "SGPC (Shiromani Gurdwara Parbandhak Committee)",
+     "u": "https://sgpc.net/"
+    }
+   ]
+  },
+  {
+   "id": "pawapuri",
+   "place": "pawapuri",
+   "n": "Jal Mandir, Pawapuri",
+   "lane": "ja",
+   "kind": "temple",
+   "built": -527,
+   "builtLabel": "holy as Mahavira's place of nirvana, traditionally 527 BC",
+   "country": "India",
+   "lat": 25.0911,
+   "lng": 85.5386,
+   "line": "A white temple in a lotus pond in Bihar, marking where Jains say Mahavira was cremated after his nirvana at Pawapuri.",
+   "lives": [
+    "mahavira"
+   ],
+   "active": true,
+   "unesco": false,
+   "wiki": "Jal Mandir",
+   "src": [
+    {
+     "t": "Wikipedia: Jal Mandir",
+     "u": "https://en.wikipedia.org/wiki/Jal_Mandir"
+    },
+    {
+     "t": "Wikipedia: Pawapuri",
+     "u": "https://en.wikipedia.org/wiki/Pawapuri"
+    }
+   ]
+  },
+  {
+   "id": "bodh-gaya",
+   "place": "bodh-gaya",
+   "n": "Mahabodhi Temple, Bodh Gaya",
+   "lane": "bu",
+   "kind": "temple",
+   "built": -250,
+   "builtLabel": "Ashoka's shrine c. 250 BC; present temple 5th–6th century",
+   "country": "India",
+   "lat": 24.696,
+   "lng": 84.9913,
+   "line": "The temple beside the Bodhi tree, a descendant of the tree under which, Buddhists hold, Siddhartha Gautama awoke. Pilgrims have come here for over two thousand years.",
+   "lives": [
+    "siddhartha-gautama-the-buddha"
+   ],
+   "active": true,
+   "unesco": true,
+   "wiki": "Mahabodhi Temple",
+   "src": [
+    {
+     "t": "Wikipedia: Mahabodhi Temple",
+     "u": "https://en.wikipedia.org/wiki/Mahabodhi_Temple"
+    }
+   ]
+  },
+  {
+   "id": "nankana-sahib",
+   "place": "nankana-sahib",
+   "n": "Gurdwara Janam Asthan, Nankana Sahib",
+   "lane": "si",
+   "kind": "temple",
+   "built": 1575,
+   "builtLabel": "first shrine 16th century; present gurdwara 19th century",
+   "country": "Pakistan",
+   "lat": 31.4475,
+   "lng": 73.6972,
+   "line": "The gurdwara on the site where Guru Nanak was born in 1469, south-west of Lahore. Sikhs from India and across the world come here for his birth anniversary.",
+   "lives": [
+    "guru-nanak"
+   ],
+   "active": true,
+   "unesco": false,
+   "wiki": "Gurdwara Janam Asthan",
+   "src": [
+    {
+     "t": "Wikipedia: Gurdwara Janam Asthan",
+     "u": "https://en.wikipedia.org/wiki/Gurdwara_Janam_Asthan"
+    }
+   ]
+  },
+  {
+   "id": "kartarpur",
+   "place": "kartarpur",
+   "n": "Gurdwara Darbar Sahib Kartarpur",
+   "lane": "si",
+   "kind": "temple",
+   "built": 1504,
+   "builtLabel": "Nanak founded Kartarpur 1504; present building 1925",
+   "country": "Pakistan",
+   "lat": 32.0873,
+   "lng": 75.0168,
+   "line": "The town on the Ravi where Guru Nanak farmed, kept a langar and taught for 18 years until his death in 1539. Since 2019 a corridor lets pilgrims cross from India.",
+   "lives": [
+    "guru-nanak"
+   ],
+   "active": true,
+   "unesco": false,
+   "wiki": "Gurdwara Darbar Sahib Kartarpur",
+   "src": [
+    {
+     "t": "Wikipedia: Gurdwara Darbar Sahib Kartarpur",
+     "u": "https://en.wikipedia.org/wiki/Gurdwara_Darbar_Sahib_Kartarpur"
+    }
+   ]
+  },
+  {
+   "id": "kasur",
+   "place": "kasur",
+   "n": "Shrine of Bulleh Shah, Kasur",
+   "lane": "is",
+   "kind": "shrine",
+   "built": 1757,
+   "builtLabel": "tomb from 1757; dargah built in the decades after",
+   "country": "Pakistan",
+   "lat": 31.1167,
+   "lng": 74.45,
+   "line": "The tomb of the Punjabi Sufi poet Bulleh Shah in Kasur. Some clerics of his day called him a kafir; today his kafis are sung across Punjab.",
+   "lives": [
+    "bulleh-shah"
+   ],
+   "active": true,
+   "unesco": false,
+   "wiki": "Bulleh Shah",
+   "src": [
+    {
+     "t": "Wikipedia: Bulleh Shah",
+     "u": "https://en.wikipedia.org/wiki/Bulleh_Shah"
+    }
+   ]
+  },
+  {
+   "id": "samye",
+   "place": "samye",
+   "n": "Samye Monastery",
+   "lane": "bu",
+   "kind": "monastery",
+   "built": 763,
+   "builtLabel": "begun 763, finished 767; first monks ordained 779",
+   "country": "Tibet",
+   "lat": 29.3255,
+   "lng": 91.5037,
+   "line": "The first Buddhist monastery in Tibet, built under King Trisong Detsen. Tradition says Padmasambhava tamed the local spirits so that it could stand. Rebuilt after 1988.",
+   "lives": [
+    "padmasambhava"
+   ],
+   "active": true,
+   "unesco": false,
+   "wiki": "Samye",
+   "src": [
+    {
+     "t": "Wikipedia: Samye",
+     "u": "https://en.wikipedia.org/wiki/Samye"
+    }
+   ]
+  },
+  {
+   "id": "paro-taktsang",
+   "place": "paro-taktsang",
+   "n": "Paro Taktsang (Tiger's Nest)",
+   "lane": "bu",
+   "kind": "monastery",
+   "built": 1692,
+   "builtLabel": "monastery built 1692 around an 8th-century cave",
+   "country": "Bhutan",
+   "lat": 27.4917,
+   "lng": 89.3633,
+   "line": "A monastery clinging to a cliff above the Paro valley, around the cave where Padmasambhava is said to have meditated with his students, including Yeshe Tsogyal.",
+   "lives": [
+    "padmasambhava",
+    "yeshe-tsogyal"
+   ],
+   "active": true,
+   "unesco": false,
+   "wiki": "Paro Taktsang",
+   "src": [
+    {
+     "t": "Wikipedia: Paro Taktsang",
+     "u": "https://en.wikipedia.org/wiki/Paro_Taktsang"
+    }
+   ]
+  },
+  {
+   "id": "shaolin",
+   "place": "shaolin",
+   "n": "Shaolin Monastery",
+   "lane": "bu",
+   "kind": "monastery",
+   "built": 495,
+   "builtLabel": "founded 495 for the monk Batuo",
+   "country": "China",
+   "lat": 34.5081,
+   "lng": 112.9354,
+   "line": "A Chan monastery at the foot of Mount Song, where legend says Bodhidharma sat facing a wall for nine years. Also known for Shaolin kung fu.",
+   "lives": [
+    "bodhidharma"
+   ],
+   "active": true,
+   "unesco": true,
+   "wiki": "Shaolin Monastery",
+   "src": [
+    {
+     "t": "Wikipedia: Shaolin Monastery",
+     "u": "https://en.wikipedia.org/wiki/Shaolin_Monastery"
+    }
+   ]
+  },
+  {
+   "id": "nanhua",
+   "place": "nanhua",
+   "n": "Nanhua Temple",
+   "lane": "bu",
+   "kind": "temple",
+   "built": 502,
+   "builtLabel": "founded 502 as Baolin Temple",
+   "country": "China",
+   "lat": 24.6492,
+   "lng": 113.6314,
+   "line": "The Chan temple in Guangdong where Huineng, the Sixth Patriarch, taught. His image is venerated in the Sixth Ancestor Hall.",
+   "lives": [
+    "huineng"
+   ],
+   "active": true,
+   "unesco": false,
+   "wiki": "Nanhua Temple",
+   "src": [
+    {
+     "t": "Wikipedia: Nanhua Temple",
+     "u": "https://en.wikipedia.org/wiki/Nanhua_Temple"
+    }
+   ]
+  },
+  {
+   "id": "qufu",
+   "place": "qufu",
+   "n": "Temple of Confucius, Qufu",
+   "lane": "cn",
+   "kind": "temple",
+   "built": -478,
+   "builtLabel": "consecrated c. 478 BC, the year after Confucius died",
+   "country": "China",
+   "lat": 35.5967,
+   "lng": 116.984,
+   "line": "Confucius's former house in his home town, made a temple a year after his death and enlarged by emperors for some two thousand years.",
+   "lives": [
+    "confucius"
+   ],
+   "active": true,
+   "unesco": true,
+   "wiki": "Temple of Confucius, Qufu",
+   "src": [
+    {
+     "t": "Wikipedia: Temple of Confucius, Qufu",
+     "u": "https://en.wikipedia.org/wiki/Temple_of_Confucius,_Qufu"
+    }
+   ]
+  },
+  {
+   "id": "eiheiji",
+   "place": "eiheiji",
+   "n": "Eihei-ji",
+   "lane": "bu",
+   "kind": "monastery",
+   "built": 1244,
+   "builtLabel": "founded by Dogen in 1244",
+   "country": "Japan",
+   "lat": 36.0531,
+   "lng": 136.3556,
+   "line": "'Temple of eternal peace', a head temple of Soto Zen in the mountains of Fukui. Dogen founded it to train monks in zazen and in mindful daily work, and it still does.",
+   "lives": [
+    "dogen"
+   ],
+   "active": true,
+   "unesco": false,
+   "wiki": "Eihei-ji",
+   "src": [
+    {
+     "t": "Wikipedia: Eihei-ji",
+     "u": "https://en.wikipedia.org/wiki/Eihei-ji"
+    },
+    {
+     "t": "Daihonzan Eiheiji (official site)",
+     "u": "https://daihonzan-eiheiji.com/en/"
+    }
+   ]
+  },
+  {
+   "id": "wat-pah-pong",
+   "place": "wat-pah-pong",
+   "n": "Wat Nong Pah Pong",
+   "lane": "bu",
+   "kind": "monastery",
+   "built": 1954,
+   "builtLabel": "established 1954",
+   "country": "Thailand",
+   "lat": 15.1591,
+   "lng": 104.8279,
+   "line": "The forest monastery in north-east Thailand founded by Ajahn Chah, mother of some 240 branch monasteries of the Thai Forest Tradition worldwide.",
+   "lives": [
+    "ajahn-chah"
+   ],
+   "active": true,
+   "unesco": false,
+   "wiki": "Wat Nong Pah Pong",
+   "src": [
+    {
+     "t": "Wikipedia: Wat Nong Pah Pong",
+     "u": "https://en.wikipedia.org/wiki/Wat_Nong_Pah_Pong"
+    },
+    {
+     "t": "Wikipedia: Ajahn Chah",
+     "u": "https://en.wikipedia.org/wiki/Ajahn_Chah"
+    }
+   ]
+  },
+  {
+   "id": "gethsemani",
+   "place": "gethsemani",
+   "n": "Abbey of Gethsemani",
+   "lane": "ch",
+   "kind": "monastery",
+   "built": 1848,
+   "builtLabel": "founded 21 December 1848",
+   "country": "United States",
+   "lat": 37.6642,
+   "lng": -85.5294,
+   "line": "A Trappist abbey in the Kentucky hills, where Thomas Merton lived as a monk from 1941 and wrote on contemplation. The monks still keep the Rule of Benedict.",
+   "lives": [
+    "thomas-merton"
+   ],
+   "active": true,
+   "unesco": false,
+   "wiki": "Abbey of Our Lady of Gethsemani",
+   "src": [
+    {
+     "t": "Wikipedia: Abbey of Our Lady of Gethsemani",
+     "u": "https://en.wikipedia.org/wiki/Abbey_of_Our_Lady_of_Gethsemani"
+    },
+    {
+     "t": "Abbey of Gethsemani (official site)",
+     "u": "https://monks.org/"
+    }
+   ]
+  },
+  {
+   "id": "kahnawake",
+   "place": "kahnawake",
+   "n": "Saint Francis Xavier Mission, Kahnawake",
+   "lane": "ch",
+   "kind": "shrine",
+   "built": 1719,
+   "builtLabel": "mission here from 1719; present church 1845",
+   "country": "Canada",
+   "lat": 45.4167,
+   "lng": -73.6833,
+   "line": "The Mohawk mission church near Montreal where Kateri Tekakwitha, the Mohawk saint canonised in 2012, has lain in a marble tomb since 1972.",
+   "lives": [
+    "kateri-tekakwitha"
+   ],
+   "active": true,
+   "unesco": false,
+   "wiki": "Kahnawake",
+   "src": [
+    {
+     "t": "Wikipedia: Kahnawake",
+     "u": "https://en.wikipedia.org/wiki/Kahnawake"
+    },
+    {
+     "t": "Jesuits of Canada: Saint Francis Xavier Church and Saint Kateri's Shrine",
+     "u": "https://jesuits.ca/press-release/history-today-saint-francis-xavier-church-and-saint-kateri-tekakwithas-shrine-a-story-of-relations/"
+    }
+   ]
+  },
+  {
+   "id": "cholula",
+   "place": "cholula",
+   "n": "Great Pyramid of Cholula",
+   "lane": "in",
+   "kind": "temple",
+   "built": -300,
+   "builtLabel": "built in stages from c. 3rd century BC to 9th century AD",
+   "country": "Mexico",
+   "lat": 19.0575,
+   "lng": -98.3019,
+   "line": "Tlachihualtepetl, 'the made mountain', a vast adobe temple-pyramid built in four stages and dedicated to Quetzalcoatl. A church of Our Lady of Remedies has stood on top since the 16th century.",
+   "lives": [
+    "topiltzin-quetzalcoatl"
+   ],
+   "active": true,
+   "unesco": false,
+   "wiki": "Great Pyramid of Cholula",
+   "src": [
+    {
+     "t": "Wikipedia: Great Pyramid of Cholula",
+     "u": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Cholula"
+    }
+   ]
+  },
+  {
+   "id": "tepeyac",
+   "place": "tepeyac",
+   "n": "Basilica of Our Lady of Guadalupe",
+   "lane": "ch",
+   "kind": "shrine",
+   "built": 1531,
+   "builtLabel": "traditionally 1531; Old Basilica 1709; new Basilica 1976",
+   "country": "Mexico",
+   "lat": 19.484,
+   "lng": -99.117,
+   "line": "The shrine at the hill of Tepeyac where, tradition holds, the Virgin appeared to Juan Diego in 1531. Pilgrims come in great numbers to see the image on his tilma.",
+   "lives": [
+    "juan-diego",
+    "virgin-mary"
+   ],
+   "active": true,
+   "unesco": false,
+   "wiki": "Basilica of Our Lady of Guadalupe",
+   "src": [
+    {
+     "t": "Wikipedia: Basilica of Our Lady of Guadalupe",
+     "u": "https://en.wikipedia.org/wiki/Basilica_of_Our_Lady_of_Guadalupe"
+    }
+   ]
+  },
+  {
+   "id": "saqqara",
+   "place": "saqqara",
+   "n": "Step Pyramid of Djoser, Saqqara",
+   "lane": "eg",
+   "kind": "sacred site",
+   "built": -2670,
+   "builtLabel": "27th century BC, traditionally designed by Imhotep",
+   "country": "Egypt",
+   "lat": 29.8711,
+   "lng": 31.2167,
+   "line": "Egypt's first pyramid, built of stone for King Djoser at the heart of a vast ritual courtyard. Imhotep, its architect, was later honoured as a sage and god.",
+   "lives": [
+    "imhotep",
+    "ptahhotep"
+   ],
+   "active": false,
+   "unesco": true,
+   "wiki": "Pyramid of Djoser",
+   "src": [
+    {
+     "t": "Wikipedia: Pyramid of Djoser",
+     "u": "https://en.wikipedia.org/wiki/Pyramid_of_Djoser"
+    }
+   ]
+  },
+  {
+   "id": "luxor-temple",
+   "place": null,
+   "n": "Luxor Temple",
+   "lane": "eg",
+   "kind": "temple",
+   "built": -1400,
+   "builtLabel": "c. 1400 BC (Amenhotep III), with later additions",
+   "country": "Egypt",
+   "lat": 25.7,
+   "lng": 32.6392,
+   "line": "Ipet-resyt, 'the southern sanctuary', where Amun came from Karnak each year in the Opet festival and kingship was renewed. The mosque of Abu al-Haggag still stands in its court.",
+   "lives": [],
+   "active": true,
+   "unesco": true,
+   "wiki": "Luxor Temple",
+   "src": [
+    {
+     "t": "Wikipedia: Luxor Temple",
+     "u": "https://en.wikipedia.org/wiki/Luxor_Temple"
+    }
+   ]
+  },
+  {
+   "id": "abydos",
+   "place": null,
+   "n": "Abydos",
+   "lane": "eg",
+   "kind": "sacred site",
+   "built": -3100,
+   "builtLabel": "royal tombs from c. 3100 BC; Seti I's temple 13th century BC",
+   "country": "Egypt",
+   "lat": 26.185,
+   "lng": 31.9189,
+   "line": "The holy city of Osiris, lord of the dead and rebirth, where early kings were buried and Egyptians wished to lie near the god. Seti I's temple holds the Abydos king list.",
+   "lives": [],
+   "active": false,
+   "unesco": false,
+   "wiki": "Abydos, Egypt",
+   "src": [
+    {
+     "t": "Wikipedia: Abydos, Egypt",
+     "u": "https://en.wikipedia.org/wiki/Abydos,_Egypt"
+    }
+   ]
+  },
+  {
+   "id": "philae",
+   "place": null,
+   "n": "Philae, Temple of Isis",
+   "lane": "eg",
+   "kind": "temple",
+   "built": -590,
+   "builtLabel": "first kiosk c. 590 BC; Isis temple from 380 BC; moved 1977–80",
+   "country": "Egypt",
+   "lat": 24.0258,
+   "lng": 32.8842,
+   "line": "The island sanctuary of Isis at the First Cataract, among the last temples where the old gods were served. Saved from the dam's waters, it was rebuilt on Agilkia island.",
+   "lives": [],
+   "active": false,
+   "unesco": true,
+   "wiki": "Philae temple complex",
+   "src": [
+    {
+     "t": "Wikipedia: Philae temple complex",
+     "u": "https://en.wikipedia.org/wiki/Philae_temple_complex"
+    }
+   ]
+  },
+  {
+   "id": "temple-mount",
+   "place": null,
+   "n": "Temple Mount and Western Wall",
+   "lane": "he",
+   "kind": "sacred site",
+   "built": -957,
+   "builtLabel": "First Temple traditionally 957 BC; Western Wall 1st century BC",
+   "country": "Jerusalem",
+   "lat": 31.7767,
+   "lng": 35.2345,
+   "line": "The hill where the two Temples of Jerusalem stood. Jews pray at the Western Wall, Herod's retaining wall; Muslims revere the same platform as al-Haram al-Sharif.",
+   "lives": [
+    "isaiah",
+    "hillel-the-elder",
+    "jesus-of-nazareth",
+    "abraham"
+   ],
+   "active": true,
+   "unesco": true,
+   "wiki": "Temple Mount",
+   "src": [
+    {
+     "t": "Wikipedia: Temple Mount",
+     "u": "https://en.wikipedia.org/wiki/Temple_Mount"
+    },
+    {
+     "t": "Wikipedia: Western Wall",
+     "u": "https://en.wikipedia.org/wiki/Western_Wall"
+    }
+   ]
+  },
+  {
+   "id": "yazd-atash-behram",
+   "place": "yazd",
+   "n": "Yazd Atash Behram",
+   "lane": "zo",
+   "kind": "temple",
+   "built": 470,
+   "builtLabel": "fire traditionally kindled c. AD 470; temple built 1934",
+   "country": "Iran",
+   "lat": 31.8811,
+   "lng": 54.3733,
+   "line": "The only Atash Behram, 'victorious fire', in Iran, the highest grade of Zoroastrian fire. The flame is said to have burned since about AD 470; Parsis of India paid for the temple.",
+   "lives": [],
+   "active": true,
+   "unesco": false,
+   "wiki": "Fire Temple of Yazd",
+   "src": [
+    {
+     "t": "Wikipedia: Fire Temple of Yazd",
+     "u": "https://en.wikipedia.org/wiki/Fire_Temple_of_Yazd"
+    }
+   ]
+  },
+  {
+   "id": "kashi-vishwanath",
+   "place": "varanasi",
+   "n": "Kashi Vishwanath Temple",
+   "lane": "hi",
+   "kind": "temple",
+   "built": 1780,
+   "builtLabel": "present temple 1780; an earlier temple here was razed in 1194",
+   "country": "India",
+   "lat": 25.3108,
+   "lng": 83.0106,
+   "line": "Shiva's temple as Vishwanath, 'lord of the universe', in Varanasi, one of the twelve jyotirlingas. Hindus hold that to die in Kashi is to be freed from rebirth.",
+   "lives": [],
+   "active": true,
+   "unesco": false,
+   "wiki": "Kashi Vishwanath Temple",
+   "src": [
+    {
+     "t": "Wikipedia: Kashi Vishwanath Temple",
+     "u": "https://en.wikipedia.org/wiki/Kashi_Vishwanath_Temple"
+    }
+   ]
+  },
+  {
+   "id": "kailash",
+   "place": "kailash",
+   "n": "Mount Kailash",
+   "lane": "hi",
+   "kind": "mountain",
+   "built": -300,
+   "builtLabel": "named in the Ramayana and Mahabharata; no temple, only the path",
+   "country": "Tibet",
+   "lat": 31.0667,
+   "lng": 81.3125,
+   "line": "A peak sacred to Hindus as Shiva's home, to Buddhists, Jains and Bon. Pilgrims walk the path around it, the kora, and do not climb it. Milarepa's contest with a Bon master is told here.",
+   "lives": [
+    "milarepa"
+   ],
+   "active": true,
+   "unesco": false,
+   "wiki": "Mount Kailash",
+   "src": [
+    {
+     "t": "Wikipedia: Mount Kailash",
+     "u": "https://en.wikipedia.org/wiki/Mount_Kailash"
+    }
+   ]
+  },
+  {
+   "id": "arunachala",
+   "place": "arunachala",
+   "n": "Arunachala and Annamalaiyar Temple",
+   "lane": "hi",
+   "kind": "mountain",
+   "built": 650,
+   "builtLabel": "hymned in the Tevaram (7th century); temple 9th century",
+   "country": "India",
+   "lat": 12.2411,
+   "lng": 79.0572,
+   "line": "A hill in Tiruvannamalai worshipped as Shiva himself in the form of fire. Ramana Maharshi lived on and below it for 54 years; his ashram is at its foot.",
+   "lives": [
+    "ramana-maharshi"
+   ],
+   "active": true,
+   "unesco": false,
+   "wiki": "Arunachala",
+   "src": [
+    {
+     "t": "Wikipedia: Arunachala",
+     "u": "https://en.wikipedia.org/wiki/Arunachala"
+    },
+    {
+     "t": "Wikipedia: Arunachalesvara Temple",
+     "u": "https://en.wikipedia.org/wiki/Arunachalesvara_Temple"
+    }
+   ]
+  },
+  {
+   "id": "angkor-wat",
+   "place": null,
+   "n": "Angkor Wat",
+   "lane": "hi",
+   "kind": "temple",
+   "built": 1113,
+   "builtLabel": "built c. 1113–1150 for Vishnu; Buddhist from the late 13th century",
+   "country": "Cambodia",
+   "lat": 13.4125,
+   "lng": 103.8667,
+   "line": "A temple-mountain built by King Suryavarman II as a home for Vishnu and a model of the cosmos. It became a Buddhist monastery and is still a place of worship.",
+   "lives": [],
+   "active": true,
+   "unesco": true,
+   "wiki": "Angkor Wat",
+   "src": [
+    {
+     "t": "Wikipedia: Angkor Wat",
+     "u": "https://en.wikipedia.org/wiki/Angkor_Wat"
+    }
+   ]
+  },
+  {
+   "id": "shravanabelagola",
+   "place": null,
+   "n": "Shravanabelagola",
+   "lane": "ja",
+   "kind": "temple",
+   "built": 983,
+   "builtLabel": "Bahubali statue c. 983; Jain hill by tradition far older",
+   "country": "India",
+   "lat": 12.859,
+   "lng": 76.489,
+   "line": "A Jain pilgrimage town in Karnataka, where a monolithic statue of Bahubali, standing in meditation, is anointed every twelve years. Tradition says Chandragupta Maurya died here as a monk.",
+   "lives": [],
+   "active": true,
+   "unesco": false,
+   "wiki": "Shravanabelagola",
+   "src": [
+    {
+     "t": "Wikipedia: Shravanabelagola",
+     "u": "https://en.wikipedia.org/wiki/Shravanabelagola"
+    },
+    {
+     "t": "Wikipedia: Gommateshwara statue",
+     "u": "https://en.wikipedia.org/wiki/Gommateshwara_statue"
+    }
+   ]
+  },
+  {
+   "id": "palitana",
+   "place": null,
+   "n": "Palitana Temples, Shatrunjaya",
+   "lane": "ja",
+   "kind": "temple",
+   "built": 1000,
+   "builtLabel": "earliest temples c. 11th century",
+   "country": "India",
+   "lat": 21.483,
+   "lng": 71.794,
+   "line": "A dense city of Jain shrines on the Shatrunjaya hill in Gujarat, sacred to the Svetambara Jains, who believe Rishabha, the first Tirthankara, preached here.",
+   "lives": [],
+   "active": true,
+   "unesco": false,
+   "wiki": "Palitana temples",
+   "src": [
+    {
+     "t": "Wikipedia: Palitana temples",
+     "u": "https://en.wikipedia.org/wiki/Palitana_temples"
+    }
+   ]
+  },
+  {
+   "id": "sarnath",
+   "place": "sarnath",
+   "n": "Sarnath (Deer Park)",
+   "lane": "bu",
+   "kind": "stupa",
+   "built": -250,
+   "builtLabel": "Ashoka's pillar c. 250 BC; Dhamek Stupa rebuilt c. 6th century",
+   "country": "India",
+   "lat": 25.378,
+   "lng": 83.0251,
+   "line": "The deer park near Varanasi where the Buddha gave his first teaching to five companions. The Dhamek Stupa marks the place; Ashoka's lion capital is India's emblem.",
+   "lives": [
+    "siddhartha-gautama-the-buddha"
+   ],
+   "active": true,
+   "unesco": true,
+   "wiki": "Sarnath",
+   "src": [
+    {
+     "t": "Wikipedia: Sarnath",
+     "u": "https://en.wikipedia.org/wiki/Sarnath"
+    },
+    {
+     "t": "Prime Minister of India: Sarnath inscribed on the UNESCO World Heritage List (2026)",
+     "u": "https://www.pmindia.gov.in/en/news_updates/pm-expresses-delight-as-sarnath-is-inscribed-on-the-unesco-world-heritage-list/"
+    }
+   ]
+  },
+  {
+   "id": "lumbini",
+   "place": "lumbini",
+   "n": "Lumbini, Maya Devi Temple",
+   "lane": "bu",
+   "kind": "temple",
+   "built": -250,
+   "builtLabel": "Ashoka's pillar 3rd century BC; earlier timber shrine reported",
+   "country": "Nepal",
+   "lat": 27.4696,
+   "lng": 83.2758,
+   "line": "The garden in the Nepal Terai where, Buddhists hold, Queen Maya gave birth to Siddhartha Gautama. Ashoka's inscribed pillar names it as the Buddha's birthplace.",
+   "lives": [
+    "siddhartha-gautama-the-buddha"
+   ],
+   "active": true,
+   "unesco": true,
+   "wiki": "Lumbini",
+   "src": [
+    {
+     "t": "Wikipedia: Lumbini",
+     "u": "https://en.wikipedia.org/wiki/Lumbini"
+    },
+    {
+     "t": "Wikipedia: Maya Devi Temple, Lumbini",
+     "u": "https://en.wikipedia.org/wiki/Maya_Devi_Temple,_Lumbini"
+    }
+   ]
+  },
+  {
+   "id": "borobudur",
+   "place": null,
+   "n": "Borobudur",
+   "lane": "bu",
+   "kind": "stupa",
+   "built": 800,
+   "builtLabel": "c. 8th–9th century (Sailendra dynasty)",
+   "country": "Indonesia",
+   "lat": -7.608,
+   "lng": 110.204,
+   "line": "A Mahayana monument in Central Java built as a mountain of nine terraces. Pilgrims walk upward past thousands of carved reliefs, from the world of desire to the open stupas at the top. Buddhists gather here for Vesak.",
+   "lives": [],
+   "active": true,
+   "unesco": true,
+   "wiki": "Borobudur",
+   "src": [
+    {
+     "t": "Wikipedia: Borobudur",
+     "u": "https://en.wikipedia.org/wiki/Borobudur"
+    }
+   ]
+  },
+  {
+   "id": "shwedagon",
+   "place": null,
+   "n": "Shwedagon Pagoda",
+   "lane": "bu",
+   "kind": "stupa",
+   "built": 1362,
+   "builtLabel": "by legend in the Buddha's lifetime; first chronicle record 1362",
+   "country": "Myanmar",
+   "lat": 16.7983,
+   "lng": 96.1494,
+   "line": "A gilded stupa in Yangon believed to enshrine eight hairs of the Buddha and relics of three earlier Buddhas. It is the central pilgrimage place of Myanmar.",
+   "lives": [
+    "siddhartha-gautama-the-buddha"
+   ],
+   "active": true,
+   "unesco": false,
+   "wiki": "Shwedagon Pagoda",
+   "src": [
+    {
+     "t": "Wikipedia: Shwedagon Pagoda",
+     "u": "https://en.wikipedia.org/wiki/Shwedagon_Pagoda"
+    }
+   ]
+  },
+  {
+   "id": "wudang",
+   "place": null,
+   "n": "Wudang Mountains",
+   "lane": "cn",
+   "kind": "mountain",
+   "built": 630,
+   "builtLabel": "first temple under Tang Taizong (626–649); great Ming complex",
+   "country": "China",
+   "lat": 32.4008,
+   "lng": 111.0039,
+   "line": "One of the four sacred mountains of Taoism in Hubei, with palaces and temples to the Dark Warrior, Xuantian Shangdi. Taoist inner practice and tai chi are taught here.",
+   "lives": [],
+   "active": true,
+   "unesco": true,
+   "wiki": "Wudang Mountains",
+   "src": [
+    {
+     "t": "Wikipedia: Wudang Mountains",
+     "u": "https://en.wikipedia.org/wiki/Wudang_Mountains"
+    }
+   ]
+  },
+  {
+   "id": "holy-sepulchre",
+   "place": null,
+   "n": "Church of the Holy Sepulchre",
+   "lane": "ch",
+   "kind": "church",
+   "built": 326,
+   "builtLabel": "begun c. 326 by Constantine, consecrated 335",
+   "country": "Jerusalem",
+   "lat": 31.7783,
+   "lng": 35.2297,
+   "line": "The church that holds, by a tradition going back to the 4th century, Golgotha and the empty tomb of Jesus. Several churches share and guard it together.",
+   "lives": [
+    "jesus-of-nazareth",
+    "mary-magdalene"
+   ],
+   "active": true,
+   "unesco": true,
+   "wiki": "Church of the Holy Sepulchre",
+   "src": [
+    {
+     "t": "Wikipedia: Church of the Holy Sepulchre",
+     "u": "https://en.wikipedia.org/wiki/Church_of_the_Holy_Sepulchre"
+    }
+   ]
+  },
+  {
+   "id": "hagia-sophia",
+   "place": null,
+   "n": "Hagia Sophia",
+   "lane": "ch",
+   "kind": "church",
+   "built": 360,
+   "builtLabel": "first church 360; present building 537; a mosque again since 2020",
+   "country": "Türkiye",
+   "lat": 41.0083,
+   "lng": 28.98,
+   "line": "'Holy Wisdom', the cathedral of Constantinople for over a thousand years, under a dome that seemed to float. A mosque from 1453, a museum from 1935, a mosque again since 2020.",
+   "lives": [],
+   "active": true,
+   "unesco": true,
+   "wiki": "Hagia Sophia",
+   "src": [
+    {
+     "t": "Wikipedia: Hagia Sophia",
+     "u": "https://en.wikipedia.org/wiki/Hagia_Sophia"
+    }
+   ]
+  },
+  {
+   "id": "st-catherines-monastery",
+   "place": "sinai",
+   "n": "Saint Catherine's Monastery, Sinai",
+   "lane": "ch",
+   "kind": "monastery",
+   "built": 548,
+   "builtLabel": "built 548–565 under Justinian",
+   "country": "Egypt",
+   "lat": 28.5556,
+   "lng": 33.9761,
+   "line": "A Greek Orthodox monastery at the foot of Mount Sinai, enclosing what tradition holds is the burning bush seen by Moses. Monks have lived here without break since the 6th century.",
+   "lives": [
+    "moses",
+    "elijah"
+   ],
+   "active": true,
+   "unesco": true,
+   "wiki": "Saint Catherine's Monastery",
+   "src": [
+    {
+     "t": "Wikipedia: Saint Catherine's Monastery",
+     "u": "https://en.wikipedia.org/wiki/Saint_Catherine's_Monastery"
+    },
+    {
+     "t": "Holy Monastery of Saint Catherine (official site)",
+     "u": "https://www.sinaimonastery.com/index.php/en/"
+    }
+   ]
+  },
+  {
+   "id": "lalibela",
+   "place": null,
+   "n": "Rock-Hewn Churches of Lalibela",
+   "lane": "ch",
+   "kind": "church",
+   "built": 1200,
+   "builtLabel": "late 12th to early 13th century, under King Lalibela",
+   "country": "Ethiopia",
+   "lat": 12.0294,
+   "lng": 39.0404,
+   "line": "Eleven churches cut down into the living rock of the Ethiopian highlands, commissioned by King Lalibela as a new Jerusalem. Ethiopian Orthodox pilgrims still gather here.",
+   "lives": [],
+   "active": true,
+   "unesco": true,
+   "wiki": "Rock-Hewn Churches, Lalibela",
+   "src": [
+    {
+     "t": "Wikipedia: Rock-Hewn Churches, Lalibela",
+     "u": "https://en.wikipedia.org/wiki/Rock-Hewn_Churches,_Lalibela"
+    }
+   ]
+  },
+  {
+   "id": "kaaba",
+   "place": "mecca",
+   "n": "Kaaba, Masjid al-Haram",
+   "lane": "is",
+   "kind": "shrine",
+   "built": 575,
+   "builtLabel": "a sanctuary by the late 6th century; present walls after 683",
+   "country": "Saudi Arabia",
+   "lat": 21.4225,
+   "lng": 39.8262,
+   "line": "The cube at the centre of the Great Mosque of Mecca, the House of God, which Muslims everywhere face in prayer. Islamic tradition holds that Abraham and Ishmael raised it.",
+   "lives": [
+    "muhammad",
+    "abraham"
+   ],
+   "active": true,
+   "unesco": false,
+   "wiki": "Kaaba",
+   "src": [
+    {
+     "t": "Wikipedia: Kaaba",
+     "u": "https://en.wikipedia.org/wiki/Kaaba"
+    }
+   ]
+  },
+  {
+   "id": "dome-of-the-rock",
+   "place": null,
+   "n": "Dome of the Rock",
+   "lane": "is",
+   "kind": "shrine",
+   "built": 691,
+   "builtLabel": "built 691–692 under Abd al-Malik",
+   "country": "Jerusalem",
+   "lat": 31.778,
+   "lng": 35.2354,
+   "line": "An octagonal shrine over the Foundation Stone on the al-Aqsa compound, linked by Muslims with Muhammad's Night Journey. Built under the Umayyads, it is among the first great works of Islamic building.",
+   "lives": [
+    "muhammad"
+   ],
+   "active": true,
+   "unesco": true,
+   "wiki": "Dome of the Rock",
+   "src": [
+    {
+     "t": "Wikipedia: Dome of the Rock",
+     "u": "https://en.wikipedia.org/wiki/Dome_of_the_Rock"
+    }
+   ]
+  },
+  {
+   "id": "mevlana-museum",
+   "place": "konya",
+   "n": "Mevlana Mausoleum, Konya",
+   "lane": "is",
+   "kind": "shrine",
+   "built": 1274,
+   "builtLabel": "tomb built 1274; a museum since 1927",
+   "country": "Türkiye",
+   "lat": 37.8706,
+   "lng": 32.5047,
+   "line": "The green-domed tomb of Rumi and the lodge of his Mevlevi order, the whirling dervishes. A museum since 1927, it is still visited as a shrine, above all each December.",
+   "lives": [
+    "rumi"
+   ],
+   "active": true,
+   "unesco": false,
+   "wiki": "Mevlâna Museum",
+   "src": [
+    {
+     "t": "Wikipedia: Mevlâna Museum",
+     "u": "https://en.wikipedia.org/wiki/Mevl%C3%A2na_Museum"
+    }
+   ]
+  },
+  {
+   "id": "gobekli-tepe",
+   "place": null,
+   "n": "Göbekli Tepe",
+   "lane": "in",
+   "kind": "sacred site",
+   "built": -9500,
+   "builtLabel": "c. 9500 BC, used until at least 8000 BC",
+   "country": "Türkiye",
+   "lat": 37.2236,
+   "lng": 38.9217,
+   "line": "Rings of carved stone pillars on a hill in south-east Türkiye, among the first megaliths. Long called the first temple; recent digs show people also lived here.",
+   "lives": [],
+   "active": false,
+   "unesco": true,
+   "wiki": "Göbekli Tepe",
+   "src": [
+    {
+     "t": "Wikipedia: Göbekli Tepe",
+     "u": "https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe"
+    }
+   ]
+  },
+  {
+   "id": "stonehenge",
+   "place": null,
+   "n": "Stonehenge",
+   "lane": "in",
+   "kind": "sacred site",
+   "built": -3000,
+   "builtLabel": "earthwork c. 3000 BC; stones raised c. 2500 BC",
+   "country": "England",
+   "lat": 51.1789,
+   "lng": -1.8261,
+   "line": "A ring of standing stones on Salisbury Plain, aligned on the midsummer sunrise and midwinter sunset. Its builders left no writing; it was a place of burial and ceremony.",
+   "lives": [],
+   "active": false,
+   "unesco": true,
+   "wiki": "Stonehenge",
+   "src": [
+    {
+     "t": "Wikipedia: Stonehenge",
+     "u": "https://en.wikipedia.org/wiki/Stonehenge"
+    },
+    {
+     "t": "English Heritage: History of Stonehenge",
+     "u": "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/history/"
+    }
+   ]
+  },
+  {
+   "id": "teotihuacan",
+   "place": null,
+   "n": "Teotihuacan",
+   "lane": "in",
+   "kind": "sacred site",
+   "built": -100,
+   "builtLabel": "city from c. 100 BC; major monuments until c. AD 250",
+   "country": "Mexico",
+   "lat": 19.6925,
+   "lng": -98.8439,
+   "line": "'Where the gods were born', as the Aztecs named it: the city of the Pyramids of the Sun and Moon and the Avenue of the Dead, north-east of Mexico City.",
+   "lives": [],
+   "active": false,
+   "unesco": true,
+   "wiki": "Teotihuacan",
+   "src": [
+    {
+     "t": "Wikipedia: Teotihuacan",
+     "u": "https://en.wikipedia.org/wiki/Teotihuacan"
+    }
+   ]
+  },
+  {
+   "id": "machu-picchu",
+   "place": null,
+   "n": "Machu Picchu",
+   "lane": "in",
+   "kind": "sacred site",
+   "built": 1420,
+   "builtLabel": "c. 1420 by radiocarbon; traditionally c. 1450 for Pachacuti",
+   "country": "Peru",
+   "lat": -13.1633,
+   "lng": -72.5456,
+   "line": "An Inca estate on a ridge above the Urubamba, with the Temple of the Sun, the Temple of the Three Windows and the Intihuatana ritual stone.",
+   "lives": [],
+   "active": false,
+   "unesco": true,
+   "wiki": "Machu Picchu",
+   "src": [
+    {
+     "t": "Wikipedia: Machu Picchu",
+     "u": "https://en.wikipedia.org/wiki/Machu_Picchu"
+    }
+   ]
+  },
+  {
+   "id": "uluru",
+   "place": null,
+   "n": "Uluru",
+   "lane": "in",
+   "kind": "sacred site",
+   "built": -30000,
+   "builtLabel": "people here for at least 30,000 years (Parks Australia)",
+   "country": "Australia",
+   "lat": -25.345,
+   "lng": 131.0361,
+   "line": "A great sandstone monolith in central Australia, shaped by the creation ancestors of Tjukurpa, Anangu law. Since 2019 visitors may no longer climb it.",
+   "lives": [],
+   "active": true,
+   "unesco": true,
+   "wiki": "Uluru",
+   "src": [
+    {
+     "t": "Wikipedia: Uluru",
+     "u": "https://en.wikipedia.org/wiki/Uluru"
+    },
+    {
+     "t": "Parks Australia: History of Uluru-Kata Tjuta National Park",
+     "u": "https://uluru.gov.au/discover/history"
+    }
+   ]
+  },
+  {
+   "id": "bear-butte",
+   "place": null,
+   "n": "Bear Butte (Mato Paha)",
+   "lane": "in",
+   "kind": "mountain",
+   "built": -8000,
+   "builtLabel": "artefacts c. 10,000 years old; sacred in Lakota and Cheyenne memory",
+   "country": "United States",
+   "lat": 44.4758,
+   "lng": -103.4269,
+   "line": "A lone mountain in South Dakota where the Cheyenne prophet Sweet Medicine received his teachings. Lakota and other nations still come here to hold ceremonies and pray.",
+   "lives": [
+    "sitting-bull"
+   ],
+   "active": true,
+   "unesco": false,
+   "wiki": "Bear Butte",
+   "src": [
+    {
+     "t": "Wikipedia: Bear Butte",
+     "u": "https://en.wikipedia.org/wiki/Bear_Butte"
+    },
+    {
+     "t": "South Dakota Game, Fish and Parks: Bear Butte State Park",
+     "u": "https://gfp.sd.gov/parks/detail/bear-butte-state-park/"
+    }
+   ]
+  },
+  {
+   "id": "osun-osogbo",
+   "place": null,
+   "n": "Osun-Osogbo Sacred Grove",
+   "lane": "in",
+   "kind": "sacred site",
+   "built": 1600,
+   "builtLabel": "grove several centuries old, tied to Osogbo's founding",
+   "country": "Nigeria",
+   "lat": 7.7556,
+   "lng": 4.5522,
+   "line": "A forest along the Osun river, home of the Yoruba river goddess Osun. Shrines and sculptures stand among the trees, and the yearly Osun-Osogbo festival is held here.",
+   "lives": [],
+   "active": true,
+   "unesco": true,
+   "wiki": "Osun-Osogbo",
+   "src": [
+    {
+     "t": "Wikipedia: Osun-Osogbo",
+     "u": "https://en.wikipedia.org/wiki/Osun-Osogbo"
+    }
+   ]
+  },
+  {
+   "id": "shrine-of-the-bab",
+   "place": "haifa",
+   "n": "Shrine of the Báb",
+   "lane": "ba",
+   "kind": "shrine",
+   "built": 1909,
+   "builtLabel": "remains laid here 1909; golden dome completed 1953",
+   "country": "Israel",
+   "lat": 32.8144,
+   "lng": 34.9872,
+   "line": "The golden-domed tomb of the Báb on Mount Carmel in Haifa, on the site Bahá'u'lláh chose, set among terraced gardens. Bahá'ís hold it second only to Bahjí.",
+   "lives": [
+    "bab",
+    "bahaullah"
+   ],
+   "active": true,
+   "unesco": true,
+   "wiki": "Shrine of the Báb",
+   "src": [
+    {
+     "t": "Wikipedia: Shrine of the Báb",
+     "u": "https://en.wikipedia.org/wiki/Shrine_of_the_B%C3%A1b"
+    }
+   ]
+  },
+  {
+   "id": "shrine-of-bahaullah",
+   "place": "acre",
+   "n": "Shrine of Bahá'u'lláh, Bahjí",
+   "lane": "ba",
+   "kind": "shrine",
+   "built": 1892,
+   "builtLabel": "Bahá'u'lláh buried here 29 May 1892",
+   "country": "Israel",
+   "lat": 32.9433,
+   "lng": 35.0922,
+   "line": "The tomb of Bahá'u'lláh at Bahjí, just north of Acre: the Qiblih that Bahá'ís face in daily prayer and the heart of their pilgrimage.",
+   "lives": [
+    "bahaullah"
+   ],
+   "active": true,
+   "unesco": true,
+   "wiki": "Shrine of Baháʼu'lláh",
+   "src": [
+    {
+     "t": "Wikipedia: Shrine of Baháʼu'lláh",
+     "u": "https://en.wikipedia.org/wiki/Shrine_of_Bah%C3%A1%CA%BCu'll%C3%A1h"
+    }
+   ]
+  },
+  {
+   "id": "ojai",
+   "place": "ojai",
+   "n": "Krishnamurti Center, Ojai",
+   "lane": "fr",
+   "kind": "sacred site",
+   "built": 1922,
+   "builtLabel": "Krishnamurti lived here from 1922 to 1986",
+   "country": "United States",
+   "lat": 34.4492,
+   "lng": -119.2467,
+   "line": "Pine Cottage and the pepper tree in the Ojai valley, where Krishnamurti's inner turning began in 1922. He asked that no place or person be made holy; it is a retreat, not a shrine.",
+   "lives": [
+    "jiddu-krishnamurti"
+   ],
+   "active": false,
+   "unesco": false,
+   "wiki": "Ojai, California",
+   "src": [
+    {
+     "t": "Wikipedia: Ojai, California",
+     "u": "https://en.wikipedia.org/wiki/Ojai,_California"
+    },
+    {
+     "t": "Krishnamurti Foundation of America: Krishnamurti Retreat",
+     "u": "https://www.kfa.org/krishnamurti-retreat/"
+    }
+   ]
+  },
+  {
+   "id": "assisi",
+   "place": null,
+   "n": "Assisi, Basilica of Saint Francis",
+   "lane": "ch",
+   "kind": "church",
+   "built": 1228,
+   "builtLabel": "begun 1228, two years after Francis died; consecrated 1253",
+   "country": "Italy",
+   "lat": 43.0747,
+   "lng": 12.6056,
+   "line": "The hill town where Francis was born and where he is buried, in the basilica begun in 1228. Clare lies nearby in her own basilica.",
+   "lives": [
+    "francis-of-assisi",
+    "clare-of-assisi",
+    "therese-of-lisieux",
+    "simone-weil",
+    "paramahansa-yogananda"
+   ],
+   "active": true,
+   "unesco": true,
+   "wiki": "Basilica of Saint Francis of Assisi",
+   "src": [
+    {
+     "t": "Wikipedia: Basilica of Saint Francis of Assisi",
+     "u": "https://en.wikipedia.org/wiki/Basilica_of_Saint_Francis_of_Assisi"
+    },
+    {
+     "t": "InfoVaticana (Italian): Assisi lives a historic year of pilgrimage",
+     "u": "https://infovaticana.com/it/2026/08/05/assisi-vive-un-anno-storico-di-pellegrinaggi-mentre-attende-larrivo-di-leone-xiv/"
+    }
+   ]
+  },
+  {
+   "id": "st-peters",
+   "place": null,
+   "n": "St Peter's Basilica",
+   "lane": "ch",
+   "kind": "church",
+   "built": 1506,
+   "builtLabel": "Constantine's basilica from the 320s; present church 1506 to 1626",
+   "country": "Vatican City",
+   "lat": 41.9022,
+   "lng": 12.4533,
+   "line": "The basilica over the place where, by Catholic tradition, the apostle Peter was buried after his death in Rome. Pilgrims pray at his tomb beneath the high altar.",
+   "lives": [
+    "peter",
+    "francis-of-assisi"
+   ],
+   "active": true,
+   "unesco": true,
+   "wiki": "St. Peter's Basilica",
+   "src": [
+    {
+     "t": "Wikipedia: St. Peter's Basilica",
+     "u": "https://en.wikipedia.org/wiki/St._Peter's_Basilica"
+    },
+    {
+     "t": "USCCB (CNS): Vatican sees record number of visitors during Jubilee year",
+     "u": "https://www.usccb.org/news/2026/vatican-sees-record-number-visitors-during-jubilee-year-officials-say"
+    }
+   ]
+  },
+  {
+   "id": "prophets-mosque",
+   "place": null,
+   "n": "Prophet's Mosque, Medina",
+   "lane": "is",
+   "kind": "mosque",
+   "built": 622,
+   "builtLabel": "built by Muhammad in 622; enlarged many times since",
+   "country": "Saudi Arabia",
+   "lat": 24.4683,
+   "lng": 39.6108,
+   "line": "The mosque Muhammad built beside his house in Medina, where he lies buried under the Green Dome. Muslims come to pray here and to greet him with peace.",
+   "lives": [
+    "muhammad",
+    "al-ghazali",
+    "ibn-arabi",
+    "bab",
+    "guru-nanak",
+    "fatima-al-zahra",
+    "ali-ibn-abi-talib"
+   ],
+   "active": true,
+   "unesco": false,
+   "wiki": "Prophet's Mosque",
+   "src": [
+    {
+     "t": "Wikipedia: Prophet's Mosque",
+     "u": "https://en.wikipedia.org/wiki/Prophet's_Mosque"
+    },
+    {
+     "t": "Gulf News: Al Rawda Al Sharifa visitors surge to 13 million in 2024",
+     "u": "https://gulfnews.com/world/gulf/saudi/saudi-arabia-al-rawda-al-sharifa-visitors-surge-to-13-million-in-2024-1.500106699"
+    }
+   ]
+  },
+  {
+   "id": "karbala",
+   "place": null,
+   "n": "Shrine of Imam Husayn, Karbala",
+   "lane": "is",
+   "kind": "shrine",
+   "built": 684,
+   "builtLabel": "tomb marked from the 680s; rebuilt many times",
+   "country": "Iraq",
+   "lat": 32.6164,
+   "lng": 44.0325,
+   "line": "The tomb of Husayn, grandson of Muhammad, who fell near here in 680. At Arbaeen, forty days after Ashura, pilgrims walk here in their millions.",
+   "lives": [
+    "bab",
+    "tahirih"
+   ],
+   "active": true,
+   "unesco": false,
+   "wiki": "Imam Husayn Shrine",
+   "src": [
+    {
+     "t": "Wikipedia: Imam Husayn Shrine",
+     "u": "https://en.wikipedia.org/wiki/Imam_Husayn_Shrine"
+    },
+    {
+     "t": "Shafaq News: over 21 million visitors gather in Karbala for Arbaeen",
+     "u": "https://shafaq.com/en/Iraq/Over-21-million-visitors-gather-in-Karbala-for-Arbaeen-commemoration"
+    }
+   ]
+  },
+  {
+   "id": "mashhad",
+   "place": null,
+   "n": "Imam Reza Shrine, Mashhad",
+   "lane": "is",
+   "kind": "shrine",
+   "built": 818,
+   "builtLabel": "Ali al-Rida buried here in 818; rebuilt over the centuries",
+   "country": "Iran",
+   "lat": 36.288,
+   "lng": 59.6157,
+   "line": "The tomb of Ali al-Rida, the eighth Imam of Twelver Shia Islam, at the heart of Mashhad. Pilgrims come throughout the year to pray at his grave.",
+   "lives": [],
+   "active": true,
+   "unesco": false,
+   "wiki": "Imam Reza Shrine",
+   "src": [
+    {
+     "t": "Wikipedia: Imam Reza Shrine",
+     "u": "https://en.wikipedia.org/wiki/Imam_Reza_Shrine"
+    }
+   ]
+  },
+  {
+   "id": "vrindavan",
+   "place": null,
+   "n": "Vrindavan",
+   "lane": "hi",
+   "kind": "sacred site",
+   "built": 1515,
+   "builtLabel": "Krishna's land in old tradition; its holy places sought out again from 1515",
+   "country": "India",
+   "lat": 27.58,
+   "lng": 77.7,
+   "line": "The town by the Yamuna where Krishna is said to have spent his youth. Chaitanya came in 1515 to find its holy places; temples of Radha and Krishna fill it.",
+   "lives": [
+    "chaitanya",
+    "mirabai",
+    "neem-karoli-baba",
+    "sarada-devi",
+    "mahatma-gandhi"
+   ],
+   "active": true,
+   "unesco": false,
+   "wiki": "Vrindavan",
+   "src": [
+    {
+     "t": "Wikipedia: Vrindavan",
+     "u": "https://en.wikipedia.org/wiki/Vrindavan"
+    }
+   ]
+  },
+  {
+   "id": "haridwar",
+   "place": null,
+   "n": "Har Ki Pauri, Haridwar",
+   "lane": "hi",
+   "kind": "sacred site",
+   "built": -50,
+   "builtLabel": "by tradition built by King Vikramaditya, 1st century BC; ghats renewed since",
+   "country": "India",
+   "lat": 29.9567,
+   "lng": 78.1708,
+   "line": "The ghat at Haridwar where the Ganges leaves the hills for the plains. Pilgrims bathe here, and each evening lamps are floated on the river at the Ganga aarti.",
+   "lives": [
+    "guru-nanak",
+    "anandamayi-ma"
+   ],
+   "active": true,
+   "unesco": false,
+   "wiki": "Har Ki Pauri",
+   "src": [
+    {
+     "t": "Wikipedia: Har Ki Pauri",
+     "u": "https://en.wikipedia.org/wiki/Har_Ki_Pauri"
+    },
+    {
+     "t": "ThePrint: Kanwar Yatra ends, 4.5 crore pilgrims reached Haridwar in 15 days",
+     "u": "https://theprint.in/india/kanwar-yatra-ends-4-5-cr-pilgrims-reached-haridwar-in-15-days/2699857"
+    }
+   ]
+  },
+  {
+   "id": "tirumala",
+   "place": null,
+   "n": "Venkateswara Temple, Tirumala",
+   "lane": "hi",
+   "kind": "temple",
+   "built": 830,
+   "builtLabel": "inscriptions from the 9th century; worship older",
+   "country": "India",
+   "lat": 13.6833,
+   "lng": 79.3472,
+   "line": "A hill temple of Vishnu as Venkateswara in the Tirumala hills of Andhra Pradesh. Pilgrims offer their hair in thanks; Ramanuja is said to have ordered its rites.",
+   "lives": [
+    "ramanuja",
+    "andal"
+   ],
+   "active": true,
+   "unesco": false,
+   "wiki": "Venkateswara Temple, Tirumala",
+   "src": [
+    {
+     "t": "Wikipedia: Venkateswara Temple, Tirumala",
+     "u": "https://en.wikipedia.org/wiki/Venkateswara_Temple,_Tirumala"
+    },
+    {
+     "t": "Deccan Chronicle: TTD controversies and milestones in 2024",
+     "u": "https://deccanchronicle.com/southern-states/andhra-pradesh/ttds-controversies-milestones-in-2024-vision-for-future-1851681"
+    }
+   ]
+  },
+  {
+   "id": "lourdes",
+   "place": null,
+   "n": "Sanctuary of Our Lady of Lourdes",
+   "lane": "ch",
+   "kind": "shrine",
+   "built": 1858,
+   "builtLabel": "apparitions 1858; first basilica 1871",
+   "country": "France",
+   "lat": 43.0975,
+   "lng": -0.0583,
+   "line": "The grotto in the Pyrenees where Bernadette Soubirous said the Virgin appeared to her eighteen times in 1858. The sick come to pray and to bathe in its spring.",
+   "lives": [
+    "virgin-mary"
+   ],
+   "active": true,
+   "unesco": false,
+   "wiki": "Sanctuary of Our Lady of Lourdes",
+   "src": [
+    {
+     "t": "Wikipedia: Sanctuary of Our Lady of Lourdes",
+     "u": "https://en.wikipedia.org/wiki/Sanctuary_of_Our_Lady_of_Lourdes"
+    },
+    {
+     "t": "Sanctuary of Lourdes: pilgrims of Lourdes",
+     "u": "https://www.lourdes-france.org/en/lourdes-pilgrimage/pilgrims-of-lourdes/"
+    }
+   ]
+  },
+  {
+   "id": "fatima",
+   "place": null,
+   "n": "Sanctuary of Fátima",
+   "lane": "ch",
+   "kind": "shrine",
+   "built": 1919,
+   "builtLabel": "Chapel of the Apparitions 1919; basilica 1928 to 1953",
+   "country": "Portugal",
+   "lat": 39.6321,
+   "lng": -8.6718,
+   "line": "The place in Portugal where three shepherd children said the Virgin appeared to them in 1917. Pilgrims pray the rosary here, some crossing the square on their knees.",
+   "lives": [
+    "virgin-mary"
+   ],
+   "active": true,
+   "unesco": false,
+   "wiki": "Sanctuary of Fátima",
+   "src": [
+    {
+     "t": "Wikipedia: Sanctuary of Fátima",
+     "u": "https://en.wikipedia.org/wiki/Sanctuary_of_F%C3%A1tima"
+    },
+    {
+     "t": "Sanctuary of Fátima: 6.2 million pilgrims in 2024",
+     "u": "https://www.fatima.pt/es/news/topdf/el-santuario-de-fatima-recibio-62-millones-de-peregrinos-en-2024"
+    }
+   ]
+  },
+  {
+   "id": "ise",
+   "place": null,
+   "n": "Ise Grand Shrine",
+   "lane": "in",
+   "kind": "shrine",
+   "built": -4,
+   "builtLabel": "by tradition 4 BC; rebuilt every twenty years since the 7th century",
+   "country": "Japan",
+   "lat": 34.455,
+   "lng": 136.7258,
+   "line": "The shrine of Amaterasu, the sun goddess, in the forests of Mie. Its halls are rebuilt every twenty years in the old form; the last renewal was in 2013.",
+   "lives": [],
+   "active": true,
+   "unesco": false,
+   "wiki": "Ise Shrine",
+   "src": [
+    {
+     "t": "Wikipedia: Ise Shrine",
+     "u": "https://en.wikipedia.org/wiki/Ise_Shrine"
+    },
+    {
+     "t": "Ise City: worshipper numbers, December 2024",
+     "u": "https://www.city.ise.mie.jp/_res/projects/default_project/_page_/001/002/857/sanpaisha_202412.pdf"
+    }
+   ]
+  },
+  {
+   "id": "wutai-shan",
+   "place": null,
+   "n": "Mount Wutai",
+   "lane": "bu",
+   "kind": "mountain",
+   "built": 471,
+   "builtLabel": "temples from the Northern Wei, 5th century",
+   "country": "China",
+   "lat": 39.0792,
+   "lng": 113.5647,
+   "line": "Five flat-topped peaks in Shanxi held to be the home of Manjushri, the bodhisattva of wisdom. Pilgrims from China, Tibet and Mongolia have climbed them for centuries.",
+   "lives": [
+    "xuyun"
+   ],
+   "active": true,
+   "unesco": true,
+   "wiki": "Mount Wutai",
+   "src": [
+    {
+     "t": "Wikipedia: Mount Wutai",
+     "u": "https://en.wikipedia.org/wiki/Mount_Wutai"
+    },
+    {
+     "t": "China Daily: Mount Wutai visitor numbers",
+     "u": "https://www.chinadaily.com.cn/a/202605/25/WS6a13a62fa310d6866eb4a787.html"
+    }
+   ]
+  },
+  {
+   "id": "potala",
+   "place": null,
+   "n": "Potala Palace",
+   "lane": "bu",
+   "kind": "monastery",
+   "built": 1645,
+   "builtLabel": "begun 1645 for the Fifth Dalai Lama, on a 7th-century palace site",
+   "country": "Tibet",
+   "lat": 29.6578,
+   "lng": 91.1169,
+   "line": "The palace of the Dalai Lamas on the Red Hill of Lhasa, built from 1645, with its chapels and tombs. Tibetans walk the path around it, turning prayer wheels.",
+   "lives": [
+    "14th-dalai-lama",
+    "xuyun"
+   ],
+   "active": true,
+   "unesco": true,
+   "wiki": "Potala Palace",
+   "src": [
+    {
+     "t": "Wikipedia: Potala Palace",
+     "u": "https://en.wikipedia.org/wiki/Potala_Palace"
+    },
+    {
+     "t": "RTHK: Potala Palace visitor cap",
+     "u": "https://news.rthk.hk/rthk/en/component/k2/1798638-20250402.htm"
+    }
+   ]
+  },
+  {
+   "id": "jokhang",
+   "place": null,
+   "n": "Jokhang Temple, Lhasa",
+   "lane": "bu",
+   "kind": "temple",
+   "built": 647,
+   "builtLabel": "founded c. 647 under King Songtsen Gampo",
+   "country": "Tibet",
+   "lat": 29.6531,
+   "lng": 91.0475,
+   "line": "The temple at the heart of Lhasa holding the Jowo, an image of the Buddha as a young prince. Pilgrims walk the Barkhor around it and prostrate at its gate.",
+   "lives": [
+    "atisha",
+    "tsongkhapa",
+    "14th-dalai-lama"
+   ],
+   "active": true,
+   "unesco": true,
+   "wiki": "Jokhang",
+   "src": [
+    {
+     "t": "Wikipedia: Jokhang",
+     "u": "https://en.wikipedia.org/wiki/Jokhang"
+    }
+   ]
+  },
+  {
+   "id": "enryakuji",
+   "place": null,
+   "n": "Enryaku-ji, Mount Hiei",
+   "lane": "bu",
+   "kind": "monastery",
+   "built": 788,
+   "builtLabel": "founded 788 by Saicho",
+   "country": "Japan",
+   "lat": 35.0706,
+   "lng": 135.8411,
+   "line": "The head temple of Tendai on Mount Hiei above Kyoto, founded by Saicho in 788. Honen, Shinran, Dogen and Nichiren all trained here before founding their own schools.",
+   "lives": [
+    "dogen",
+    "shinran",
+    "nichiren",
+    "zhiyi",
+    "honen"
+   ],
+   "active": true,
+   "unesco": true,
+   "wiki": "Enryaku-ji",
+   "src": [
+    {
+     "t": "Wikipedia: Enryaku-ji",
+     "u": "https://en.wikipedia.org/wiki/Enryaku-ji"
+    }
+   ]
+  },
+  {
+   "id": "koyasan",
+   "place": null,
+   "n": "Mount Kōya",
+   "lane": "bu",
+   "kind": "monastery",
+   "built": 819,
+   "builtLabel": "settled by Kukai in 819",
+   "country": "Japan",
+   "lat": 34.2125,
+   "lng": 135.5864,
+   "line": "A mountain basin of over a hundred temples, settled by Kukai in 819. Shingon Buddhists hold that he rests in meditation in his mausoleum at Okunoin.",
+   "lives": [
+    "kukai",
+    "nichiren"
+   ],
+   "active": true,
+   "unesco": true,
+   "wiki": "Mount Kōya",
+   "src": [
+    {
+     "t": "Wikipedia: Mount Kōya",
+     "u": "https://en.wikipedia.org/wiki/Mount_K%C5%8Dya"
+    },
+    {
+     "t": "SoraNews24: Mt Koya planning a visitor tax",
+     "u": "https://soranews24.com/2024/04/23/mt-koya-planning-to-instate-visitors-tax-to-cope-with-huge-tourist-numbers/"
+    }
+   ]
+  },
+  {
+   "id": "kushinagar",
+   "place": null,
+   "n": "Kushinagar",
+   "lane": "bu",
+   "kind": "stupa",
+   "built": 450,
+   "builtLabel": "reclining image 5th century; temple rebuilt 1956",
+   "country": "India",
+   "lat": 26.741,
+   "lng": 83.888,
+   "line": "The place where, Buddhists hold, the Buddha passed into final nirvana between two sal trees. A reclining image of him lies in the temple; the Ramabhar Stupa marks his cremation.",
+   "lives": [
+    "siddhartha-gautama-the-buddha",
+    "xuanzang"
+   ],
+   "active": true,
+   "unesco": false,
+   "wiki": "Kushinagar",
+   "src": [
+    {
+     "t": "Wikipedia: Kushinagar",
+     "u": "https://en.wikipedia.org/wiki/Kushinagar"
+    },
+    {
+     "t": "Free Press Journal: Kushinagar draws nearly 20 lakh visitors",
+     "u": "https://www.freepressjournal.in/india/up-sees-record-surge-in-buddha-tourism-as-kushinagar-draws-nearly-20-lakh-visitors-in-2025"
+    }
+   ]
+  },
+  {
+   "id": "nalanda",
+   "place": null,
+   "n": "Nalanda Mahavihara",
+   "lane": "bu",
+   "kind": "monastery",
+   "built": 427,
+   "builtLabel": "c. 427 under the Guptas; ruined c. 1200",
+   "country": "India",
+   "lat": 25.1366,
+   "lng": 85.4426,
+   "line": "The Buddhist monastery and seat of learning in Bihar where monks from across Asia studied for some eight hundred years. Only its brick ruins remain.",
+   "lives": [
+    "xuanzang",
+    "nagarjuna",
+    "padmasambhava",
+    "siddhartha-gautama-the-buddha"
+   ],
+   "active": false,
+   "unesco": true,
+   "wiki": "Nalanda mahavihara",
+   "src": [
+    {
+     "t": "Wikipedia: Nalanda mahavihara",
+     "u": "https://en.wikipedia.org/wiki/Nalanda_mahavihara"
+    },
+    {
+     "t": "Statista: domestic visitors to Patna circle monuments",
+     "u": "https://statista.com/statistics/1024616/india-number-of-domestic-visitors-to-patna-and-raipur-circle-monuments"
+    }
+   ]
+  },
+  {
+   "id": "nativity",
+   "place": null,
+   "n": "Church of the Nativity, Bethlehem",
+   "lane": "ch",
+   "kind": "church",
+   "built": 327,
+   "builtLabel": "Constantine's church 327 to 333; rebuilt under Justinian c. 565",
+   "country": "Palestine",
+   "lat": 31.7043,
+   "lng": 35.2076,
+   "line": "The church over the cave in Bethlehem where, by tradition, Jesus was born. Several churches share its care, and a silver star marks the place in the grotto.",
+   "lives": [
+    "jesus-of-nazareth",
+    "virgin-mary"
+   ],
+   "active": true,
+   "unesco": true,
+   "wiki": "Church of the Nativity",
+   "src": [
+    {
+     "t": "Wikipedia: Church of the Nativity",
+     "u": "https://en.wikipedia.org/wiki/Church_of_the_Nativity"
+    },
+    {
+     "t": "NHPR (NPR): Bethlehem tourism reaches record high",
+     "u": "https://www.nhpr.org/2019-12-24/bethlehem-tourism-reaches-record-high-as-palestinians-see-hope-for-peace-dimming"
+    }
+   ]
+  },
+  {
+   "id": "annunciation",
+   "place": null,
+   "n": "Basilica of the Annunciation, Nazareth",
+   "lane": "ch",
+   "kind": "church",
+   "built": 1969,
+   "builtLabel": "Byzantine and Crusader churches before; present basilica 1969",
+   "country": "Israel",
+   "lat": 32.7022,
+   "lng": 35.2978,
+   "line": "The basilica in Nazareth over the grotto where, Catholics hold, the angel Gabriel told Mary she would bear Jesus. Images of Mary given by many nations line its walls.",
+   "lives": [
+    "virgin-mary",
+    "jesus-of-nazareth"
+   ],
+   "active": true,
+   "unesco": false,
+   "wiki": "Basilica of the Annunciation",
+   "src": [
+    {
+     "t": "Wikipedia: Basilica of the Annunciation",
+     "u": "https://en.wikipedia.org/wiki/Basilica_of_the_Annunciation"
+    },
+    {
+     "t": "Patheos: Church of the Annunciation",
+     "u": "https://www.patheos.com/sacred-spaces/church-of-annunciation"
+    }
+   ]
+  },
+  {
+   "id": "trinity-lavra",
+   "place": null,
+   "n": "Trinity Lavra of St Sergius",
+   "lane": "ch",
+   "kind": "monastery",
+   "built": 1337,
+   "builtLabel": "founded c. 1337 by Sergius",
+   "country": "Russia",
+   "lat": 56.3104,
+   "lng": 38.1312,
+   "line": "The monastery Sergius of Radonezh founded in the forest north-east of Moscow about 1337, where his relics rest. It is the spiritual centre of the Russian Orthodox Church.",
+   "lives": [
+    "sergius-of-radonezh"
+   ],
+   "active": true,
+   "unesco": true,
+   "wiki": "Trinity Lavra of St. Sergius",
+   "src": [
+    {
+     "t": "Wikipedia: Trinity Lavra of St. Sergius",
+     "u": "https://en.wikipedia.org/wiki/Trinity_Lavra_of_St._Sergius"
+    }
+   ]
+  },
+  {
+   "id": "optina",
+   "place": null,
+   "n": "Optina Monastery",
+   "lane": "ch",
+   "kind": "monastery",
+   "built": 1625,
+   "builtLabel": "first recorded 1625; elders from 1821; reopened 1987",
+   "country": "Russia",
+   "lat": 54.0533,
+   "lng": 35.8325,
+   "line": "A monastery near Kozelsk known for its elders, the startsy, who received crowds seeking counsel in the 19th century. Gogol, Dostoevsky and Tolstoy came here.",
+   "lives": [
+    "ambrose-of-optina",
+    "leo-tolstoy"
+   ],
+   "active": true,
+   "unesco": false,
+   "wiki": "Optina Monastery",
+   "src": [
+    {
+     "t": "Wikipedia: Optina Monastery",
+     "u": "https://en.wikipedia.org/wiki/Optina_Monastery"
+    },
+    {
+     "t": "Russia Beyond: Optina Pustyn",
+     "u": "https://www.rbth.com/travel/2014/10/03/optina_pustyn_spiritual_retreat_of_tolstoy_and_dostoevsky_40345.html"
+    }
+   ]
+  },
+  {
+   "id": "debre-libanos",
+   "place": null,
+   "n": "Debre Libanos",
+   "lane": "ch",
+   "kind": "monastery",
+   "built": 1284,
+   "builtLabel": "founded by Tekle Haymanot in the 13th century; church rebuilt 1961",
+   "country": "Ethiopia",
+   "lat": 9.7119,
+   "lng": 38.8473,
+   "line": "The monastery north of Addis Ababa founded by Tekle Haymanot, who died here. Pilgrims come for its holy water; its abbot long led the monks of Ethiopia.",
+   "lives": [
+    "tekle-haymanot"
+   ],
+   "active": true,
+   "unesco": false,
+   "wiki": "Debre Libanos",
+   "src": [
+    {
+     "t": "Wikipedia: Debre Libanos",
+     "u": "https://en.wikipedia.org/wiki/Debre_Libanos"
+    }
+   ]
+  },
+  {
+   "id": "uman",
+   "place": null,
+   "n": "Tomb of Rebbe Nachman, Uman",
+   "lane": "he",
+   "kind": "shrine",
+   "built": 1810,
+   "builtLabel": "Nachman buried here 1810; pilgrimage from 1811",
+   "country": "Ukraine",
+   "lat": 48.75,
+   "lng": 30.2167,
+   "line": "The grave of Rebbe Nachman of Breslov in Uman. He asked his followers to be with him for Rosh Hashanah, and tens of thousands still come each autumn.",
+   "lives": [
+    "nachman-of-breslov"
+   ],
+   "active": true,
+   "unesco": false,
+   "wiki": "Rosh Hashanah kibbutz",
+   "src": [
+    {
+     "t": "Wikipedia: Rosh Hashanah kibbutz",
+     "u": "https://en.wikipedia.org/wiki/Rosh_Hashanah_kibbutz"
+    },
+    {
+     "t": "JNS: 35,000 Jewish pilgrims visit Uman",
+     "u": "https://www.jns.org/35000-jewish-pilgrims-visit-uman-despite-holiday-warnings/"
+    }
+   ]
+  },
+  {
+   "id": "maimonides-tomb",
+   "place": null,
+   "n": "Tomb of Maimonides, Tiberias",
+   "lane": "he",
+   "kind": "shrine",
+   "built": 1204,
+   "builtLabel": "burial by tradition 1204; rebuilt in recent decades",
+   "country": "Israel",
+   "lat": 32.79,
+   "lng": 35.54,
+   "line": "The tomb in Tiberias where, by Jewish tradition, Maimonides was laid to rest after his death in Egypt in 1204. Other sages lie in the same compound.",
+   "lives": [
+    "maimonides"
+   ],
+   "active": true,
+   "unesco": false,
+   "wiki": "Tomb of Maimonides",
+   "src": [
+    {
+     "t": "Wikipedia: Tomb of Maimonides",
+     "u": "https://en.wikipedia.org/wiki/Tomb_of_Maimonides"
+    },
+    {
+     "t": "The Jerusalem Post: the Rambam's tomb in Tiberias inaugurated",
+     "u": "https://www.jpost.com/israel-news/the-rambams-tomb-in-tiberias-was-inaugurated-with-great-splendor-575943"
+    }
+   ]
+  },
+  {
+   "id": "safed",
+   "place": null,
+   "n": "Safed",
+   "lane": "he",
+   "kind": "sacred site",
+   "built": 1500,
+   "builtLabel": "a centre of Kabbalah from the 16th century",
+   "country": "Israel",
+   "lat": 32.9658,
+   "lng": 35.4983,
+   "line": "The hill town in Galilee where Isaac Luria and other Kabbalists taught in the 16th century. Their synagogues still stand, and Luria lies in the old cemetery.",
+   "lives": [
+    "isaac-luria",
+    "nachman-of-breslov"
+   ],
+   "active": true,
+   "unesco": false,
+   "wiki": "Safed",
+   "src": [
+    {
+     "t": "Wikipedia: Safed",
+     "u": "https://en.wikipedia.org/wiki/Safed"
+    }
+   ]
+  },
+  {
+   "id": "gilani",
+   "place": null,
+   "n": "Shrine of Abdul Qadir Gilani, Baghdad",
+   "lane": "is",
+   "kind": "shrine",
+   "built": 1166,
+   "builtLabel": "Gilani buried here in 1166; rebuilt over the centuries",
+   "country": "Iraq",
+   "lat": 33.3364,
+   "lng": 44.4081,
+   "line": "The tomb of Abdul Qadir Gilani, founder of the Qadiriyya, in the Bab al-Sheikh quarter of Baghdad. Sufis from many lands come to pray at his grave.",
+   "lives": [
+    "abdul-qadir-gilani"
+   ],
+   "active": true,
+   "unesco": false,
+   "wiki": "Hadhrat al-Qadiriyya",
+   "src": [
+    {
+     "t": "Wikipedia: Hadhrat al-Qadiriyya",
+     "u": "https://en.wikipedia.org/wiki/Hadhrat_al-Qadiriyya"
+    },
+    {
+     "t": "The Diplomatic Insight: Iraq to issue 5,000 visas for Gilani's Urs",
+     "u": "https://thediplomaticinsight.com/iraq-to-issue-5000-visas-for-abdul-qadir-gilanis-urs"
+    }
+   ]
+  },
+  {
+   "id": "aurobindo-ashram",
+   "place": null,
+   "n": "Sri Aurobindo Ashram, Puducherry",
+   "lane": "hi",
+   "kind": "monastery",
+   "built": 1926,
+   "builtLabel": "founded 24 November 1926",
+   "country": "India",
+   "lat": 11.9367,
+   "lng": 79.834,
+   "line": "The community in Puducherry that grew around Sri Aurobindo and the Mother from 1926. Visitors sit in silence at the flower-covered samadhi where both are laid.",
+   "lives": [
+    "sri-aurobindo"
+   ],
+   "active": true,
+   "unesco": false,
+   "wiki": "Sri Aurobindo Ashram",
+   "src": [
+    {
+     "t": "Wikipedia: Sri Aurobindo Ashram",
+     "u": "https://en.wikipedia.org/wiki/Sri_Aurobindo_Ashram"
+    }
+   ]
+  },
+  {
+   "id": "avila",
+   "place": null,
+   "n": "Ávila",
+   "lane": "ch",
+   "kind": "sacred site",
+   "built": 1562,
+   "builtLabel": "San José, Teresa's first reformed Carmel, 1562",
+   "country": "Spain",
+   "lat": 40.65,
+   "lng": -4.6833,
+   "line": "The walled town in Castile where Teresa of Ávila was born, lived at the Incarnation convent and founded her first reformed Carmel in 1562. John of the Cross served there.",
+   "lives": [
+    "teresa-of-avila",
+    "john-of-the-cross"
+   ],
+   "active": true,
+   "unesco": true,
+   "wiki": "Ávila",
+   "src": [
+    {
+     "t": "Wikipedia: Ávila",
+     "u": "https://en.wikipedia.org/wiki/%C3%81vila"
+    },
+    {
+     "t": "Ávilared: the fifth centenary leaves over 500,000 visits to the birthplace",
+     "u": "https://avilared.com/art/17514/el-v-centenario-deja-mas-de-500000-visitas-en-la-casa-natal"
+    }
+   ]
+  },
+  {
+   "id": "santo-domingo-lima",
+   "place": null,
+   "n": "Basilica and Convent of Santo Domingo, Lima",
+   "lane": "ch",
+   "kind": "church",
+   "built": 1535,
+   "builtLabel": "founded 1535; rebuilt after earthquakes",
+   "country": "Peru",
+   "lat": -12.044,
+   "lng": -77.0319,
+   "line": "The Dominican church and convent in old Lima where the relics of Rose of Lima and Martin de Porres rest. Martin served the poor and the sick from here.",
+   "lives": [
+    "rose-of-lima",
+    "martin-de-porres"
+   ],
+   "active": true,
+   "unesco": true,
+   "wiki": "Basilica and Convent of Santo Domingo, Lima",
+   "src": [
+    {
+     "t": "Wikipedia: Basilica and Convent of Santo Domingo, Lima",
+     "u": "https://en.wikipedia.org/wiki/Basilica_and_Convent_of_Santo_Domingo,_Lima"
+    }
+   ]
+  },
+  {
+   "id": "barabar-caves",
+   "place": null,
+   "n": "Barabar Caves",
+   "lane": "ja",
+   "kind": "sacred site",
+   "built": -261,
+   "builtLabel": "Sudama Cave dedicated 261 BC; Lomas Rishi soon after",
+   "country": "India",
+   "lat": 25.005,
+   "lng": 85.063,
+   "line": "The oldest surviving rock-cut caves in India, polished like glass, given by Ashoka and his grandson Dasharatha to the Ajivikas, wandering ascetics of the Buddha's and Mahavira's time. The carved door of Lomas Rishi became the model for India's cave temples.",
+   "lives": [],
+   "active": true,
+   "wiki": "Barabar_Caves",
+   "src": [
+    {
+     "t": "Wikipedia: Barabar Caves",
+     "u": "https://en.wikipedia.org/wiki/Barabar_Caves"
+    },
+    {
+     "t": "Wikipedia: Ajivika",
+     "u": "https://en.wikipedia.org/wiki/Ajivika"
+    }
+   ]
+  },
+  {
+   "id": "vaishali",
+   "place": null,
+   "n": "Vaishali (Vesali)",
+   "lane": "ja",
+   "kind": "sacred site",
+   "built": -599,
+   "builtLabel": "Mahavira born nearby c. 599 BC; Ashoka's lion pillar 3rd century BC",
+   "country": "India",
+   "lat": 26.0137,
+   "lng": 85.109,
+   "line": "The city where Mahavira was born, at Kundagrama on its edge, and where the Buddha often stayed and gave his last teaching before his passing. A relic stupa and one of Ashoka's best-kept lion pillars stand here.",
+   "lives": [
+    "mahavira",
+    "siddhartha-gautama-the-buddha"
+   ],
+   "active": true,
+   "wiki": "Vaishali_(ancient_city)",
+   "src": [
+    {
+     "t": "Wikipedia: Vaishali (ancient city)",
+     "u": "https://en.wikipedia.org/wiki/Vaishali_(ancient_city)"
+    }
+   ]
+  },
+  {
+   "id": "rajgir-vulture-peak",
+   "place": null,
+   "n": "Rajgir and Vulture Peak",
+   "lane": "bu",
+   "kind": "mountain",
+   "built": -500,
+   "builtLabel": "the Buddha's retreat c. 500 BC; First Council at Saptaparni Cave",
+   "country": "India",
+   "lat": 25.0017,
+   "lng": 85.4464,
+   "line": "The hill where, by tradition, the Buddha gave the Heart Sutra and the Lotus Sutra, above the old capital where Mahavira spent many rainy seasons. After the Buddha's passing, his monks met in a cave nearby to recite his words.",
+   "lives": [
+    "siddhartha-gautama-the-buddha",
+    "mahavira"
+   ],
+   "active": true,
+   "wiki": "Vulture_Peak",
+   "src": [
+    {
+     "t": "Wikipedia: Vulture Peak",
+     "u": "https://en.wikipedia.org/wiki/Vulture_Peak"
+    },
+    {
+     "t": "Wikipedia: Rajgir",
+     "u": "https://en.wikipedia.org/wiki/Rajgir"
+    }
+   ]
+  },
+  {
+   "id": "sanchi",
+   "place": null,
+   "n": "Sanchi, the Great Stupa",
+   "lane": "bu",
+   "kind": "stupa",
+   "built": -250,
+   "builtLabel": "begun by Ashoka in the 3rd century BC; gateways 1st century BC",
+   "country": "India",
+   "lat": 23.4792,
+   "lng": 77.7397,
+   "unesco": true,
+   "line": "One of the oldest stone buildings in India, raised by Ashoka. Its four carved gateways tell the Buddha's life without ever showing him: a tree, a wheel, footprints stand for his presence.",
+   "lives": [
+    "siddhartha-gautama-the-buddha"
+   ],
+   "active": true,
+   "wiki": "Sanchi",
+   "src": [
+    {
+     "t": "Wikipedia: Sanchi",
+     "u": "https://en.wikipedia.org/wiki/Sanchi"
+    },
+    {
+     "t": "UNESCO: Buddhist Monuments at Sanchi",
+     "u": "https://whc.unesco.org/en/list/524"
+    }
+   ]
+  },
+  {
+   "id": "ajanta-caves",
+   "place": null,
+   "n": "Ajanta Caves",
+   "lane": "bu",
+   "kind": "monastery",
+   "built": -200,
+   "builtLabel": "first caves 2nd century BC; second phase c. 460–480",
+   "country": "India",
+   "lat": 20.5533,
+   "lng": 75.7003,
+   "unesco": true,
+   "line": "Thirty halls and monasteries cut into a river gorge, painted with the Buddha's past lives. The monks lived, studied and sat here through the monsoon; a pilgrim from China described the place in the 7th century.",
+   "lives": [
+    "siddhartha-gautama-the-buddha"
+   ],
+   "active": false,
+   "wiki": "Ajanta_Caves",
+   "src": [
+    {
+     "t": "Wikipedia: Ajanta Caves",
+     "u": "https://en.wikipedia.org/wiki/Ajanta_Caves"
+    },
+    {
+     "t": "UNESCO: Ajanta Caves",
+     "u": "https://whc.unesco.org/en/list/242"
+    }
+   ]
+  },
+  {
+   "id": "ellora-caves",
+   "place": null,
+   "n": "Ellora Caves",
+   "lane": "hi",
+   "kind": "temple",
+   "built": 600,
+   "builtLabel": "c. 600–1000; Kailasa temple 8th century",
+   "country": "India",
+   "lat": 20.0268,
+   "lng": 75.1771,
+   "unesco": true,
+   "line": "Thirty-four temples and monasteries side by side in one cliff: Buddhist, Hindu and Jain, made over four centuries. The Kailasa temple was carved downward out of a single rock.",
+   "lives": [],
+   "active": true,
+   "wiki": "Ellora_Caves",
+   "src": [
+    {
+     "t": "Wikipedia: Ellora Caves",
+     "u": "https://en.wikipedia.org/wiki/Ellora_Caves"
+    },
+    {
+     "t": "UNESCO: Ellora Caves",
+     "u": "https://whc.unesco.org/en/list/243"
+    }
+   ]
+  },
+  {
+   "id": "taxila",
+   "place": null,
+   "n": "Taxila",
+   "lane": "bu",
+   "kind": "monastery",
+   "built": -300,
+   "builtLabel": "a seat of learning by the 5th century BC; Dharmarajika stupa 3rd century BC",
+   "country": "Pakistan",
+   "lat": 33.7458,
+   "lng": 72.7875,
+   "unesco": true,
+   "line": "A city of teachers on the road between India, Persia and Greece, where monasteries, stupas and a Greek-style town stood side by side. Pilgrims from China came to its monasteries; early Christian legend brings Thomas here.",
+   "lives": [
+    "xuanzang"
+   ],
+   "active": false,
+   "wiki": "Taxila",
+   "src": [
+    {
+     "t": "Wikipedia: Taxila",
+     "u": "https://en.wikipedia.org/wiki/Taxila"
+    },
+    {
+     "t": "UNESCO: Taxila",
+     "u": "https://whc.unesco.org/en/list/139"
+    }
+   ]
+  },
+  {
+   "id": "heliopolis",
+   "place": null,
+   "n": "Heliopolis (Iunu)",
+   "lane": "eg",
+   "kind": "temple",
+   "built": -2700,
+   "builtLabel": "a centre of the sun by the Old Kingdom; obelisk of Senusret I c. 1950 BC",
+   "country": "Egypt",
+   "lat": 30.1293,
+   "lng": 31.3075,
+   "line": "The city of the sun, where the first creation stories of Egypt were told: Atum rising from the waters of Nun. Imhotep was high priest of Ra here; its priests were known for keeping history and the length of the year.",
+   "lives": [
+    "imhotep"
+   ],
+   "active": false,
+   "wiki": "Heliopolis_(ancient_Egypt)",
+   "src": [
+    {
+     "t": "Wikipedia: Heliopolis (ancient Egypt)",
+     "u": "https://en.wikipedia.org/wiki/Heliopolis_(ancient_Egypt)"
+    },
+    {
+     "t": "Wikipedia: Imhotep",
+     "u": "https://en.wikipedia.org/wiki/Imhotep"
+    }
+   ]
+  },
+  {
+   "id": "eleusis",
+   "place": null,
+   "n": "Eleusis, the Sanctuary of the Mysteries",
+   "lane": "gr",
+   "kind": "sacred site",
+   "built": -1500,
+   "builtLabel": "a sanctuary from Mycenaean times; the Mysteries until AD 392",
+   "country": "Greece",
+   "lat": 38.0413,
+   "lng": 23.5385,
+   "line": "For close to two thousand years, people came each autumn from across the Greek and Roman world to be initiated in the story of loss, search and return, of Demeter and Persephone. Initiates spoke of losing their fear of death.",
+   "lives": [
+    "marcus-aurelius"
+   ],
+   "active": false,
+   "wiki": "Eleusinian_Mysteries",
+   "src": [
+    {
+     "t": "Wikipedia: Eleusinian Mysteries",
+     "u": "https://en.wikipedia.org/wiki/Eleusinian_Mysteries"
+    },
+    {
+     "t": "Wikipedia: Eleusis",
+     "u": "https://en.wikipedia.org/wiki/Eleusis"
+    }
+   ]
+  },
+  {
+   "id": "newgrange",
+   "place": null,
+   "n": "Newgrange (Brú na Bóinne)",
+   "lane": "in",
+   "kind": "sacred site",
+   "built": -3100,
+   "builtLabel": "built c. 3100 BC",
+   "country": "Ireland",
+   "lat": 53.6947,
+   "lng": -6.4756,
+   "unesco": true,
+   "line": "A great passage tomb by the River Boyne, older than Stonehenge and the pyramids. At sunrise on the winter solstice, light enters a roof-box above the door and reaches the inner chamber.",
+   "lives": [],
+   "active": false,
+   "wiki": "Newgrange",
+   "src": [
+    {
+     "t": "Wikipedia: Newgrange",
+     "u": "https://en.wikipedia.org/wiki/Newgrange"
+    },
+    {
+     "t": "UNESCO: Brú na Bóinne",
+     "u": "https://whc.unesco.org/en/list/659"
+    }
+   ]
+  },
+  {
+   "id": "chavin-de-huantar",
+   "place": null,
+   "n": "Chavín de Huántar",
+   "lane": "in",
+   "kind": "temple",
+   "built": -1200,
+   "builtLabel": "from c. 1200 BC; most active c. 900–500 BC",
+   "country": "Peru",
+   "lat": -9.5928,
+   "lng": -77.1785,
+   "unesco": true,
+   "line": "A temple high in the Andes, with dark galleries where an oracle was consulted before the Lanzón, a carved stone deity. People came from far along the coast and mountains for its rites.",
+   "lives": [],
+   "active": false,
+   "wiki": "Chav%C3%ADn_de_Hu%C3%A1ntar",
+   "src": [
+    {
+     "t": "Wikipedia: Chav%C3%ADn de Hu%C3%A1ntar",
+     "u": "https://en.wikipedia.org/wiki/Chav%C3%ADn_de_Hu%C3%A1ntar"
+    },
+    {
+     "t": "UNESCO: Chavin (Archaeological Site)",
+     "u": "https://whc.unesco.org/en/list/330"
+    }
+   ]
+  },
+  {
+   "id": "mount-tai",
+   "place": null,
+   "n": "Mount Tai (Taishan)",
+   "lane": "cn",
+   "kind": "mountain",
+   "built": -1000,
+   "builtLabel": "honoured by the Zhou, c. 1000 BC; imperial rites from 219 BC",
+   "country": "China",
+   "lat": 36.2558,
+   "lng": 117.1075,
+   "unesco": true,
+   "line": "The eastern sacred mountain, where emperors offered thanks to Heaven at the summit and to Earth at its foot. Confucius knew its rites; climbers have left two thousand years of carved verses along its 6,600 steps.",
+   "lives": [
+    "confucius"
+   ],
+   "active": true,
+   "wiki": "Mount_Tai",
+   "src": [
+    {
+     "t": "Wikipedia: Mount Tai",
+     "u": "https://en.wikipedia.org/wiki/Mount_Tai"
+    },
+    {
+     "t": "UNESCO: Mount Taishan",
+     "u": "https://whc.unesco.org/en/list/437"
+    }
+   ]
+  },
+  {
+   "id": "qumran",
+   "place": null,
+   "n": "Qumran and the Dead Sea Scrolls",
+   "lane": "he",
+   "kind": "sacred site",
+   "built": -100,
+   "builtLabel": "a community c. 100 BC – AD 68; scrolls found 1947–1956",
+   "country": "Dead Sea",
+   "lat": 31.7408,
+   "lng": 35.4586,
+   "line": "A desert settlement by the Dead Sea where a community, most scholars think the Essenes, lived in prayer, purity and study. Nearly 900 scrolls hidden in the caves above are the oldest known copies of the Hebrew Bible.",
+   "lives": [],
+   "active": false,
+   "wiki": "Qumran",
+   "src": [
+    {
+     "t": "Wikipedia: Qumran",
+     "u": "https://en.wikipedia.org/wiki/Qumran"
+    },
+    {
+     "t": "Wikipedia: Dead Sea Scrolls",
+     "u": "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls"
+    }
+   ]
+  },
+  {
+   "id": "ephesus",
+   "place": null,
+   "n": "Ephesus and the House of the Virgin Mary",
+   "lane": "ch",
+   "kind": "church",
+   "built": 52,
+   "builtLabel": "Paul taught here c. 52–55; Basilica of St John 6th century",
+   "country": "Türkiye",
+   "lat": 37.9395,
+   "lng": 27.341,
+   "unesco": true,
+   "line": "A great city of the Aegean, home of the Temple of Artemis, where Paul taught for over two years. Tradition holds that John cared for Mary here; the small stone house on the hill above is visited by Christians and Muslims alike.",
+   "lives": [
+    "paul-of-tarsus",
+    "john-the-apostle",
+    "virgin-mary"
+   ],
+   "active": true,
+   "wiki": "Ephesus",
+   "src": [
+    {
+     "t": "Wikipedia: Ephesus",
+     "u": "https://en.wikipedia.org/wiki/Ephesus"
+    },
+    {
+     "t": "Wikipedia: House of the Virgin Mary",
+     "u": "https://en.wikipedia.org/wiki/House_of_the_Virgin_Mary"
+    },
+    {
+     "t": "UNESCO: Ephesus",
+     "u": "https://whc.unesco.org/en/list/1018"
+    }
+   ]
+  },
+  {
+   "id": "patmos",
+   "place": null,
+   "n": "Patmos, the Cave of the Apocalypse",
+   "lane": "ch",
+   "kind": "shrine",
+   "built": 95,
+   "builtLabel": "Revelation c. 95; monastery of St John 1088",
+   "country": "Greece",
+   "lat": 37.3172,
+   "lng": 26.5462,
+   "unesco": true,
+   "line": "A small cave on an Aegean island where, by tradition, John received the visions of the Book of Revelation. The monastery above it has kept prayer and its library for over nine hundred years.",
+   "lives": [
+    "john-the-apostle"
+   ],
+   "active": true,
+   "wiki": "Cave_of_the_Apocalypse",
+   "src": [
+    {
+     "t": "Wikipedia: Cave of the Apocalypse",
+     "u": "https://en.wikipedia.org/wiki/Cave_of_the_Apocalypse"
+    },
+    {
+     "t": "UNESCO: Historic Centre (Chorá) with the Monastery of Saint-John the Theologian and the Cave of the Apocalypse on the Island of Pátmos",
+     "u": "https://whc.unesco.org/en/list/942"
+    }
+   ]
+  },
+  {
+   "id": "ur-ziggurat",
+   "place": null,
+   "n": "Ur and its Ziggurat",
+   "lane": "in",
+   "kind": "temple",
+   "built": -2100,
+   "builtLabel": "ziggurat c. 21st century BC (Ur-Nammu); city sacred to Nanna far earlier",
+   "country": "Iraq",
+   "lat": 30.9626,
+   "lng": 46.1031,
+   "unesco": true,
+   "line": "The stepped temple-mountain of the moon god Nanna in the old city of Ur, by the lower Euphrates. Here Enheduanna, the first author known by name, served as high priestess and wrote her hymns; the Hebrew Bible names Ur as Abraham's first home.",
+   "lives": [
+    "enheduanna",
+    "abraham"
+   ],
+   "active": false,
+   "wiki": "Ziggurat_of_Ur",
+   "src": [
+    {
+     "t": "Wikipedia: Ziggurat of Ur",
+     "u": "https://en.wikipedia.org/wiki/Ziggurat_of_Ur"
+    },
+    {
+     "t": "Wikipedia: Ur",
+     "u": "https://en.wikipedia.org/wiki/Ur"
+    },
+    {
+     "t": "UNESCO: Ahwar of Southern Iraq",
+     "u": "https://whc.unesco.org/en/list/1481"
+    }
+   ]
+  },
+  {
+   "id": "hebron-cave-of-patriarchs",
+   "place": null,
+   "n": "Cave of the Patriarchs, Hebron",
+   "lane": "he",
+   "kind": "shrine",
+   "built": -20,
+   "builtLabel": "Herodian enclosure, late 1st century BC, over a far older burial cave",
+   "country": "Hebron",
+   "lat": 31.5247,
+   "lng": 35.1107,
+   "unesco": true,
+   "line": "A double cave under a great stone enclosure in Hebron where, by the Bible's account, Abraham bought a field to bury Sarah, and where he, Isaac, Rebecca, Jacob and Leah are remembered. Three ways that trace their faith to Abraham honour it.",
+   "lives": [
+    "abraham"
+   ],
+   "active": true,
+   "wiki": "Cave_of_the_Patriarchs",
+   "src": [
+    {
+     "t": "Wikipedia: Cave of the Patriarchs",
+     "u": "https://en.wikipedia.org/wiki/Cave_of_the_Patriarchs"
+    },
+    {
+     "t": "UNESCO: Hebron/Al-Khalil Old Town",
+     "u": "https://whc.unesco.org/en/list/1565"
+    }
+   ]
+  },
+  {
+   "id": "edfu",
+   "place": null,
+   "n": "Temple of Horus, Edfu",
+   "lane": "eg",
+   "kind": "temple",
+   "built": -237,
+   "builtLabel": "built 237–57 BC, over an older temple",
+   "country": "Egypt",
+   "lat": 24.9778,
+   "lng": 32.8733,
+   "line": "The house of the falcon god Horus on the west bank of the Nile between Luxor and Aswan, one of the best kept temples in Egypt. Its walls record how a temple was to be founded, and the yearly meeting of Horus with Hathor, who sailed upriver from Dendera.",
+   "lives": [],
+   "active": false,
+   "wiki": "Temple_of_Edfu",
+   "src": [
+    {
+     "t": "Wikipedia: Temple of Edfu",
+     "u": "https://en.wikipedia.org/wiki/Temple_of_Edfu"
+    }
+   ]
+  },
+  {
+   "id": "dendera",
+   "place": null,
+   "n": "Temple of Hathor, Dendera",
+   "lane": "eg",
+   "kind": "temple",
+   "built": -54,
+   "builtLabel": "present temple from 54 BC (Ptolemy XII), finished under Tiberius; older shrines below",
+   "country": "Egypt",
+   "lat": 26.1419,
+   "lng": 32.6703,
+   "line": "The house of Hathor, goddess of love, music and joy, north of Luxor, with colours still bright on its ceilings and a zodiac carved on a chapel roof. Each year her statue sailed south to Edfu to meet Horus.",
+   "lives": [],
+   "active": false,
+   "wiki": "Dendera",
+   "src": [
+    {
+     "t": "Wikipedia: Dendera",
+     "u": "https://en.wikipedia.org/wiki/Dendera"
+    },
+    {
+     "t": "Wikipedia: Hathor",
+     "u": "https://en.wikipedia.org/wiki/Hathor"
+    }
+   ]
+  },
+  {
+   "id": "abu-simbel",
+   "place": null,
+   "n": "Abu Simbel",
+   "lane": "eg",
+   "kind": "temple",
+   "built": -1264,
+   "builtLabel": "carved c. 1264–1244 BC under Ramesses II; moved 1964–1968",
+   "country": "Egypt",
+   "lat": 22.3372,
+   "lng": 31.6258,
+   "unesco": true,
+   "line": "Two temples cut into a Nubian cliff for Ramesses II and his queen Nefertari, beside Hathor. Twice a year the rising sun reaches the inner sanctuary; in the 1960s the whole cliff was cut apart and raised above the waters of the new dam.",
+   "lives": [],
+   "active": false,
+   "wiki": "Abu_Simbel",
+   "src": [
+    {
+     "t": "Wikipedia: Abu Simbel",
+     "u": "https://en.wikipedia.org/wiki/Abu_Simbel"
+    },
+    {
+     "t": "UNESCO: Nubian Monuments from Abu Simbel to Philae",
+     "u": "https://whc.unesco.org/en/list/88"
+    }
+   ]
+  },
+  {
+   "id": "najaf-imam-ali",
+   "place": null,
+   "n": "Shrine of Ali, Najaf",
+   "lane": "is",
+   "kind": "shrine",
+   "built": 786,
+   "builtLabel": "first building over the tomb 786; present shrine from the 17th century",
+   "country": "Iraq",
+   "lat": 31.9961,
+   "lng": 44.3146,
+   "line": "The golden-domed tomb of Ali ibn Abi Talib, cousin and son-in-law of Muhammad, in Najaf. Each year millions of pilgrims come to greet him; the city around it has been a seat of learning for a thousand years.",
+   "lives": [
+    "ali-ibn-abi-talib"
+   ],
+   "active": true,
+   "wiki": "Imam_Ali_Shrine",
+   "src": [
+    {
+     "t": "Wikipedia: Imam Ali Shrine",
+     "u": "https://en.wikipedia.org/wiki/Imam_Ali_Shrine"
+    }
+   ]
+  },
+  {
+   "id": "aksum-mary-of-zion",
+   "place": null,
+   "n": "Mary of Zion, Aksum",
+   "lane": "ch",
+   "kind": "church",
+   "built": 340,
+   "builtLabel": "first church 4th century under King Ezana; rebuilt many times, new church 1965",
+   "country": "Ethiopia",
+   "lat": 14.13,
+   "lng": 38.7206,
+   "unesco": true,
+   "line": "The mother church of Ethiopia in the old royal city of Aksum, where, as Ethiopians hold, the Ark of the Covenant is kept in a chapel seen only by its one guardian monk. Yared, the father of Ethiopian chant, served here as a priest.",
+   "lives": [
+    "yared"
+   ],
+   "active": true,
+   "wiki": "Church_of_Our_Lady_Mary_of_Zion",
+   "src": [
+    {
+     "t": "Wikipedia: Church of Our Lady Mary of Zion",
+     "u": "https://en.wikipedia.org/wiki/Church_of_Our_Lady_Mary_of_Zion"
+    },
+    {
+     "t": "UNESCO: Aksum",
+     "u": "https://whc.unesco.org/en/list/15"
+    }
+   ]
+  },
+  {
+   "id": "iona-abbey",
+   "place": null,
+   "n": "Iona Abbey",
+   "lane": "ch",
+   "kind": "monastery",
+   "built": 563,
+   "builtLabel": "founded by Columba in 563; abbey church 13th century, restored 20th",
+   "country": "Scotland",
+   "lat": 56.3349,
+   "lng": -6.3923,
+   "line": "A small island off the west of Scotland where Columba and twelve companions founded a monastery in 563. From here monks carried their teaching and learning to the Picts and to Northumbria; today a community of prayer welcomes guests from many lands.",
+   "lives": [],
+   "active": true,
+   "wiki": "Iona_Abbey",
+   "src": [
+    {
+     "t": "Wikipedia: Iona Abbey",
+     "u": "https://en.wikipedia.org/wiki/Iona_Abbey"
+    }
+   ]
+  },
+  {
+   "id": "triveni-sangam",
+   "place": null,
+   "n": "Triveni Sangam, Prayagraj",
+   "lane": "hi",
+   "kind": "sacred site",
+   "built": 644,
+   "builtLabel": "a holy confluence of great age; Xuanzang saw a great gathering here in 644",
+   "country": "India",
+   "lat": 25.4235,
+   "lng": 81.8858,
+   "line": "The meeting of the Ganges, the Yamuna and the unseen Sarasvati at Prayagraj. Bathing here is held to wash away wrongdoing; every twelve years the Kumbh Mela gathers more people in one place than anywhere on earth.",
+   "lives": [
+    "xuanzang",
+    "adi-shankara"
+   ],
+   "active": true,
+   "wiki": "Triveni_Sangam",
+   "src": [
+    {
+     "t": "Wikipedia: Triveni Sangam",
+     "u": "https://en.wikipedia.org/wiki/Triveni_Sangam"
+    },
+    {
+     "t": "Wikipedia: Kumbh Mela",
+     "u": "https://en.wikipedia.org/wiki/Kumbh_Mela"
+    }
+   ]
+  },
+  {
+   "id": "isla-del-sol",
+   "place": null,
+   "n": "Isla del Sol, Lake Titicaca",
+   "lane": "in",
+   "kind": "sacred site",
+   "built": 1450,
+   "builtLabel": "an Inca sanctuary from the 15th century; people lived here from the 3rd millennium BC",
+   "country": "Bolivia",
+   "lat": -16.0167,
+   "lng": -69.1667,
+   "line": "An island in Lake Titicaca held by the Incas to be where the sun was born and the first Incas came into the world. Pilgrims walked through gateways of purification to the sacred rock; Andean communities keep its paths today.",
+   "lives": [],
+   "active": true,
+   "wiki": "Isla_del_Sol",
+   "src": [
+    {
+     "t": "Wikipedia: Isla del Sol",
+     "u": "https://en.wikipedia.org/wiki/Isla_del_Sol"
+    }
+   ]
+  }
+ ]
+}

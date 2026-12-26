@@ -1,0 +1,1076 @@
+{
+ "places": {
+  "saqqara": [
+   29.8711,
+   31.2164
+  ],
+  "heliopolis": [
+   30.1293,
+   31.3075
+  ],
+  "deir-el-bahari": [
+   25.7375,
+   32.6075
+  ],
+  "karnak": [
+   25.7183,
+   32.6583
+  ],
+  "medinet-habu": [
+   25.7197,
+   32.6008
+  ],
+  "amarna": [
+   27.6453,
+   30.8964
+  ],
+  "akhmim": [
+   26.5667,
+   31.75
+  ],
+  "hermopolis": [
+   27.7814,
+   30.8039
+  ],
+  "alexandria": [
+   31.1975,
+   29.8925
+  ],
+  "cairo": [
+   30.0444,
+   31.2358
+  ],
+  "lycopolis": [
+   27.1833,
+   31.1667
+  ],
+  "tabennisi": [
+   26.0597,
+   32.3
+  ],
+  "wadi-natrun": [
+   30.5833,
+   30.3333
+  ],
+  "kellia": [
+   30.776,
+   30.3689
+  ],
+  "sinai": [
+   28.5394,
+   33.9754
+  ],
+  "jerusalem": [
+   31.7789,
+   35.2256
+  ],
+  "bethlehem": [
+   31.7044,
+   35.2064
+  ],
+  "nazareth": [
+   32.7019,
+   35.3033
+  ],
+  "galilee": [
+   32.8333,
+   35.5833
+  ],
+  "magdala": [
+   32.825,
+   35.5156
+  ],
+  "jordan-river": [
+   31.8372,
+   35.5503
+  ],
+  "carmel": [
+   32.7333,
+   35.05
+  ],
+  "safed": [
+   32.9658,
+   35.4983
+  ],
+  "haifa": [
+   32.8122,
+   34.9864
+  ],
+  "acre": [
+   32.9278,
+   35.0817
+  ],
+  "damascus": [
+   33.5131,
+   36.3094
+  ],
+  "mecca": [
+   21.4225,
+   39.8233
+  ],
+  "medina": [
+   24.47,
+   39.61
+  ],
+  "baghdad": [
+   33.3153,
+   44.3661
+  ],
+  "basra": [
+   30.515,
+   47.81
+  ],
+  "yazd": [
+   31.9056,
+   54.3392
+  ],
+  "bastam": [
+   36.4847,
+   55
+  ],
+  "tus": [
+   36.4792,
+   59.5097
+  ],
+  "tabriz": [
+   38.0667,
+   46.3
+  ],
+  "shiraz": [
+   29.6254,
+   52.5583
+  ],
+  "tehran": [
+   35.6889,
+   51.3897
+  ],
+  "qazvin": [
+   36.2886,
+   50.0069
+  ],
+  "konya": [
+   37.8706,
+   32.5047
+  ],
+  "ephesus": [
+   37.9411,
+   27.3419
+  ],
+  "tarsus": [
+   36.9165,
+   34.8951
+  ],
+  "tyana": [
+   37.8481,
+   34.6111
+  ],
+  "constantinople": [
+   41.0125,
+   28.98
+  ],
+  "samos": [
+   37.75,
+   26.8333
+  ],
+  "athens": [
+   37.975,
+   23.7225
+  ],
+  "delphi": [
+   38.4823,
+   22.5013
+  ],
+  "corinth": [
+   37.9053,
+   22.8802
+  ],
+  "patmos": [
+   37.325,
+   26.5417
+  ],
+  "patras": [
+   38.25,
+   21.7333
+  ],
+  "nicopolis": [
+   39.0083,
+   20.7336
+  ],
+  "mount-athos": [
+   40.1583,
+   24.3272
+  ],
+  "thessaloniki": [
+   40.6403,
+   22.9356
+  ],
+  "croton": [
+   39.0833,
+   17.1167
+  ],
+  "rome": [
+   41.8933,
+   12.4828
+  ],
+  "assisi": [
+   43.0747,
+   12.6056
+  ],
+  "la-verna": [
+   43.707,
+   11.931
+  ],
+  "siena": [
+   43.3186,
+   11.3306
+  ],
+  "monte-cassino": [
+   41.49,
+   13.8139
+  ],
+  "naples": [
+   40.8358,
+   14.2486
+  ],
+  "milan": [
+   45.4669,
+   9.19
+  ],
+  "hippo": [
+   36.8825,
+   7.75
+  ],
+  "cordoba": [
+   37.89,
+   -4.78
+  ],
+  "murcia": [
+   37.9833,
+   -1.1303
+  ],
+  "avila": [
+   40.65,
+   -4.6833
+  ],
+  "manresa": [
+   41.7294,
+   1.8272
+  ],
+  "santiago": [
+   42.8806,
+   -8.5444
+  ],
+  "lisieux": [
+   49.1396,
+   0.2364
+  ],
+  "plum-village": [
+   44.7436,
+   0.3433
+  ],
+  "norwich": [
+   52.6286,
+   1.2928
+  ],
+  "kildare": [
+   53.1577,
+   -6.9113
+  ],
+  "bingen": [
+   49.9667,
+   7.9
+  ],
+  "magdeburg": [
+   52.1317,
+   11.6392
+  ],
+  "erfurt": [
+   50.9781,
+   11.0289
+  ],
+  "cologne": [
+   50.9364,
+   6.9528
+  ],
+  "gorlitz": [
+   51.1528,
+   14.9872
+  ],
+  "stockholm": [
+   59.3294,
+   18.0686
+  ],
+  "sarov": [
+   54.9261,
+   43.325
+  ],
+  "medzhybizh": [
+   49.4333,
+   27.4167
+  ],
+  "touba": [
+   14.8631,
+   -15.8756
+  ],
+  "mbanza-kongo": [
+   -6.2678,
+   14.2481
+  ],
+  "varanasi": [
+   25.3189,
+   83.0128
+  ],
+  "kalady": [
+   10.1661,
+   76.4389
+  ],
+  "sringeri": [
+   13.4165,
+   75.252
+  ],
+  "srirangam": [
+   10.8625,
+   78.6897
+  ],
+  "sriperumbudur": [
+   12.9667,
+   79.945
+  ],
+  "srivilliputhur": [
+   9.5083,
+   77.6304
+  ],
+  "srisailam": [
+   16.0742,
+   78.8681
+  ],
+  "nabadwip": [
+   23.4037,
+   88.3659
+  ],
+  "puri": [
+   19.8047,
+   85.8183
+  ],
+  "vrindavan": [
+   27.58,
+   77.7
+  ],
+  "dwarka": [
+   22.2379,
+   68.9676
+  ],
+  "pandharpur": [
+   17.67,
+   75.33
+  ],
+  "dakshineswar": [
+   22.655,
+   88.3578
+  ],
+  "belur-math": [
+   22.6325,
+   88.3564
+  ],
+  "kolkata": [
+   22.5675,
+   88.37
+  ],
+  "pondicherry": [
+   11.9367,
+   79.834
+  ],
+  "arunachala": [
+   12.2411,
+   79.0572
+  ],
+  "amritapuri": [
+   9.0897,
+   76.4859
+  ],
+  "chennai": [
+   13.0336,
+   80.2778
+  ],
+  "ajmer": [
+   26.4561,
+   74.6282
+  ],
+  "amritsar": [
+   31.62,
+   74.8764
+  ],
+  "dharamsala": [
+   32.2386,
+   76.3236
+  ],
+  "vaishali": [
+   26.0137,
+   85.109
+  ],
+  "shikharji": [
+   23.9611,
+   86.1371
+  ],
+  "bodh-gaya": [
+   24.696,
+   84.9913
+  ],
+  "sarnath": [
+   25.378,
+   83.0251
+  ],
+  "kushinagar": [
+   26.741,
+   83.888
+  ],
+  "nankana-sahib": [
+   31.4475,
+   73.6972
+  ],
+  "kartarpur": [
+   32.0874,
+   75.0166
+  ],
+  "kasur": [
+   31.1167,
+   74.45
+  ],
+  "kailash": [
+   31.0667,
+   81.3125
+  ],
+  "samye": [
+   29.3255,
+   91.5037
+  ],
+  "lhasa": [
+   29.6578,
+   91.1169
+  ],
+  "paro-taktsang": [
+   27.4919,
+   89.3635
+  ],
+  "shaolin": [
+   34.5081,
+   112.9354
+  ],
+  "nanhua": [
+   24.6492,
+   113.6314
+  ],
+  "qufu": [
+   35.5967,
+   116.9842
+  ],
+  "eiheiji": [
+   36.0531,
+   136.3556
+  ],
+  "wat-pah-pong": [
+   15.1591,
+   104.8279
+  ],
+  "san-francisco": [
+   37.774,
+   -122.4261
+  ],
+  "ojai": [
+   34.4492,
+   -119.2467
+  ],
+  "gethsemani": [
+   37.6642,
+   -85.5294
+  ],
+  "standing-rock": [
+   45.75,
+   -101.2
+  ],
+  "black-hills": [
+   43.8658,
+   -103.5324
+  ],
+  "kahnawake": [
+   45.4167,
+   -73.6833
+  ],
+  "tula": [
+   20.0642,
+   -99.3408
+  ],
+  "cholula": [
+   19.0575,
+   -98.3019
+  ],
+  "texcoco": [
+   19.5294,
+   -98.8967
+  ],
+  "tepeyac": [
+   19.484,
+   -99.117
+  ],
+  "huautla": [
+   18.1314,
+   -96.8408
+  ],
+  "lima": [
+   -12.06,
+   -77.0375
+  ],
+  "pucallpa": [
+   -8.3833,
+   -74.55
+  ],
+  "prague": [
+   50.0875,
+   14.4214
+  ],
+  "trinity-lavra": [
+   56.3104,
+   38.1312
+  ],
+  "kirillo-belozersky": [
+   59.8572,
+   38.3686
+  ],
+  "neamt": [
+   47.2696,
+   26.2014
+  ],
+  "zadonsk": [
+   52.3833,
+   38.9167
+  ],
+  "saint-petersburg": [
+   59.95,
+   30.3167
+  ],
+  "optina": [
+   54.0533,
+   35.8319
+  ],
+  "kronstadt": [
+   59.9908,
+   29.7747
+  ],
+  "marfo-mariinsky-convent": [
+   55.7376,
+   37.6235
+  ],
+  "paris": [
+   48.8567,
+   2.3522
+  ],
+  "yasnaya-polyana": [
+   54.0751,
+   37.5264
+  ],
+  "adyar": [
+   13.0102,
+   80.2703
+  ],
+  "aksum": [
+   14.1208,
+   38.7278
+  ],
+  "debre-libanos": [
+   9.7119,
+   38.8475
+  ],
+  "lake-tana": [
+   12,
+   37.25
+  ],
+  "ain-madhi": [
+   33.8,
+   2.3
+  ],
+  "fez-tijani": [
+   34.069,
+   -4.9823
+  ],
+  "sokoto": [
+   13.0622,
+   5.2339
+  ],
+  "uman": [
+   48.75,
+   30.2167
+  ],
+  "annecy": [
+   45.916,
+   6.133
+  ],
+  "nineveh": [
+   36.3594,
+   43.1528
+  ],
+  "zoucheng": [
+   35.403,
+   117.007
+  ],
+  "wild-goose-pagoda": [
+   34.2198,
+   108.9594
+  ],
+  "guoqing-temple": [
+   29.1731,
+   121.0426
+  ],
+  "linji-temple": [
+   38.1411,
+   114.5794
+  ],
+  "zhongnan": [
+   33.933,
+   108.999
+  ],
+  "white-deer-grotto": [
+   29.6717,
+   115.9892
+  ],
+  "zhenru-temple": [
+   29.0977,
+   115.5915
+  ],
+  "meizhou": [
+   25.076,
+   119.122
+  ],
+  "koyasan": [
+   34.2125,
+   135.5864
+  ],
+  "nishi-hongan-ji": [
+   34.992,
+   135.7516
+  ],
+  "kuon-ji": [
+   35.3819,
+   138.4248
+  ],
+  "kyoto": [
+   35.0116,
+   135.7681
+  ],
+  "bunhwangsa": [
+   35.8406,
+   129.2336
+  ],
+  "songgwangsa": [
+   35.0022,
+   127.2761
+  ],
+  "ganden": [
+   29.758,
+   91.475
+  ],
+  "golok": [
+   34.1167,
+   99.3167
+  ],
+  "sakon-nakhon": [
+   17.1564,
+   104.1456
+  ],
+  "yangon": [
+   16.795,
+   96.16
+  ],
+  "yen-tu": [
+   21.1617,
+   106.7171
+  ],
+  "vysha": [
+   54.0281,
+   42.1052
+  ],
+  "maoshan": [
+   31.7845,
+   119.3105
+  ],
+  "holy-family-egypt": [
+   30.0059,
+   31.2302
+  ],
+  "st-anthony": [
+   28.9243,
+   32.351
+  ],
+  "mithila": [
+   26.7288,
+   85.9263
+  ],
+  "kedarnath": [
+   30.7352,
+   79.0669
+  ],
+  "chittorgarh": [
+   24.8887,
+   74.6269
+  ],
+  "sabarmati": [
+   23.0607,
+   72.5806
+  ],
+  "pawapuri": [
+   25.0928,
+   85.5409
+  ],
+  "nalanda": [
+   25.1357,
+   85.4438
+  ],
+  "lumbini": [
+   27.4833,
+   83.276
+  ],
+  "kapilavastu": [
+   27.5786,
+   83.0546
+  ],
+  "chicago": [
+   41.8781,
+   -87.6298
+  ],
+  "onondaga": [
+   42.942,
+   -76.145
+  ],
+  "yanomami": [
+   2.5,
+   -63.5
+  ],
+  "vikramashila": [
+   25.3244,
+   87.2867
+  ],
+  "ur": [
+   30.9617,
+   46.1051
+  ],
+  "harran": [
+   36.8708,
+   39.025
+  ],
+  "hebron": [
+   31.5286,
+   35.0969
+  ],
+  "kufa": [
+   32.03,
+   44.4
+  ],
+  "najaf": [
+   32,
+   44.33
+  ],
+  "nishapur": [
+   36.2061,
+   58.7933
+  ],
+  "aleppo": [
+   36.2,
+   37.16
+  ],
+  "kudalasangama": [
+   16.2036,
+   76.06
+  ],
+  "basavakalyan": [
+   17.8728,
+   76.9497
+  ],
+  "alandi": [
+   18.677,
+   73.897
+  ],
+  "kucha": [
+   41.7156,
+   82.9322
+  ],
+  "chang-an": [
+   34.3083,
+   108.8583
+  ],
+  "chion-in": [
+   35.0064,
+   135.7839
+  ],
+  "izumozaki": [
+   37.5307,
+   138.7093
+  ],
+  "demak": [
+   -6.8947,
+   110.6373
+  ],
+  "valenciennes": [
+   50.3581,
+   3.5233
+  ],
+  "inanda": [
+   -29.6833,
+   30.9333
+  ],
+  "nkamba": [
+   -5.0261,
+   14.5925
+  ],
+  "lubumbashi": [
+   -11.6642,
+   27.4828
+  ],
+  "elea": [
+   40.1608,
+   15.155
+  ],
+  "akragas": [
+   37.3123,
+   13.5747
+  ],
+  "etna": [
+   37.755,
+   14.995
+  ],
+  "mexico-city": [
+   19.4333,
+   -99.1333
+  ],
+  "kushtia": [
+   23.9013,
+   89.1205
+  ],
+  "daitokuji": [
+   35.0442,
+   135.7461
+  ]
+ },
+ "qids": {
+  "imhotep": "Q131171",
+  "ptahhotep": "Q573606",
+  "amenhotep-son-of-hapu": "Q383259",
+  "akhenaten": "Q81794",
+  "amenemope": "Q2914986",
+  "hermes-trismegistus": "Q192358",
+  "moses": "Q9077",
+  "elijah": "Q133507",
+  "isaiah": "Q188794",
+  "hillel-the-elder": "Q319219",
+  "philo-of-alexandria": "Q189597",
+  "rabbi-akiva": "Q310821",
+  "maimonides": "Q127398",
+  "isaac-luria": "Q339509",
+  "baal-shem-tov": "Q319062",
+  "zoroaster": "Q35811",
+  "yajnavalkya": "Q1423663",
+  "gargi-vachaknavi": "Q2731767",
+  "patanjali": "Q231680",
+  "avvaiyar": "Q123965126",
+  "karaikkal-ammaiyar": "Q3536629",
+  "adi-shankara": "Q180967",
+  "andal": "Q465030",
+  "ramanuja": "Q1741798",
+  "akka-mahadevi": "Q3518406",
+  "lalla": "Q2667861",
+  "kabir": "Q312551",
+  "chaitanya": "Q870262",
+  "mirabai": "Q466330",
+  "tukaram": "Q468361",
+  "ramakrishna": "Q183126",
+  "sarada-devi": "Q3278399",
+  "swami-vivekananda": "Q47478",
+  "mahatma-gandhi": "Q1001",
+  "sri-aurobindo": "Q192207",
+  "ramana-maharshi": "Q288441",
+  "paramahansa-yogananda": "Q312549",
+  "anandamayi-ma": "Q433594",
+  "nisargadatta-maharaj": "Q175532",
+  "neem-karoli-baba": "Q708116",
+  "mata-amritanandamayi": "Q465072",
+  "parshvanatha": "Q1400271",
+  "mahavira": "Q9422",
+  "mahapajapati-gotami": "Q613944",
+  "siddhartha-gautama-the-buddha": "Q9441",
+  "nagarjuna": "Q171195",
+  "bodhidharma": "Q187172",
+  "huineng": "Q345012",
+  "padmasambhava": "Q231582",
+  "yeshe-tsogyal": "Q464086",
+  "milarepa": "Q58431",
+  "machig-labdron": "Q464089",
+  "dogen": "Q318064",
+  "hakuin-ekaku": "Q177059",
+  "shunryu-suzuki": "Q572599",
+  "ajahn-chah": "Q411930",
+  "thich-nhat-hanh": "Q310913",
+  "14th-dalai-lama": "Q17293",
+  "laozi": "Q9333",
+  "confucius": "Q4604",
+  "zhuangzi": "Q47739",
+  "sun-buer": "Q463098",
+  "wang-yangming": "Q378462",
+  "pythagoras": "Q10261",
+  "heraclitus": "Q41155",
+  "socrates": "Q913",
+  "diotima": "Q1227107",
+  "plato": "Q859",
+  "diogenes": "Q59180",
+  "apollonius-of-tyana": "Q297040",
+  "epictetus": "Q183144",
+  "marcus-aurelius": "Q1430",
+  "plotinus": "Q134189",
+  "hypatia": "Q11903",
+  "virgin-mary": "Q345",
+  "john-the-baptist": "Q40662",
+  "jesus-of-nazareth": "Q302",
+  "peter": "Q33923",
+  "andrew": "Q43399",
+  "james-son-of-zebedee": "Q43999",
+  "john-the-apostle": "Q44015",
+  "thomas": "Q43669",
+  "mary-magdalene": "Q63070",
+  "mark-the-evangelist": "Q31966",
+  "paul-of-tarsus": "Q9200",
+  "clement-of-alexandria": "Q188883",
+  "origen": "Q170472",
+  "anthony-the-great": "Q170547",
+  "amma-syncletica": "Q3394405",
+  "pachomius": "Q298698",
+  "macarius-of-egypt": "Q43920",
+  "macrina-the-younger": "Q239081",
+  "evagrius-ponticus": "Q437869",
+  "augustine-of-hippo": "Q8018",
+  "brigid-of-kildare": "Q80979",
+  "benedict-of-nursia": "Q44265",
+  "symeon-the-new-theologian": "Q381710",
+  "hildegard-of-bingen": "Q70991",
+  "francis-of-assisi": "Q676555",
+  "clare-of-assisi": "Q191107",
+  "hadewijch": "Q466290",
+  "mechthild-of-magdeburg": "Q269687",
+  "thomas-aquinas": "Q9438",
+  "meister-eckhart": "Q76548",
+  "gregory-palamas": "Q243787",
+  "julian-of-norwich": "Q236699",
+  "catherine-of-siena": "Q229190",
+  "juan-diego": "Q335539",
+  "ignatius-of-loyola": "Q44281",
+  "teresa-of-avila": "Q174880",
+  "john-of-the-cross": "Q190388",
+  "jakob-bohme": "Q77017",
+  "martin-de-porres": "Q313293",
+  "rose-of-lima": "Q244383",
+  "george-fox": "Q310439",
+  "kateri-tekakwitha": "Q609",
+  "kimpa-vita": "Q467347",
+  "emanuel-swedenborg": "Q185832",
+  "seraphim-of-sarov": "Q44717",
+  "therese-of-lisieux": "Q181715",
+  "edith-stein": "Q76749",
+  "simone-weil": "Q157309",
+  "mother-teresa": "Q30547",
+  "thomas-merton": "Q335011",
+  "muhammad": "Q9458",
+  "rabia-al-adawiyya": "Q256506",
+  "dhul-nun-al-misri": "Q981803",
+  "bayazid-bastami": "Q380241",
+  "mansur-al-hallaj": "Q172862",
+  "al-ghazali": "Q9546",
+  "moinuddin-chishti": "Q741545",
+  "ibn-arabi": "Q46420",
+  "shams-tabrizi": "Q796587",
+  "rumi": "Q43347",
+  "hafez": "Q6240",
+  "bulleh-shah": "Q3351571",
+  "amadou-bamba": "Q452264",
+  "topiltzin-quetzalcoatl": "Q557769",
+  "deganawida": "Q258011",
+  "nezahualcoyotl": "Q379964",
+  "handsome-lake": "Q320426",
+  "sitting-bull": "Q43527",
+  "wovoka": "Q558420",
+  "black-elk": "Q436655",
+  "maria-sabina": "Q442467",
+  "pablo-amaringo": "Q2511028",
+  "davi-kopenawa": "Q1173446",
+  "guru-nanak": "Q83322",
+  "guru-arjan": "Q369920",
+  "bahaullah": "Q101054",
+  "tahirih": "Q255221",
+  "bab": "Q104273",
+  "ralph-waldo-emerson": "Q48226",
+  "jiddu-krishnamurti": "Q179266",
+  "sergius-of-radonezh": "Q312899",
+  "nil-sorsky": "Q982860",
+  "paisius-velichkovsky": "Q2328226",
+  "tikhon-of-zadonsk": "Q1358788",
+  "xenia-of-saint-petersburg": "Q260590",
+  "theophan-the-recluse": "Q980914",
+  "ambrose-of-optina": "Q2260415",
+  "john-of-kronstadt": "Q561659",
+  "elizabeth-feodorovna": "Q58063",
+  "silouan-the-athonite": "Q254998",
+  "maria-skobtsova": "Q283654",
+  "leo-tolstoy": "Q7243",
+  "helena-blavatsky": "Q189454",
+  "yared": "Q2894973",
+  "tekle-haymanot": "Q2915175",
+  "walatta-petros": "Q23619874",
+  "moses-the-black": "Q200977",
+  "ahmad-al-tijani": "Q365797",
+  "nana-asmau": "Q1964420",
+  "nachman-of-breslov": "Q467182",
+  "francis-de-sales": "Q231256",
+  "isaac-of-nineveh": "Q462966",
+  "abdul-qadir-gilani": "Q307365",
+  "mencius": "Q188903",
+  "xuanzang": "Q42063",
+  "zhiyi": "Q197778",
+  "linji-yixuan": "Q326950",
+  "wang-chongyang": "Q701186",
+  "zhu-xi": "Q9397",
+  "xuyun": "Q855508",
+  "wei-huacun": "Q1271843",
+  "mazu": "Q418226",
+  "kukai": "Q222227",
+  "shinran": "Q512934",
+  "nichiren": "Q311478",
+  "mugai-nyodai": "Q4305714",
+  "wonhyo": "Q485114",
+  "jinul": "Q704894",
+  "atisha": "Q320150",
+  "tsongkhapa": "Q323439",
+  "sera-khandro": "Q16924400",
+  "ajahn-mun": "Q411953",
+  "mahasi-sayadaw": "Q1395380",
+  "tran-nhan-tong": "Q72083",
+  "dipa-ma": "Q5279681",
+  "eduard-tomas": "Q11874190",
+  "mila-tomasova": "Q12039222",
+  "mae-chee-kaew": "Q617884",
+  "enheduanna": "Q232505",
+  "abraham": "Q9181",
+  "ali-ibn-abi-talib": "Q39619",
+  "fatima-al-zahra": "Q180123",
+  "attar-of-nishapur": "Q194091",
+  "suhrawardi": "Q282883",
+  "basava": "Q771686",
+  "jnaneshwar": "Q1033695",
+  "lalon-fakir": "Q3347988",
+  "kumarajiva": "Q335293",
+  "honen": "Q507980",
+  "ikkyu": "Q467613",
+  "ryokan": "Q5338269",
+  "sunan-kalijaga": "Q4201251",
+  "marguerite-porete": "Q255132",
+  "isaiah-shembe": "Q1673692",
+  "simon-kimbangu": "Q742357",
+  "parmenides": "Q125551",
+  "empedocles": "Q83375",
+  "sor-juana-ines-de-la-cruz": "Q183074"
+ }
+}

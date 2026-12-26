@@ -1,0 +1,274 @@
+{
+ "_note": "Four first principles added 2026-12-25 (presence, surrender, self-knowledge, freedom). Tagged conservatively: a life carries one only where its own teaching, as summarised on its page, says it plainly. Stories are hedged; see src.",
+ "ideas": [
+  {
+   "k": "presence",
+   "n": "Presence, here and now",
+   "line": "Everything rests in the present moment: the sacred is met here and now, in full attention to what is.",
+   "story": "Many teachers point to the same place: this moment. The Buddha's verses on 'one fortunate night' ask us not to chase the past or build on the future, but to see clearly what is present; the Stoics trained attention (prosoche) on the act in hand; in Matthew's Gospel Jesus says not to worry about tomorrow; Zen makes sitting, cooking and cleaning one practice; and Christian, Jewish and Hindu teachers describe the divine found in ordinary work, from Brother Lawrence among his pots to the Baal Shem Tov's 'serve in joy'. The words differ (mindfulness, attention, the eternal now), but the instruction is close: be fully here.",
+   "earliest": "Among the earliest clear statements are the Buddha's discourses on mindfulness (the Satipatthana Sutta) and the Bhaddekaratta verses of the Pali canon, taught orally in the 5th century BC (est.) and written down later. Older Egyptian hymns praise the light of each new day, but as worship rather than as a practice of attention.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Satipatthana_Sutta",
+    "https://www.accesstoinsight.org/tipitaka/mn/mn.131.than.html",
+    "https://en.wikipedia.org/wiki/Prosoche",
+    "https://www.gutenberg.org/ebooks/5657"
+   ]
+  },
+  {
+   "k": "surrender",
+   "n": "Trust and surrender",
+   "line": "Let go of control and entrust yourself to what is greater than you.",
+   "story": "To trust and let go appears across traditions as a step, not a defeat. The word islam itself means submission to God; the Bhagavad Gita closes with Krishna's call to take refuge in him alone; in the Gospels Jesus prays 'not my will but yours'; Ramanuja's followers made surrender (prapatti) a path of its own; Shinran taught entrusting oneself to Amida's vow rather than to one's own power; and the Tao Te Ching praises water, which wins by yielding. Earlier still, Egyptian prayers of the New Kingdom ask the god to act for the poor and the one in trouble, and trust him to answer.",
+   "earliest": "Scholars point to the 'personal piety' of New Kingdom Egypt (roughly 1300–1100 BC), where ordinary people's prayers on stelae trust the god to hear them, and to the Psalms of trust in the Hebrew Bible, whose dates are debated. The Bhagavad Gita, usually dated between the 2nd century BC and the 2nd century AD, gives one of the clearest teachings of surrender.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Prapatti",
+    "https://www.merriam-webster.com/dictionary/Islam",
+    "https://en.wikipedia.org/wiki/Agony_in_the_Garden",
+    "https://en.wikipedia.org/wiki/Ancient_Egyptian_religion"
+   ]
+  },
+  {
+   "k": "self",
+   "n": "Know yourself",
+   "line": "Wisdom begins with looking honestly at yourself.",
+   "story": "'Know yourself' was carved at the temple of Apollo at Delphi, and Socrates made it a life: the unexamined life is not worth living. In India the Upanishads ask who the knower is, and Ramana Maharshi turned that into a single question, 'Who am I?'. Christian teachers wrote of the 'cell of self-knowledge' (Catherine of Siena) and the daily examination of conscience (Ignatius); Dogen wrote that to study the way is to study the self; and a saying loved by Sufis holds that whoever knows themselves knows their Lord. Some find a true Self, others find no fixed self at all, but nearly all begin by looking honestly within.",
+   "earliest": "The Delphic maxim 'Know thyself' is quoted by Greek writers from the 5th century BC and is probably older. The earliest Upanishads, the Brihadaranyaka and the Chandogya, usually dated to around the 7th–6th centuries BC (est.), already make knowing the Self the centre of the search.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Know_thyself",
+    "https://iep.utm.edu/upanisad/",
+    "https://en.wikipedia.org/wiki/Examination_of_conscience"
+   ]
+  },
+  {
+   "k": "freedom",
+   "n": "Freedom of the soul",
+   "line": "The aim of life is to be set free: from fear, craving, bondage or the round of rebirth.",
+   "story": "Many traditions name the goal of life as being set free. In India it is moksha, release from the round of rebirth; for Jains and Buddhists it is kevala and nirvana, the blowing out of craving; Patanjali's yoga ends in kaivalya, the seer standing alone. The Hebrew Bible tells freedom first as a people's escape from slavery, a story later read as the soul's journey too; Paul writes that 'for freedom Christ has set us free'; Stoics and Cynics made inner freedom the mark of the wise; and Zhuangzi writes of wandering 'free and easy'. What one is freed from differs, but the hope of release is widely shared.",
+   "earliest": "The verb 'to be set free' (from the root muc) appears in the Vedas and the early Upanishads, and the Katha Upanishad gives one of the earliest accounts of release from death and rebirth; the word moksha itself becomes central in the middle and later Upanishads. The Exodus story of freedom from slavery is usually dated, in its written form, to the 1st millennium BC.",
+   "src": [
+    "https://en.wikipedia.org/wiki/Moksha",
+    "https://en.wikipedia.org/wiki/Nirvana",
+    "https://iep.utm.edu/upanisad/",
+    "https://en.wikipedia.org/wiki/Kaivalya"
+   ]
+  }
+ ],
+ "tags": {
+  "akhenaten": [
+   "presence"
+  ],
+  "siddhartha-gautama-the-buddha": [
+   "presence",
+   "freedom"
+  ],
+  "dogen": [
+   "presence",
+   "self"
+  ],
+  "shunryu-suzuki": [
+   "presence"
+  ],
+  "thich-nhat-hanh": [
+   "presence"
+  ],
+  "ajahn-chah": [
+   "presence"
+  ],
+  "mahasi-sayadaw": [
+   "presence"
+  ],
+  "dipa-ma": [
+   "presence"
+  ],
+  "jiddu-krishnamurti": [
+   "presence",
+   "self",
+   "freedom"
+  ],
+  "meister-eckhart": [
+   "presence",
+   "surrender"
+  ],
+  "teresa-of-avila": [
+   "presence"
+  ],
+  "ignatius-of-loyola": [
+   "presence",
+   "self"
+  ],
+  "marcus-aurelius": [
+   "presence"
+  ],
+  "jesus-of-nazareth": [
+   "presence",
+   "surrender"
+  ],
+  "anandamayi-ma": [
+   "presence",
+   "surrender"
+  ],
+  "simone-weil": [
+   "presence"
+  ],
+  "baal-shem-tov": [
+   "presence"
+  ],
+  "theophan-the-recluse": [
+   "presence"
+  ],
+  "epictetus": [
+   "presence",
+   "surrender",
+   "freedom"
+  ],
+  "nisargadatta-maharaj": [
+   "presence",
+   "self"
+  ],
+  "linji-yixuan": [
+   "presence"
+  ],
+  "mother-teresa": [
+   "presence"
+  ],
+  "virgin-mary": [
+   "surrender"
+  ],
+  "muhammad": [
+   "surrender"
+  ],
+  "ramanuja": [
+   "surrender"
+  ],
+  "shinran": [
+   "surrender"
+  ],
+  "guru-arjan": [
+   "surrender"
+  ],
+  "julian-of-norwich": [
+   "surrender"
+  ],
+  "therese-of-lisieux": [
+   "surrender"
+  ],
+  "macarius-of-egypt": [
+   "surrender"
+  ],
+  "laozi": [
+   "surrender"
+  ],
+  "amenemope": [
+   "surrender"
+  ],
+  "john-of-the-cross": [
+   "surrender"
+  ],
+  "ramana-maharshi": [
+   "surrender",
+   "self"
+  ],
+  "socrates": [
+   "self"
+  ],
+  "hermes-trismegistus": [
+   "self"
+  ],
+  "yajnavalkya": [
+   "self",
+   "freedom"
+  ],
+  "adi-shankara": [
+   "self",
+   "freedom"
+  ],
+  "catherine-of-siena": [
+   "self"
+  ],
+  "augustine-of-hippo": [
+   "self"
+  ],
+  "pythagoras": [
+   "self"
+  ],
+  "sarada-devi": [
+   "self"
+  ],
+  "plotinus": [
+   "self"
+  ],
+  "evagrius-ponticus": [
+   "self"
+  ],
+  "shams-tabrizi": [
+   "self"
+  ],
+  "thomas-merton": [
+   "self"
+  ],
+  "bodhidharma": [
+   "self"
+  ],
+  "jinul": [
+   "self"
+  ],
+  "ralph-waldo-emerson": [
+   "self"
+  ],
+  "moses": [
+   "freedom"
+  ],
+  "parshvanatha": [
+   "freedom"
+  ],
+  "mahavira": [
+   "freedom"
+  ],
+  "mahapajapati-gotami": [
+   "freedom"
+  ],
+  "patanjali": [
+   "freedom"
+  ],
+  "machig-labdron": [
+   "freedom"
+  ],
+  "nagarjuna": [
+   "freedom"
+  ],
+  "diogenes": [
+   "freedom"
+  ],
+  "zhuangzi": [
+   "freedom"
+  ],
+  "akka-mahadevi": [
+   "freedom"
+  ],
+  "paul-of-tarsus": [
+   "freedom"
+  ],
+  "abraham": [
+   "surrender"
+  ],
+  "attar-of-nishapur": [
+   "self"
+  ],
+  "honen": [
+   "surrender"
+  ],
+  "ikkyu": [
+   "presence"
+  ],
+  "ryokan": [
+   "presence"
+  ],
+  "marguerite-porete": [
+   "surrender",
+   "freedom"
+  ],
+  "sor-juana-ines-de-la-cruz": [
+   "self"
+  ]
+ }
+}

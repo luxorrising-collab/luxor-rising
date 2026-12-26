@@ -1,0 +1,20 @@
+/* The vote page, written out: how lamps, postcards and nominations are counted. */
+.sec { padding-block: clamp(2.5rem, 5vw, 4rem) 0; }
+.head { max-width: 720px; display: grid; gap: 0.6rem; margin-bottom: 1.8rem; }
+.head h2 { margin: 0; font: 500 clamp(1.8rem, 3.4vw, 2.5rem)/1.08 var(--font-display); color: var(--color-espresso); text-wrap: balance; }
+.head h2 em { color: var(--color-gold-deep, #8a6a35); }
+.head p { margin: 0; color: var(--color-muted); line-height: 1.6; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 18px; }
+.card { display: grid; gap: 10px; align-content: start; padding: 22px 24px; border-radius: 20px; background: #fffaf0; border: 1px solid rgba(160, 126, 69, 0.24); }
+.card h3 { margin: 0; display: flex; align-items: center; gap: 10px; font: 600 1.25rem/1.2 var(--font-display); color: var(--color-espresso); }
+.card h3 i { flex: none; width: 10px; height: 10px; border-radius: 50%; background: radial-gradient(circle, #fff8e6 0 30%, #e5c98a 60%, rgba(229, 201, 138, 0) 100%); box-shadow: 0 0 10px rgba(229, 201, 138, 0.8); }
+.card ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; }
+.card li { position: relative; padding-left: 16px; font-size: 0.93rem; line-height: 1.55; color: #3a2a1a; }
+.card li::before { content: ""; position: absolute; left: 0; top: 0.62em; width: 6px; height: 6px; border-radius: 50%; background: #c9a063; }
+.card b { font-weight: 600; color: var(--color-espresso); }
+.steps { margin: 0; padding: 0; list-style: none; counter-reset: st; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr)); gap: 14px; }
+.steps li { counter-increment: st; position: relative; padding: 18px 18px 18px 56px; border-radius: 18px; background: #1a120b; color: rgba(250, 243, 228, 0.82); font-size: 0.92rem; line-height: 1.5; }
+.steps li::before { content: counter(st); position: absolute; left: 16px; top: 16px; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: linear-gradient(180deg, #f1d89f, #c9a063); color: #2a1c10; font: 600 0.85rem/1 var(--font-body); box-shadow: 0 0 14px rgba(229, 201, 138, 0.45); }
+.steps b { display: block; margin-bottom: 4px; font: 600 1.05rem/1.2 var(--font-display); color: #fff3d0; }
+.never { margin-top: 18px; padding: 16px 20px; border-radius: 16px; border: 1px dashed rgba(160, 126, 69, 0.45); color: #3a2a1a; font-size: 0.95rem; line-height: 1.6; }
+.never b { color: var(--color-espresso); }

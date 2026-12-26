@@ -1,0 +1,686 @@
+[
+ {
+  "from": "school:old-kingdom-solar-religion",
+  "to": "school:amarna-atenism",
+  "year": -1353,
+  "kind": "shaped",
+  "how": "Akhenaten's worship of the sun disc grew out of the old sun cult of Ra at Heliopolis.",
+  "src": {
+   "t": "Atenism (Wikipedia)",
+   "u": "https://en.wikipedia.org/wiki/Atenism"
+  },
+  "confidence": "high"
+ },
+ {
+  "from": "lane:eg",
+  "to": "school:hermeticism",
+  "year": 100,
+  "kind": "shaped",
+  "how": "The Hermetic writings join Egyptian temple lore of Thoth with Greek philosophy, in Roman Alexandria.",
+  "src": {
+   "t": "Hermeticism (Wikipedia)",
+   "u": "https://en.wikipedia.org/wiki/Hermeticism"
+  },
+  "confidence": "high"
+ },
+ {
+  "from": "school:pythagoreans",
+  "to": "school:platonism",
+  "year": -387,
+  "kind": "shaped",
+  "how": "Plato drew on the Pythagoreans for the immortal soul and a cosmos ordered by number.",
+  "src": {
+   "t": "Pythagoreanism (Stanford Encyclopedia of Philosophy)",
+   "u": "https://plato.stanford.edu/entries/pythagoreanism/"
+  },
+  "confidence": "high"
+ },
+ {
+  "from": "school:platonism",
+  "to": "school:stoicism",
+  "year": -300,
+  "kind": "shaped",
+  "how": "Zeno of Citium studied at Plato's Academy, and with the Cynics, before founding the Stoa.",
+  "src": {
+   "t": "Stoicism (Stanford Encyclopedia of Philosophy)",
+   "u": "https://plato.stanford.edu/entries/stoicism/"
+  },
+  "confidence": "medium"
+ },
+ {
+  "from": "school:platonism",
+  "to": "school:neoplatonism",
+  "year": 244,
+  "kind": "branched",
+  "how": "Plotinus read himself as an interpreter of Plato; his school is the late form of Platonism.",
+  "src": {
+   "t": "Neoplatonism (Stanford Encyclopedia of Philosophy)",
+   "u": "https://plato.stanford.edu/entries/neoplatonism/"
+  },
+  "confidence": "high"
+ },
+ {
+  "from": "school:stoicism",
+  "to": "lane:ch",
+  "year": 100,
+  "kind": "shaped",
+  "how": "Early Christian writers took up Stoic ethics: the inner law, self-mastery, the logos.",
+  "src": {
+   "t": "Stoicism (Wikipedia)",
+   "u": "https://en.wikipedia.org/wiki/Stoicism"
+  },
+  "confidence": "medium"
+ },
+ {
+  "from": "school:neoplatonism",
+  "to": "school:sufism",
+  "year": 900,
+  "kind": "shaped",
+  "how": "An Arabic paraphrase of Plotinus, the 'Theology of Aristotle', fed Islamic philosophy and later Sufi metaphysics.",
+  "src": {
+   "t": "Theology of Aristotle (Wikipedia)",
+   "u": "https://en.wikipedia.org/wiki/Theology_of_Aristotle"
+  },
+  "confidence": "medium"
+ },
+ {
+  "from": "school:neoplatonism",
+  "to": "school:kabbalah",
+  "year": 1180,
+  "kind": "debated",
+  "how": "Scholars see Neoplatonic emanation behind the early Kabbalists' ten sefirot; how much is debated.",
+  "src": {
+   "t": "Kabbalah (Wikipedia)",
+   "u": "https://en.wikipedia.org/wiki/Kabbalah"
+  },
+  "confidence": "medium"
+ },
+ {
+  "from": "school:neoplatonism",
+  "to": "school:rhineland-mystics",
+  "year": 1250,
+  "kind": "shaped",
+  "how": "Meister Eckhart drew on Neoplatonism through Pseudo-Dionysius, Proclus and Augustine.",
+  "src": {
+   "t": "Meister Eckhart (Stanford Encyclopedia of Philosophy)",
+   "u": "https://plato.stanford.edu/entries/meister-eckhart/"
+  },
+  "confidence": "high"
+ },
+ {
+  "from": "school:desert-monasticism",
+  "to": "school:benedictines",
+  "year": 529,
+  "kind": "shaped",
+  "how": "Benedict's Rule draws on John Cassian, who carried the desert fathers' teaching to the West.",
+  "src": {
+   "t": "Rule of Saint Benedict (Wikipedia)",
+   "u": "https://en.wikipedia.org/wiki/Rule_of_Saint_Benedict"
+  },
+  "confidence": "high"
+ },
+ {
+  "from": "school:desert-monasticism",
+  "to": "school:hesychasm",
+  "year": 1300,
+  "kind": "shaped",
+  "how": "Hesychasm continues the desert practice of inner stillness and the Jesus Prayer.",
+  "src": {
+   "t": "Hesychasm (Wikipedia)",
+   "u": "https://en.wikipedia.org/wiki/Hesychasm"
+  },
+  "confidence": "high"
+ },
+ {
+  "from": "school:desert-monasticism",
+  "to": "school:carmelites",
+  "year": 1206,
+  "kind": "shaped",
+  "how": "The first Carmelites were hermits on Mount Carmel, living the desert ideal in the spirit of Elijah.",
+  "src": {
+   "t": "Carmelites (Wikipedia)",
+   "u": "https://en.wikipedia.org/wiki/Carmelites"
+  },
+  "confidence": "medium"
+ },
+ {
+  "from": "school:desert-monasticism",
+  "to": "school:sufism",
+  "year": 700,
+  "kind": "debated",
+  "how": "Early Sufi asceticism resembles the Christian desert monks'; whether one shaped the other is debated.",
+  "src": {
+   "t": "Sufism (Wikipedia)",
+   "u": "https://en.wikipedia.org/wiki/Sufism"
+  },
+  "confidence": "medium"
+ },
+ {
+  "from": "school:franciscans",
+  "to": "school:jesuits",
+  "year": 1540,
+  "kind": "shaped",
+  "how": "Recovering from his wound, Ignatius read the lives of Francis and Dominic and resolved to follow them.",
+  "src": {
+   "t": "Ignatius of Loyola (Wikipedia)",
+   "u": "https://en.wikipedia.org/wiki/Ignatius_of_Loyola"
+  },
+  "confidence": "medium"
+ },
+ {
+  "from": "school:jesuits",
+  "to": "school:confucianism",
+  "year": 1583,
+  "kind": "met",
+  "how": "Matteo Ricci studied the Confucian classics, wrote in Chinese and opened a long dialogue.",
+  "src": {
+   "t": "Matteo Ricci (Wikipedia)",
+   "u": "https://en.wikipedia.org/wiki/Matteo_Ricci"
+  },
+  "confidence": "high"
+ },
+ {
+  "from": "lane:he",
+  "to": "school:rabbinic-judaism",
+  "year": 70,
+  "kind": "branched",
+  "how": "After the Temple fell in AD 70, the sages' study of Torah became the centre of Jewish life.",
+  "src": {
+   "t": "Rabbinic Judaism (Wikipedia)",
+   "u": "https://en.wikipedia.org/wiki/Rabbinic_Judaism"
+  },
+  "confidence": "high"
+ },
+ {
+  "from": "school:rabbinic-judaism",
+  "to": "school:kabbalah",
+  "year": 1180,
+  "kind": "branched",
+  "how": "Kabbalah grew within rabbinic Judaism, in Provence and Castile, reading the Torah's hidden meaning.",
+  "src": {
+   "t": "Kabbalah (Wikipedia)",
+   "u": "https://en.wikipedia.org/wiki/Kabbalah"
+  },
+  "confidence": "high"
+ },
+ {
+  "from": "school:kabbalah",
+  "to": "school:hasidism",
+  "year": 1740,
+  "kind": "shaped",
+  "how": "Hasidism carried Lurianic Kabbalah into the joy and prayer of everyday life.",
+  "src": {
+   "t": "Hasidism (Wikipedia)",
+   "u": "https://en.wikipedia.org/wiki/Hasidism"
+  },
+  "confidence": "high"
+ },
+ {
+  "from": "school:upanishads",
+  "to": "school:advaita-vedanta",
+  "year": 700,
+  "kind": "shaped",
+  "how": "Shankara's Advaita is a reading of the Upanishads: the self and Brahman are not two.",
+  "src": {
+   "t": "Advaita Vedanta (Wikipedia)",
+   "u": "https://en.wikipedia.org/wiki/Advaita_Vedanta"
+  },
+  "confidence": "high"
+ },
+ {
+  "from": "school:upanishads",
+  "to": "school:classical-yoga",
+  "year": 400,
+  "kind": "shaped",
+  "how": "The Yoga Sutras build on Upanishadic ideas of the self, meditation and release.",
+  "src": {
+   "t": "Yoga Sutras of Patanjali (Wikipedia)",
+   "u": "https://en.wikipedia.org/wiki/Yoga_Sutras_of_Patanjali"
+  },
+  "confidence": "medium"
+ },
+ {
+  "from": "lane:bu",
+  "to": "school:theravada",
+  "year": -250,
+  "kind": "branched",
+  "how": "Under Ashoka, the monk Mahinda brought the Buddha's teaching to Sri Lanka, home of Theravada.",
+  "src": {
+   "t": "Theravada (Wikipedia)",
+   "u": "https://en.wikipedia.org/wiki/Theravada"
+  },
+  "confidence": "high"
+ },
+ {
+  "from": "lane:bu",
+  "to": "school:mahayana",
+  "year": -100,
+  "kind": "branched",
+  "how": "Mahayana arose in India around the turn of the era, around the ideal of the bodhisattva.",
+  "src": {
+   "t": "Mahayana (Wikipedia)",
+   "u": "https://en.wikipedia.org/wiki/Mahayana"
+  },
+  "confidence": "high"
+ },
+ {
+  "from": "school:mahayana",
+  "to": "school:pure-land",
+  "year": 402,
+  "kind": "branched",
+  "how": "Pure Land devotion to Amitabha grew from Mahayana sutras, first in China.",
+  "src": {
+   "t": "Pure Land Buddhism (Wikipedia)",
+   "u": "https://en.wikipedia.org/wiki/Pure_Land_Buddhism"
+  },
+  "confidence": "high"
+ },
+ {
+  "from": "school:mahayana",
+  "to": "school:chan-zen",
+  "year": 500,
+  "kind": "branched",
+  "how": "Chan grew from Mahayana teaching in China, stressing direct seeing through meditation.",
+  "src": {
+   "t": "Chan Buddhism (Wikipedia)",
+   "u": "https://en.wikipedia.org/wiki/Chan_Buddhism"
+  },
+  "confidence": "high"
+ },
+ {
+  "from": "school:mahayana",
+  "to": "school:vajrayana",
+  "year": 600,
+  "kind": "branched",
+  "how": "Vajrayana grew from Mahayana in India and was carried to Tibet.",
+  "src": {
+   "t": "Vajrayana (Wikipedia)",
+   "u": "https://en.wikipedia.org/wiki/Vajrayana"
+  },
+  "confidence": "high"
+ },
+ {
+  "from": "school:lao-zhuang-taoism",
+  "to": "school:chan-zen",
+  "year": 500,
+  "kind": "shaped",
+  "how": "Chan's spontaneity and plain speech owe much to Zhuangzi's Taoism.",
+  "src": {
+   "t": "Chan Buddhism (Wikipedia)",
+   "u": "https://en.wikipedia.org/wiki/Chan_Buddhism"
+  },
+  "confidence": "high"
+ },
+ {
+  "from": "school:shaivism-tantra",
+  "to": "school:vajrayana",
+  "year": 600,
+  "kind": "debated",
+  "how": "Buddhist tantra shares rites and forms with Shaiva tantra; scholars debate who borrowed from whom.",
+  "src": {
+   "t": "Vajrayana (Wikipedia)",
+   "u": "https://en.wikipedia.org/wiki/Vajrayana"
+  },
+  "confidence": "medium"
+ },
+ {
+  "from": "school:chan-zen",
+  "to": "school:soto-zen",
+  "year": 1227,
+  "kind": "branched",
+  "how": "Dōgen brought the Caodong line of Chan from China to Japan.",
+  "src": {
+   "t": "Sōtō (Wikipedia)",
+   "u": "https://en.wikipedia.org/wiki/S%C5%8Dt%C5%8D"
+  },
+  "confidence": "high"
+ },
+ {
+  "from": "school:chan-zen",
+  "to": "school:plum-village",
+  "year": 1966,
+  "kind": "shaped",
+  "how": "Thich Nhat Hanh's tradition grows from Vietnamese Zen.",
+  "src": {
+   "t": "Plum Village Tradition (Wikipedia)",
+   "u": "https://en.wikipedia.org/wiki/Plum_Village_Tradition"
+  },
+  "confidence": "high"
+ },
+ {
+  "from": "school:theravada",
+  "to": "school:plum-village",
+  "year": 1966,
+  "kind": "shaped",
+  "how": "It also draws on the early mindfulness sutras kept in Theravada.",
+  "src": {
+   "t": "Plum Village Tradition (Wikipedia)",
+   "u": "https://en.wikipedia.org/wiki/Plum_Village_Tradition"
+  },
+  "confidence": "medium"
+ },
+ {
+  "from": "school:confucianism",
+  "to": "school:neo-confucianism",
+  "year": 1050,
+  "kind": "branched",
+  "how": "Song-dynasty thinkers renewed Confucius' teaching as Neo-Confucianism.",
+  "src": {
+   "t": "Neo-Confucianism (Wikipedia)",
+   "u": "https://en.wikipedia.org/wiki/Neo-Confucianism"
+  },
+  "confidence": "high"
+ },
+ {
+  "from": "school:chan-zen",
+  "to": "school:neo-confucianism",
+  "year": 1050,
+  "kind": "shaped",
+  "how": "Neo-Confucians answered Buddhist metaphysics and took up quiet sitting.",
+  "src": {
+   "t": "Neo-Confucianism (Wikipedia)",
+   "u": "https://en.wikipedia.org/wiki/Neo-Confucianism"
+  },
+  "confidence": "high"
+ },
+ {
+  "from": "school:lao-zhuang-taoism",
+  "to": "school:neo-confucianism",
+  "year": 1050,
+  "kind": "shaped",
+  "how": "They also drew on Taoist cosmology, such as the diagram of the Supreme Ultimate.",
+  "src": {
+   "t": "Neo-Confucianism (Wikipedia)",
+   "u": "https://en.wikipedia.org/wiki/Neo-Confucianism"
+  },
+  "confidence": "medium"
+ },
+ {
+  "from": "school:lao-zhuang-taoism",
+  "to": "school:quanzhen",
+  "year": 1170,
+  "kind": "branched",
+  "how": "Wang Chongyang founded Quanzhen as a Taoist monastic order.",
+  "src": {
+   "t": "Quanzhen School (Wikipedia)",
+   "u": "https://en.wikipedia.org/wiki/Quanzhen_School"
+  },
+  "confidence": "high"
+ },
+ {
+  "from": "school:chan-zen",
+  "to": "school:quanzhen",
+  "year": 1170,
+  "kind": "shaped",
+  "how": "Quanzhen joined Taoist inner alchemy with Chan meditation.",
+  "src": {
+   "t": "Quanzhen School (Wikipedia)",
+   "u": "https://en.wikipedia.org/wiki/Quanzhen_School"
+  },
+  "confidence": "high"
+ },
+ {
+  "from": "school:confucianism",
+  "to": "school:quanzhen",
+  "year": 1170,
+  "kind": "shaped",
+  "how": "It taught the unity of the three teachings, Confucian ethics among them.",
+  "src": {
+   "t": "Quanzhen School (Wikipedia)",
+   "u": "https://en.wikipedia.org/wiki/Quanzhen_School"
+  },
+  "confidence": "medium"
+ },
+ {
+  "from": "school:sufism",
+  "to": "school:chishti",
+  "year": 930,
+  "kind": "branched",
+  "how": "The Chishti order grew from Sufism in Chisht and came to India with Moinuddin Chishti.",
+  "src": {
+   "t": "Chishti Order (Wikipedia)",
+   "u": "https://en.wikipedia.org/wiki/Chishti_Order"
+  },
+  "confidence": "high"
+ },
+ {
+  "from": "school:sufism",
+  "to": "school:qadiriyya",
+  "year": 1166,
+  "kind": "branched",
+  "how": "The Qadiriyya, named after Abdul Qadir Gilani, is among the oldest Sufi orders.",
+  "src": {
+   "t": "Qadiriyya (Wikipedia)",
+   "u": "https://en.wikipedia.org/wiki/Qadiriyya"
+  },
+  "confidence": "high"
+ },
+ {
+  "from": "school:sufism",
+  "to": "school:mevlevi",
+  "year": 1273,
+  "kind": "branched",
+  "how": "Rumi's followers in Konya formed the Mevlevi order of the turning dervishes.",
+  "src": {
+   "t": "Mevlevi Order (Wikipedia)",
+   "u": "https://en.wikipedia.org/wiki/Mevlevi_Order"
+  },
+  "confidence": "high"
+ },
+ {
+  "from": "school:chishti",
+  "to": "school:sikh-gurus",
+  "year": 1504,
+  "kind": "shaped",
+  "how": "Hymns of Sheikh Farid, a Chishti Sufi, are kept in the Sikh scripture.",
+  "src": {
+   "t": "Baba Farid (Wikipedia)",
+   "u": "https://en.wikipedia.org/wiki/Baba_Farid"
+  },
+  "confidence": "high"
+ },
+ {
+  "from": "school:bhakti-movement",
+  "to": "school:vishishtadvaita",
+  "year": 1100,
+  "kind": "shaped",
+  "how": "Ramanuja built on the Tamil Alvars' hymns of devotion to Vishnu.",
+  "src": {
+   "t": "Ramanuja (Wikipedia)",
+   "u": "https://en.wikipedia.org/wiki/Ramanuja"
+  },
+  "confidence": "high"
+ },
+ {
+  "from": "school:bhakti-movement",
+  "to": "school:sant-tradition",
+  "year": 1270,
+  "kind": "branched",
+  "how": "The Sant poets of Maharashtra and the north carried bhakti into the languages of the people.",
+  "src": {
+   "t": "Bhakti movement (Wikipedia)",
+   "u": "https://en.wikipedia.org/wiki/Bhakti_movement"
+  },
+  "confidence": "high"
+ },
+ {
+  "from": "school:sufism",
+  "to": "school:sant-tradition",
+  "year": 1300,
+  "kind": "met",
+  "how": "North Indian Sants and Sufis shared the language of divine love; how much one shaped the other is debated.",
+  "src": {
+   "t": "Bhakti movement (Wikipedia)",
+   "u": "https://en.wikipedia.org/wiki/Bhakti_movement"
+  },
+  "confidence": "medium"
+ },
+ {
+  "from": "school:sant-tradition",
+  "to": "school:sikh-gurus",
+  "year": 1499,
+  "kind": "shaped",
+  "how": "The Guru Granth keeps hymns of the Sants Kabir, Namdev and Ravidas.",
+  "src": {
+   "t": "Guru Granth Sahib (Wikipedia)",
+   "u": "https://en.wikipedia.org/wiki/Guru_Granth_Sahib"
+  },
+  "confidence": "high"
+ },
+ {
+  "from": "school:sikh-gurus",
+  "to": "school:khalsa",
+  "year": 1699,
+  "kind": "branched",
+  "how": "Guru Gobind Singh founded the Khalsa in 1699.",
+  "src": {
+   "t": "Khalsa (Wikipedia)",
+   "u": "https://en.wikipedia.org/wiki/Khalsa"
+  },
+  "confidence": "high"
+ },
+ {
+  "from": "lane:ja",
+  "to": "school:digambara",
+  "year": 80,
+  "kind": "branched",
+  "how": "The Jain community divided into Digambara and Svetambara around the 1st century.",
+  "src": {
+   "t": "Digambara (Wikipedia)",
+   "u": "https://en.wikipedia.org/wiki/Digambara"
+  },
+  "confidence": "high"
+ },
+ {
+  "from": "lane:ja",
+  "to": "school:svetambara",
+  "year": 80,
+  "kind": "branched",
+  "how": "The Svetambara keep white robes and their own canon of scripture.",
+  "src": {
+   "t": "Śvetāmbara (Wikipedia)",
+   "u": "https://en.wikipedia.org/wiki/%C5%9Avet%C4%81mbara"
+  },
+  "confidence": "high"
+ },
+ {
+  "from": "lane:zo",
+  "to": "school:parsi-zoroastrianism",
+  "year": 900,
+  "kind": "branched",
+  "how": "Zoroastrians who left Iran settled in Gujarat as the Parsis.",
+  "src": {
+   "t": "Parsis (Wikipedia)",
+   "u": "https://en.wikipedia.org/wiki/Parsis"
+  },
+  "confidence": "high"
+ },
+ {
+  "from": "school:babi-movement",
+  "to": "school:bahai-faith",
+  "year": 1863,
+  "kind": "branched",
+  "how": "Bahá'u'lláh, a follower of the Báb, declared his mission in Baghdad in 1863.",
+  "src": {
+   "t": "Baháʼí Faith (Wikipedia)",
+   "u": "https://en.wikipedia.org/wiki/Bah%C3%A1%CA%BC%C3%AD_Faith"
+  },
+  "confidence": "high"
+ },
+ {
+  "from": "school:advaita-vedanta",
+  "to": "school:ramakrishna-order",
+  "year": 1897,
+  "kind": "shaped",
+  "how": "Vivekananda's order teaches Vedanta, chiefly Advaita, with service to others.",
+  "src": {
+   "t": "Ramakrishna Mission (Wikipedia)",
+   "u": "https://en.wikipedia.org/wiki/Ramakrishna_Mission"
+  },
+  "confidence": "high"
+ },
+ {
+  "from": "school:classical-yoga",
+  "to": "school:ramakrishna-order",
+  "year": 1896,
+  "kind": "shaped",
+  "how": "Vivekananda's 'Raja Yoga' (1896) brought Patanjali's Yoga Sutras to the West.",
+  "src": {
+   "t": "Raja Yoga (book) (Wikipedia)",
+   "u": "https://en.wikipedia.org/wiki/Raja_Yoga_(book)"
+  },
+  "confidence": "high"
+ },
+ {
+  "from": "school:advaita-vedanta",
+  "to": "school:modern-non-dual",
+  "year": 1929,
+  "kind": "shaped",
+  "how": "Modern non-dual teachers such as Ramana Maharshi spoke from Advaita's insight.",
+  "src": {
+   "t": "Neo-Advaita (Wikipedia)",
+   "u": "https://en.wikipedia.org/wiki/Neo-Advaita"
+  },
+  "confidence": "medium"
+ },
+ {
+  "from": "school:theosophical-society",
+  "to": "school:modern-non-dual",
+  "year": 1929,
+  "kind": "shaped",
+  "how": "Krishnamurti, raised by the Theosophists, left their Order of the Star in 1929 to teach freely.",
+  "src": {
+   "t": "Jiddu Krishnamurti (Wikipedia)",
+   "u": "https://en.wikipedia.org/wiki/Jiddu_Krishnamurti"
+  },
+  "confidence": "high"
+ },
+ {
+  "from": "lane:hi",
+  "to": "school:theosophical-society",
+  "year": 1879,
+  "kind": "shaped",
+  "how": "Blavatsky and Olcott drew on Hindu teaching and moved to Adyar, India.",
+  "src": {
+   "t": "Theosophical Society (Wikipedia)",
+   "u": "https://en.wikipedia.org/wiki/Theosophical_Society"
+  },
+  "confidence": "high"
+ },
+ {
+  "from": "lane:bu",
+  "to": "school:theosophical-society",
+  "year": 1880,
+  "kind": "shaped",
+  "how": "They also drew on Buddhism; both took refuge in Sri Lanka in 1880.",
+  "src": {
+   "t": "Henry Steel Olcott (Wikipedia)",
+   "u": "https://en.wikipedia.org/wiki/Henry_Steel_Olcott"
+  },
+  "confidence": "high"
+ },
+ {
+  "from": "school:theosophical-society",
+  "to": "school:theravada",
+  "year": 1880,
+  "kind": "met",
+  "how": "Olcott helped the Sri Lankan Buddhist revival and wrote a Buddhist Catechism.",
+  "src": {
+   "t": "Henry Steel Olcott (Wikipedia)",
+   "u": "https://en.wikipedia.org/wiki/Henry_Steel_Olcott"
+  },
+  "confidence": "high"
+ },
+ {
+  "from": "school:hermeticism",
+  "to": "school:neoplatonism",
+  "year": 300,
+  "kind": "met",
+  "how": "Late Neoplatonists such as Iamblichus read Egyptian and Hermetic lore alongside Plato.",
+  "src": {
+   "t": "Iamblichus (Wikipedia)",
+   "u": "https://en.wikipedia.org/wiki/Iamblichus"
+  },
+  "confidence": "medium"
+ }
+]

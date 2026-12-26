@@ -214,6 +214,13 @@
 .burgerBar {
   top: 21px;
 }
+/* the two outer bars sit inside the middle one, so they span its full width
+   (left/right 11px from the button would leave them 0px wide) */
+.burgerBar::before,
+.burgerBar::after {
+  left: 0;
+  right: 0;
+}
 .burgerBar::before {
   top: -7px;
 }

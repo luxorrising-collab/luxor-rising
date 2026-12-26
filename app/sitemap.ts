@@ -4,6 +4,9 @@ import { reader } from "@/lib/keystatic-reader";
 import { loadAll } from "@/lib/dev-property-load";
 import { PROPERTY_BASE, listingHref } from "@/lib/dev-property";
 import { experiencePath } from "@/lib/public-slug";
+import { SAGES } from "@/lib/knowledge/atlas";
+import { PRACTICE_INFO, SITES } from "@/lib/knowledge/now";
+import { DATA_UPDATED } from "@/lib/knowledge/dataset";
 
 // Keep in sync with metadataBase in app/(site)/layout.tsx. Update when the real
 // domain is connected.
@@ -41,6 +44,21 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     changeFrequency: "monthly",
     priority: r.priority,
   }));
+
+  // Knowledge & research and the Timeline of Now: dated by the research data, not by the request
+  const kDate = new Date(DATA_UPDATED);
+  const T = "/knowledge/timeline-of-now";
+  const knowledge: { path: string; priority: number }[] = [
+    { path: "/knowledge", priority: 0.7 },
+    { path: T, priority: 0.7 },
+    ...["lives", "traditions", "temples", "practices", "ideas", "texts", "consensus", "vote", "for-ai"].map((p) => ({ path: `${T}/${p}`, priority: 0.6 })),
+    ...SAGES.map((x) => ({ path: `${T}/${x.id}`, priority: 0.5 })),
+    ...SITES.map((x) => ({ path: `${T}/temples/${x.id}`, priority: 0.5 })),
+    ...Object.entries(PRACTICE_INFO).filter(([, p]) => p.deep).map(([id]) => ({ path: `${T}/practice/${id}`, priority: 0.4 })),
+  ];
+  for (const r of new Map(knowledge.map((x) => [x.path, x])).values()) {
+    urls.push({ url: BASE + r.path, lastModified: kDate, changeFrequency: "monthly", priority: r.priority });
+  }
 
   for (const e of experiences) {
     if (!e.entry.isActive || e.slug === "medinet-habu") continue;

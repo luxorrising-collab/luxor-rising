@@ -38,6 +38,8 @@ const nextConfig: NextConfig = {
     return [
       { source: "/dev/property", destination: "/property", permanent: true },
       { source: "/dev/property/:path*", destination: "/property/:path*", permanent: true },
+      { source: "/knowledge/timeline-of-christ", destination: "/knowledge/timeline-of-now", permanent: true },
+      { source: "/knowledge/timeline-of-christ/:path*", destination: "/knowledge/timeline-of-now/:path*", permanent: true },
       ...Object.entries(PUBLIC_SLUGS).map(([slug, pub]) => ({
         source: `/experiences/${slug}`,
         destination: `/experiences/${pub}`,

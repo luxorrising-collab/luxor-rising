@@ -1,0 +1,1751 @@
+{
+ "_note": "Sacred and wisdom texts on the Timeline of Now. Hand-researched December 2026; checked by .assets/knowledge/texts-check.ts. Reach figures are estimates (est.) of people in communities that keep the text today, not readers. Passages are quoted only from translations in the public domain (see pd.why).",
+ "texts": [
+  {
+   "id": "pyramid-texts",
+   "n": "Pyramid Texts",
+   "from": -2400,
+   "to": -2300,
+   "when": "c. 2400–2300 BC",
+   "place": "Saqqara, Egypt",
+   "lang": "Old Egyptian",
+   "lane": "eg",
+   "lanes": [
+    "eg"
+   ],
+   "by": [],
+   "byNote": "Unknown priests and scribes; carved inside the burial chambers of Unas and later kings and queens.",
+   "readers": [],
+   "schools": [
+    "old-kingdom-solar-religion"
+   ],
+   "practices": [],
+   "sites": [
+    "saqqara",
+    "heliopolis"
+   ],
+   "texts": [
+    {
+     "to": "book-of-the-dead",
+     "how": "Many of its spells were reworked in the Coffin Texts and then in the Book of Coming Forth by Day."
+    }
+   ],
+   "reach": null,
+   "reachNote": "No community keeps it as scripture today; it is read in study.",
+   "line": "Spells for the rising of the soul with the sun and the stars, carved in stone inside the pyramid of Unas around 2350 BC.",
+   "pd": {
+    "status": "link",
+    "tr": "S. A. B. Mercer",
+    "year": 1952,
+    "url": "https://en.wikipedia.org/wiki/Pyramid_Texts",
+    "why": "The full English translations (Mercer 1952, Faulkner 1969, Allen 2005) are not clearly free to copy everywhere: Mercer died in 1969, so his work stays protected in Europe until 2040. We link and summarise; we do not quote."
+   },
+   "more": [],
+   "passages": [],
+   "src": [
+    {
+     "t": "Wikipedia: Pyramid Texts",
+     "u": "https://en.wikipedia.org/wiki/Pyramid_Texts"
+    }
+   ]
+  },
+  {
+   "id": "ptahhotep",
+   "n": "The Instruction of Ptahhotep",
+   "from": -2400,
+   "to": -1800,
+   "when": "c. 2400 BC (set), copied c. 1800 BC",
+   "place": "Memphis, Egypt",
+   "lang": "Middle Egyptian",
+   "lane": "eg",
+   "lanes": [
+    "eg"
+   ],
+   "by": [
+    "ptahhotep"
+   ],
+   "byNote": "Set in the words of the vizier Ptahhotep; the oldest full copy, the Prisse Papyrus, dates from about 1800 BC.",
+   "readers": [],
+   "schools": [
+    "old-kingdom-solar-religion"
+   ],
+   "practices": [],
+   "sites": [
+    "saqqara"
+   ],
+   "texts": [
+    {
+     "to": "amenemope",
+     "how": "The same teaching form, a father's counsel on humility, speech and Maat, carried into later Egyptian instructions."
+    }
+   ],
+   "reach": null,
+   "reachNote": "Read in study and quoted widely; no community keeps it as scripture.",
+   "line": "A father's counsel to his son on humility, fair speech and listening, set in the age of the pyramids.",
+   "pd": {
+    "status": "pd",
+    "tr": "Battiscombe G. Gunn",
+    "year": 1906,
+    "url": "https://www.gutenberg.org/ebooks/30508",
+    "why": "Published in 1906; Gunn died in 1950, so it is free in Europe (70 years after death) and in the US (published before 1931)."
+   },
+   "more": [],
+   "passages": [
+    {
+     "q": "Be not proud because thou art learned; but discourse with the ignorant man, as with the sage. For no limit can be set to skill, neither is there any craftsman that possesseth full advantages.",
+     "ref": "Maxim 1",
+     "tr": "Gunn, 1906"
+    }
+   ],
+   "src": [
+    {
+     "t": "Wikipedia: The Maxims of Ptahhotep",
+     "u": "https://en.wikipedia.org/wiki/Instruction_of_Ptahhotep"
+    }
+   ]
+  },
+  {
+   "id": "book-of-the-dead",
+   "n": "The Book of Coming Forth by Day",
+   "alt": "The Egyptian Book of the Dead",
+   "from": -1550,
+   "to": -50,
+   "when": "c. 1550–50 BC",
+   "place": "Thebes (Luxor), Egypt",
+   "lang": "Middle and Late Egyptian",
+   "lane": "eg",
+   "lanes": [
+    "eg"
+   ],
+   "by": [],
+   "byNote": "Spells gathered by priests over centuries and written on papyrus for each person who was buried with it.",
+   "readers": [],
+   "schools": [
+    "old-kingdom-solar-religion"
+   ],
+   "practices": [],
+   "sites": [
+    "deir-el-bahari",
+    "medinet-habu",
+    "karnak"
+   ],
+   "texts": [],
+   "reach": null,
+   "reachNote": "Read in study; no community keeps it as scripture today.",
+   "line": "The weighing of the heart against the feather of Maat, and the forty-two declarations of a life lived without harm.",
+   "pd": {
+    "status": "pd",
+    "tr": "E. A. Wallis Budge",
+    "year": 1920,
+    "url": "https://www.gutenberg.org/ebooks/7145",
+    "why": "Published by the British Museum in 1920; Budge died in 1934, so it is free in Europe and the US (published before 1931)."
+   },
+   "more": [],
+   "passages": [
+    {
+     "q": "I have not caused pain. I have not let any man hunger. I have made no one to weep.",
+     "ref": "Chapter 125, the declarations before Maat",
+     "tr": "Budge, 1920"
+    }
+   ],
+   "src": [
+    {
+     "t": "Wikipedia: Book of the Dead",
+     "u": "https://en.wikipedia.org/wiki/Book_of_the_Dead"
+    }
+   ]
+  },
+  {
+   "id": "amenemope",
+   "n": "The Instruction of Amenemope",
+   "from": -1200,
+   "to": -1000,
+   "when": "c. 1200–1000 BC",
+   "place": "Akhmim, Egypt",
+   "lang": "Late Egyptian",
+   "lane": "eg",
+   "lanes": [
+    "eg",
+    "he"
+   ],
+   "by": [
+    "amenemope"
+   ],
+   "byNote": "Written in the name of the scribe Amenemope, son of Kanakht.",
+   "readers": [],
+   "schools": [],
+   "practices": [],
+   "sites": [],
+   "texts": [
+    {
+     "to": "tanakh",
+     "how": "Most scholars see its thirty chapters echoed in Proverbs 22:17–24:22, a clear thread from Egyptian wisdom into the Hebrew Bible."
+    }
+   ],
+   "reach": null,
+   "reachNote": "Read in study; it lives on through the Book of Proverbs.",
+   "line": "Thirty chapters on a quiet heart, honest measures and care for the poor, echoed later in the Book of Proverbs.",
+   "pd": {
+    "status": "pd",
+    "tr": "E. A. Wallis Budge",
+    "year": 1924,
+    "url": "https://archive.org/details/teachingofamenem0000eawa",
+    "why": "Published in 1924; Budge died in 1934, so it is free in Europe and the US."
+   },
+   "more": [],
+   "passages": [
+    {
+     "q": "Better are bread-cakes of flour and water with a loving heart (or, mind) Than rich meats that carry with them bickering and quarrelling.",
+     "ref": "Chapter 24",
+     "tr": "Budge, 1924"
+    },
+    {
+     "q": "Better is a dinner of herbs, where love is, than a fattened calf with hatred.",
+     "ref": "Proverbs 15:17, for comparison",
+     "tr": "World English Bible"
+    }
+   ],
+   "src": [
+    {
+     "t": "Wikipedia: Instruction of Amenemope",
+     "u": "https://en.wikipedia.org/wiki/Instruction_of_Amenemope"
+    }
+   ]
+  },
+  {
+   "id": "rigveda",
+   "n": "Rigveda",
+   "from": -1500,
+   "to": -1000,
+   "when": "c. 1500–1000 BC",
+   "place": "Punjab, north-west India",
+   "lang": "Vedic Sanskrit",
+   "lane": "hi",
+   "lanes": [
+    "hi"
+   ],
+   "by": [],
+   "byNote": "1,028 hymns kept by families of seers (rishis) and passed on by memory for many centuries before writing.",
+   "readers": [
+    "yajnavalkya",
+    "adi-shankara",
+    "sri-aurobindo",
+    "swami-vivekananda"
+   ],
+   "schools": [
+    "upanishads"
+   ],
+   "practices": [
+    "japa"
+   ],
+   "sites": [
+    "kashi-vishwanath",
+    "triveni-sangam"
+   ],
+   "texts": [
+    {
+     "to": "upanishads",
+     "how": "The Upanishads grew out of the Vedic schools and asked what the One behind the hymns is."
+    }
+   ],
+   "reach": 1200000000,
+   "reachNote": "est.; recited in rites across Hindu communities (Pew 2020: about 1.2 billion Hindus).",
+   "line": "Hymns sung by memory for three thousand years, among them the hymn of creation that asks who truly knows how it began.",
+   "pd": {
+    "status": "pd",
+    "tr": "Ralph T. H. Griffith",
+    "year": 1896,
+    "url": "https://archive.org/details/in.ernet.dli.2015.195722",
+    "why": "Published 1889–1896; Griffith died in 1906, so it is free in Europe and the US."
+   },
+   "more": [],
+   "passages": [
+    {
+     "q": "Then was not non-existent nor existent: there was no realm of air, no sky beyond it.",
+     "ref": "Rigveda 10.129.1, the hymn of creation",
+     "tr": "Griffith, 1896"
+    },
+    {
+     "q": "That One Thing, breathless, breathed by its own nature: apart from it was nothing whatsoever.",
+     "ref": "Rigveda 10.129.2",
+     "tr": "Griffith, 1896"
+    }
+   ],
+   "src": [
+    {
+     "t": "Wikipedia: Rigveda",
+     "u": "https://en.wikipedia.org/wiki/Rigveda"
+    },
+    {
+     "t": "Wikipedia: Nasadiya Sukta",
+     "u": "https://en.wikipedia.org/wiki/Nasadiya_Sukta"
+    }
+   ]
+  },
+  {
+   "id": "gathas",
+   "n": "The Gathas",
+   "from": -1500,
+   "to": -1000,
+   "when": "c. 1500–1000 BC (est.)",
+   "place": "Central Asia and eastern Iran",
+   "lang": "Old Avestan",
+   "lane": "zo",
+   "lanes": [
+    "zo"
+   ],
+   "by": [
+    "zoroaster"
+   ],
+   "byNote": "Seventeen hymns held to be the words of Zarathustra himself; the date is uncertain by centuries.",
+   "readers": [],
+   "schools": [
+    "parsi-zoroastrianism"
+   ],
+   "practices": [
+    "kusti"
+   ],
+   "sites": [
+    "yazd-atash-behram"
+   ],
+   "texts": [],
+   "reach": 120000,
+   "reachNote": "est.; Zoroastrian and Parsi communities, about 110,000–120,000 people.",
+   "line": "Seventeen hymns on the free choice between truth and the lie, in thought, in word and in deed.",
+   "pd": {
+    "status": "pd",
+    "tr": "L. H. Mills (Sacred Books of the East 31)",
+    "year": 1887,
+    "url": "https://archive.org/details/the-zend-avesta-the-yasna-visparad-afrinagan-gahs-and-miscellaneous-fragments-part-iii",
+    "why": "Published in 1887; Mills died in 1918, so it is free in Europe and the US."
+   },
+   "more": [],
+   "passages": [
+    {
+     "q": "(They are) a better thing, they two, and a worse, as to thought, as to word, and as to deed. And between these two let the wisely acting choose aright.",
+     "ref": "Yasna 30.3",
+     "tr": "Mills, 1887"
+    }
+   ],
+   "src": [
+    {
+     "t": "Wikipedia: Gathas",
+     "u": "https://en.wikipedia.org/wiki/Gathas"
+    }
+   ]
+  },
+  {
+   "id": "tanakh",
+   "n": "The Hebrew Bible",
+   "alt": "Tanakh: Torah, Prophets and Writings",
+   "from": -1000,
+   "to": -100,
+   "when": "c. 1000–100 BC (compiled)",
+   "place": "Jerusalem and Babylon",
+   "lang": "Hebrew and some Aramaic",
+   "lane": "he",
+   "lanes": [
+    "he",
+    "ch"
+   ],
+   "by": [
+    "moses",
+    "isaiah"
+   ],
+   "byNote": "Many authors and editors over about a thousand years; tradition holds the Torah as given through Moses.",
+   "readers": [
+    "elijah",
+    "hillel-the-elder",
+    "philo-of-alexandria",
+    "rabbi-akiva",
+    "maimonides",
+    "jesus-of-nazareth",
+    "paul-of-tarsus",
+    "augustine-of-hippo",
+    "baal-shem-tov"
+   ],
+   "schools": [
+    "rabbinic-judaism",
+    "kabbalah",
+    "hasidism",
+    "desert-monasticism",
+    "benedictines"
+   ],
+   "practices": [
+    "shabbat",
+    "lectio-divina",
+    "kaddish",
+    "hitbodedut"
+   ],
+   "sites": [
+    "temple-mount",
+    "hebron-cave-of-patriarchs",
+    "qumran",
+    "st-catherines-monastery"
+   ],
+   "texts": [
+    {
+     "to": "new-testament",
+     "how": "The New Testament quotes it hundreds of times and reads itself as its fulfilment."
+    },
+    {
+     "to": "quran",
+     "how": "The Qur'an retells many of its figures, from Abraham to Moses."
+    },
+    {
+     "to": "zohar",
+     "how": "The Zohar is written as a mystical commentary on the Torah."
+    }
+   ],
+   "reach": 2400000000,
+   "reachNote": "est.; kept as scripture by Jewish communities (about 15 million) and, as the Old Testament, by Christian communities (about 2.4 billion).",
+   "line": "Creation, covenant, law and the prophets' call to justice: one God who asks to be loved with all the heart.",
+   "pd": {
+    "status": "pd",
+    "tr": "Jewish Publication Society",
+    "year": 1917,
+    "url": "https://mechon-mamre.org/p/pt/pt0.htm",
+    "why": "The JPS translation of 1917 is in the US public domain (published before 1931). The World English Bible is dedicated to the public domain by its editors."
+   },
+   "more": [
+    {
+     "tr": "World English Bible",
+     "year": 2000,
+     "status": "pd",
+     "url": "https://ebible.org/web/"
+    }
+   ],
+   "passages": [
+    {
+     "q": "Hear, O Israel: the LORD our God, the LORD is one.",
+     "ref": "Deuteronomy 6:4",
+     "tr": "JPS, 1917"
+    },
+    {
+     "q": "Thou shalt not take vengeance, nor bear any grudge against the children of thy people, but thou shalt love thy neighbour as thyself: I am the LORD.",
+     "ref": "Leviticus 19:18",
+     "tr": "JPS, 1917"
+    }
+   ],
+   "src": [
+    {
+     "t": "Wikipedia: Hebrew Bible",
+     "u": "https://en.wikipedia.org/wiki/Hebrew_Bible"
+    },
+    {
+     "t": "Wikipedia: JPS 1917",
+     "u": "https://en.wikipedia.org/wiki/Jewish_Publication_Society_of_America_Version"
+    }
+   ]
+  },
+  {
+   "id": "upanishads",
+   "n": "The Upanishads",
+   "from": -800,
+   "to": -200,
+   "when": "c. 800–200 BC (principal)",
+   "place": "Ganges plain, India",
+   "lang": "Sanskrit",
+   "lane": "hi",
+   "lanes": [
+    "hi",
+    "bu",
+    "fr"
+   ],
+   "by": [
+    "yajnavalkya",
+    "gargi-vachaknavi"
+   ],
+   "byNote": "Teachings of forest sages; Yajnavalkya and Gargi speak in the Brihadaranyaka.",
+   "readers": [
+    "adi-shankara",
+    "ramanuja",
+    "swami-vivekananda",
+    "ramana-maharshi",
+    "nisargadatta-maharaj",
+    "sri-aurobindo",
+    "mahatma-gandhi"
+   ],
+   "schools": [
+    "upanishads",
+    "advaita-vedanta",
+    "vishishtadvaita",
+    "modern-non-dual",
+    "ramakrishna-order"
+   ],
+   "practices": [
+    "neti-neti",
+    "self-inquiry",
+    "japa"
+   ],
+   "sites": [
+    "sringeri",
+    "arunachala",
+    "kashi-vishwanath"
+   ],
+   "texts": [
+    {
+     "to": "bhagavad-gita",
+     "how": "The Gita is often called the milk of the Upanishads and carries their teaching of the Self into daily action."
+    }
+   ],
+   "reach": 1200000000,
+   "reachNote": "est.; Hindu communities (Pew 2020: about 1.2 billion).",
+   "line": "Forest dialogues on the Self within and the One behind all things: that thou art.",
+   "pd": {
+    "status": "pd",
+    "tr": "Swami Paramananda",
+    "year": 1919,
+    "url": "https://www.gutenberg.org/ebooks/3283",
+    "why": "Published 1919; Paramananda died in 1940, so it is free in Europe and the US. Max Müller's Sacred Books of the East volumes 1 and 15 (1879, 1884) are also free."
+   },
+   "more": [
+    {
+     "tr": "F. Max Müller (Sacred Books of the East 1 and 15)",
+     "year": 1879,
+     "status": "pd",
+     "url": "https://archive.org/details/india.history.resource.85913"
+    }
+   ],
+   "passages": [
+    {
+     "q": "All this, whatsoever exists in the universe, should be covered by the Lord. Having renounced (the unreal), enjoy (the Real). Do not covet the wealth of any man.",
+     "ref": "Isha Upanishad 1",
+     "tr": "Paramananda, 1919"
+    }
+   ],
+   "src": [
+    {
+     "t": "Wikipedia: Upanishads",
+     "u": "https://en.wikipedia.org/wiki/Upanishads"
+    },
+    {
+     "t": "Wikipedia: Isha Upanishad",
+     "u": "https://en.wikipedia.org/wiki/Isha_Upanishad"
+    }
+   ]
+  },
+  {
+   "id": "acaranga",
+   "n": "Acaranga Sutra",
+   "from": -400,
+   "to": -200,
+   "when": "c. 5th–3rd century BC (oldest layer)",
+   "place": "Magadha, India",
+   "lang": "Ardhamagadhi Prakrit",
+   "lane": "ja",
+   "lanes": [
+    "ja"
+   ],
+   "by": [
+    "mahavira"
+   ],
+   "byNote": "The oldest book of the Jain Agamas, held to keep the conduct taught by Mahavira; its first part is among the oldest Jain writing.",
+   "readers": [
+    "mahatma-gandhi"
+   ],
+   "schools": [
+    "svetambara"
+   ],
+   "practices": [
+    "samayika",
+    "pratikramana"
+   ],
+   "sites": [
+    "pawapuri",
+    "palitana"
+   ],
+   "texts": [],
+   "reach": 4500000,
+   "reachNote": "est.; Jain communities, about 4.5 million people.",
+   "line": "Every breathing, living being is not to be harmed: non-violence as the first rule of conduct.",
+   "pd": {
+    "status": "pd",
+    "tr": "Hermann Jacobi (Sacred Books of the East 22)",
+    "year": 1884,
+    "url": "https://archive.org/details/in.ernet.dli.2015.37732",
+    "why": "Published in 1884; Jacobi died in 1937, so it is free in Europe and the US."
+   },
+   "more": [],
+   "passages": [
+    {
+     "q": "All breathing, existing, living, sentient creatures should not be slain, nor treated with violence, nor abused, nor tormented, nor driven away.",
+     "ref": "Acaranga Sutra 1.4.1",
+     "tr": "Jacobi, 1884"
+    }
+   ],
+   "src": [
+    {
+     "t": "Wikipedia: Acaranga Sutra",
+     "u": "https://en.wikipedia.org/wiki/Acharanga_Sutra"
+    }
+   ]
+  },
+  {
+   "id": "plato-dialogues",
+   "n": "The Dialogues of Plato",
+   "from": -399,
+   "to": -347,
+   "when": "c. 399–347 BC",
+   "place": "Athens, Greece",
+   "lang": "Attic Greek",
+   "lane": "gr",
+   "lanes": [
+    "gr",
+    "ch",
+    "is"
+   ],
+   "by": [
+    "plato",
+    "socrates",
+    "diotima"
+   ],
+   "byNote": "Written by Plato, most of them as conversations led by Socrates; Diotima's teaching on love is given in the Symposium.",
+   "readers": [
+    "plotinus",
+    "hypatia",
+    "augustine-of-hippo",
+    "philo-of-alexandria",
+    "clement-of-alexandria",
+    "origen",
+    "al-ghazali",
+    "ralph-waldo-emerson"
+   ],
+   "schools": [
+    "platonism",
+    "neoplatonism"
+   ],
+   "practices": [
+    "contemplation-one"
+   ],
+   "sites": [
+    "delphi"
+   ],
+   "texts": [],
+   "reach": null,
+   "reachNote": "Read worldwide in study; no community keeps it as scripture.",
+   "line": "Conversations on justice, the soul and the Good, and the conviction that a life should be examined.",
+   "pd": {
+    "status": "pd",
+    "tr": "Benjamin Jowett",
+    "year": 1871,
+    "url": "https://www.gutenberg.org/ebooks/1656",
+    "why": "Published 1871; Jowett died in 1893, so it is free in Europe and the US."
+   },
+   "more": [],
+   "passages": [
+    {
+     "q": "Daily to discourse about virtue, and of those other things about which you hear me examining myself and others, is the greatest good of man, and the unexamined life is not worth living.",
+     "ref": "Apology 38a",
+     "tr": "Jowett, 1871"
+    }
+   ],
+   "src": [
+    {
+     "t": "Wikipedia: Plato",
+     "u": "https://en.wikipedia.org/wiki/Plato"
+    }
+   ]
+  },
+  {
+   "id": "dao-de-jing",
+   "n": "Dao De Jing",
+   "alt": "Tao Te Ching",
+   "from": -400,
+   "to": -300,
+   "when": "c. 4th century BC",
+   "place": "China",
+   "lang": "Classical Chinese",
+   "lane": "cn",
+   "lanes": [
+    "cn",
+    "bu"
+   ],
+   "by": [
+    "laozi"
+   ],
+   "byNote": "Attributed to Laozi; the text as we have it probably took shape over several generations.",
+   "readers": [
+    "zhuangzi",
+    "wang-chongyang",
+    "sun-buer",
+    "wei-huacun",
+    "leo-tolstoy"
+   ],
+   "schools": [
+    "lao-zhuang-taoism",
+    "quanzhen",
+    "chan-zen"
+   ],
+   "practices": [
+    "zuowang",
+    "neidan",
+    "qigong"
+   ],
+   "sites": [
+    "wudang",
+    "mount-tai"
+   ],
+   "texts": [
+    {
+     "to": "zhuangzi",
+     "how": "The Zhuangzi takes up its Way and its stillness in stories and laughter."
+    }
+   ],
+   "reach": 100000000,
+   "reachNote": "est.; people in Taoist and Chinese folk practice who keep it. Its readership outside any practice is far wider and is not counted.",
+   "line": "Eighty-one short chapters on the nameless Way, softness that overcomes the hard, and acting without forcing.",
+   "pd": {
+    "status": "pd",
+    "tr": "James Legge",
+    "year": 1891,
+    "url": "https://www.gutenberg.org/ebooks/216",
+    "why": "Published 1891; Legge died in 1897, so it is free in Europe and the US."
+   },
+   "more": [],
+   "passages": [
+    {
+     "q": "The Tao that can be trodden is not the enduring and unchanging Tao. The name that can be named is not the enduring and unchanging name.",
+     "ref": "Chapter 1",
+     "tr": "Legge, 1891"
+    }
+   ],
+   "src": [
+    {
+     "t": "Wikipedia: Tao Te Ching",
+     "u": "https://en.wikipedia.org/wiki/Tao_Te_Ching"
+    }
+   ]
+  },
+  {
+   "id": "analects",
+   "n": "The Analects",
+   "from": -475,
+   "to": -221,
+   "when": "c. 475–221 BC (compiled)",
+   "place": "Lu, China",
+   "lang": "Classical Chinese",
+   "lane": "cn",
+   "lanes": [
+    "cn"
+   ],
+   "by": [
+    "confucius"
+   ],
+   "byNote": "Sayings of Confucius gathered by his students and their students.",
+   "readers": [
+    "mencius",
+    "zhu-xi",
+    "wang-yangming"
+   ],
+   "schools": [
+    "confucianism",
+    "neo-confucianism"
+   ],
+   "practices": [],
+   "sites": [
+    "qufu"
+   ],
+   "texts": [],
+   "reach": 100000000,
+   "reachNote": "est.; very hard to count. People who keep Confucian rites; it is studied in schools across East Asia by many more.",
+   "line": "Sayings on learning, kindness, family and right conduct, gathered by the students of a teacher in Lu.",
+   "pd": {
+    "status": "pd",
+    "tr": "James Legge",
+    "year": 1861,
+    "url": "https://www.gutenberg.org/ebooks/3330",
+    "why": "Published 1861; Legge died in 1897, so it is free in Europe and the US."
+   },
+   "more": [],
+   "passages": [
+    {
+     "q": "The Master said, 'Is it not pleasant to learn with a constant perseverance and application? Is it not delightful to have friends coming from distant quarters?'",
+     "ref": "Analects 1.1",
+     "tr": "Legge, 1861"
+    }
+   ],
+   "src": [
+    {
+     "t": "Wikipedia: Analects",
+     "u": "https://en.wikipedia.org/wiki/Analects"
+    }
+   ]
+  },
+  {
+   "id": "zhuangzi",
+   "n": "Zhuangzi",
+   "from": -300,
+   "to": -200,
+   "when": "c. 3rd century BC",
+   "place": "Song, China",
+   "lang": "Classical Chinese",
+   "lane": "cn",
+   "lanes": [
+    "cn",
+    "bu"
+   ],
+   "by": [
+    "zhuangzi"
+   ],
+   "byNote": "The inner chapters are held to be by Zhuangzi; the rest by his followers.",
+   "readers": [
+    "huineng",
+    "wang-chongyang"
+   ],
+   "schools": [
+    "lao-zhuang-taoism",
+    "chan-zen"
+   ],
+   "practices": [
+    "zuowang"
+   ],
+   "sites": [],
+   "texts": [],
+   "reach": 20000000,
+   "reachNote": "est.; people in Taoist practice who keep it; read far more widely.",
+   "line": "Stories of a free and easy wandering, and a dream of being a butterfly.",
+   "pd": {
+    "status": "pd",
+    "tr": "Herbert A. Giles",
+    "year": 1889,
+    "url": "https://www.gutenberg.org/ebooks/59709",
+    "why": "Published 1889; Giles died in 1935, so it is free in Europe and the US."
+   },
+   "more": [],
+   "passages": [
+    {
+     "q": "Once upon a time, I, Chuang Tzŭ, dreamt I was a butterfly, fluttering hither and thither, to all intents and purposes a butterfly. Suddenly, I awaked, and there I lay, myself again. Now I do not know whether I was then a man dreaming I was a butterfly, or whether I am now a butterfly dreaming I am a man.",
+     "ref": "Chapter 2",
+     "tr": "Giles, 1889"
+    }
+   ],
+   "src": [
+    {
+     "t": "Wikipedia: Zhuangzi (book)",
+     "u": "https://en.wikipedia.org/wiki/Zhuangzi_(book)"
+    }
+   ]
+  },
+  {
+   "id": "pali-canon",
+   "n": "The Pali Canon and the Dhammapada",
+   "from": -450,
+   "to": 500,
+   "when": "spoken c. 5th century BC, written c. 29 BC",
+   "place": "India, written in Sri Lanka",
+   "lang": "Pali",
+   "lane": "bu",
+   "lanes": [
+    "bu"
+   ],
+   "by": [
+    "siddhartha-gautama-the-buddha",
+    "mahapajapati-gotami"
+   ],
+   "byNote": "The teachings of the Buddha kept by memory and first written down in Sri Lanka; the Therigatha keeps poems of the first nuns, among them Mahapajapati.",
+   "readers": [
+    "ajahn-mun",
+    "ajahn-chah",
+    "mahasi-sayadaw",
+    "dipa-ma",
+    "mae-chee-kaew",
+    "thich-nhat-hanh"
+   ],
+   "schools": [
+    "theravada",
+    "plum-village"
+   ],
+   "practices": [
+    "vipassana",
+    "anapanasati",
+    "metta",
+    "maranasati",
+    "mindfulness"
+   ],
+   "sites": [
+    "bodh-gaya",
+    "sarnath",
+    "kushinagar",
+    "lumbini",
+    "shwedagon",
+    "rajgir-vulture-peak",
+    "vaishali"
+   ],
+   "texts": [
+    {
+     "to": "lotus-sutra",
+     "how": "Later Mahayana sutras build on the same teaching and reframe it as the one vehicle."
+    }
+   ],
+   "reach": 150000000,
+   "reachNote": "est.; Theravada communities of South and Southeast Asia, plus wider Buddhist reading of the Dhammapada.",
+   "line": "The teaching kept by memory for four centuries: the mind is the forerunner, and mindfulness the path.",
+   "pd": {
+    "status": "pd",
+    "tr": "F. Max Müller (Dhammapada); T. W. and C. A. F. Rhys Davids (Digha Nikaya)",
+    "year": 1881,
+    "url": "https://www.gutenberg.org/ebooks/2017",
+    "why": "Müller died in 1900; T. W. Rhys Davids in 1922 and C. A. F. Rhys Davids in 1942, so both are free in Europe and in the US (published before 1931)."
+   },
+   "more": [
+    {
+     "tr": "T. W. and C. A. F. Rhys Davids, Dialogues of the Buddha II",
+     "year": 1910,
+     "status": "pd",
+     "url": "https://archive.org/details/dialoguesofbuddh02davi"
+    }
+   ],
+   "passages": [
+    {
+     "q": "All that we are is the result of what we have thought: it is founded on our thoughts, it is made up of our thoughts.",
+     "ref": "Dhammapada 1",
+     "tr": "Müller, 1881"
+    },
+    {
+     "q": "The one and only path, Bhikkhus, leading to the purification of beings, to passing far beyond grief and lamentation, is that of the Fourfold Setting up of Mindfulness.",
+     "ref": "Mahasatipatthana Sutta, Digha Nikaya 22 (shortened)",
+     "tr": "Rhys Davids, 1910"
+    }
+   ],
+   "src": [
+    {
+     "t": "Wikipedia: Pāli Canon",
+     "u": "https://en.wikipedia.org/wiki/P%C4%81li_Canon"
+    },
+    {
+     "t": "Wikipedia: Dhammapada",
+     "u": "https://en.wikipedia.org/wiki/Dhammapada"
+    },
+    {
+     "t": "Wikipedia: Satipatthana Sutta",
+     "u": "https://en.wikipedia.org/wiki/Satipatthana_Sutta"
+    }
+   ]
+  },
+  {
+   "id": "bhagavad-gita",
+   "n": "Bhagavad Gita",
+   "from": -200,
+   "to": 200,
+   "when": "c. 200 BC – AD 200",
+   "place": "India",
+   "lang": "Sanskrit",
+   "lane": "hi",
+   "lanes": [
+    "hi",
+    "fr"
+   ],
+   "by": [],
+   "byNote": "Part of the Mahabharata, attributed to the sage Vyasa: a dialogue between Krishna and the warrior Arjuna.",
+   "readers": [
+    "adi-shankara",
+    "ramanuja",
+    "jnaneshwar",
+    "chaitanya",
+    "swami-vivekananda",
+    "mahatma-gandhi",
+    "sri-aurobindo",
+    "paramahansa-yogananda",
+    "ralph-waldo-emerson",
+    "mata-amritanandamayi"
+   ],
+   "schools": [
+    "advaita-vedanta",
+    "vishishtadvaita",
+    "bhakti-movement",
+    "ramakrishna-order"
+   ],
+   "practices": [
+    "karma-yoga",
+    "bhakti",
+    "japa",
+    "kriya-yoga",
+    "integral-yoga"
+   ],
+   "sites": [
+    "vrindavan",
+    "dwarka",
+    "puri",
+    "srirangam"
+   ],
+   "texts": [],
+   "reach": 1200000000,
+   "reachNote": "est.; Hindu communities (Pew 2020: about 1.2 billion).",
+   "line": "Seven hundred verses on a battlefield: act without clinging to the fruit, and offer every act in love.",
+   "pd": {
+    "status": "pd",
+    "tr": "Sir Edwin Arnold",
+    "year": 1885,
+    "url": "https://www.gutenberg.org/ebooks/2388",
+    "why": "Published 1885; Arnold died in 1904, so it is free in Europe and the US. This is the version Gandhi first read in London."
+   },
+   "more": [],
+   "passages": [
+    {
+     "q": "Never the spirit was born; the spirit shall cease to be never; Never was time it was not; End and Beginning are dreams!",
+     "ref": "Gita 2.20",
+     "tr": "Arnold, 1885"
+    }
+   ],
+   "src": [
+    {
+     "t": "Wikipedia: Bhagavad Gita",
+     "u": "https://en.wikipedia.org/wiki/Bhagavad_Gita"
+    }
+   ]
+  },
+  {
+   "id": "lotus-sutra",
+   "n": "The Lotus Sutra",
+   "from": -100,
+   "to": 406,
+   "when": "c. 100 BC – AD 200; in Chinese 406",
+   "place": "India; translated in Chang'an, China",
+   "lang": "Sanskrit; Chinese",
+   "lane": "bu",
+   "lanes": [
+    "bu"
+   ],
+   "by": [],
+   "byNote": "Composed in India by unknown hands; Kumarajiva's Chinese translation of 406 is the one East Asia reads.",
+   "readers": [
+    "kumarajiva",
+    "zhiyi",
+    "nichiren",
+    "dogen",
+    "shinran",
+    "hakuin-ekaku",
+    "wonhyo"
+   ],
+   "schools": [
+    "mahayana",
+    "pure-land",
+    "chan-zen",
+    "soto-zen"
+   ],
+   "practices": [
+    "japa"
+   ],
+   "sites": [
+    "enryakuji"
+   ],
+   "texts": [],
+   "reach": 100000000,
+   "reachNote": "est.; East Asian Mahayana communities who chant or study it, including the Tendai and Nichiren lines.",
+   "line": "Every being can awaken: the many paths are skilful means of one vehicle.",
+   "pd": {
+    "status": "pd",
+    "tr": "H. Kern (Sanskrit, Sacred Books of the East 21); W. E. Soothill (abridged from Chinese)",
+    "year": 1884,
+    "url": "https://archive.org/details/saddharmapundar00cambuoft",
+    "why": "Kern died in 1917 (published 1884). Soothill's abridged version was published in 1930 and he died in 1935, so it is free in Europe and, since 1 January 2026, in the US."
+   },
+   "more": [
+    {
+     "tr": "W. E. Soothill, The Lotus of the Wonderful Law",
+     "year": 1930,
+     "status": "pd",
+     "url": "https://www.gutenberg.org/ebooks/79267"
+    }
+   ],
+   "passages": [
+    {
+     "q": "In the world there is no second vehicle for attaining to extinction; there is only the One Buddha-Vehicle for such attainment.",
+     "ref": "Chapter 7, the parable of the magic city",
+     "tr": "Soothill, 1930"
+    }
+   ],
+   "src": [
+    {
+     "t": "Wikipedia: Lotus Sutra",
+     "u": "https://en.wikipedia.org/wiki/Lotus_Sutra"
+    },
+    {
+     "t": "Wikipedia: Kumārajīva",
+     "u": "https://en.wikipedia.org/wiki/Kumarajiva"
+    }
+   ]
+  },
+  {
+   "id": "new-testament",
+   "n": "The New Testament",
+   "from": 50,
+   "to": 110,
+   "when": "c. AD 50–110",
+   "place": "Eastern Mediterranean",
+   "lang": "Koine Greek",
+   "lane": "ch",
+   "lanes": [
+    "ch",
+    "fr"
+   ],
+   "by": [
+    "jesus-of-nazareth",
+    "paul-of-tarsus",
+    "mark-the-evangelist",
+    "john-the-apostle",
+    "peter"
+   ],
+   "byNote": "Four Gospels keeping the words of Jesus, letters of Paul and others, Acts and Revelation.",
+   "readers": [
+    "anthony-the-great",
+    "augustine-of-hippo",
+    "benedict-of-nursia",
+    "francis-of-assisi",
+    "teresa-of-avila",
+    "therese-of-lisieux",
+    "leo-tolstoy",
+    "mahatma-gandhi",
+    "george-fox",
+    "kimpa-vita"
+   ],
+   "schools": [
+    "desert-monasticism",
+    "benedictines",
+    "franciscans",
+    "carmelites",
+    "jesuits",
+    "quakers",
+    "hesychasm"
+   ],
+   "practices": [
+    "lectio-divina",
+    "contemplative-prayer",
+    "hesychasm",
+    "examen",
+    "centering-prayer",
+    "silent-worship"
+   ],
+   "sites": [
+    "holy-sepulchre",
+    "nativity",
+    "annunciation",
+    "st-peters",
+    "patmos",
+    "ephesus"
+   ],
+   "texts": [
+    {
+     "to": "philokalia",
+     "how": "The Jesus Prayer and the call to pray without ceasing (1 Thessalonians 5:17) are the root of the Philokalia."
+    },
+    {
+     "to": "quran",
+     "how": "The Qur'an honours Jesus and Mary and retells parts of their story."
+    }
+   ],
+   "reach": 2400000000,
+   "reachNote": "est.; Christian communities (Pew 2020: about 2.3–2.4 billion).",
+   "line": "The life and words of Jesus: the Sermon on the Mount, love of God and neighbour, and love even of the enemy.",
+   "pd": {
+    "status": "pd",
+    "tr": "World English Bible",
+    "year": 2000,
+    "url": "https://ebible.org/web/",
+    "why": "The World English Bible is dedicated to the public domain by its editors; the King James Version (1611) is free everywhere except under a Crown patent in the UK."
+   },
+   "more": [
+    {
+     "tr": "World English Bible (Project Gutenberg)",
+     "year": 2000,
+     "status": "pd",
+     "url": "https://www.gutenberg.org/ebooks/8294"
+    }
+   ],
+   "passages": [
+    {
+     "q": "Blessed are the pure in heart, for they shall see God. Blessed are the peacemakers, for they shall be called children of God.",
+     "ref": "Matthew 5:8–9",
+     "tr": "World English Bible"
+    }
+   ],
+   "src": [
+    {
+     "t": "Wikipedia: New Testament",
+     "u": "https://en.wikipedia.org/wiki/New_Testament"
+    },
+    {
+     "t": "Wikipedia: World English Bible",
+     "u": "https://en.wikipedia.org/wiki/World_English_Bible"
+    }
+   ]
+  },
+  {
+   "id": "yoga-sutras",
+   "n": "Yoga Sutras of Patanjali",
+   "from": 200,
+   "to": 400,
+   "when": "c. AD 200–400",
+   "place": "India",
+   "lang": "Sanskrit",
+   "lane": "hi",
+   "lanes": [
+    "hi",
+    "fr"
+   ],
+   "by": [
+    "patanjali"
+   ],
+   "byNote": "196 short threads (sutras) gathered by Patanjali.",
+   "readers": [
+    "swami-vivekananda",
+    "paramahansa-yogananda",
+    "sri-aurobindo"
+   ],
+   "schools": [
+    "classical-yoga",
+    "ramakrishna-order"
+   ],
+   "practices": [
+    "ashtanga-yoga",
+    "pranayama",
+    "kriya-yoga",
+    "yoga-of-attention"
+   ],
+   "sites": [],
+   "texts": [],
+   "reach": 300000000,
+   "reachNote": "est.; people who practise yoga worldwide (a commonly cited figure, not a census). Far fewer read the text.",
+   "line": "Yoga is the stilling of the movements of the mind: eight limbs, from kindness and restraint to absorption.",
+   "pd": {
+    "status": "pd",
+    "tr": "Charles Johnston",
+    "year": 1912,
+    "url": "https://www.gutenberg.org/ebooks/2526",
+    "why": "Published 1912; Johnston died in 1931, so it is free in Europe and the US."
+   },
+   "more": [],
+   "passages": [
+    {
+     "q": "Union, spiritual consciousness, is gained through control of the versatile psychic nature.",
+     "ref": "Yoga Sutra 1.2",
+     "tr": "Johnston, 1912"
+    }
+   ],
+   "src": [
+    {
+     "t": "Wikipedia: Yoga Sutras of Patanjali",
+     "u": "https://en.wikipedia.org/wiki/Yoga_Sutras_of_Patanjali"
+    }
+   ]
+  },
+  {
+   "id": "tirukkural",
+   "n": "Tirukkural",
+   "from": 300,
+   "to": 500,
+   "when": "c. AD 300–500",
+   "place": "Tamil Nadu, India",
+   "lang": "Tamil",
+   "lane": "hi",
+   "lanes": [
+    "hi",
+    "ja"
+   ],
+   "by": [],
+   "byNote": "1,330 couplets by the poet Tiruvalluvar, whose life is not known; Jain, Hindu and other readers each claim him.",
+   "readers": [
+    "leo-tolstoy",
+    "mahatma-gandhi"
+   ],
+   "schools": [],
+   "practices": [],
+   "sites": [
+    "chennai"
+   ],
+   "texts": [],
+   "reach": 80000000,
+   "reachNote": "est.; Tamil speakers, for whom it is a shared ethical classic.",
+   "line": "1,330 couplets on virtue, wealth and love, read across faiths in Tamil lands; Tolstoy quoted it to Gandhi on non-violence.",
+   "pd": {
+    "status": "pd",
+    "tr": "G. U. Pope",
+    "year": 1886,
+    "url": "https://archive.org/details/tiruvalluvanayan00tiruuoft",
+    "why": "Published 1886; Pope died in 1908, so it is free in Europe and the US."
+   },
+   "more": [],
+   "passages": [
+    {
+     "q": "A, as its first of letters, every speech maintains; The 'Primal Deity' is first through all the world's domains.",
+     "ref": "Kural 1",
+     "tr": "Pope, 1886"
+    },
+    {
+     "q": "Who sees the pleasure kindly speech affords, Why makes he use of harsh, repellant words?",
+     "ref": "Kural 99",
+     "tr": "Pope, 1886"
+    }
+   ],
+   "src": [
+    {
+     "t": "Wikipedia: Kural",
+     "u": "https://en.wikipedia.org/wiki/Kural"
+    }
+   ]
+  },
+  {
+   "id": "quran",
+   "n": "The Qur'an",
+   "from": 610,
+   "to": 632,
+   "when": "AD 610–632",
+   "place": "Mecca and Medina, Arabia",
+   "lang": "Classical Arabic",
+   "lane": "is",
+   "lanes": [
+    "is"
+   ],
+   "by": [
+    "muhammad"
+   ],
+   "byNote": "Recited by Muhammad over twenty-three years, kept by heart and in writing, and gathered into one written text within a generation.",
+   "readers": [
+    "ali-ibn-abi-talib",
+    "fatima-al-zahra",
+    "rabia-al-adawiyya",
+    "al-ghazali",
+    "ibn-arabi",
+    "rumi",
+    "abdul-qadir-gilani",
+    "moinuddin-chishti",
+    "amadou-bamba",
+    "nana-asmau"
+   ],
+   "schools": [
+    "sufism",
+    "chishti",
+    "qadiriyya",
+    "mevlevi"
+   ],
+   "practices": [
+    "dhikr",
+    "muraqaba",
+    "sama"
+   ],
+   "sites": [
+    "kaaba",
+    "prophets-mosque",
+    "dome-of-the-rock",
+    "najaf-imam-ali"
+   ],
+   "texts": [
+    {
+     "to": "masnavi",
+     "how": "The Masnavi is called the Qur'an in Persian and weaves its verses through every book."
+    }
+   ],
+   "reach": 2000000000,
+   "reachNote": "est.; Muslim communities (Pew 2020: about 1.9–2.0 billion).",
+   "line": "Recited in Arabic: one God, the Merciful, whose light is upon light; no compulsion in faith.",
+   "pd": {
+    "status": "pd",
+    "tr": "J. M. Rodwell",
+    "year": 1861,
+    "url": "https://www.gutenberg.org/ebooks/2800",
+    "why": "Rodwell died in 1900. Pickthall's 1930 rendering is also free now (he died in 1936; US since 1 January 2026). By the tradition's own view a translation renders the meaning; the Qur'an itself is the Arabic."
+   },
+   "more": [],
+   "passages": [
+    {
+     "q": "God is the LIGHT of the Heavens and of the Earth. His Light is like a niche in which is a lamp, the lamp encased in glass, the glass, as it were, a glistening star. It is light upon light.",
+     "ref": "Surah 24:35 (shortened)",
+     "tr": "Rodwell, 1861"
+    },
+    {
+     "q": "Let there be no compulsion in Religion.",
+     "ref": "Surah 2:256",
+     "tr": "Rodwell, 1861"
+    }
+   ],
+   "src": [
+    {
+     "t": "Wikipedia: Quran",
+     "u": "https://en.wikipedia.org/wiki/Quran"
+    }
+   ]
+  },
+  {
+   "id": "heart-sutra",
+   "n": "The Heart Sutra",
+   "from": 600,
+   "to": 700,
+   "when": "c. 7th century AD (Chinese, 649)",
+   "place": "India and China",
+   "lang": "Sanskrit; Chinese",
+   "lane": "bu",
+   "lanes": [
+    "bu"
+   ],
+   "by": [
+    "xuanzang"
+   ],
+   "byNote": "The shortest Perfection of Wisdom text; its best-known Chinese version is credited to Xuanzang (649).",
+   "readers": [
+    "kukai",
+    "hakuin-ekaku",
+    "thich-nhat-hanh",
+    "14th-dalai-lama"
+   ],
+   "schools": [
+    "mahayana",
+    "chan-zen",
+    "soto-zen",
+    "vajrayana",
+    "plum-village"
+   ],
+   "practices": [
+    "zazen",
+    "japa"
+   ],
+   "sites": [
+    "nalanda",
+    "koyasan",
+    "eiheiji"
+   ],
+   "texts": [],
+   "reach": 200000000,
+   "reachNote": "est.; chanted daily in East Asian and Tibetan Mahayana communities.",
+   "line": "One page, chanted daily from Kyoto to Lhasa: form is emptiness, emptiness is form.",
+   "pd": {
+    "status": "pd",
+    "tr": "F. Max Müller (Sacred Books of the East 49)",
+    "year": 1894,
+    "url": "https://archive.org/details/buddhistmahayana0049vari",
+    "why": "Published 1894; Müller died in 1900, so it is free in Europe and the US."
+   },
+   "more": [],
+   "passages": [
+    {
+     "q": "O Sariputra, form here is emptiness, and emptiness indeed is form. Emptiness is not different from form, form is not different from emptiness.",
+     "ref": "The Heart Sutra",
+     "tr": "Müller, 1894"
+    }
+   ],
+   "src": [
+    {
+     "t": "Wikipedia: Heart Sutra",
+     "u": "https://en.wikipedia.org/wiki/Heart_Sutra"
+    }
+   ]
+  },
+  {
+   "id": "masnavi",
+   "n": "The Masnavi",
+   "from": 1258,
+   "to": 1273,
+   "when": "AD 1258–1273",
+   "place": "Konya, Anatolia",
+   "lang": "Persian",
+   "lane": "is",
+   "lanes": [
+    "is",
+    "fr"
+   ],
+   "by": [
+    "rumi"
+   ],
+   "byNote": "Six books of rhyming couplets dictated by Rumi to his student Husam al-Din.",
+   "readers": [
+    "hafez",
+    "bulleh-shah",
+    "ralph-waldo-emerson"
+   ],
+   "schools": [
+    "mevlevi",
+    "sufism"
+   ],
+   "practices": [
+    "sama",
+    "dhikr"
+   ],
+   "sites": [
+    "mevlana-museum"
+   ],
+   "texts": [],
+   "reach": 50000000,
+   "reachNote": "est.; very hard to count. Read and recited across the Persian-speaking world and by Mevlevi circles.",
+   "line": "Twenty-five thousand couplets that open with the reed flute crying for the reed bed it was cut from.",
+   "pd": {
+    "status": "pd",
+    "tr": "E. H. Whinfield (abridged)",
+    "year": 1898,
+    "url": "https://archive.org/details/masnaviimanavisp00jala_0",
+    "why": "Published 1887 and 1898; Whinfield died in 1922, so it is free in Europe and the US. R. A. Nicholson's full translation (1925–40) is not yet free everywhere."
+   },
+   "more": [],
+   "passages": [
+    {
+     "q": "Hearken to the reed-flute, how it discourses When complaining of the pains of separation.",
+     "ref": "Masnavi, Book 1, the prologue",
+     "tr": "Whinfield, 1898"
+    }
+   ],
+   "src": [
+    {
+     "t": "Wikipedia: Masnavi",
+     "u": "https://en.wikipedia.org/wiki/Masnavi"
+    }
+   ]
+  },
+  {
+   "id": "zohar",
+   "n": "The Zohar",
+   "from": 1280,
+   "to": 1300,
+   "when": "c. AD 1280–1300",
+   "place": "Castile, Spain",
+   "lang": "Aramaic",
+   "lane": "he",
+   "lanes": [
+    "he"
+   ],
+   "by": [],
+   "byNote": "Set in the voice of the second-century sage Shimon bar Yochai; most scholars hold it was written by Moses de León and his circle.",
+   "readers": [
+    "isaac-luria",
+    "baal-shem-tov",
+    "nachman-of-breslov"
+   ],
+   "schools": [
+    "kabbalah",
+    "hasidism"
+   ],
+   "practices": [
+    "hitbodedut"
+   ],
+   "sites": [
+    "safed"
+   ],
+   "texts": [],
+   "reach": 2000000,
+   "reachNote": "est.; Hasidic and other communities who study it; a rough figure.",
+   "line": "A mystical commentary on the Torah: the hidden light, and the ten ways the Infinite shows itself.",
+   "pd": {
+    "status": "partial",
+    "tr": "S. L. MacGregor Mathers (three books only)",
+    "year": 1887,
+    "url": "https://archive.org/details/b24884443",
+    "why": "Mathers died in 1918, so his 1887 translation of three books of the Zohar is free. The full Soncino translation (1931–34) is not yet free everywhere."
+   },
+   "more": [],
+   "passages": [],
+   "src": [
+    {
+     "t": "Wikipedia: Zohar",
+     "u": "https://en.wikipedia.org/wiki/Zohar"
+    }
+   ]
+  },
+  {
+   "id": "popol-vuh",
+   "n": "Popol Vuh",
+   "from": 1554,
+   "to": 1558,
+   "when": "written c. 1554–1558, older in speech",
+   "place": "Santa Cruz del Quiché, Guatemala",
+   "lang": "K'iche' Maya",
+   "lane": "in",
+   "lanes": [
+    "in"
+   ],
+   "by": [],
+   "byNote": "Written down in Latin letters by K'iche' nobles after the conquest, from older books and memory; copied by the friar Francisco Ximénez around 1701.",
+   "readers": [],
+   "schools": [
+    "mesoamerican-traditions"
+   ],
+   "practices": [],
+   "sites": [],
+   "texts": [],
+   "reach": 1000000,
+   "reachNote": "est.; K'iche' speakers, for whom it is a living story of origin.",
+   "line": "The council of the makers in the dark before dawn, and the hero twins who outwit death.",
+   "pd": {
+    "status": "partial",
+    "tr": "Lewis Spence (a retelling)",
+    "year": 1908,
+    "url": "https://www.gutenberg.org/ebooks/56550",
+    "why": "Spence's 1908 book retells and summarises rather than translates; he died in 1955, so it is free in Europe since 1 January 2026 and in the US. Full modern translations (Tedlock, Christenson) are protected."
+   },
+   "more": [],
+   "passages": [
+    {
+     "q": "Over a universe wrapped in the gloom of a dense and primeval night passed the god Hurakan, the mighty wind. He called out \"earth,\" and the solid land appeared.",
+     "ref": "The First Book (retold)",
+     "tr": "Spence, 1908"
+    }
+   ],
+   "src": [
+    {
+     "t": "Wikipedia: Popol Vuh",
+     "u": "https://en.wikipedia.org/wiki/Popol_Vuh"
+    }
+   ]
+  },
+  {
+   "id": "guru-granth-sahib",
+   "n": "Guru Granth Sahib",
+   "from": 1604,
+   "to": 1708,
+   "when": "AD 1604 (compiled), 1708 (final)",
+   "place": "Amritsar, Punjab",
+   "lang": "Gurmukhi script; Punjabi, Braj and other tongues",
+   "lane": "si",
+   "lanes": [
+    "si",
+    "hi",
+    "is"
+   ],
+   "by": [
+    "guru-nanak",
+    "guru-arjan",
+    "kabir"
+   ],
+   "byNote": "Hymns of six Sikh Gurus and of saints from other paths, among them Kabir, Namdev and Sheikh Farid; compiled by Guru Arjan in 1604.",
+   "readers": [],
+   "schools": [
+    "sikh-gurus",
+    "khalsa",
+    "sant-tradition"
+   ],
+   "practices": [
+    "naam-simran",
+    "kirtan",
+    "seva"
+   ],
+   "sites": [
+    "amritsar",
+    "nankana-sahib",
+    "kartarpur"
+   ],
+   "texts": [],
+   "reach": 26000000,
+   "reachNote": "est.; Sikh communities, about 25–30 million people.",
+   "line": "Hymns of the Gurus and of saints from other paths, sung as the living Guru: there is one Creator.",
+   "pd": {
+    "status": "pd",
+    "tr": "Max Arthur Macauliffe",
+    "year": 1909,
+    "url": "https://archive.org/details/TheSikhReligionItsGurusSacredWritingsAndAuthors-VolI",
+    "why": "Published 1909 in six volumes; Macauliffe died in 1913, so it is free in Europe and the US. It is a selection, not the whole text."
+   },
+   "more": [],
+   "passages": [
+    {
+     "q": "There is but one God whose name is True, the Creator, devoid of fear and enmity, immortal, unborn, self-existent, great, and bountiful.",
+     "ref": "Japji, the opening (Mul Mantar)",
+     "tr": "Macauliffe, 1909"
+    }
+   ],
+   "src": [
+    {
+     "t": "Wikipedia: Guru Granth Sahib",
+     "u": "https://en.wikipedia.org/wiki/Guru_Granth_Sahib"
+    },
+    {
+     "t": "Wikipedia: Japji Sahib",
+     "u": "https://en.wikipedia.org/wiki/Japji_Sahib"
+    }
+   ]
+  },
+  {
+   "id": "philokalia",
+   "n": "The Philokalia",
+   "from": 1782,
+   "to": 1793,
+   "when": "AD 1782 (Greek), 1793 (Slavonic)",
+   "place": "Mount Athos; printed in Venice",
+   "lang": "Greek; Church Slavonic",
+   "lane": "ch",
+   "lanes": [
+    "ch"
+   ],
+   "by": [
+    "paisius-velichkovsky"
+   ],
+   "byNote": "Writings from the 4th to the 15th century gathered by Nikodemos of the Holy Mountain and Makarios of Corinth; Paisius Velichkovsky made the Slavonic version.",
+   "readers": [
+    "seraphim-of-sarov",
+    "theophan-the-recluse",
+    "ambrose-of-optina",
+    "silouan-the-athonite"
+   ],
+   "schools": [
+    "hesychasm"
+   ],
+   "practices": [
+    "hesychasm"
+   ],
+   "sites": [
+    "mount-athos",
+    "optina",
+    "sarov"
+   ],
+   "texts": [],
+   "reach": 10000000,
+   "reachNote": "est.; Orthodox monastics and laity who read it; a rough figure.",
+   "line": "Writings on the prayer of the heart, gathered from fourteen centuries: the mind brought down into the heart.",
+   "pd": {
+    "status": "link",
+    "tr": "G. E. H. Palmer, P. Sherrard, K. Ware",
+    "year": 1979,
+    "url": "https://en.wikipedia.org/wiki/Philokalia",
+    "why": "The Greek and Slavonic originals are free, but there is no free full English translation; the standard ones (1951, 1979–95) are protected. We link and summarise."
+   },
+   "more": [],
+   "passages": [],
+   "src": [
+    {
+     "t": "Wikipedia: Philokalia",
+     "u": "https://en.wikipedia.org/wiki/Philokalia"
+    }
+   ]
+  },
+  {
+   "id": "hidden-words",
+   "n": "The Hidden Words",
+   "from": 1858,
+   "to": 1858,
+   "when": "AD 1858",
+   "place": "Baghdad",
+   "lang": "Arabic and Persian",
+   "lane": "ba",
+   "lanes": [
+    "ba"
+   ],
+   "by": [
+    "bahaullah"
+   ],
+   "byNote": "Short sayings written by Bahá'u'lláh while walking by the Tigris.",
+   "readers": [],
+   "schools": [
+    "bahai-faith"
+   ],
+   "practices": [],
+   "sites": [
+    "shrine-of-bahaullah"
+   ],
+   "texts": [],
+   "reach": 5000000,
+   "reachNote": "est.; Bahá'í communities, about 5–8 million people.",
+   "line": "Short sayings on a pure, kind and radiant heart, and on justice as the best loved of all things.",
+   "pd": {
+    "status": "permission",
+    "tr": "Shoghi Effendi",
+    "year": 1929,
+    "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/",
+    "why": "The authorised English is shared by the Bahá'í International Community for non-commercial use, unchanged and with its notice. We link rather than quote."
+   },
+   "more": [],
+   "passages": [],
+   "src": [
+    {
+     "t": "Wikipedia: Hidden Words",
+     "u": "https://en.wikipedia.org/wiki/Hidden_Words"
+    }
+   ]
+  }
+ ]
+}

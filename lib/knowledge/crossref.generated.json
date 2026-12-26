@@ -1,0 +1,1455 @@
+{
+ "also": {
+  "moses": [
+   {
+    "lane": "is",
+    "as": "Mūsā",
+    "role": "A prophet and messenger who received the Tawrat; the most often named person in the Qur'an, 136 times.",
+    "src": {
+     "t": "Moses in Islam (Wikipedia)",
+     "u": "https://en.wikipedia.org/wiki/Moses_in_Islam"
+    }
+   },
+   {
+    "lane": "ch",
+    "as": "Moses",
+    "role": "Honoured as a prophet and saint; commemorated on 4 September in Orthodox, Catholic and Lutheran calendars, and seen with Elijah at the Transfiguration of Jesus.",
+    "src": {
+     "t": "Moses (Wikipedia)",
+     "u": "https://en.wikipedia.org/wiki/Moses"
+    }
+   },
+   {
+    "lane": "ba",
+    "as": "Moses",
+    "role": "One of the Manifestations of God, the messengers Bahá'ís see as bringing one unfolding religion.",
+    "src": {
+     "t": "Bahá'í Faith: Manifestations of God (bahai.org)",
+     "u": "https://www.bahai.org/beliefs/god-his-creation/revelation/manifestations-god"
+    }
+   }
+  ],
+  "elijah": [
+   {
+    "lane": "is",
+    "as": "Ilyās",
+    "role": "A prophet and messenger named in the Qur'an (6:85; 37:123 to 132) for preaching against Baal; Sufi lore links him closely with al-Khidr.",
+    "src": {
+     "t": "Elijah in Islam (Wikipedia)",
+     "u": "https://en.wikipedia.org/wiki/Elijah_in_Islam"
+    }
+   },
+   {
+    "lane": "ch",
+    "as": "Elijah",
+    "role": "Appears with Moses at the Transfiguration; Jesus names John the Baptist as the promised Elijah; the Carmelite order looks to him as its spiritual father.",
+    "src": {
+     "t": "Elijah (Wikipedia)",
+     "u": "https://en.wikipedia.org/wiki/Elijah"
+    }
+   }
+  ],
+  "isaiah": [
+   {
+    "lane": "ch",
+    "as": "Isaiah",
+    "role": "A prophet whose words the Gospels apply to Jesus, who read from his scroll at Nazareth. Feast on 9 May in the Orthodox Church and the Roman Martyrology.",
+    "src": {
+     "t": "Isaiah (Wikipedia)",
+     "u": "https://en.wikipedia.org/wiki/Isaiah"
+    }
+   },
+   {
+    "lane": "is",
+    "as": "Shaʿyā ibn Amūṣ",
+    "role": "Not named in the Qur'an, but Muslim commentators such as al-Baydawi tell of him as a prophet killed by the Israelites (on Qur'an 17:4).",
+    "src": {
+     "t": "Hughes, Dictionary of Islam: Isaiah",
+     "u": "https://juancole.com/library/dictionary-of-islam-hughes/isaiah"
+    }
+   }
+  ],
+  "zoroaster": [
+   {
+    "lane": "ba",
+    "as": "Zoroaster",
+    "role": "Named among the Manifestations of God, with Abraham, Krishna, Moses, the Buddha, Jesus and Muhammad.",
+    "src": {
+     "t": "Bahá'í Faith: Manifestations of God (bahai.org)",
+     "u": "https://www.bahai.org/beliefs/god-his-creation/revelation/manifestations-god"
+    }
+   }
+  ],
+  "siddhartha-gautama-the-buddha": [
+   {
+    "lane": "hi",
+    "as": "Buddha avatar of Vishnu",
+    "role": "In Vaishnava lists of ten avatars he is often the ninth (Bhagavata Purana and other Puranas); many Hindus, and Buddhists themselves, reject the identification.",
+    "src": {
+     "t": "Gautama Buddha in Hinduism (Wikipedia)",
+     "u": "https://en.wikipedia.org/wiki/Gautama_Buddha_in_Hinduism"
+    }
+   },
+   {
+    "lane": "ba",
+    "as": "Buddha",
+    "role": "One of the Manifestations of God in the Bahá'í teaching of progressive revelation.",
+    "src": {
+     "t": "Bahá'í Faith: Manifestations of God (bahai.org)",
+     "u": "https://www.bahai.org/beliefs/god-his-creation/revelation/manifestations-god"
+    }
+   },
+   {
+    "lane": "ch",
+    "as": "Saint Josaphat",
+    "role": "The medieval legend of Barlaam and Josaphat retold the Buddha's life as a Christian prince; Josaphat entered the Roman Martyrology (27 November) and Orthodox calendars.",
+    "src": {
+     "t": "Barlaam and Josaphat (Wikipedia)",
+     "u": "https://en.wikipedia.org/wiki/Barlaam_and_Josaphat"
+    }
+   }
+  ],
+  "jesus-of-nazareth": [
+   {
+    "lane": "is",
+    "as": "ʿĪsā ibn Maryam",
+    "role": "A prophet and messenger, the Messiah (al-Masīḥ) and a Word from God, born of the Virgin Mary; spoken of in fifteen surahs.",
+    "src": {
+     "t": "Jesus in Islam (Wikipedia)",
+     "u": "https://en.wikipedia.org/wiki/Jesus_in_Islam"
+    }
+   },
+   {
+    "lane": "ba",
+    "as": "Jesus Christ",
+    "role": "One of the Manifestations of God, the messengers Bahá'ís see as bringing one unfolding religion.",
+    "src": {
+     "t": "Bahá'í Faith: Manifestations of God (bahai.org)",
+     "u": "https://www.bahai.org/beliefs/god-his-creation/revelation/manifestations-god"
+    }
+   },
+   {
+    "lane": "hi",
+    "as": "Jesus Christ",
+    "role": "Honoured by many Hindu teachers: Ramakrishna worshipped him in 1874, and Yogananda's Self-Realization Fellowship places him with Krishna at the head of its lineage.",
+    "src": {
+     "t": "Self-Realization Fellowship: Lineage and Leadership",
+     "u": "https://yogananda.org/lineage-and-leadership"
+    }
+   }
+  ],
+  "virgin-mary": [
+   {
+    "lane": "is",
+    "as": "Maryam",
+    "role": "The only woman named in the Qur'an, honoured as chosen above the women of the worlds; Surah 19 carries her name.",
+    "src": {
+     "t": "Mary in Islam (Wikipedia)",
+     "u": "https://en.wikipedia.org/wiki/Mary_in_Islam"
+    }
+   }
+  ],
+  "john-the-baptist": [
+   {
+    "lane": "is",
+    "as": "Yaḥyā ibn Zakariyyā",
+    "role": "A prophet named five times in the Qur'an, given wisdom as a child (Surah Maryam 19:7 to 15). The Mandaeans, who have no lane here, honour him as Yuhana, their great prophet.",
+    "src": {
+     "t": "John the Baptist in Islam (Wikipedia)",
+     "u": "https://en.wikipedia.org/wiki/John_the_Baptist_in_Islam"
+    }
+   }
+  ],
+  "muhammad": [
+   {
+    "lane": "ba",
+    "as": "Muḥammad",
+    "role": "One of the Manifestations of God, the messengers Bahá'ís see as bringing one unfolding religion.",
+    "src": {
+     "t": "Bahá'í Faith: Manifestations of God (bahai.org)",
+     "u": "https://www.bahai.org/beliefs/god-his-creation/revelation/manifestations-god"
+    }
+   }
+  ],
+  "hermes-trismegistus": [
+   {
+    "lane": "is",
+    "as": "Idrīs (Hermes al-Harāmisa)",
+    "role": "Early Muslim chroniclers identified Hermes with the prophet Idris, whom the Qur'an calls 'a man of truth, a prophet' (19:56).",
+    "src": {
+     "t": "Idris (prophet) (Wikipedia)",
+     "u": "https://en.wikipedia.org/wiki/Idris_(prophet)"
+    }
+   },
+   {
+    "lane": "ch",
+    "as": "Hermes Trismegistus",
+    "role": "Lactantius and later Renaissance Christians read him as a wise pagan prophet who foresaw Christianity, thought to be a contemporary of Moses.",
+    "src": {
+     "t": "Hermes Trismegistus (Wikipedia)",
+     "u": "https://en.wikipedia.org/wiki/Hermes_Trismegistus"
+    }
+   }
+  ],
+  "imhotep": [
+   {
+    "lane": "gr",
+    "as": "Imouthes",
+    "role": "Greeks in Egypt equated the deified Imhotep with their own god of medicine, Asklepios.",
+    "src": {
+     "t": "Imhotep (Wikipedia)",
+     "u": "https://en.wikipedia.org/wiki/Imhotep"
+    }
+   }
+  ],
+  "socrates": [
+   {
+    "lane": "ch",
+    "as": "Socrates",
+    "role": "Justin Martyr (c. 155) counted him, with Heraclitus, among those who lived by the Word before Christ and so were 'Christians'.",
+    "src": {
+     "t": "Justin Martyr, First Apology 46 (New Advent)",
+     "u": "https://www.newadvent.org/fathers/0126.htm"
+    }
+   }
+  ],
+  "heraclitus": [
+   {
+    "lane": "ch",
+    "as": "Heraclitus",
+    "role": "Named by Justin Martyr (c. 155), with Socrates, as one who lived by the Word before Christ.",
+    "src": {
+     "t": "Justin Martyr, First Apology 46 (New Advent)",
+     "u": "https://www.newadvent.org/fathers/0126.htm"
+    }
+   }
+  ],
+  "plato": [
+   {
+    "lane": "ch",
+    "as": "Plato",
+    "role": "Augustine wrote that 'none come nearer to us than the Platonists' (City of God VIII.5).",
+    "src": {
+     "t": "Augustine, City of God VIII (New Advent)",
+     "u": "https://www.newadvent.org/fathers/120108.htm"
+    }
+   },
+   {
+    "lane": "is",
+    "as": "Aflāṭūn",
+    "role": "Read in Islamic philosophy as one of 'the two sages' with Aristotle; al-Farabi wrote a Philosophy of Plato and a summary of his Laws.",
+    "src": {
+     "t": "Al-Farabi (Stanford Encyclopedia of Philosophy)",
+     "u": "https://plato.stanford.edu/entries/al-farabi/"
+    }
+   }
+  ],
+  "plotinus": [
+   {
+    "lane": "ch",
+    "as": "Plotinus",
+    "role": "Augustine named him among the renowned Platonists nearest to Christian teaching (City of God VIII.12).",
+    "src": {
+     "t": "Augustine, City of God VIII (New Advent)",
+     "u": "https://www.newadvent.org/fathers/120108.htm"
+    }
+   },
+   {
+    "lane": "is",
+    "as": "Plotinus, under the name of Aristotle",
+    "role": "An Arabic paraphrase of Enneads IV to VI, made in al-Kindi's circle in the 9th century as the 'Theology of Aristotle', carried his ideas into Islamic philosophy.",
+    "src": {
+     "t": "Theology of Aristotle (Stanford Encyclopedia of Philosophy)",
+     "u": "https://plato.stanford.edu/entries/theology-aristotle/"
+    }
+   }
+  ],
+  "philo-of-alexandria": [
+   {
+    "lane": "ch",
+    "as": "Philo the Jew",
+    "role": "Jerome placed him among the church writers (392) for his praise of the ascetic community at Alexandria.",
+    "src": {
+     "t": "Jerome, De viris illustribus 11 (New Advent)",
+     "u": "https://www.newadvent.org/fathers/2708.htm"
+    }
+   }
+  ],
+  "epictetus": [
+   {
+    "lane": "ch",
+    "as": "Epictetus",
+    "role": "Greek Christian writers adapted his Enchiridion three times as a rule for monastic life, sometimes changing 'Socrates' to 'Paul'.",
+    "src": {
+     "t": "Enchiridion of Epictetus (Wikipedia)",
+     "u": "https://en.wikipedia.org/wiki/Enchiridion_of_Epictetus"
+    }
+   }
+  ],
+  "guru-nanak": [
+   {
+    "lane": "hi",
+    "as": "Nanak",
+    "role": "His first followers came from Hindu as well as Muslim homes; the Puratan Janamsakhi tells that at his death Hindus wished to cremate him.",
+    "src": {
+     "t": "Guru Nanak (Wikipedia)",
+     "u": "https://en.wikipedia.org/wiki/Guru_Nanak"
+    }
+   },
+   {
+    "lane": "is",
+    "as": "Nanak",
+    "role": "The same Janamsakhi tells that Muslims wished to bury him; under the sheet they found flowers, and each community took its share.",
+    "src": {
+     "t": "Guru Nanak (Wikipedia)",
+     "u": "https://en.wikipedia.org/wiki/Guru_Nanak"
+    }
+   }
+  ],
+  "kabir": [
+   {
+    "lane": "si",
+    "as": "Bhagat Kabir",
+    "role": "Guru Arjan placed his verses in the Adi Granth in 1604; the Guru Granth Sahib holds 541 of his hymns.",
+    "src": {
+     "t": "Guru Granth Sahib (Wikipedia)",
+     "u": "https://en.wikipedia.org/wiki/Guru_Granth_Sahib"
+    }
+   },
+   {
+    "lane": "is",
+    "as": "Kabir",
+    "role": "Raised, tradition holds, by the Muslim weaver Niru; when he died, Hindus and Muslims both claimed him, and in Benares one Kabir shrine is kept by Hindus, another by Muslims.",
+    "src": {
+     "t": "Kabir (Wikipedia)",
+     "u": "https://en.wikipedia.org/wiki/Kabir"
+    }
+   }
+  ],
+  "lalla": [
+   {
+    "lane": "is",
+    "as": "Lal ʿĀrifa",
+    "role": "Venerated by Kashmiri Muslims as well as Hindus for some seven centuries; the Sufi Nund Rishi honoured her stature in his verse.",
+    "src": {
+     "t": "Lal Ded (Wikipedia)",
+     "u": "https://en.wikipedia.org/wiki/Lal_Ded"
+    }
+   }
+  ],
+  "moinuddin-chishti": [
+   {
+    "lane": "hi",
+    "as": "Khwaja Garib Nawaz",
+    "role": "Hindus have venerated him at the Ajmer dargah since medieval times; about five lakh people come for his urs (Outlook Traveller, 2015).",
+    "src": {
+     "t": "Ajmer Sharif Dargah (Wikipedia)",
+     "u": "https://en.wikipedia.org/wiki/Ajmer_Sharif_Dargah"
+    }
+   },
+   {
+    "lane": "si",
+    "as": "Khwaja Garib Nawaz",
+    "role": "One shrine in the dargah complex is revered by Sikhs, and a silver chandelier there was given by the Golden Temple.",
+    "src": {
+     "t": "Ajmer Sharif Dargah (Wikipedia)",
+     "u": "https://en.wikipedia.org/wiki/Ajmer_Sharif_Dargah"
+    }
+   }
+  ],
+  "black-elk": [
+   {
+    "lane": "ch",
+    "as": "Servant of God Nicholas Black Elk",
+    "role": "Baptised Catholic in 1904 and a catechist for some fifty years; the Diocese of Rapid City opened his cause for sainthood on 21 October 2017.",
+    "src": {
+     "t": "America Magazine (2017): Canonization process begins for Black Elk",
+     "u": "https://www.americamagazine.org/faith/2017/11/03/canonization-process-begins-black-elk-native-american-who-merged-lakota-and"
+    }
+   }
+  ],
+  "maria-skobtsova": [
+   {
+    "lane": "he",
+    "as": "Mother Maria (Yelizaveta Skobtsova)",
+    "role": "Honoured by Yad Vashem, Israel's Holocaust memorial, as Righteous Among the Nations for rescuing Jews",
+    "src": {
+     "t": "Maria Skobtsova (Wikipedia)",
+     "u": "https://en.wikipedia.org/wiki/Maria_Skobtsova"
+    }
+   }
+  ],
+  "mazu": [
+   {
+    "lane": "bu",
+    "as": "Mazu, said in later legend to be devoted to Guanyin or to be her incarnation",
+    "role": "Venerated in Chinese Buddhist temples",
+    "src": {
+     "t": "Mazu, Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Mazu"
+    }
+   }
+  ],
+  "abraham": [
+   {
+    "lane": "ch",
+    "as": "Abraham",
+    "role": "Called the father of all who believe (Romans 4:11); honoured as a patriarch and saint in the calendars of the churches.",
+    "src": {
+     "t": "Romans 4:11 (NRSVUE, Bible Gateway)",
+     "u": "https://www.biblegateway.com/passage/?search=Romans%204%3A11&version=NRSVUE"
+    }
+   },
+   {
+    "lane": "is",
+    "as": "Ibrāhīm",
+    "role": "A prophet and messenger, called the friend of God (khalīl) in the Qur'an (4:125), remembered with Ishmael at the Kaaba and at every Hajj.",
+    "src": {
+     "t": "Abraham in Islam (Wikipedia)",
+     "u": "https://en.wikipedia.org/wiki/Abraham_in_Islam"
+    }
+   },
+   {
+    "lane": "ba",
+    "as": "Abraham",
+    "role": "One of the Manifestations of God, the messengers Bahá'ís see as bringing one unfolding religion.",
+    "src": {
+     "t": "Bahá'í Faith: Manifestations of God (bahai.org)",
+     "u": "https://www.bahai.org/beliefs/god-his-creation/revelation/manifestations-god"
+    }
+   }
+  ]
+ },
+ "recognised": [
+  {
+   "by": "john-the-baptist",
+   "of": "jesus-of-nazareth",
+   "how": "Seeing Jesus come to him at the Jordan, John said 'Here is the Lamb of God' and sent his own disciples after him (John 1:29 to 37).",
+   "year": 28,
+   "src": {
+    "t": "John 1:29 to 42 (NRSVUE, Bible Gateway)",
+    "u": "https://www.biblegateway.com/passage/?search=John+1%3A29-42&version=NRSVUE"
+   }
+  },
+  {
+   "by": "jesus-of-nazareth",
+   "of": "john-the-baptist",
+   "how": "Jesus said no one born of women was greater than John, and named him the Elijah who was to come (Matthew 11:11 to 14).",
+   "year": 28,
+   "src": {
+    "t": "Matthew 11:7 to 14 (NRSVUE, Bible Gateway)",
+    "u": "https://www.biblegateway.com/passage/?search=Matthew+11%3A7-14&version=NRSVUE"
+   }
+  },
+  {
+   "by": "andrew",
+   "of": "jesus-of-nazareth",
+   "how": "Andrew, first a disciple of John the Baptist, followed Jesus and told his brother Simon: 'We have found the Messiah' (John 1:40 to 41).",
+   "year": 28,
+   "src": {
+    "t": "John 1:29 to 42 (NRSVUE, Bible Gateway)",
+    "u": "https://www.biblegateway.com/passage/?search=John+1%3A29-42&version=NRSVUE"
+   }
+  },
+  {
+   "by": "peter",
+   "of": "jesus-of-nazareth",
+   "how": "At Caesarea Philippi Peter answered: 'You are the Messiah, the Son of the living God' (Matthew 16:16).",
+   "year": 29,
+   "src": {
+    "t": "Matthew 16:13 to 19 (NRSVUE, Bible Gateway)",
+    "u": "https://www.biblegateway.com/passage/?search=Matthew+16%3A13-19&version=NRSVUE"
+   }
+  },
+  {
+   "by": "jesus-of-nazareth",
+   "of": "peter",
+   "how": "Jesus answered Peter: 'You are Peter, and on this rock I will build my church' (Matthew 16:18).",
+   "year": 29,
+   "src": {
+    "t": "Matthew 16:13 to 19 (NRSVUE, Bible Gateway)",
+    "u": "https://www.biblegateway.com/passage/?search=Matthew+16%3A13-19&version=NRSVUE"
+   }
+  },
+  {
+   "by": "jesus-of-nazareth",
+   "of": "james-son-of-zebedee",
+   "how": "Jesus called James and his brother John from their nets, and took Peter, James and John alone up the mountain of the Transfiguration (Mark 1:19 to 20; 9:2).",
+   "year": 28,
+   "src": {
+    "t": "Mark 1:16 to 20; 9:2 (NRSVUE, Bible Gateway)",
+    "u": "https://www.biblegateway.com/passage/?search=Mark+1%3A16-20%3BMark+9%3A2&version=NRSVUE"
+   }
+  },
+  {
+   "by": "jesus-of-nazareth",
+   "of": "john-the-apostle",
+   "how": "From the cross Jesus entrusted his mother to 'the disciple whom he loved', whom tradition identifies as John (John 19:26 to 27).",
+   "year": 30,
+   "src": {
+    "t": "John 19:25 to 27 (NRSVUE, Bible Gateway)",
+    "u": "https://www.biblegateway.com/passage/?search=John+19%3A25-27&version=NRSVUE"
+   }
+  },
+  {
+   "by": "jesus-of-nazareth",
+   "of": "mary-magdalene",
+   "how": "The risen Jesus appeared first to Mary Magdalene and sent her to tell the disciples; she announced 'I have seen the Lord' (John 20:11 to 18).",
+   "year": 30,
+   "src": {
+    "t": "John 20:11 to 18, 24 to 29 (NRSVUE, Bible Gateway)",
+    "u": "https://www.biblegateway.com/passage/?search=John+20%3A11-18%2C24-29&version=NRSVUE"
+   }
+  },
+  {
+   "by": "thomas",
+   "of": "jesus-of-nazareth",
+   "how": "Shown the wounds of the risen Jesus, Thomas answered 'My Lord and my God!' (John 20:28).",
+   "year": 30,
+   "src": {
+    "t": "John 20:11 to 18, 24 to 29 (NRSVUE, Bible Gateway)",
+    "u": "https://www.biblegateway.com/passage/?search=John+20%3A11-18%2C24-29&version=NRSVUE"
+   }
+  },
+  {
+   "by": "jesus-of-nazareth",
+   "of": "isaiah",
+   "how": "In the synagogue at Nazareth Jesus read from the scroll of Isaiah and said the passage was fulfilled that day (Luke 4:16 to 21).",
+   "year": 28,
+   "src": {
+    "t": "Luke 4:16 to 21 (NRSVUE, Bible Gateway)",
+    "u": "https://www.biblegateway.com/passage/?search=Luke+4%3A16-21&version=NRSVUE"
+   }
+  },
+  {
+   "by": "jesus-of-nazareth",
+   "of": "moses",
+   "how": "Jesus told his opponents: 'If you believed Moses, you would believe me, for he wrote about me' (John 5:46).",
+   "year": null,
+   "src": {
+    "t": "John 5:46 (NRSVUE, Bible Gateway)",
+    "u": "https://www.biblegateway.com/passage/?search=John+5%3A46&version=NRSVUE"
+   }
+  },
+  {
+   "by": "paul-of-tarsus",
+   "of": "peter",
+   "how": "Paul writes that James, Cephas (Peter) and John, 'acknowledged pillars', gave him the right hand of fellowship in Jerusalem (Galatians 2:9).",
+   "year": 49,
+   "src": {
+    "t": "Galatians 2:9 (NRSVUE, Bible Gateway)",
+    "u": "https://www.biblegateway.com/passage/?search=Galatians+2%3A9&version=NRSVUE"
+   }
+  },
+  {
+   "by": "paul-of-tarsus",
+   "of": "john-the-apostle",
+   "how": "In the same meeting Paul names John among the three 'pillars' of the Jerusalem church (Galatians 2:9).",
+   "year": 49,
+   "src": {
+    "t": "Galatians 2:9 (NRSVUE, Bible Gateway)",
+    "u": "https://www.biblegateway.com/passage/?search=Galatians+2%3A9&version=NRSVUE"
+   }
+  },
+  {
+   "by": "peter",
+   "of": "paul-of-tarsus",
+   "how": "The letter 2 Peter, carried under Peter's name, calls him 'our beloved brother Paul' and his letters wise; its authorship is debated (2 Peter 3:15).",
+   "year": null,
+   "src": {
+    "t": "2 Peter 3:15 (NRSVUE, Bible Gateway)",
+    "u": "https://www.biblegateway.com/passage/?search=2+Peter+3%3A15&version=NRSVUE"
+   }
+  },
+  {
+   "by": "peter",
+   "of": "mark-the-evangelist",
+   "how": "The letter 1 Peter sends greetings from 'my son Mark' (1 Peter 5:13).",
+   "year": null,
+   "src": {
+    "t": "1 Peter 5:13 (NRSVUE, Bible Gateway)",
+    "u": "https://www.biblegateway.com/passage/?search=1+Peter+5%3A13%3B2+Peter+3%3A15&version=NRSVUE"
+   }
+  },
+  {
+   "by": "mark-the-evangelist",
+   "of": "peter",
+   "how": "Papias, quoted by Eusebius, says Mark became Peter's interpreter and wrote down what Peter remembered of Jesus.",
+   "year": null,
+   "src": {
+    "t": "Eusebius, Church History III.39 (New Advent)",
+    "u": "https://www.newadvent.org/fathers/250103.htm"
+   }
+  },
+  {
+   "by": "paul-of-tarsus",
+   "of": "mark-the-evangelist",
+   "how": "Writing near the end of his life, Paul asks Timothy to bring Mark, 'for he is useful in my ministry' (2 Timothy 4:11).",
+   "year": null,
+   "src": {
+    "t": "2 Timothy 4:11 (NRSVUE, Bible Gateway)",
+    "u": "https://www.biblegateway.com/passage/?search=2+Timothy+4%3A11&version=NRSVUE"
+   }
+  },
+  {
+   "by": "origen",
+   "of": "clement-of-alexandria",
+   "how": "Eusebius records that Origen, still a boy, was among Clement's pupils at the catechetical school of Alexandria.",
+   "year": null,
+   "src": {
+    "t": "Eusebius, Church History VI.6 (New Advent)",
+    "u": "https://www.newadvent.org/fathers/250106.htm"
+   }
+  },
+  {
+   "by": "augustine-of-hippo",
+   "of": "plato",
+   "how": "In the 'books of the Platonists' Augustine found the Word that was in the beginning, a turning point before his conversion (Confessions VII.9).",
+   "year": 386,
+   "src": {
+    "t": "Augustine, Confessions VII (New Advent)",
+    "u": "https://www.newadvent.org/fathers/110107.htm"
+   }
+  },
+  {
+   "by": "augustine-of-hippo",
+   "of": "plotinus",
+   "how": "Augustine names 'the renowned Plotinus' among the Platonists nearest to Christian truth (City of God VIII.12).",
+   "year": null,
+   "src": {
+    "t": "Augustine, City of God VIII (New Advent)",
+    "u": "https://www.newadvent.org/fathers/120108.htm"
+   }
+  },
+  {
+   "by": "augustine-of-hippo",
+   "of": "anthony-the-great",
+   "how": "Hearing Ponticianus tell of Antony, the Egyptian monk, moved Augustine in the days before his conversion (Confessions VIII.6).",
+   "year": 386,
+   "src": {
+    "t": "Augustine, Confessions VIII (New Advent)",
+    "u": "https://www.newadvent.org/fathers/110108.htm"
+   }
+  },
+  {
+   "by": "augustine-of-hippo",
+   "of": "paul-of-tarsus",
+   "how": "In the garden at Milan he opened Paul's letter at Romans 13:13 to 14, and his conversion followed (Confessions VIII.12).",
+   "year": 386,
+   "src": {
+    "t": "Augustine, Confessions VIII (New Advent)",
+    "u": "https://www.newadvent.org/fathers/110108.htm"
+   }
+  },
+  {
+   "by": "macarius-of-egypt",
+   "of": "anthony-the-great",
+   "how": "Macarius visited Anthony in the desert and learnt from him the rules of monastic life; he is remembered as Anthony's disciple.",
+   "year": null,
+   "src": {
+    "t": "Macarius of Egypt (Wikipedia)",
+    "u": "https://en.wikipedia.org/wiki/Macarius_of_Egypt"
+   }
+  },
+  {
+   "by": "evagrius-ponticus",
+   "of": "macarius-of-egypt",
+   "how": "At Kellia Evagrius spent his last years studying under Macarius the Great of Scetis and Macarius of Alexandria.",
+   "year": null,
+   "src": {
+    "t": "Evagrius Ponticus (Wikipedia)",
+    "u": "https://en.wikipedia.org/wiki/Evagrius_Ponticus"
+   }
+  },
+  {
+   "by": "evagrius-ponticus",
+   "of": "origen",
+   "how": "Evagrius was an avid student of Origen and developed his ideas, for which he was later condemned.",
+   "year": null,
+   "src": {
+    "t": "Evagrius Ponticus (Wikipedia)",
+    "u": "https://en.wikipedia.org/wiki/Evagrius_Ponticus"
+   }
+  },
+  {
+   "by": "francis-of-assisi",
+   "of": "clare-of-assisi",
+   "how": "Francis received Clare at the Porziuncula on Palm Sunday, 20 March 1212, cutting her hair and giving her a plain habit.",
+   "year": 1212,
+   "src": {
+    "t": "Clare of Assisi (Wikipedia)",
+    "u": "https://en.wikipedia.org/wiki/Clare_of_Assisi"
+   }
+  },
+  {
+   "by": "clare-of-assisi",
+   "of": "francis-of-assisi",
+   "how": "In her Testament Clare calls herself 'the little plant of the holy father' Francis.",
+   "year": null,
+   "src": {
+    "t": "Poor Clares of New Orleans: St Clare",
+    "u": "https://www.poorclarenuns.com/st-clare"
+   }
+  },
+  {
+   "by": "thomas-aquinas",
+   "of": "maimonides",
+   "how": "Aquinas engages 'Rabbi Moses' by name in the Summa, here on the names of God (I, q.13).",
+   "year": null,
+   "src": {
+    "t": "Aquinas, Summa Theologiae I q.13 (New Advent)",
+    "u": "https://www.newadvent.org/summa/1013.htm"
+   }
+  },
+  {
+   "by": "meister-eckhart",
+   "of": "maimonides",
+   "how": "After Aristotle, Maimonides is the author Eckhart cites most in his Latin works.",
+   "year": null,
+   "src": {
+    "t": "Meister Eckhart (Stanford Encyclopedia of Philosophy)",
+    "u": "https://plato.stanford.edu/entries/meister-eckhart/"
+   }
+  },
+  {
+   "by": "meister-eckhart",
+   "of": "thomas-aquinas",
+   "how": "Eckhart follows his Dominican predecessor Aquinas in giving being priority, then turns it to 'Esse est deus'.",
+   "year": null,
+   "src": {
+    "t": "Meister Eckhart (Stanford Encyclopedia of Philosophy)",
+    "u": "https://plato.stanford.edu/entries/meister-eckhart/"
+   }
+  },
+  {
+   "by": "ignatius-of-loyola",
+   "of": "francis-of-assisi",
+   "how": "Recovering from his wound in 1521, Ignatius read the lives of Christ and the saints and resolved to follow the example of Francis.",
+   "year": 1521,
+   "src": {
+    "t": "Ignatius of Loyola (Wikipedia)",
+    "u": "https://en.wikipedia.org/wiki/Ignatius_of_Loyola"
+   }
+  },
+  {
+   "by": "teresa-of-avila",
+   "of": "john-of-the-cross",
+   "how": "Meeting the young friar at Medina del Campo in 1567, Teresa asked him to set aside the Carthusians and join her reform.",
+   "year": 1567,
+   "src": {
+    "t": "John of the Cross (Wikipedia)",
+    "u": "https://en.wikipedia.org/wiki/John_of_the_Cross"
+   }
+  },
+  {
+   "by": "teresa-of-avila",
+   "of": "augustine-of-hippo",
+   "how": "In her Life (ch. 9) Teresa writes that on reading Augustine's Confessions she 'saw myself there'.",
+   "year": 1554,
+   "src": {
+    "t": "The Life of St Teresa of Jesus (Project Gutenberg)",
+    "u": "https://www.gutenberg.org/cache/epub/8120/pg8120-images.html"
+   }
+  },
+  {
+   "by": "therese-of-lisieux",
+   "of": "john-of-the-cross",
+   "how": "In Story of a Soul Thérèse quotes 'our Holy Father, St John of the Cross' as a guide of her own way.",
+   "year": null,
+   "src": {
+    "t": "Story of a Soul (Project Gutenberg)",
+    "u": "https://www.gutenberg.org/cache/epub/16772/pg16772-images.html"
+   }
+  },
+  {
+   "by": "edith-stein",
+   "of": "teresa-of-avila",
+   "how": "Reading Teresa's autobiography through one night in summer 1921, Edith Stein said: 'This is the truth', and sought baptism.",
+   "year": 1921,
+   "src": {
+    "t": "Vatican: Edith Stein biography",
+    "u": "https://www.vatican.va/news_services/liturgy/saints/ns_lit_doc_19981011_edith_stein_en.html"
+   }
+  },
+  {
+   "by": "mother-teresa",
+   "of": "therese-of-lisieux",
+   "how": "At her first vows in 1931 she chose to be named after Thérèse of Lisieux, patron of missionaries, in the Spanish spelling Teresa.",
+   "year": 1931,
+   "src": {
+    "t": "Mother Teresa (Wikipedia)",
+    "u": "https://en.wikipedia.org/wiki/Mother_Teresa"
+   }
+  },
+  {
+   "by": "thomas-merton",
+   "of": "thich-nhat-hanh",
+   "how": "After their meeting at Gethsemani in 1966 Merton wrote 'Nhat Hanh Is My Brother' for Jubilee, calling the Vietnamese monk his brother.",
+   "year": 1966,
+   "src": {
+    "t": "Plum Village: Thomas Merton's words on Thich Nhat Hanh",
+    "u": "https://plumvillage.org/thomas-mertons-words-on-thich-nhat-hanh"
+   }
+  },
+  {
+   "by": "14th-dalai-lama",
+   "of": "thomas-merton",
+   "how": "After three meetings at Dharamsala in November 1968, the Dalai Lama wrote in his autobiography that Merton showed him what the word Christian truly means.",
+   "year": 1968,
+   "src": {
+    "t": "Thomas Merton Center: Merton and the Dalai Lama",
+    "u": "https://merton.org/dalailama/"
+   }
+  },
+  {
+   "by": "thich-nhat-hanh",
+   "of": "jesus-of-nazareth",
+   "how": "In Living Buddha, Living Christ (1995) he wrote that the Buddha and Jesus stand together on his altar and that he honours both as his spiritual ancestors.",
+   "year": 1995,
+   "src": {
+    "t": "Penguin Random House: Living Buddha, Living Christ",
+    "u": "https://www.penguinrandomhouse.com/books/352224/living-buddha-living-christ-by-thich-nhat-hanh-introduction-by-elaine-pagels/"
+   }
+  },
+  {
+   "by": "ralph-waldo-emerson",
+   "of": "emanuel-swedenborg",
+   "how": "Emerson's Representative Men (1850) gives a lecture to 'Swedenborg; or, the Mystic'.",
+   "year": 1850,
+   "src": {
+    "t": "Emerson, Representative Men (Project Gutenberg)",
+    "u": "https://www.gutenberg.org/files/6312/6312-h/6312-h.htm"
+   }
+  },
+  {
+   "by": "ralph-waldo-emerson",
+   "of": "plato",
+   "how": "The same book opens its portraits with 'Plato; or, the Philosopher'.",
+   "year": 1850,
+   "src": {
+    "t": "Emerson, Representative Men (Project Gutenberg)",
+    "u": "https://www.gutenberg.org/files/6312/6312-h/6312-h.htm"
+   }
+  },
+  {
+   "by": "socrates",
+   "of": "diotima",
+   "how": "In Plato's Symposium Socrates says he learnt the art of love from Diotima of Mantinea, his teacher.",
+   "year": null,
+   "src": {
+    "t": "Socrates (Stanford Encyclopedia of Philosophy)",
+    "u": "https://plato.stanford.edu/entries/socrates/"
+   }
+  },
+  {
+   "by": "plato",
+   "of": "socrates",
+   "how": "Plato made his teacher Socrates the speaker of nearly all his dialogues, from the Apology to the Phaedo.",
+   "year": null,
+   "src": {
+    "t": "Socrates (Stanford Encyclopedia of Philosophy)",
+    "u": "https://plato.stanford.edu/entries/socrates/"
+   }
+  },
+  {
+   "by": "plotinus",
+   "of": "plato",
+   "how": "Plotinus appealed to Plato as the final authority in philosophy, while still thinking for himself.",
+   "year": null,
+   "src": {
+    "t": "Plotinus (Internet Encyclopedia of Philosophy)",
+    "u": "https://iep.utm.edu/plotinus/"
+   }
+  },
+  {
+   "by": "epictetus",
+   "of": "socrates",
+   "how": "Epictetus holds Socrates up again and again as the model of a free and examined life.",
+   "year": null,
+   "src": {
+    "t": "Epictetus, Discourses (Project Gutenberg)",
+    "u": "https://www.gutenberg.org/cache/epub/10661/pg10661-images.html"
+   }
+  },
+  {
+   "by": "epictetus",
+   "of": "diogenes",
+   "how": "He praises Diogenes as a scout sent ahead who reported 'all is peace' about death and hardship.",
+   "year": null,
+   "src": {
+    "t": "Epictetus, Discourses (Project Gutenberg)",
+    "u": "https://www.gutenberg.org/cache/epub/10661/pg10661-images.html"
+   }
+  },
+  {
+   "by": "marcus-aurelius",
+   "of": "epictetus",
+   "how": "Marcus thanks his teacher Rusticus for lending him the discourses of Epictetus (Meditations I.7).",
+   "year": null,
+   "src": {
+    "t": "Marcus Aurelius, Meditations (Project Gutenberg)",
+    "u": "https://www.gutenberg.org/files/2680/2680-h/2680-h.htm"
+   }
+  },
+  {
+   "by": "apollonius-of-tyana",
+   "of": "pythagoras",
+   "how": "Apollonius lived as a Pythagorean, vegetarian and against animal sacrifice, and wrote a life of Pythagoras, now lost.",
+   "year": null,
+   "src": {
+    "t": "Apollonius of Tyana (Wikipedia)",
+    "u": "https://en.wikipedia.org/wiki/Apollonius_of_Tyana"
+   }
+  },
+  {
+   "by": "philo-of-alexandria",
+   "of": "moses",
+   "how": "Philo's Life of Moses portrays Moses as king, lawgiver, high priest and prophet in one.",
+   "year": null,
+   "src": {
+    "t": "Philo, On the Life of Moses (Early Jewish Writings)",
+    "u": "https://www.earlyjewishwritings.com/text/philo/book24.html"
+   }
+  },
+  {
+   "by": "maimonides",
+   "of": "moses",
+   "how": "The seventh of Maimonides' Thirteen Principles holds that the prophecy of Moses stands above that of every other prophet.",
+   "year": 1168,
+   "src": {
+    "t": "Maimonides' 13 principles of faith (Wikipedia)",
+    "u": "https://en.wikipedia.org/wiki/Maimonides%27_13_principles_of_faith"
+   }
+  },
+  {
+   "by": "confucius",
+   "of": "laozi",
+   "how": "Tradition holds that Confucius consulted Laozi, the archivist of the Zhou court, on ritual; Sima Qian tells the meeting, and it is legend rather than record.",
+   "year": null,
+   "src": {
+    "t": "Laozi (Stanford Encyclopedia of Philosophy)",
+    "u": "https://plato.stanford.edu/entries/laozi/"
+   }
+  },
+  {
+   "by": "zhuangzi",
+   "of": "laozi",
+   "how": "The Zhuangzi stages many meetings in which Laozi teaches a junior Confucius.",
+   "year": null,
+   "src": {
+    "t": "Zhuangzi (book) (Wikipedia)",
+    "u": "https://en.wikipedia.org/wiki/Zhuangzi_(book)"
+   }
+  },
+  {
+   "by": "gargi-vachaknavi",
+   "of": "yajnavalkya",
+   "how": "After questioning him at King Janaka's court, Gargi told the assembled Brahmins that none of them would defeat Yajnavalkya on Brahman (Brihadaranyaka Upanishad 3.8).",
+   "year": null,
+   "src": {
+    "t": "Gargi Vachaknavi (Wikipedia)",
+    "u": "https://en.wikipedia.org/wiki/Gargi_Vachaknavi"
+   }
+  },
+  {
+   "by": "siddhartha-gautama-the-buddha",
+   "of": "mahapajapati-gotami",
+   "how": "After Ananda's plea the Buddha let his foster mother go forth on accepting eight conditions, making her the first bhikkhuni (AN 8.51).",
+   "year": null,
+   "src": {
+    "t": "AN 8.51 Gotamī Sutta (SuttaCentral)",
+    "u": "https://suttacentral.net/an8.51/en/sujato"
+   }
+  },
+  {
+   "by": "nagarjuna",
+   "of": "siddhartha-gautama-the-buddha",
+   "how": "Nagarjuna opens his Root Verses on the Middle Way by saluting the Buddha as the teacher of dependent origination.",
+   "year": null,
+   "src": {
+    "t": "Mūlamadhyamakakārikā (Wikipedia)",
+    "u": "https://en.wikipedia.org/wiki/M%C5%ABlamadhyamakak%C4%81rik%C4%81"
+   }
+  },
+  {
+   "by": "padmasambhava",
+   "of": "yeshe-tsogyal",
+   "how": "Tradition holds that Padmasambhava freed Yeshe Tsogyal and made her his main disciple and consort; she became the scribe and concealer of his treasure teachings.",
+   "year": null,
+   "src": {
+    "t": "Yeshe Tsogyal (Wikipedia)",
+    "u": "https://en.wikipedia.org/wiki/Yeshe_Tsogyal"
+   }
+  },
+  {
+   "by": "guru-arjan",
+   "of": "guru-nanak",
+   "how": "As fifth Guru, Arjan gathered Guru Nanak's hymns, with those of the next three Gurus, into the Adi Granth, completed in 1604.",
+   "year": 1604,
+   "src": {
+    "t": "Guru Granth Sahib (Wikipedia)",
+    "u": "https://en.wikipedia.org/wiki/Guru_Granth_Sahib"
+   }
+  },
+  {
+   "by": "guru-arjan",
+   "of": "kabir",
+   "how": "Guru Arjan included Kabir's hymns in the Adi Granth (1604), so a weaver of Benares speaks in Sikh scripture.",
+   "year": 1604,
+   "src": {
+    "t": "Guru Granth Sahib (Wikipedia)",
+    "u": "https://en.wikipedia.org/wiki/Guru_Granth_Sahib"
+   }
+  },
+  {
+   "by": "rumi",
+   "of": "shams-tabrizi",
+   "how": "From their meeting in Konya on 15 November 1244 Rumi took Shams as his master, and named his great collection of lyrics after him.",
+   "year": 1244,
+   "src": {
+    "t": "Shams Tabrizi (Wikipedia)",
+    "u": "https://en.wikipedia.org/wiki/Shams_Tabrizi"
+   }
+  },
+  {
+   "by": "al-ghazali",
+   "of": "bayazid-bastami",
+   "how": "In Deliverance from Error al-Ghazali names Abu Yazid al-Bistami among the Sufis whose words he studied on the way to Sufism.",
+   "year": 1095,
+   "src": {
+    "t": "Al-Ghazali, Deliverance from Error (ghazali.org)",
+    "u": "https://www.ghazali.org/works/watt3.htm"
+   }
+  },
+  {
+   "by": "bahaullah",
+   "of": "bab",
+   "how": "At 27 Bahá'u'lláh received the Báb's message from Mulla Husayn and at once accepted it.",
+   "year": 1844,
+   "src": {
+    "t": "Bahá'u'lláh (Wikipedia)",
+    "u": "https://en.wikipedia.org/wiki/Bah%C3%A1%27u%27ll%C3%A1h"
+   }
+  },
+  {
+   "by": "bab",
+   "of": "bahaullah",
+   "how": "Bahá'ís hold that the Báb, who never met him, knew Bahá'u'lláh as 'He Whom God shall make manifest' and addressed a tablet to him.",
+   "year": null,
+   "src": {
+    "t": "Bahá'í Faith: The Bábí Movement (bahai.org)",
+    "u": "https://www.bahai.org/the-bab/babi-movement"
+   }
+  },
+  {
+   "by": "tahirih",
+   "of": "bab",
+   "how": "By letter, without ever meeting him, Táhirih accepted the Báb in 1844 and became one of his first eighteen disciples, the Letters of the Living.",
+   "year": 1844,
+   "src": {
+    "t": "Táhirih (Wikipedia)",
+    "u": "https://en.wikipedia.org/wiki/T%C3%A1hirih"
+   }
+  },
+  {
+   "by": "bahaullah",
+   "of": "tahirih",
+   "how": "At the Conference of Badasht Bahá'u'lláh named her Táhirih, 'the Pure One'; the Báb confirmed the name.",
+   "year": 1848,
+   "src": {
+    "t": "Táhirih (Wikipedia)",
+    "u": "https://en.wikipedia.org/wiki/T%C3%A1hirih"
+   }
+  },
+  {
+   "by": "ramakrishna",
+   "of": "swami-vivekananda",
+   "how": "Before his death in 1886 Ramakrishna asked the other young disciples to take Narendranath, later Vivekananda, as their leader.",
+   "year": 1886,
+   "src": {
+    "t": "Ramakrishna (Wikipedia)",
+    "u": "https://en.wikipedia.org/wiki/Ramakrishna"
+   }
+  },
+  {
+   "by": "swami-vivekananda",
+   "of": "ramakrishna",
+   "how": "After years of doubt, Narendranath accepted Ramakrishna as his guru (from 1884) and carried his message to the world.",
+   "year": 1884,
+   "src": {
+    "t": "Swami Vivekananda (Wikipedia)",
+    "u": "https://en.wikipedia.org/wiki/Swami_Vivekananda"
+   }
+  },
+  {
+   "by": "ramakrishna",
+   "of": "sarada-devi",
+   "how": "In the Shodashi Puja at Dakshineswar Ramakrishna worshipped his wife Sarada Devi as the Divine Mother herself.",
+   "year": 1872,
+   "src": {
+    "t": "Sarada Devi (Wikipedia)",
+    "u": "https://en.wikipedia.org/wiki/Sarada_Devi"
+   }
+  },
+  {
+   "by": "ramakrishna",
+   "of": "jesus-of-nazareth",
+   "how": "After practising Christianity from late 1873, Ramakrishna is said to have seen Jesus embrace him in the Panchavati (1874); he kept a picture of Christ in his room.",
+   "year": 1874,
+   "src": {
+    "t": "Ramakrishna (Wikipedia)",
+    "u": "https://en.wikipedia.org/wiki/Ramakrishna"
+   }
+  },
+  {
+   "by": "ramakrishna",
+   "of": "muhammad",
+   "how": "Initiated into Islam by Govinda Roy in 1866, he practised its prayers and is said to have seen a luminous figure that one biographer takes to be Muhammad.",
+   "year": 1866,
+   "src": {
+    "t": "Ramakrishna (Wikipedia)",
+    "u": "https://en.wikipedia.org/wiki/Ramakrishna"
+   }
+  },
+  {
+   "by": "swami-vivekananda",
+   "of": "jesus-of-nazareth",
+   "how": "In Los Angeles in January 1900 he lectured on 'Christ, the Messenger', calling him 'the great soul, the Messenger'.",
+   "year": 1900,
+   "src": {
+    "t": "Christ, the Messenger (Wikipedia)",
+    "u": "https://en.wikipedia.org/wiki/Christ,_the_Messenger"
+   }
+  },
+  {
+   "by": "sri-aurobindo",
+   "of": "swami-vivekananda",
+   "how": "In Alipore jail (1908) Sri Aurobindo felt Vivekananda as a presence with him for a fortnight, speaking of the higher consciousness.",
+   "year": 1908,
+   "src": {
+    "t": "Sri Aurobindo, Experiences in Alipur Jail (CWSA 35)",
+    "u": "https://search.motherandsriaurobindo.in/_StaticContent/SriAurobindoAshram/-09%20E-Library/-01%20Works%20of%20Sri%20Aurobindo/-01%20English/-03_CWSA/-35_Letters%20On%20Himself%20And%20The%20Ashram/-25_Experiences%20in%20Alipur%20Jail%201908%20%C2%AD%201909.htm"
+   }
+  },
+  {
+   "by": "paramahansa-yogananda",
+   "of": "jesus-of-nazareth",
+   "how": "Yogananda placed Jesus with Krishna as the two avatars at the head of his Self-Realization Fellowship lineage.",
+   "year": null,
+   "src": {
+    "t": "Self-Realization Fellowship: Lineage and Leadership",
+    "u": "https://yogananda.org/lineage-and-leadership"
+   }
+  },
+  {
+   "by": "paramahansa-yogananda",
+   "of": "anandamayi-ma",
+   "how": "Autobiography of a Yogi (1946) gives a chapter to 'The Bengali Joy-Permeated Mother', Anandamayi Ma, whom he visited.",
+   "year": 1946,
+   "src": {
+    "t": "Autobiography of a Yogi (Project Gutenberg)",
+    "u": "https://www.gutenberg.org/cache/epub/7452/pg7452-images.html"
+   }
+  },
+  {
+   "by": "eduard-tomas",
+   "of": "mila-tomasova",
+   "how": "Czech sources say his wife Míla strongly shaped his spiritual path; they taught together.",
+   "year": null,
+   "src": {
+    "t": "Eduard Tomáš (Czech Wikipedia)",
+    "u": "https://cs.wikipedia.org/wiki/Eduard_Tom%C3%A1%C5%A1"
+   }
+  },
+  {
+   "by": "eduard-tomas",
+   "of": "14th-dalai-lama",
+   "how": "By his own account, on meeting the Dalai Lama in Prague in the 1990s the two recognised each other as acquaintances from a past life in Tibet.",
+   "year": null,
+   "src": {
+    "t": "Eduard Tomáš (Czech Wikipedia)",
+    "u": "https://cs.wikipedia.org/wiki/Eduard_Tom%C3%A1%C5%A1"
+   }
+  },
+  {
+   "by": "nil-sorsky",
+   "of": "isaac-of-nineveh",
+   "how": "Nil's Rule for skete life cites Isaac the Syrian about twenty-four times, as one of its two most quoted authorities.",
+   "year": 1500,
+   "src": {
+    "t": "Józef Kuffel, Roczniki Humanistyczne 65 (2017)",
+    "u": "https://ojs.tnkul.pl/index.php/rh/article/view/6604"
+   }
+  },
+  {
+   "by": "nil-sorsky",
+   "of": "symeon-the-new-theologian",
+   "how": "Nil's Rule draws on Symeon the New Theologian, citing him about twelve times as a teacher of prayer.",
+   "year": 1500,
+   "src": {
+    "t": "Józef Kuffel, Roczniki Humanistyczne 65 (2017)",
+    "u": "https://ojs.tnkul.pl/index.php/rh/article/view/6604"
+   }
+  },
+  {
+   "by": "paisius-velichkovsky",
+   "of": "isaac-of-nineveh",
+   "how": "Paisius made a new Slavonic translation of Isaac the Syrian's homilies and wrote an account of his labours over it.",
+   "year": null,
+   "src": {
+    "t": "Holy Transfiguration Monastery: The Ascetical Homilies of St Isaac the Syrian, introduction",
+    "u": "https://htmp.org/St-Isaac-Ascetical-Homilies/major-subsections-introduction.html"
+   }
+  },
+  {
+   "by": "seraphim-of-sarov",
+   "of": "paisius-velichkovsky",
+   "how": "Seraphim valued Paisius's Slavonic Philokalia, and went to Sarov with the blessing of Paisius's disciple Dosifei of Kyiv.",
+   "year": null,
+   "src": {
+    "t": "Paisius Velichkovsky (Wikipedia)",
+    "u": "https://en.wikipedia.org/wiki/Paisius_Velichkovsky"
+   }
+  },
+  {
+   "by": "theophan-the-recluse",
+   "of": "symeon-the-new-theologian",
+   "how": "Theophan translated Symeon's sermons into Russian, offering him as a teacher of prayer to Russian readers.",
+   "year": null,
+   "src": {
+    "t": "Orthodox Church in America: Saint Theophan the Recluse",
+    "u": "https://www.oca.org/saints/lives/2024/01/10/100147-saint-theophan-the-recluse-bishop-of-tambov"
+   }
+  },
+  {
+   "by": "ambrose-of-optina",
+   "of": "paisius-velichkovsky",
+   "how": "Ambrose was formed by Optina's elders, who kept the eldership tradition of Paisius, whose disciples had revived the monastery.",
+   "year": 1839,
+   "src": {
+    "t": "OrthoChristian: Synaxis of the Saints of Optina",
+    "u": "https://orthochristian.com/49439.html"
+   }
+  },
+  {
+   "by": "elizabeth-feodorovna",
+   "of": "seraphim-of-sarov",
+   "how": "She joined the imperial family at Sarov for Seraphim's glorification as a saint, walking through the forest to his spring.",
+   "year": 1903,
+   "src": {
+    "t": "OrthoChristian: The solemnities in Sarov and Diveyevo, 1903 and 2003",
+    "u": "https://orthochristian.com/63194.html"
+   }
+  },
+  {
+   "by": "silouan-the-athonite",
+   "of": "john-of-kronstadt",
+   "how": "Before leaving for Athos, the young Simeon sought the prayers of John of Kronstadt.",
+   "year": 1892,
+   "src": {
+    "t": "Saint Silouan Orthodox Church: Saint Silouan the Athonite",
+    "u": "https://saintsilouan.org/saint-silouan-the-athonite/"
+   }
+  },
+  {
+   "by": "mahatma-gandhi",
+   "of": "leo-tolstoy",
+   "how": "Gandhi named Tolstoy, through The Kingdom of God Is Within You, as one of three moderns who left a deep mark on his life, and named Tolstoy Farm after him.",
+   "year": 1910,
+   "src": {
+    "t": "mkgandhi.org: Gandhi's source of inspiration",
+    "u": "https://www.mkgandhi.org/articles/inspiration.htm"
+   }
+  },
+  {
+   "by": "helena-blavatsky",
+   "of": "siddhartha-gautama-the-buddha",
+   "how": "In Ceylon she and Olcott publicly ‘took pansil’, the Buddhist refuges and precepts, declaring themselves followers of the Buddha.",
+   "year": 1880,
+   "src": {
+    "t": "Charles J. Ryan, H. P. Blavatsky and the Theosophical Movement, chapter 10",
+    "u": "https://www.theosociety.org/pasadena/hpb-tm/hpbtm-10.htm"
+   }
+  },
+  {
+   "by": "francis-de-sales",
+   "of": "teresa-of-avila",
+   "how": "In the preface to his Treatise on the Love of God he praised ‘the B. Mother (S.) Teresa of Jesus’ for writing so accurately of the sacred movements of love.",
+   "year": 1616,
+   "src": {
+    "t": "Treatise on the Love of God, Preface, tr. H. B. Mackey (Bible Hub)",
+    "u": "https://biblehub.com/library/francis/treatise_on_the_love_of_god/vive_jesus_preface.htm"
+   }
+  },
+  {
+   "by": "isaac-of-nineveh",
+   "of": "evagrius-ponticus",
+   "how": "Isaac quotes ‘the blessed Euagrius’ as an authority on mercy and prayer.",
+   "year": null,
+   "src": {
+    "t": "Mystic Treatises by Isaac of Nineveh, tr. A. J. Wensinck (1923)",
+    "u": "https://archive.org/details/mystic-treatises"
+   }
+  },
+  {
+   "by": "mencius",
+   "of": "confucius",
+   "how": "Said that his one wish was to learn to be like Confucius, and that since there were living people there had never been another Confucius (Mencius 2A2).",
+   "year": null,
+   "src": {
+    "t": "The Works of Mencius, Kung-sun Ch'au Part I, tr. James Legge (The Chinese Classics, vol. 2), Wikisource",
+    "u": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_2/The_Works_of_Mencius/chapter03"
+   }
+  },
+  {
+   "by": "zhiyi",
+   "of": "nagarjuna",
+   "how": "The Tiantai school he founded honours Nagarjuna as its first patriarch, and his threefold truth builds on Nagarjuna's two truths.",
+   "year": null,
+   "src": {
+    "t": "Tiantai, Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Tiantai"
+   }
+  },
+  {
+   "by": "thich-nhat-hanh",
+   "of": "linji-yixuan",
+   "how": "Trained at Tu Hieu Temple under a master of the 41st generation of the Lam Te (Linji) school, so he stands in the Vietnamese line that honours Linji as its founder.",
+   "year": 1942,
+   "src": {
+    "t": "Thích Nhất Hạnh, Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Th%C3%ADch_Nh%E1%BA%A5t_H%E1%BA%A1nh"
+   }
+  },
+  {
+   "by": "sun-buer",
+   "of": "wang-chongyang",
+   "how": "Recognised him as her master after he came to Ninghai in 1167, and became one of his seven chief disciples, the Seven Perfected of Quanzhen.",
+   "year": 1167,
+   "src": {
+    "t": "Wang Chongyang, Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Wang_Chongyang"
+   }
+  },
+  {
+   "by": "zhu-xi",
+   "of": "mencius",
+   "how": "Placed the Mencius among the Four Books and wrote its standard commentary, making Mencius a pillar of the Confucian Way and of the examination curriculum.",
+   "year": null,
+   "src": {
+    "t": "Zhu Xi, Stanford Encyclopedia of Philosophy",
+    "u": "https://plato.stanford.edu/entries/zhu-xi/"
+   }
+  },
+  {
+   "by": "shinran",
+   "of": "nagarjuna",
+   "how": "Honoured Nagarjuna as the first of the seven Pure Land masters of India, China and Japan, ending with Honen, whose teaching he praised in his verses.",
+   "year": null,
+   "src": {
+    "t": "Shinran, Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Shinran"
+   }
+  },
+  {
+   "by": "nichiren",
+   "of": "zhiyi",
+   "how": "Drew his teaching from the Tendai tradition and cited Zhiyi, the Tiantai master, as an authority on the Lotus Sutra and on three thousand realms in one thought.",
+   "year": null,
+   "src": {
+    "t": "Nichiren, Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Nichiren"
+   }
+  },
+  {
+   "by": "jinul",
+   "of": "huineng",
+   "how": "His first awakening came while reading Huineng's Platform Sutra, and he returned to it again and again.",
+   "year": null,
+   "src": {
+    "t": "'The Monk Who Walked Away': Robert Buswell on Jinul, Tricycle",
+    "u": "https://tricycle.org/magazine/buswell-jinul-korean-buddhism/"
+   }
+  },
+  {
+   "by": "tsongkhapa",
+   "of": "atisha",
+   "how": "Took the Kadam school of Atisha, especially its stages-of-the-path (lamrim) teaching, as his main source of inspiration; his Great Treatise expands that teaching.",
+   "year": 1402,
+   "src": {
+    "t": "Je Tsongkhapa, Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Je_Tsongkhapa"
+   }
+  },
+  {
+   "by": "sera-khandro",
+   "of": "yeshe-tsogyal",
+   "how": "Held by her Nyingma tradition to be an emanation of Yeshe Tsogyal, whose hidden treasures, with Padmasambhava's, she was believed to reveal.",
+   "year": null,
+   "src": {
+    "t": "Kunzang Dekyong Wangmo, Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Kunzang_Dekyong_Wangmo"
+   }
+  },
+  {
+   "by": "ajahn-chah",
+   "of": "ajahn-mun",
+   "how": "As a wandering monk sought out the guidance of meditation masters, Ajahn Mun among them, and is counted in Ajahn Mun's forest lineage.",
+   "year": null,
+   "src": {
+    "t": "Ajahn Chah, Abhayagiri Buddhist Monastery",
+    "u": "https://www.abhayagiri.org/about/ajahn-chah"
+   }
+  },
+  {
+   "by": "mae-chee-kaew",
+   "of": "ajahn-mun",
+   "how": "Met him in 1917 when he came to her village with about sixty monks; he taught her buddho meditation and guided her early practice.",
+   "year": 1917,
+   "src": {
+    "t": "Bhikkhu Silaratano, 'Journey to Enlightenment' (from Mae Chee Kaew), Tricycle",
+    "u": "https://tricycle.org/magazine/journey-enlightenment/"
+   }
+  },
+  {
+   "by": "dipa-ma",
+   "of": "mahasi-sayadaw",
+   "how": "Practised at his Thathana Yeiktha centre in Rangoon, where he was teacher in residence, and there reached the first stage of awakening.",
+   "year": null,
+   "src": {
+    "t": "Dipa Ma, Wikipedia",
+    "u": "https://en.wikipedia.org/wiki/Dipa_Ma"
+   }
+  },
+  {
+   "by": "moses",
+   "of": "abraham",
+   "how": "At the burning bush God names himself to Moses as 'the God of Abraham, the God of Isaac and the God of Jacob' (Exodus 3:6).",
+   "year": null,
+   "src": {
+    "t": "Exodus 3:6 (NRSVUE, Bible Gateway)",
+    "u": "https://www.biblegateway.com/passage/?search=Exodus%203%3A6&version=NRSVUE"
+   }
+  },
+  {
+   "by": "jesus-of-nazareth",
+   "of": "abraham",
+   "how": "Jesus spoke of Abraham as living before God: 'I am the God of Abraham… He is God not of the dead but of the living' (Matthew 22:32).",
+   "year": 30,
+   "src": {
+    "t": "Matthew 22:32 (NRSVUE, Bible Gateway)",
+    "u": "https://www.biblegateway.com/passage/?search=Matthew%2022%3A32&version=NRSVUE"
+   }
+  },
+  {
+   "by": "muhammad",
+   "of": "abraham",
+   "how": "The Qur'an tells Muhammad to 'follow the religion of Abraham, inclining toward truth' (16:123).",
+   "year": null,
+   "src": {
+    "t": "Qur'an 16:123 (Quran.com)",
+    "u": "https://quran.com/16/123"
+   }
+  }
+ ]
+}

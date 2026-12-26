@@ -1,0 +1,2237 @@
+{
+ "lanes": {
+  "eg": {
+   "start": -3100,
+   "startLabel": "c. 3100 BC, unified Egypt (roots older)",
+   "end": 535,
+   "origin": "Nile valley, Egypt",
+   "adherents": null,
+   "basis": "No continuous community survives; the temple of Isis at Philae, the last to function, was closed c. AD 535. Modern revivals are small and uncounted.",
+   "line": "Creation rose from the dark waters of Nun as the first light; Maat, truth and balance, holds the world, and the heart is weighed after death."
+  },
+  "he": {
+   "start": -1300,
+   "startLabel": "traditionally c. 13th century BC, Moses and Sinai",
+   "end": null,
+   "origin": "Land of Israel (ancient Canaan)",
+   "adherents": {
+    "n": 14800000,
+    "label": "est. 14.8 million (Pew 2020)",
+    "src": {
+     "t": "Pew Research Center, How the Global Religious Landscape Changed From 2010 to 2020 (2025)",
+     "u": "https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/"
+    }
+   },
+   "line": "One God creates by His word, makes covenant with a people and asks for justice and mercy; the world is good, and life is lived in answer to Him."
+  },
+  "zo": {
+   "start": -1500,
+   "startLabel": "c. 1500–1000 BC, Zoroaster (dates disputed)",
+   "end": null,
+   "origin": "Eastern Iran and Central Asia",
+   "adherents": {
+    "n": 111201,
+    "label": "est. 111,201 (FEZANA survey 2012, not a census)",
+    "src": {
+     "t": "FEZANA, The Zarathushti World: a Demographic Picture (2012)",
+     "u": "https://www.fezana.org/files/Demographics/Zworld6Sep12.pdf"
+    }
+   },
+   "line": "Ahura Mazda, the Wise Lord, made a good world; each person chooses between truth (asha) and the lie, and good thoughts, words and deeds renew it."
+  },
+  "hi": {
+   "start": -1500,
+   "startLabel": "c. 1500 BC, the Vedic hymns (roots older)",
+   "end": null,
+   "origin": "Indian subcontinent",
+   "adherents": {
+    "n": 1200000000,
+    "label": "est. 1.2 billion (Pew 2020)",
+    "src": {
+     "t": "Pew Research Center, How the Global Religious Landscape Changed From 2010 to 2020 (2025)",
+     "u": "https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/"
+    }
+   },
+   "line": "Brahman, the one reality, appears as the world and dwells as the Self in each being; souls pass through many lives until they know or love the One."
+  },
+  "ja": {
+   "start": -877,
+   "startLabel": "c. 9th century BC, Parshvanatha (held to be eternal)",
+   "end": null,
+   "origin": "Ganges plain, India",
+   "adherents": {
+    "n": 4200000,
+    "label": "est. over 4 million in India (Census 2001) and under 250,000 elsewhere (WRD), via Pew 2012",
+    "src": {
+     "t": "Pew Research Center, The Global Religious Landscape: Other Religions (2012)",
+     "u": "https://www.pewresearch.org/religion/2012/12/18/global-religious-landscape-other/"
+    }
+   },
+   "line": "The universe is eternal and uncreated; every soul is pure knowing, bound by karma and freed through non-violence, truth and self-restraint."
+  },
+  "bu": {
+   "start": -528,
+   "startLabel": "traditionally c. 528 BC, the Buddha's awakening",
+   "end": null,
+   "origin": "Ganges plain, India and Nepal",
+   "adherents": {
+    "n": 324000000,
+    "label": "est. 324 million (Pew 2020)",
+    "src": {
+     "t": "Pew Research Center, How the Global Religious Landscape Changed From 2010 to 2020 (2025)",
+     "u": "https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/"
+    }
+   },
+   "line": "No creator is needed: all things arise from causes and pass away; suffering ends when craving and the sense of a fixed self are seen through."
+  },
+  "cn": {
+   "start": -600,
+   "startLabel": "c. 6th century BC, Laozi and Confucius (as remembered)",
+   "end": null,
+   "origin": "Yellow River valley, China",
+   "adherents": {
+    "n": 8000000,
+    "label": "est. over 8 million Taoists (WRD, via Pew 2012); Confucian ways have no membership count",
+    "src": {
+     "t": "Pew Research Center, The Global Religious Landscape: Other Religions (2012)",
+     "u": "https://www.pewresearch.org/religion/2012/12/18/global-religious-landscape-other/"
+    }
+   },
+   "line": "The Tao, nameless, gives rise to all things and takes them back; Heaven sets a moral order, and a good life is lived in harmony and right relationship."
+  },
+  "gr": {
+   "start": -585,
+   "startLabel": "c. 585 BC, Thales of Miletus",
+   "end": 529,
+   "origin": "Ionia, southern Italy and Athens",
+   "adherents": null,
+   "basis": "The ancient schools ended as institutions by AD 529, when Justinian barred pagans from teaching; their ideas live on in philosophy, with no membership to count.",
+   "line": "A rational order, the Logos, runs through the cosmos; the soul, akin to the divine, finds its good in virtue, understanding and return to its source."
+  },
+  "ch": {
+   "start": 30,
+   "startLabel": "c. AD 30, Jesus in Galilee and Jerusalem",
+   "end": null,
+   "origin": "Galilee and Jerusalem",
+   "adherents": {
+    "n": 2300000000,
+    "label": "est. 2.3 billion (Pew 2020)",
+    "src": {
+     "t": "Pew Research Center, How the Global Religious Landscape Changed From 2010 to 2020 (2025)",
+     "u": "https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/"
+    }
+   },
+   "line": "God, Father, Son and Holy Spirit, made all things through the Word; in Christ the Word became flesh, and love of God and neighbour is the way."
+  },
+  "is": {
+   "start": 610,
+   "startLabel": "610, first revelation to Muhammad, Mecca",
+   "end": null,
+   "origin": "Mecca and Medina, Arabia",
+   "adherents": {
+    "n": 2000000000,
+    "label": "est. 2.0 billion (Pew 2020)",
+    "src": {
+     "t": "Pew Research Center, Muslim Population Growth, 2010–2020 (2025)",
+     "u": "https://www.pewresearch.org/religion/2025/06/09/muslim-population-change/"
+    }
+   },
+   "line": "God, One and Most Merciful, creates by His command 'Be'; the Qur'an calls people to remember Him, and Sufis seek to pass from self into Him."
+  },
+  "in": {
+   "start": -3000,
+   "startLabel": "older than any record; Caral temples c. 3000 BC",
+   "end": null,
+   "origin": "The Americas and other homelands",
+   "adherents": null,
+   "basis": "No credible worldwide count: Pew's est. 405 million followers of folk religions (2010) mixes Chinese, African, Native American and Aboriginal traditions, and many people keep them alongside another faith.",
+   "line": "Land, sky, plants and animals are alive and kin; the Creator and the spirits are honoured through ceremony, reciprocity and care for all relations."
+  },
+  "si": {
+   "start": 1499,
+   "startLabel": "c. 1499, Guru Nanak's call at Sultanpur Lodhi",
+   "end": null,
+   "origin": "Punjab",
+   "adherents": {
+    "n": 25000000,
+    "label": "est. 25 million (WRD, via Pew 2012)",
+    "src": {
+     "t": "Pew Research Center, The Global Religious Landscape: Other Religions (2012)",
+     "u": "https://www.pewresearch.org/religion/2012/12/18/global-religious-landscape-other/"
+    }
+   },
+   "line": "Ik Onkar: one Creator pervades all creation; freedom comes by remembering the Name, honest work and sharing, living in the world as a householder."
+  },
+  "ba": {
+   "start": 1844,
+   "startLabel": "1844, the Báb in Shiraz; Bahá'u'lláh's call 1863",
+   "end": null,
+   "origin": "Shiraz and Baghdad (Iran and Iraq)",
+   "adherents": {
+    "n": 5000000,
+    "label": "est. over 5 million (Bahá'í World News Service)",
+    "src": {
+     "t": "Bahá'í World News Service, Statistics",
+     "u": "https://news.bahai.org/media-information/statistics/"
+    }
+   },
+   "line": "One unknowable God has sent a line of messengers; humanity is one family, and religion and science, women and men, belong together as equals."
+  },
+  "fr": {
+   "start": 1836,
+   "startLabel": "1836, Emerson's Nature; teachers outside any one fold",
+   "end": null,
+   "origin": "Worldwide",
+   "adherents": null,
+   "basis": "Not a membership tradition: readers and students of independent teachers are not counted anywhere.",
+   "line": "Truth is found by direct inquiry and attention rather than by belonging to a tradition; each person can test it in their own experience."
+  }
+ },
+ "schools": [
+  {
+   "id": "old-kingdom-solar-religion",
+   "n": "Old Kingdom solar religion and the Pyramid Texts",
+   "lane": "eg",
+   "start": -2600,
+   "end": -2150,
+   "startLabel": "c. 2600 BC; Pyramid Texts c. 2400–2300 BC",
+   "origin": "Heliopolis and Saqqara, Egypt",
+   "founders": [],
+   "lives": [
+    "imhotep",
+    "ptahhotep"
+   ],
+   "ideas": [
+    "one",
+    "order",
+    "eternal"
+   ],
+   "practices": [],
+   "line": "The sun god Ra, with Atum of Heliopolis, at the centre of creation; the king's soul rises to join the sun and the stars. Its spells, carved at Saqqara, are Egypt's oldest religious texts.",
+   "adherents": null,
+   "basis": "Ancient tradition; no living community.",
+   "wiki": "Pyramid Texts",
+   "src": [
+    {
+     "t": "UNESCO World Heritage: Memphis and its Necropolis, the Pyramid Fields from Giza to Dahshur",
+     "u": "https://whc.unesco.org/en/list/86"
+    },
+    {
+     "t": "Wikipedia: Pyramid Texts",
+     "u": "https://en.wikipedia.org/wiki/Pyramid_Texts"
+    }
+   ]
+  },
+  {
+   "id": "amarna-atenism",
+   "n": "Amarna religion (Atenism)",
+   "lane": "eg",
+   "start": -1353,
+   "end": -1332,
+   "startLabel": "c. 1353 BC, Akhenaten's reign",
+   "origin": "Amarna, Egypt",
+   "founders": [
+    "akhenaten"
+   ],
+   "lives": [],
+   "ideas": [
+    "one",
+    "word"
+   ],
+   "practices": [],
+   "line": "Akhenaten's worship of the Aten, the light of the sun disc, as the one giver of life, with a new capital at Amarna. It was set aside soon after his death.",
+   "adherents": null,
+   "basis": "Lasted about two decades; no living community.",
+   "wiki": "Atenism",
+   "src": [
+    {
+     "t": "The Amarna Project (University of Cambridge excavations)",
+     "u": "https://www.amarnaproject.com/"
+    },
+    {
+     "t": "Wikipedia: Atenism",
+     "u": "https://en.wikipedia.org/wiki/Atenism"
+    }
+   ]
+  },
+  {
+   "id": "rabbinic-judaism",
+   "n": "Rabbinic Judaism",
+   "lane": "he",
+   "start": 70,
+   "end": null,
+   "startLabel": "after AD 70, the Temple's fall (Pharisaic roots)",
+   "origin": "Judaea and Galilee; later Babylonia",
+   "founders": [],
+   "lives": [
+    "hillel-the-elder",
+    "rabbi-akiva",
+    "maimonides"
+   ],
+   "ideas": [
+    "one",
+    "justice",
+    "word"
+   ],
+   "practices": [],
+   "line": "Judaism of the sages: the written Torah with the oral Torah of Mishnah and Talmud, prayer and study in place of sacrifice. It is the basis of almost all Jewish life today.",
+   "adherents": null,
+   "basis": "Nearly all of the est. 14.8 million Jews (Pew 2020) belong to rabbinic forms of Judaism; there is no separate count.",
+   "wiki": "Rabbinic Judaism",
+   "src": [
+    {
+     "t": "Jewish Virtual Library: Rabbinic Judaism",
+     "u": "https://www.jewishvirtuallibrary.org/rabbinic-judaism"
+    },
+    {
+     "t": "Wikipedia: Rabbinic Judaism",
+     "u": "https://en.wikipedia.org/wiki/Rabbinic_Judaism"
+    }
+   ]
+  },
+  {
+   "id": "kabbalah",
+   "n": "Kabbalah",
+   "lane": "he",
+   "start": 1180,
+   "end": null,
+   "startLabel": "c. 1180, Provence; the Zohar c. 1280, Castile",
+   "origin": "Provence and Castile; later Safed",
+   "founders": [],
+   "lives": [
+    "isaac-luria"
+   ],
+   "ideas": [
+    "one",
+    "word",
+    "within"
+   ],
+   "practices": [],
+   "line": "Jewish mystical teaching on the hidden God (Ein Sof) and the ten sefirot through which the world flows out; in Safed, Isaac Luria taught the repair of the world (tikkun).",
+   "adherents": null,
+   "basis": "A body of teaching studied within Judaism, not a membership group.",
+   "wiki": "Kabbalah",
+   "src": [
+    {
+     "t": "Jewish Virtual Library: Kabbalah",
+     "u": "https://www.jewishvirtuallibrary.org/kabbalah"
+    },
+    {
+     "t": "Jewish Virtual Library: Lurianic Kabbalah",
+     "u": "https://www.jewishvirtuallibrary.org/lurianic-kabbalah"
+    },
+    {
+     "t": "Wikipedia: Kabbalah",
+     "u": "https://en.wikipedia.org/wiki/Kabbalah"
+    }
+   ]
+  },
+  {
+   "id": "hasidism",
+   "n": "Hasidism",
+   "lane": "he",
+   "start": 1740,
+   "end": null,
+   "startLabel": "c. 1740, the Baal Shem Tov in Podolia",
+   "origin": "Podolia (today Ukraine)",
+   "founders": [
+    "baal-shem-tov"
+   ],
+   "lives": [],
+   "ideas": [
+    "love",
+    "within",
+    "one"
+   ],
+   "practices": [],
+   "line": "A movement of joy and devotion: God fills all things, and prayer, song and plain daily life can join a person to Him, guided by the rebbe of each court.",
+   "adherents": {
+    "n": 725000,
+    "label": "est. 700,000–750,000 (Wodziński, Historical Atlas of Hasidism, 2018)",
+    "src": {
+     "t": "Pardes Elmad, The Tisch: Count Your Hasidic Blessings (on Wodziński 2018, p. 191)",
+     "u": "https://elmad.pardes.org/2021/06/the-tisch-count-your-hasidic-blessings/"
+    }
+   },
+   "wiki": "Hasidic Judaism",
+   "src": [
+    {
+     "t": "YIVO Encyclopedia of Jews in Eastern Europe: Hasidism",
+     "u": "https://yivoencyclopedia.org/article.aspx/Hasidism"
+    },
+    {
+     "t": "Wikipedia: Hasidic Judaism",
+     "u": "https://en.wikipedia.org/wiki/Hasidic_Judaism"
+    }
+   ]
+  },
+  {
+   "id": "parsi-zoroastrianism",
+   "n": "Parsi Zoroastrianism",
+   "lane": "zo",
+   "start": 900,
+   "end": null,
+   "startLabel": "traditionally 8th–10th century, Sanjan, Gujarat",
+   "origin": "Sanjan, Gujarat, India",
+   "founders": [],
+   "lives": [],
+   "ideas": [
+    "order",
+    "justice",
+    "eternal"
+   ],
+   "practices": [],
+   "line": "Zoroastrians who left Iran for western India, as the Qissa-i Sanjan remembers, and kept the sacred fires, the navjote initiation and the prayers of the Avesta.",
+   "adherents": {
+    "n": 61000,
+    "label": "est. 61,000 in India (projection for 2011, in FEZANA 2012)",
+    "src": {
+     "t": "FEZANA, The Zarathushti World: a Demographic Picture (2012)",
+     "u": "https://www.fezana.org/files/Demographics/Zworld6Sep12.pdf"
+    }
+   },
+   "wiki": "Parsis",
+   "src": [
+    {
+     "t": "Encyclopaedia Iranica: Parsi Communities i. Early History",
+     "u": "https://www.iranicaonline.org/articles/parsi-communities-i-early-history"
+    },
+    {
+     "t": "Wikipedia: Parsis",
+     "u": "https://en.wikipedia.org/wiki/Parsis"
+    }
+   ]
+  },
+  {
+   "id": "upanishads",
+   "n": "Upanishadic teaching",
+   "lane": "hi",
+   "start": -800,
+   "end": null,
+   "startLabel": "c. 800–200 BC, the principal Upanishads",
+   "origin": "Ganges plain and Videha (Mithila), India",
+   "founders": [],
+   "lives": [
+    "yajnavalkya",
+    "gargi-vachaknavi"
+   ],
+   "ideas": [
+    "one",
+    "within",
+    "mind"
+   ],
+   "practices": [
+    "neti-neti"
+   ],
+   "line": "The forest teachings at the end of the Vedas: the Self (atman) is one with Brahman, the ground of all, and is known by inquiry and meditation, 'not this, not this'.",
+   "adherents": null,
+   "basis": "Scriptures shared across Hinduism, not a separate membership.",
+   "wiki": "Upanishads",
+   "src": [
+    {
+     "t": "Internet Encyclopedia of Philosophy: Upanisads",
+     "u": "https://iep.utm.edu/upanisad/"
+    },
+    {
+     "t": "Wikipedia: Upanishads",
+     "u": "https://en.wikipedia.org/wiki/Upanishads"
+    }
+   ]
+  },
+  {
+   "id": "classical-yoga",
+   "n": "Classical Yoga (Yoga Sutras)",
+   "lane": "hi",
+   "start": 400,
+   "end": null,
+   "startLabel": "Yoga Sutras c. AD 400 (some date them earlier)",
+   "origin": "India",
+   "founders": [
+    "patanjali"
+   ],
+   "lives": [],
+   "ideas": [
+    "silence",
+    "within",
+    "mind"
+   ],
+   "practices": [
+    "ashtanga-yoga"
+   ],
+   "line": "Patanjali's yoga: stilling the movements of the mind through eight limbs, from ethics and breath to absorption, until the seer rests in its own nature.",
+   "adherents": null,
+   "basis": "Practised across and beyond Hinduism; no membership count.",
+   "wiki": "Yoga Sutras of Patanjali",
+   "src": [
+    {
+     "t": "Internet Encyclopedia of Philosophy: Yoga",
+     "u": "https://iep.utm.edu/yoga/"
+    },
+    {
+     "t": "Wikipedia: Yoga Sutras of Patanjali",
+     "u": "https://en.wikipedia.org/wiki/Yoga_Sutras_of_Patanjali"
+    }
+   ]
+  },
+  {
+   "id": "shaivism-tantra",
+   "n": "Shaivism and Tantra",
+   "lane": "hi",
+   "start": 500,
+   "end": null,
+   "startLabel": "Tantras c. 5th–6th century; Kashmir Shaivism c. 850",
+   "origin": "India; Kashmir",
+   "founders": [],
+   "lives": [
+    "lalla",
+    "karaikkal-ammaiyar",
+    "akka-mahadevi",
+    "basava"
+   ],
+   "ideas": [
+    "mind",
+    "feminine",
+    "within"
+   ],
+   "practices": [],
+   "line": "Paths of Shiva and Shakti: devotion to Shiva, and tantric practice that uses body, breath and sound for awakening. Kashmir Shaivism sees all things as the play of one consciousness.",
+   "adherents": null,
+   "basis": "Shaivism is a large part of Hinduism, but no credible count of Shaivas or tantric lineages exists.",
+   "wiki": "Shaivism",
+   "src": [
+    {
+     "t": "Internet Encyclopedia of Philosophy: Kashmiri Shaiva Philosophy",
+     "u": "https://iep.utm.edu/kashmir/"
+    },
+    {
+     "t": "Wikipedia: Shaivism",
+     "u": "https://en.wikipedia.org/wiki/Shaivism"
+    },
+    {
+     "t": "Wikipedia: Tantra",
+     "u": "https://en.wikipedia.org/wiki/Tantra"
+    }
+   ]
+  },
+  {
+   "id": "advaita-vedanta",
+   "n": "Advaita Vedanta",
+   "lane": "hi",
+   "start": 700,
+   "end": null,
+   "startLabel": "c. 8th century, Adi Shankara (Gaudapada earlier)",
+   "origin": "Kerala and across India",
+   "founders": [
+    "adi-shankara"
+   ],
+   "lives": [
+    "ramana-maharshi",
+    "nisargadatta-maharaj",
+    "swami-vivekananda"
+   ],
+   "ideas": [
+    "one",
+    "mind",
+    "within"
+   ],
+   "practices": [
+    "neti-neti",
+    "self-inquiry"
+   ],
+   "line": "Non-duality: Brahman alone is real, the world is appearance, and the Self in each person is that Brahman. Freedom is knowing this directly.",
+   "adherents": null,
+   "basis": "A school of thought and monastic lineages, not a counted membership.",
+   "wiki": "Advaita Vedanta",
+   "src": [
+    {
+     "t": "Internet Encyclopedia of Philosophy: Advaita Vedanta",
+     "u": "https://iep.utm.edu/advaita-vedanta/"
+    },
+    {
+     "t": "Wikipedia: Advaita Vedanta",
+     "u": "https://en.wikipedia.org/wiki/Advaita_Vedanta"
+    }
+   ]
+  },
+  {
+   "id": "vishishtadvaita",
+   "n": "Vishishtadvaita and Sri Vaishnavism",
+   "lane": "hi",
+   "start": 1100,
+   "end": null,
+   "startLabel": "c. 11th–12th century, Ramanuja at Srirangam",
+   "origin": "Srirangam, Tamil Nadu",
+   "founders": [
+    "ramanuja"
+   ],
+   "lives": [
+    "andal"
+   ],
+   "ideas": [
+    "one",
+    "love"
+   ],
+   "practices": [
+    "bhakti"
+   ],
+   "line": "Qualified non-duality: souls and the world are real, the body of God (Vishnu, Narayana), and loving surrender to Him is the way, as the Tamil Alvars sang.",
+   "adherents": null,
+   "basis": "No census or survey counts Sri Vaishnavas.",
+   "wiki": "Vishishtadvaita",
+   "src": [
+    {
+     "t": "Internet Encyclopedia of Philosophy: Ramanuja",
+     "u": "https://iep.utm.edu/ramanuja/"
+    },
+    {
+     "t": "Wikipedia: Vishishtadvaita",
+     "u": "https://en.wikipedia.org/wiki/Vishishtadvaita"
+    }
+   ]
+  },
+  {
+   "id": "bhakti-movement",
+   "n": "Bhakti movement",
+   "lane": "hi",
+   "start": 600,
+   "end": null,
+   "startLabel": "c. 6th century, Tamil Alvars and Nayanars",
+   "origin": "Tamil Nadu, then across India",
+   "founders": [],
+   "lives": [
+    "andal",
+    "karaikkal-ammaiyar",
+    "akka-mahadevi",
+    "chaitanya",
+    "mirabai",
+    "tukaram",
+    "basava",
+    "jnaneshwar",
+    "lalon-fakir"
+   ],
+   "ideas": [
+    "love",
+    "feminine",
+    "unity"
+   ],
+   "practices": [
+    "bhakti",
+    "kirtan"
+   ],
+   "line": "Poet-saints of every caste and many women, singing in their own languages of love for a personal God, Shiva, Vishnu or Krishna, open to all without priests.",
+   "adherents": null,
+   "basis": "A broad devotional current, not a membership group.",
+   "wiki": "Bhakti movement",
+   "src": [
+    {
+     "t": "Wikipedia: Bhakti movement",
+     "u": "https://en.wikipedia.org/wiki/Bhakti_movement"
+    }
+   ]
+  },
+  {
+   "id": "sant-tradition",
+   "n": "Sant tradition",
+   "lane": "hi",
+   "start": 1270,
+   "end": null,
+   "startLabel": "c. 13th century, Maharashtra; north India 15th century",
+   "origin": "Maharashtra and north India",
+   "founders": [],
+   "lives": [
+    "kabir",
+    "tukaram",
+    "guru-nanak",
+    "jnaneshwar"
+   ],
+   "ideas": [
+    "one",
+    "love",
+    "unity"
+   ],
+   "practices": [
+    "kirtan",
+    "naam-simran"
+   ],
+   "line": "Saints who sang of God beyond form (nirguna), found within through the Name, and who set aside caste, idols and empty ritual.",
+   "adherents": null,
+   "basis": "A family of lineages; no combined count exists.",
+   "wiki": "Sant Mat",
+   "src": [
+    {
+     "t": "Wikipedia: Sant Mat",
+     "u": "https://en.wikipedia.org/wiki/Sant_Mat"
+    }
+   ]
+  },
+  {
+   "id": "ramakrishna-order",
+   "n": "Ramakrishna Math and Mission",
+   "lane": "hi",
+   "start": 1897,
+   "end": null,
+   "startLabel": "1897, founded by Swami Vivekananda; Belur Math 1898",
+   "origin": "Kolkata (Belur), India",
+   "founders": [
+    "swami-vivekananda"
+   ],
+   "lives": [
+    "ramakrishna",
+    "sarada-devi"
+   ],
+   "ideas": [
+    "unity",
+    "within",
+    "justice"
+   ],
+   "practices": [],
+   "line": "A monastic order and service mission in Ramakrishna's name: Vedanta, the harmony of religions, and service to people as worship of God.",
+   "adherents": null,
+   "basis": "Monks and centres are listed, but lay followers are not counted.",
+   "wiki": "Ramakrishna Mission",
+   "src": [
+    {
+     "t": "Belur Math, Ramakrishna Math and Ramakrishna Mission",
+     "u": "https://belurmath.org/"
+    },
+    {
+     "t": "Wikipedia: Ramakrishna Mission",
+     "u": "https://en.wikipedia.org/wiki/Ramakrishna_Mission"
+    }
+   ]
+  },
+  {
+   "id": "digambara",
+   "n": "Digambara",
+   "lane": "ja",
+   "start": 80,
+   "end": null,
+   "startLabel": "split traditionally c. AD 80; roots c. 300 BC",
+   "origin": "South and central India",
+   "founders": [],
+   "lives": [
+    "mahavira",
+    "parshvanatha"
+   ],
+   "ideas": [
+    "peace",
+    "eternal",
+    "cycle"
+   ],
+   "practices": [
+    "samayika"
+   ],
+   "line": "The 'sky-clad' school: its monks own nothing, not even clothes, and it holds that liberation needs complete renunciation.",
+   "adherents": null,
+   "basis": "Indian censuses count Jains but not their sects.",
+   "wiki": "Digambara",
+   "src": [
+    {
+     "t": "Internet Encyclopedia of Philosophy: Jain Philosophy",
+     "u": "https://iep.utm.edu/jain/"
+    },
+    {
+     "t": "Wikipedia: Digambara",
+     "u": "https://en.wikipedia.org/wiki/Digambara"
+    }
+   ]
+  },
+  {
+   "id": "svetambara",
+   "n": "Svetambara",
+   "lane": "ja",
+   "start": 80,
+   "end": null,
+   "startLabel": "split traditionally c. AD 80; canon fixed at Valabhi c. 454",
+   "origin": "Western and northern India",
+   "founders": [],
+   "lives": [
+    "mahavira",
+    "parshvanatha"
+   ],
+   "ideas": [
+    "peace",
+    "eternal",
+    "cycle"
+   ],
+   "practices": [
+    "samayika"
+   ],
+   "line": "The 'white-clad' school: monks and nuns wear simple white robes, and it holds that women as well as men can reach liberation in this life.",
+   "adherents": null,
+   "basis": "Indian censuses count Jains but not their sects.",
+   "wiki": "Śvetāmbara",
+   "src": [
+    {
+     "t": "BBC Religions: Jainism",
+     "u": "https://www.bbc.co.uk/religion/religions/jainism/"
+    },
+    {
+     "t": "Wikipedia: Śvetāmbara",
+     "u": "https://en.wikipedia.org/wiki/%C5%9Avet%C4%81mbara"
+    }
+   ]
+  },
+  {
+   "id": "theravada",
+   "n": "Theravada",
+   "lane": "bu",
+   "start": -250,
+   "end": null,
+   "startLabel": "c. 250 BC, Ashoka's mission to Sri Lanka",
+   "origin": "Sri Lanka (from India)",
+   "founders": [],
+   "lives": [
+    "siddhartha-gautama-the-buddha",
+    "mahapajapati-gotami",
+    "ajahn-chah"
+   ],
+   "ideas": [
+    "empty",
+    "cycle",
+    "peace"
+   ],
+   "practices": [
+    "vipassana",
+    "metta"
+   ],
+   "line": "'The teaching of the elders', kept in the Pali Canon: the Four Noble Truths, the Eightfold Path and insight into impermanence, today in Sri Lanka and Southeast Asia.",
+   "adherents": null,
+   "basis": "Pew notes that most censuses and surveys do not record Buddhist branches.",
+   "wiki": "Theravada",
+   "src": [
+    {
+     "t": "BBC Religions: Theravada Buddhism",
+     "u": "https://www.bbc.co.uk/religion/religions/buddhism/subdivisions/theravada_1.shtml"
+    },
+    {
+     "t": "Pew Research Center, The Global Religious Landscape: Buddhists (2012)",
+     "u": "https://www.pewresearch.org/religion/2012/12/18/global-religious-landscape-buddhist/"
+    },
+    {
+     "t": "Wikipedia: Theravada",
+     "u": "https://en.wikipedia.org/wiki/Theravada"
+    }
+   ]
+  },
+  {
+   "id": "mahayana",
+   "n": "Mahayana",
+   "lane": "bu",
+   "start": -100,
+   "end": null,
+   "startLabel": "c. 1st century BC, India",
+   "origin": "India",
+   "founders": [],
+   "lives": [
+    "nagarjuna",
+    "kumarajiva"
+   ],
+   "ideas": [
+    "empty",
+    "love",
+    "mind"
+   ],
+   "practices": [
+    "metta",
+    "tonglen"
+   ],
+   "line": "The 'great vehicle': the bodhisattva who seeks awakening for the sake of all beings, and the emptiness of all things, taught by Nagarjuna. Today in East Asia above all.",
+   "adherents": null,
+   "basis": "Pew notes that most censuses and surveys do not record Buddhist branches; Mahayana is believed to be the largest.",
+   "wiki": "Mahayana",
+   "src": [
+    {
+     "t": "Stanford Encyclopedia of Philosophy: Madhyamaka",
+     "u": "https://plato.stanford.edu/entries/madhyamaka/"
+    },
+    {
+     "t": "Pew Research Center, The Global Religious Landscape: Buddhists (2012)",
+     "u": "https://www.pewresearch.org/religion/2012/12/18/global-religious-landscape-buddhist/"
+    },
+    {
+     "t": "Wikipedia: Mahayana",
+     "u": "https://en.wikipedia.org/wiki/Mahayana"
+    }
+   ]
+  },
+  {
+   "id": "vajrayana",
+   "n": "Vajrayana (Tibetan Buddhism)",
+   "lane": "bu",
+   "start": 600,
+   "end": null,
+   "startLabel": "c. 5th–7th century, India; Tibet from c. 770",
+   "origin": "India; Tibet, Bhutan, Mongolia",
+   "founders": [],
+   "lives": [
+    "padmasambhava",
+    "yeshe-tsogyal",
+    "milarepa",
+    "machig-labdron",
+    "14th-dalai-lama"
+   ],
+   "ideas": [
+    "mind",
+    "empty",
+    "feminine"
+   ],
+   "practices": [
+    "dzogchen",
+    "tummo",
+    "chod",
+    "tonglen"
+   ],
+   "line": "Tantric Buddhism of mantra, visualisation and the teacher, for swift awakening; carried to Tibet by Padmasambhava and others, and kept by the Nyingma, Kagyu, Sakya and Gelug.",
+   "adherents": null,
+   "basis": "Pew notes that most censuses and surveys do not record Buddhist branches; Vajrayana is the smallest of the three.",
+   "wiki": "Vajrayana",
+   "src": [
+    {
+     "t": "BBC Religions: Tibetan Buddhism",
+     "u": "https://www.bbc.co.uk/religion/religions/buddhism/subdivisions/tibetan_1.shtml"
+    },
+    {
+     "t": "Wikipedia: Vajrayana",
+     "u": "https://en.wikipedia.org/wiki/Vajrayana"
+    }
+   ]
+  },
+  {
+   "id": "chan-zen",
+   "n": "Chan (Zen)",
+   "lane": "bu",
+   "start": 500,
+   "end": null,
+   "startLabel": "traditionally c. AD 500, Bodhidharma; 6th century on",
+   "origin": "China (Shaolin and Caoxi)",
+   "founders": [
+    "bodhidharma"
+   ],
+   "lives": [
+    "huineng",
+    "hakuin-ekaku",
+    "ikkyu"
+   ],
+   "ideas": [
+    "silence",
+    "mind",
+    "empty"
+   ],
+   "practices": [
+    "zazen",
+    "koan"
+   ],
+   "line": "'A special transmission outside the scriptures': seeing one's own nature directly through sitting meditation and the teacher's living word. Later Zen in Japan and Korea.",
+   "adherents": null,
+   "basis": "No census counts Chan or Zen followers separately.",
+   "wiki": "Chan Buddhism",
+   "src": [
+    {
+     "t": "Stanford Encyclopedia of Philosophy: Japanese Zen Buddhist Philosophy",
+     "u": "https://plato.stanford.edu/entries/japanese-zen/"
+    },
+    {
+     "t": "BBC Religions: Zen Buddhism",
+     "u": "https://www.bbc.co.uk/religion/religions/buddhism/subdivisions/zen_1.shtml"
+    },
+    {
+     "t": "Wikipedia: Chan Buddhism",
+     "u": "https://en.wikipedia.org/wiki/Chan_Buddhism"
+    }
+   ]
+  },
+  {
+   "id": "soto-zen",
+   "n": "Sōtō Zen",
+   "lane": "bu",
+   "start": 1227,
+   "end": null,
+   "startLabel": "1227, Dogen returns from China; Eihei-ji 1244",
+   "origin": "Japan",
+   "founders": [
+    "dogen"
+   ],
+   "lives": [
+    "shunryu-suzuki",
+    "ryokan"
+   ],
+   "ideas": [
+    "silence",
+    "empty"
+   ],
+   "practices": [
+    "zazen"
+   ],
+   "line": "Dogen's Zen of 'just sitting' (shikantaza): practice and awakening are one, and every daily act can be done as the way.",
+   "adherents": null,
+   "basis": "Temple membership figures from Japan were not verified.",
+   "wiki": "Sōtō",
+   "src": [
+    {
+     "t": "Sotozen-net, Sōtō Zen Buddhism (official)",
+     "u": "https://www.sotozen.com/eng/"
+    },
+    {
+     "t": "Wikipedia: Sōtō",
+     "u": "https://en.wikipedia.org/wiki/S%C5%8Dt%C5%8D"
+    }
+   ]
+  },
+  {
+   "id": "pure-land",
+   "n": "Pure Land Buddhism",
+   "lane": "bu",
+   "start": 402,
+   "end": null,
+   "startLabel": "402, Huiyuan's society on Mount Lu, China",
+   "origin": "China; Japan from 1175 (Honen)",
+   "founders": [],
+   "lives": [
+    "honen"
+   ],
+   "ideas": [
+    "love",
+    "eternal"
+   ],
+   "practices": [],
+   "line": "Trust in the vow of Amitabha Buddha, who welcomes all who call his name into his Pure Land; in Japan the schools of Honen and Shinran.",
+   "adherents": null,
+   "basis": "Pew notes that most censuses and surveys do not record Buddhist branches.",
+   "wiki": "Pure Land Buddhism",
+   "src": [
+    {
+     "t": "BBC Religions: Pure Land Buddhism",
+     "u": "https://www.bbc.co.uk/religion/religions/buddhism/subdivisions/pureland_1.shtml"
+    },
+    {
+     "t": "Hongwanji-ha (Jodo Shinshu), English site",
+     "u": "https://www.hongwanji.or.jp/english/"
+    },
+    {
+     "t": "Wikipedia: Pure Land Buddhism",
+     "u": "https://en.wikipedia.org/wiki/Pure_Land_Buddhism"
+    }
+   ]
+  },
+  {
+   "id": "plum-village",
+   "n": "Plum Village tradition",
+   "lane": "bu",
+   "start": 1966,
+   "end": null,
+   "startLabel": "1966, Order of Interbeing; Plum Village, France 1982",
+   "origin": "Vietnam and France",
+   "founders": [
+    "thich-nhat-hanh"
+   ],
+   "lives": [],
+   "ideas": [
+    "peace",
+    "love",
+    "empty"
+   ],
+   "practices": [
+    "mindfulness",
+    "metta"
+   ],
+   "line": "Thich Nhat Hanh's engaged Buddhism: mindfulness of the breath in daily life, interbeing, and practice for peace in the world.",
+   "adherents": null,
+   "basis": "No membership count is published.",
+   "wiki": "Plum Village Tradition",
+   "src": [
+    {
+     "t": "Plum Village, About",
+     "u": "https://plumvillage.org/about/"
+    },
+    {
+     "t": "Wikipedia: Plum Village Tradition",
+     "u": "https://en.wikipedia.org/wiki/Plum_Village_Tradition"
+    }
+   ]
+  },
+  {
+   "id": "confucianism",
+   "n": "Confucianism (Ru school)",
+   "lane": "cn",
+   "start": -500,
+   "end": null,
+   "startLabel": "c. 500 BC, Confucius at Qufu",
+   "origin": "Qufu, Lu (Shandong), China",
+   "founders": [
+    "confucius"
+   ],
+   "lives": [],
+   "ideas": [
+    "order",
+    "justice"
+   ],
+   "practices": [],
+   "line": "The way of the scholars: becoming humane (ren) through learning, ritual and right relationship, so that family and state follow the order of Heaven.",
+   "adherents": null,
+   "basis": "A way of life and ethics without membership; no credible count.",
+   "wiki": "Confucianism",
+   "src": [
+    {
+     "t": "Stanford Encyclopedia of Philosophy: Confucius",
+     "u": "https://plato.stanford.edu/entries/confucius/"
+    },
+    {
+     "t": "Wikipedia: Confucianism",
+     "u": "https://en.wikipedia.org/wiki/Confucianism"
+    }
+   ]
+  },
+  {
+   "id": "lao-zhuang-taoism",
+   "n": "Classical Taoism (Laozi and Zhuangzi)",
+   "lane": "cn",
+   "start": -400,
+   "end": null,
+   "startLabel": "c. 4th century BC, the Daodejing and Zhuangzi",
+   "origin": "Central China",
+   "founders": [],
+   "lives": [
+    "laozi",
+    "zhuangzi"
+   ],
+   "ideas": [
+    "silence",
+    "order",
+    "cycle"
+   ],
+   "practices": [],
+   "line": "Following the Tao by not forcing (wu wei): softness, simplicity and freedom, living with the changes of nature rather than against them.",
+   "adherents": null,
+   "basis": "A body of texts read widely; no membership.",
+   "wiki": "Taoism",
+   "src": [
+    {
+     "t": "Stanford Encyclopedia of Philosophy: Daoism",
+     "u": "https://plato.stanford.edu/entries/daoism/"
+    },
+    {
+     "t": "Stanford Encyclopedia of Philosophy: Laozi",
+     "u": "https://plato.stanford.edu/entries/laozi/"
+    },
+    {
+     "t": "Wikipedia: Taoism",
+     "u": "https://en.wikipedia.org/wiki/Taoism"
+    }
+   ]
+  },
+  {
+   "id": "quanzhen",
+   "n": "Quanzhen Taoism",
+   "lane": "cn",
+   "start": 1170,
+   "end": null,
+   "startLabel": "c. 1167–1170, Wang Chongyang, Shandong",
+   "origin": "Shandong, China",
+   "founders": [],
+   "lives": [
+    "sun-buer"
+   ],
+   "ideas": [
+    "within",
+    "silence"
+   ],
+   "practices": [
+    "neidan"
+   ],
+   "line": "The 'complete perfection' school of monks and nuns, joining Taoist inner alchemy with Buddhist and Confucian teaching; one of the two main forms of Taoism in China today.",
+   "adherents": null,
+   "basis": "Clergy are registered in China, but lay followers are not counted.",
+   "wiki": "Quanzhen School",
+   "src": [
+    {
+     "t": "Internet Encyclopedia of Philosophy: Daoist Philosophy",
+     "u": "https://iep.utm.edu/daoism/"
+    },
+    {
+     "t": "Wikipedia: Quanzhen School",
+     "u": "https://en.wikipedia.org/wiki/Quanzhen_School"
+    }
+   ]
+  },
+  {
+   "id": "neo-confucianism",
+   "n": "Neo-Confucianism",
+   "lane": "cn",
+   "start": 1050,
+   "end": null,
+   "startLabel": "11th century, Song dynasty; Zhu Xi 1130–1200",
+   "origin": "China",
+   "founders": [],
+   "lives": [
+    "wang-yangming"
+   ],
+   "ideas": [
+    "mind",
+    "order",
+    "within"
+   ],
+   "practices": [],
+   "line": "Confucian revival that answered Buddhism and Taoism with a full account of principle (li) and the mind; Wang Yangming taught that the mind itself is principle.",
+   "adherents": null,
+   "basis": "A school of thought; no membership.",
+   "wiki": "Neo-Confucianism",
+   "src": [
+    {
+     "t": "Internet Encyclopedia of Philosophy: Neo-Confucian Philosophy",
+     "u": "https://iep.utm.edu/neo-conf/"
+    },
+    {
+     "t": "Stanford Encyclopedia of Philosophy: Wang Yangming",
+     "u": "https://plato.stanford.edu/entries/wang-yangming/"
+    },
+    {
+     "t": "Wikipedia: Neo-Confucianism",
+     "u": "https://en.wikipedia.org/wiki/Neo-Confucianism"
+    }
+   ]
+  },
+  {
+   "id": "pythagoreans",
+   "n": "Pythagoreans",
+   "lane": "gr",
+   "start": -530,
+   "end": 250,
+   "startLabel": "c. 530 BC, Pythagoras at Croton",
+   "origin": "Croton, southern Italy",
+   "founders": [
+    "pythagoras"
+   ],
+   "lives": [
+    "apollonius-of-tyana",
+    "parmenides"
+   ],
+   "ideas": [
+    "order",
+    "cycle",
+    "word"
+   ],
+   "practices": [],
+   "line": "A community living by rule: number and harmony as the order of the cosmos, the soul's rebirth, purity and silence. Revived as Neopythagoreanism in Roman times.",
+   "adherents": null,
+   "basis": "Ancient school; no living community.",
+   "wiki": "Pythagoreanism",
+   "src": [
+    {
+     "t": "Stanford Encyclopedia of Philosophy: Pythagoreanism",
+     "u": "https://plato.stanford.edu/entries/pythagoreanism/"
+    },
+    {
+     "t": "Wikipedia: Pythagoreanism",
+     "u": "https://en.wikipedia.org/wiki/Pythagoreanism"
+    }
+   ]
+  },
+  {
+   "id": "platonism",
+   "n": "Platonism (the Academy)",
+   "lane": "gr",
+   "start": -387,
+   "end": -86,
+   "startLabel": "c. 387 BC, Plato's Academy, Athens",
+   "origin": "Athens, Greece",
+   "founders": [
+    "plato"
+   ],
+   "lives": [
+    "socrates",
+    "diotima"
+   ],
+   "ideas": [
+    "one",
+    "eternal",
+    "love"
+   ],
+   "practices": [],
+   "line": "Beyond the changing world stand the eternal Forms and the Good; the soul is immortal, and love leads it upward to beauty itself.",
+   "adherents": null,
+   "basis": "Ancient school; the Academy ended when Sulla took Athens in 86 BC.",
+   "wiki": "Platonism",
+   "src": [
+    {
+     "t": "Stanford Encyclopedia of Philosophy: Plato",
+     "u": "https://plato.stanford.edu/entries/plato/"
+    },
+    {
+     "t": "Wikipedia: Platonism",
+     "u": "https://en.wikipedia.org/wiki/Platonism"
+    }
+   ]
+  },
+  {
+   "id": "stoicism",
+   "n": "Stoicism",
+   "lane": "gr",
+   "start": -300,
+   "end": 250,
+   "startLabel": "c. 300 BC, Zeno of Citium at the Painted Stoa",
+   "origin": "Athens, Greece; later Rome",
+   "founders": [],
+   "lives": [
+    "epictetus",
+    "marcus-aurelius"
+   ],
+   "ideas": [
+    "order",
+    "peace",
+    "justice"
+   ],
+   "practices": [
+    "stoic-exercises"
+   ],
+   "line": "Live in agreement with nature and its reason, the Logos: virtue is the only good, and peace comes from minding what is up to us and accepting what is not.",
+   "adherents": null,
+   "basis": "Ancient school; modern Stoic practice has no membership count.",
+   "wiki": "Stoicism",
+   "src": [
+    {
+     "t": "Stanford Encyclopedia of Philosophy: Stoicism",
+     "u": "https://plato.stanford.edu/entries/stoicism/"
+    },
+    {
+     "t": "Wikipedia: Stoicism",
+     "u": "https://en.wikipedia.org/wiki/Stoicism"
+    }
+   ]
+  },
+  {
+   "id": "neoplatonism",
+   "n": "Neoplatonism",
+   "lane": "gr",
+   "start": 244,
+   "end": 529,
+   "startLabel": "244, Plotinus teaching in Rome",
+   "origin": "Rome and Alexandria",
+   "founders": [
+    "plotinus"
+   ],
+   "lives": [
+    "hypatia"
+   ],
+   "ideas": [
+    "one",
+    "mind",
+    "within"
+   ],
+   "practices": [
+    "contemplation-one"
+   ],
+   "line": "All flows from the One through Mind and Soul; the soul can turn inward and return to its source. It shaped Christian, Jewish and Islamic mysticism.",
+   "adherents": null,
+   "basis": "Ancient school; the school at Athens closed in 529.",
+   "wiki": "Neoplatonism",
+   "src": [
+    {
+     "t": "Stanford Encyclopedia of Philosophy: Neoplatonism",
+     "u": "https://plato.stanford.edu/entries/neoplatonism/"
+    },
+    {
+     "t": "Stanford Encyclopedia of Philosophy: Plotinus",
+     "u": "https://plato.stanford.edu/entries/plotinus/"
+    },
+    {
+     "t": "Wikipedia: Neoplatonism",
+     "u": "https://en.wikipedia.org/wiki/Neoplatonism"
+    }
+   ]
+  },
+  {
+   "id": "hermeticism",
+   "n": "Hermeticism",
+   "lane": "gr",
+   "start": 100,
+   "end": null,
+   "startLabel": "c. 1st–3rd century AD, Roman Egypt",
+   "origin": "Alexandria, Egypt",
+   "founders": [
+    "hermes-trismegistus"
+   ],
+   "lives": [],
+   "ideas": [
+    "mind",
+    "word",
+    "within"
+   ],
+   "practices": [],
+   "line": "Teachings written in Greek under the name of Hermes Trismegistus: God as Mind, the cosmos as His image, and the human being who, by knowing the self, comes to know God.",
+   "adherents": null,
+   "basis": "An esoteric current of texts and societies; no count.",
+   "wiki": "Hermeticism",
+   "src": [
+    {
+     "t": "Sacred Texts: The Corpus Hermeticum (Mead translation)",
+     "u": "https://www.sacred-texts.com/chr/herm/index.htm"
+    },
+    {
+     "t": "Wikipedia: Hermeticism",
+     "u": "https://en.wikipedia.org/wiki/Hermeticism"
+    }
+   ]
+  },
+  {
+   "id": "desert-monasticism",
+   "n": "Desert monasticism",
+   "lane": "ch",
+   "start": 270,
+   "end": null,
+   "startLabel": "c. 270, Anthony withdraws; Pachomius c. 320",
+   "origin": "Egyptian desert",
+   "founders": [
+    "anthony-the-great",
+    "pachomius"
+   ],
+   "lives": [
+    "amma-syncletica",
+    "macarius-of-egypt",
+    "evagrius-ponticus"
+   ],
+   "ideas": [
+    "silence",
+    "within"
+   ],
+   "practices": [
+    "hesychasm"
+   ],
+   "line": "Hermits and communities in the deserts of Egypt seeking God in prayer, work and watchfulness of the heart; the source of all Christian monastic life.",
+   "adherents": null,
+   "basis": "Coptic and other monastic communities continue, but no combined count exists.",
+   "wiki": "Desert Fathers",
+   "src": [
+    {
+     "t": "Catholic Encyclopedia (1911): St. Pachomius",
+     "u": "https://www.newadvent.org/cathen/11381a.htm"
+    },
+    {
+     "t": "Wikipedia: Desert Fathers",
+     "u": "https://en.wikipedia.org/wiki/Desert_Fathers"
+    }
+   ]
+  },
+  {
+   "id": "benedictines",
+   "n": "Benedictine family",
+   "lane": "ch",
+   "start": 529,
+   "end": null,
+   "startLabel": "c. 529, Benedict at Monte Cassino",
+   "origin": "Monte Cassino, Italy",
+   "founders": [
+    "benedict-of-nursia"
+   ],
+   "lives": [
+    "hildegard-of-bingen",
+    "thomas-merton"
+   ],
+   "ideas": [
+    "silence",
+    "order"
+   ],
+   "practices": [
+    "lectio-divina"
+   ],
+   "line": "Monks and nuns under Benedict's Rule: 'pray and work', stability and hospitality. The family includes the Cistercians and Trappists.",
+   "adherents": null,
+   "basis": "Monastic numbers were not verified from the confederation's own figures.",
+   "wiki": "Benedictines",
+   "src": [
+    {
+     "t": "Catholic Encyclopedia (1907): The Benedictine Order",
+     "u": "https://www.newadvent.org/cathen/02443a.htm"
+    },
+    {
+     "t": "Benedictine Confederation (OSB)",
+     "u": "https://www.osb.org/"
+    },
+    {
+     "t": "Wikipedia: Benedictines",
+     "u": "https://en.wikipedia.org/wiki/Benedictines"
+    }
+   ]
+  },
+  {
+   "id": "franciscans",
+   "n": "Franciscans",
+   "lane": "ch",
+   "start": 1209,
+   "end": null,
+   "startLabel": "1209, rule approved for Francis and his brothers",
+   "origin": "Assisi, Italy",
+   "founders": [
+    "francis-of-assisi",
+    "clare-of-assisi"
+   ],
+   "lives": [],
+   "ideas": [
+    "love",
+    "spirits",
+    "justice"
+   ],
+   "practices": [],
+   "line": "Brothers and sisters of poverty, joy and peace, at home with the poor and with all creatures as kin; the Poor Clares followed in 1212.",
+   "adherents": null,
+   "basis": "Membership of the many Franciscan branches was not verified.",
+   "wiki": "Franciscans",
+   "src": [
+    {
+     "t": "Catholic Encyclopedia (1909): Franciscan Order",
+     "u": "https://www.newadvent.org/cathen/06217a.htm"
+    },
+    {
+     "t": "Order of Friars Minor (official)",
+     "u": "https://ofm.org/"
+    },
+    {
+     "t": "Wikipedia: Franciscans",
+     "u": "https://en.wikipedia.org/wiki/Franciscans"
+    }
+   ]
+  },
+  {
+   "id": "rhineland-mystics",
+   "n": "Rhineland mystics",
+   "lane": "ch",
+   "start": 1250,
+   "end": 1400,
+   "startLabel": "c. 13th–14th century, the Rhine and the Low Countries",
+   "origin": "Rhineland, Germany, and Brabant",
+   "founders": [
+    "meister-eckhart"
+   ],
+   "lives": [
+    "mechthild-of-magdeburg",
+    "hadewijch"
+   ],
+   "ideas": [
+    "within",
+    "silence",
+    "one"
+   ],
+   "practices": [
+    "contemplative-prayer"
+   ],
+   "line": "Dominican preachers and beguines who taught the birth of God in the soul and the letting-go (Gelassenheit) in which the soul finds the ground it shares with God.",
+   "adherents": null,
+   "basis": "A historical current; no living membership.",
+   "wiki": "German mysticism",
+   "src": [
+    {
+     "t": "Stanford Encyclopedia of Philosophy: Meister Eckhart",
+     "u": "https://plato.stanford.edu/entries/meister-eckhart/"
+    },
+    {
+     "t": "Wikipedia: German mysticism",
+     "u": "https://en.wikipedia.org/wiki/German_mysticism"
+    }
+   ]
+  },
+  {
+   "id": "hesychasm",
+   "n": "Hesychasm",
+   "lane": "ch",
+   "start": 1300,
+   "end": null,
+   "startLabel": "c. 14th century, Mount Athos (desert roots)",
+   "origin": "Mount Athos, Greece",
+   "founders": [],
+   "lives": [
+    "gregory-palamas",
+    "symeon-the-new-theologian",
+    "seraphim-of-sarov"
+   ],
+   "ideas": [
+    "silence",
+    "within",
+    "word"
+   ],
+   "practices": [
+    "hesychasm"
+   ],
+   "line": "Orthodox prayer of stillness: the Jesus Prayer joined to the breath, so that the heart may see the uncreated light; defended by Gregory Palamas.",
+   "adherents": null,
+   "basis": "A practice within Orthodoxy, not a membership.",
+   "wiki": "Hesychasm",
+   "src": [
+    {
+     "t": "Catholic Encyclopedia (1910): Hesychasm",
+     "u": "https://www.newadvent.org/cathen/07301a.htm"
+    },
+    {
+     "t": "UNESCO World Heritage: Mount Athos",
+     "u": "https://whc.unesco.org/en/list/454"
+    },
+    {
+     "t": "Wikipedia: Hesychasm",
+     "u": "https://en.wikipedia.org/wiki/Hesychasm"
+    }
+   ]
+  },
+  {
+   "id": "carmelites",
+   "n": "Carmelites",
+   "lane": "ch",
+   "start": 1206,
+   "end": null,
+   "startLabel": "c. 1206–1214, hermits on Mount Carmel; reform 1562",
+   "origin": "Mount Carmel; Ávila, Spain",
+   "founders": [],
+   "lives": [
+    "teresa-of-avila",
+    "john-of-the-cross",
+    "therese-of-lisieux",
+    "edith-stein"
+   ],
+   "ideas": [
+    "love",
+    "silence",
+    "within"
+   ],
+   "practices": [
+    "contemplative-prayer"
+   ],
+   "line": "An order of prayer born among hermits on Mount Carmel; Teresa of Ávila and John of the Cross renewed it as the Discalced Carmelites, a school of inner prayer.",
+   "adherents": null,
+   "basis": "Membership figures were not verified.",
+   "wiki": "Carmelites",
+   "src": [
+    {
+     "t": "Catholic Encyclopedia (1908): The Carmelite Order",
+     "u": "https://www.newadvent.org/cathen/03354a.htm"
+    },
+    {
+     "t": "Order of Discalced Carmelites (official)",
+     "u": "https://www.carmelitaniscalzi.com/en/"
+    },
+    {
+     "t": "Wikipedia: Carmelites",
+     "u": "https://en.wikipedia.org/wiki/Carmelites"
+    }
+   ]
+  },
+  {
+   "id": "jesuits",
+   "n": "Jesuits (Society of Jesus)",
+   "lane": "ch",
+   "start": 1540,
+   "end": null,
+   "startLabel": "1540, approved by Pope Paul III",
+   "origin": "Paris and Rome",
+   "founders": [
+    "ignatius-of-loyola"
+   ],
+   "lives": [],
+   "ideas": [
+    "love",
+    "justice"
+   ],
+   "practices": [
+    "spiritual-exercises"
+   ],
+   "line": "An order of priests and brothers formed by the Spiritual Exercises: finding God in all things, discernment, and work in schools and missions worldwide.",
+   "adherents": null,
+   "basis": "Membership figures were not verified.",
+   "wiki": "Jesuits",
+   "src": [
+    {
+     "t": "Catholic Encyclopedia (1912): The Jesuits",
+     "u": "https://www.newadvent.org/cathen/14081a.htm"
+    },
+    {
+     "t": "Society of Jesus (official)",
+     "u": "https://www.jesuits.global/"
+    },
+    {
+     "t": "Wikipedia: Jesuits",
+     "u": "https://en.wikipedia.org/wiki/Jesuits"
+    }
+   ]
+  },
+  {
+   "id": "quakers",
+   "n": "Quakers (Religious Society of Friends)",
+   "lane": "ch",
+   "start": 1652,
+   "end": null,
+   "startLabel": "1652, George Fox in the north of England",
+   "origin": "North-west England",
+   "founders": [
+    "george-fox"
+   ],
+   "lives": [],
+   "ideas": [
+    "within",
+    "silence",
+    "peace"
+   ],
+   "practices": [
+    "silent-worship"
+   ],
+   "line": "'That of God in everyone': worship in shared silence without clergy, and witness to peace, equality, simplicity and truth.",
+   "adherents": {
+    "n": 380000,
+    "label": "est. about 380,000 (FWCC figures, 2017)",
+    "src": {
+     "t": "Friends Journal, New Worldwide Quaker Map Released (FWCC 2017 figures)",
+     "u": "https://www.friendsjournal.org/new-worldwide-quaker-released/"
+    }
+   },
+   "wiki": "Quakers",
+   "src": [
+    {
+     "t": "BBC Religions: Quakers",
+     "u": "https://www.bbc.co.uk/religion/religions/christianity/subdivisions/quakers_1.shtml"
+    },
+    {
+     "t": "Friends World Committee for Consultation",
+     "u": "https://fwcc.world/"
+    },
+    {
+     "t": "Wikipedia: Quakers",
+     "u": "https://en.wikipedia.org/wiki/Quakers"
+    }
+   ]
+  },
+  {
+   "id": "sufism",
+   "n": "Sufism",
+   "lane": "is",
+   "start": 700,
+   "end": null,
+   "startLabel": "c. 8th century, Basra and Kufa",
+   "origin": "Iraq",
+   "founders": [],
+   "lives": [
+    "rabia-al-adawiyya",
+    "dhul-nun-al-misri",
+    "bayazid-bastami",
+    "mansur-al-hallaj",
+    "al-ghazali",
+    "ibn-arabi",
+    "hafez",
+    "amadou-bamba",
+    "attar-of-nishapur",
+    "lalon-fakir"
+   ],
+   "ideas": [
+    "love",
+    "within",
+    "one"
+   ],
+   "practices": [
+    "dhikr",
+    "sama"
+   ],
+   "line": "The inward path of Islam: purifying the heart, remembering God and loving Him until the self passes away in Him, handed on from master to disciple.",
+   "adherents": null,
+   "basis": "Many Muslims take part in Sufi orders or shrine devotion, but no credible worldwide count exists.",
+   "wiki": "Sufism",
+   "src": [
+    {
+     "t": "BBC Religions: Sufism",
+     "u": "https://www.bbc.co.uk/religion/religions/islam/subdivisions/sufism_1.shtml"
+    },
+    {
+     "t": "Wikipedia: Sufism",
+     "u": "https://en.wikipedia.org/wiki/Sufism"
+    }
+   ]
+  },
+  {
+   "id": "qadiriyya",
+   "n": "Qadiriyya",
+   "lane": "is",
+   "start": 1166,
+   "end": null,
+   "startLabel": "12th century, Baghdad, Abd al-Qadir al-Jilani (d. 1166)",
+   "origin": "Baghdad, Iraq",
+   "founders": [],
+   "lives": [
+    "bulleh-shah"
+   ],
+   "ideas": [
+    "love",
+    "justice"
+   ],
+   "practices": [
+    "dhikr"
+   ],
+   "line": "One of the oldest and most widespread Sufi orders, from the Hanbali teacher Abd al-Qadir al-Jilani; it reached from Morocco to India and West Africa.",
+   "adherents": null,
+   "basis": "Sufi orders do not keep public membership counts.",
+   "wiki": "Qadiri Order",
+   "src": [
+    {
+     "t": "Wikipedia: Qadiri Order",
+     "u": "https://en.wikipedia.org/wiki/Qadiri_Order"
+    }
+   ]
+  },
+  {
+   "id": "chishti",
+   "n": "Chishti order",
+   "lane": "is",
+   "start": 930,
+   "end": null,
+   "startLabel": "c. 930, Chisht, Afghanistan; Ajmer c. 1190s",
+   "origin": "Chisht, Afghanistan; Ajmer, India",
+   "founders": [],
+   "lives": [
+    "moinuddin-chishti"
+   ],
+   "ideas": [
+    "love",
+    "unity",
+    "justice"
+   ],
+   "practices": [
+    "sama",
+    "dhikr"
+   ],
+   "line": "A South Asian Sufi order of love, music (qawwali) and open kitchens for all, spread across India by Moinuddin Chishti from Ajmer.",
+   "adherents": null,
+   "basis": "Sufi orders do not keep public membership counts.",
+   "wiki": "Chishti Order",
+   "src": [
+    {
+     "t": "Encyclopaedia Iranica: Česhtīya",
+     "u": "https://www.iranicaonline.org/articles/cestiya"
+    },
+    {
+     "t": "Wikipedia: Chishti Order",
+     "u": "https://en.wikipedia.org/wiki/Chishti_Order"
+    }
+   ]
+  },
+  {
+   "id": "mevlevi",
+   "n": "Mevlevi order",
+   "lane": "is",
+   "start": 1273,
+   "end": null,
+   "startLabel": "after 1273, Rumi's followers in Konya",
+   "origin": "Konya, Türkiye",
+   "founders": [],
+   "lives": [
+    "rumi",
+    "shams-tabrizi"
+   ],
+   "ideas": [
+    "love",
+    "word"
+   ],
+   "practices": [
+    "sama",
+    "dhikr"
+   ],
+   "line": "The order of Rumi's followers, shaped by his son Sultan Walad, known for the sema, the turning prayer to music and poetry.",
+   "adherents": null,
+   "basis": "Sufi orders do not keep public membership counts.",
+   "wiki": "Mevlevi Order",
+   "src": [
+    {
+     "t": "UNESCO Intangible Cultural Heritage: Mevlevi Sema Ceremony",
+     "u": "https://ich.unesco.org/en/RL/mevlevi-sema-ceremony-00100"
+    },
+    {
+     "t": "Wikipedia: Mevlevi Order",
+     "u": "https://en.wikipedia.org/wiki/Mevlevi_Order"
+    }
+   ]
+  },
+  {
+   "id": "andean-traditions",
+   "n": "Andean traditions",
+   "lane": "in",
+   "start": -3000,
+   "end": null,
+   "startLabel": "c. 3000 BC, Caral-Supe temples, Peru",
+   "origin": "Andes, Peru and Bolivia",
+   "founders": [],
+   "lives": [],
+   "ideas": [
+    "spirits",
+    "feminine",
+    "order"
+   ],
+   "practices": [
+    "despacho"
+   ],
+   "line": "Reciprocity (ayni) with Pachamama, the earth mother, and the apus, the mountain spirits, kept today by paqos such as the Q'ero through offerings.",
+   "adherents": null,
+   "basis": "Often kept alongside Christianity; no census counts it.",
+   "wiki": "Religion in the Inca Empire",
+   "src": [
+    {
+     "t": "UNESCO World Heritage: Sacred City of Caral-Supe",
+     "u": "https://whc.unesco.org/en/list/1269"
+    },
+    {
+     "t": "Wikipedia: Religion in the Inca Empire",
+     "u": "https://en.wikipedia.org/wiki/Religion_in_the_Inca_Empire"
+    }
+   ]
+  },
+  {
+   "id": "mesoamerican-traditions",
+   "n": "Mesoamerican traditions",
+   "lane": "in",
+   "start": -1200,
+   "end": null,
+   "startLabel": "c. 1200 BC, the Olmec heartland",
+   "origin": "Mexico and Central America",
+   "founders": [],
+   "lives": [
+    "topiltzin-quetzalcoatl",
+    "nezahualcoyotl",
+    "maria-sabina"
+   ],
+   "ideas": [
+    "spirits",
+    "cycle",
+    "word"
+   ],
+   "practices": [
+    "velada",
+    "wirikuta-pilgrimage"
+   ],
+   "line": "Calendars of sacred time, sky and maize, and ceremony that keeps the world in motion; living today among Nahua, Maya, Mazatec and Wixárika communities.",
+   "adherents": null,
+   "basis": "Often kept alongside Christianity; no census counts it.",
+   "wiki": "Mesoamerican religion",
+   "src": [
+    {
+     "t": "UNESCO World Heritage: Pre-Hispanic City of Teotihuacan",
+     "u": "https://whc.unesco.org/en/list/414"
+    },
+    {
+     "t": "Wikipedia: Mesoamerican religion",
+     "u": "https://en.wikipedia.org/wiki/Mesoamerican_religion"
+    }
+   ]
+  },
+  {
+   "id": "haudenosaunee-great-law",
+   "n": "Haudenosaunee Great Law of Peace",
+   "lane": "in",
+   "start": 1142,
+   "end": null,
+   "startLabel": "traditionally 1142; many historians say c. 1450",
+   "origin": "Onondaga, New York",
+   "founders": [
+    "deganawida"
+   ],
+   "lives": [
+    "handsome-lake"
+   ],
+   "ideas": [
+    "peace",
+    "order",
+    "justice"
+   ],
+   "practices": [],
+   "line": "The Peacemaker's law that joined five warring nations in one confederacy under the Tree of Peace; Handsome Lake's Longhouse teaching followed in 1799.",
+   "adherents": null,
+   "basis": "No count of Longhouse followers was found.",
+   "wiki": "Great Law of Peace",
+   "src": [
+    {
+     "t": "Haudenosaunee Confederacy (official)",
+     "u": "https://haudenosauneeconfederacy.com/"
+    },
+    {
+     "t": "Wikipedia: Great Law of Peace",
+     "u": "https://en.wikipedia.org/wiki/Great_Law_of_Peace"
+    }
+   ]
+  },
+  {
+   "id": "lakota-ways",
+   "n": "Lakota sacred ways",
+   "lane": "in",
+   "start": 1700,
+   "end": null,
+   "startLabel": "recorded from the 18th century; roots far older",
+   "origin": "Great Plains and Black Hills",
+   "founders": [],
+   "lives": [
+    "sitting-bull",
+    "black-elk"
+   ],
+   "ideas": [
+    "spirits",
+    "unity",
+    "order"
+   ],
+   "practices": [
+    "vision-quest",
+    "sweat-lodge"
+   ],
+   "line": "Wakan Tanka, the Great Mystery, in all things; the sacred pipe given by White Buffalo Calf Woman, and the seven rites kept with 'all my relations'.",
+   "adherents": null,
+   "basis": "No count exists.",
+   "wiki": "Lakota religion",
+   "src": [
+    {
+     "t": "Wikipedia: Lakota religion",
+     "u": "https://en.wikipedia.org/wiki/Lakota_religion"
+    }
+   ]
+  },
+  {
+   "id": "vegetalismo",
+   "n": "Amazonian vegetalismo",
+   "lane": "in",
+   "start": 1880,
+   "end": null,
+   "startLabel": "c. late 19th century, Peruvian Amazon (roots older)",
+   "origin": "Peruvian Amazon (Pucallpa, Iquitos)",
+   "founders": [],
+   "lives": [
+    "pablo-amaringo"
+   ],
+   "ideas": [
+    "spirits",
+    "word"
+   ],
+   "practices": [
+    "ayahuasca-ceremony"
+   ],
+   "line": "Mestizo healers (vegetalistas) who learn from the spirits of plants, above all ayahuasca, and sing icaros in night ceremonies.",
+   "adherents": null,
+   "basis": "No count exists.",
+   "wiki": "Vegetalismo",
+   "src": [
+    {
+     "t": "Wikipedia: Vegetalismo",
+     "u": "https://en.wikipedia.org/wiki/Vegetalismo"
+    }
+   ]
+  },
+  {
+   "id": "sikh-gurus",
+   "n": "The Ten Gurus and the Guru Granth",
+   "lane": "si",
+   "start": 1499,
+   "end": 1708,
+   "startLabel": "c. 1499, Guru Nanak; to 1708, Guru Gobind Singh",
+   "origin": "Punjab",
+   "founders": [
+    "guru-nanak"
+   ],
+   "lives": [
+    "guru-arjan"
+   ],
+   "ideas": [
+    "one",
+    "unity",
+    "justice"
+   ],
+   "practices": [
+    "naam-simran",
+    "kirtan"
+   ],
+   "line": "Ten Gurus in succession from Nanak; Guru Arjan compiled the Adi Granth in 1604, and in 1708 the scripture became the living Guru, the Guru Granth Sahib.",
+   "adherents": null,
+   "basis": "A period of history; today's Sikhs are counted under the lane.",
+   "wiki": "Sikh gurus",
+   "src": [
+    {
+     "t": "BBC Religions: History of Sikhism",
+     "u": "https://www.bbc.co.uk/religion/religions/sikhism/history/history_1.shtml"
+    },
+    {
+     "t": "Wikipedia: Sikh gurus",
+     "u": "https://en.wikipedia.org/wiki/Sikh_gurus"
+    }
+   ]
+  },
+  {
+   "id": "khalsa",
+   "n": "Khalsa",
+   "lane": "si",
+   "start": 1699,
+   "end": null,
+   "startLabel": "1699, Vaisakhi at Anandpur Sahib",
+   "origin": "Anandpur Sahib, Punjab",
+   "founders": [],
+   "lives": [],
+   "ideas": [
+    "justice",
+    "one"
+   ],
+   "practices": [
+    "naam-simran"
+   ],
+   "line": "The community of initiated Sikhs founded by Guru Gobind Singh: the amrit initiation, the five articles of faith, and the duty to stand for the weak.",
+   "adherents": null,
+   "basis": "The number of initiated (amritdhari) Sikhs is not counted by any census.",
+   "wiki": "Khalsa",
+   "src": [
+    {
+     "t": "Shiromani Gurdwara Parbandhak Committee (SGPC)",
+     "u": "https://sgpc.net/"
+    },
+    {
+     "t": "Wikipedia: Khalsa",
+     "u": "https://en.wikipedia.org/wiki/Khalsa"
+    }
+   ]
+  },
+  {
+   "id": "babi-movement",
+   "n": "Bábí movement",
+   "lane": "ba",
+   "start": 1844,
+   "end": 1866,
+   "startLabel": "1844, the Báb's declaration in Shiraz",
+   "origin": "Shiraz, Iran",
+   "founders": [
+    "bab"
+   ],
+   "lives": [
+    "tahirih"
+   ],
+   "ideas": [
+    "word",
+    "justice"
+   ],
+   "practices": [],
+   "line": "The Báb announced a new age and the coming of 'Him whom God shall make manifest'; most Bábís later became Bahá'ís.",
+   "adherents": null,
+   "basis": "Most Bábís became Bahá'ís by the late 1860s; the small remnant is uncounted.",
+   "wiki": "Bábism",
+   "src": [
+    {
+     "t": "Encyclopaedia Iranica: Babism",
+     "u": "https://www.iranicaonline.org/articles/babism"
+    },
+    {
+     "t": "Wikipedia: Bábism",
+     "u": "https://en.wikipedia.org/wiki/B%C3%A1bism"
+    }
+   ]
+  },
+  {
+   "id": "bahai-faith",
+   "n": "Bahá'í Faith",
+   "lane": "ba",
+   "start": 1863,
+   "end": null,
+   "startLabel": "1863, Bahá'u'lláh's declaration in Baghdad",
+   "origin": "Baghdad, Iraq; Acre and Haifa",
+   "founders": [
+    "bahaullah"
+   ],
+   "lives": [
+    "tahirih",
+    "bab"
+   ],
+   "ideas": [
+    "unity",
+    "one",
+    "justice"
+   ],
+   "practices": [],
+   "line": "Bahá'u'lláh's faith of the oneness of God, of religion and of humankind: equality of women and men, harmony of science and religion, and service.",
+   "adherents": {
+    "n": 5000000,
+    "label": "est. over 5 million (Bahá'í World News Service)",
+    "src": {
+     "t": "Bahá'í World News Service, Statistics",
+     "u": "https://news.bahai.org/media-information/statistics/"
+    }
+   },
+   "wiki": "Baháʼí Faith",
+   "src": [
+    {
+     "t": "The Bahá'í Faith (official)",
+     "u": "https://www.bahai.org/"
+    },
+    {
+     "t": "Encyclopaedia Iranica: Bahaism",
+     "u": "https://www.iranicaonline.org/articles/bahaism-index"
+    },
+    {
+     "t": "Wikipedia: Baháʼí Faith",
+     "u": "https://en.wikipedia.org/wiki/Bah%C3%A1%CA%BC%C3%AD_Faith"
+    }
+   ]
+  },
+  {
+   "id": "theosophical-society",
+   "n": "Theosophical Society",
+   "lane": "fr",
+   "start": 1875,
+   "end": null,
+   "startLabel": "1875, New York; Adyar, Chennai from 1882",
+   "origin": "New York; Adyar, India",
+   "founders": [],
+   "lives": [
+    "jiddu-krishnamurti"
+   ],
+   "ideas": [
+    "unity",
+    "cycle"
+   ],
+   "practices": [],
+   "line": "A society for the study of religion, philosophy and science, holding that one ancient wisdom lies under all faiths; it raised the young Krishnamurti, who broke with it in 1929–30.",
+   "adherents": null,
+   "basis": "Membership figures were not verified.",
+   "wiki": "Theosophical Society",
+   "src": [
+    {
+     "t": "The Theosophical Society, Adyar (official)",
+     "u": "https://www.ts-adyar.org/"
+    },
+    {
+     "t": "Wikipedia: Theosophical Society",
+     "u": "https://en.wikipedia.org/wiki/Theosophical_Society"
+    }
+   ]
+  },
+  {
+   "id": "modern-non-dual",
+   "n": "Modern non-dual teaching",
+   "lane": "fr",
+   "start": 1929,
+   "end": null,
+   "startLabel": "c. 1929, Krishnamurti dissolves the Order of the Star",
+   "origin": "India, Europe and America",
+   "founders": [],
+   "lives": [
+    "jiddu-krishnamurti",
+    "ramana-maharshi",
+    "nisargadatta-maharaj",
+    "eduard-tomas",
+    "mila-tomasova"
+   ],
+   "ideas": [
+    "mind",
+    "silence",
+    "within"
+   ],
+   "practices": [
+    "self-inquiry",
+    "yoga-of-attention"
+   ],
+   "line": "Teachers outside any church who point to awareness itself: inquiry into 'Who am I?', choiceless attention, and seeing that the observer and the observed are not two.",
+   "adherents": null,
+   "basis": "An open current of teachers and readers; no membership.",
+   "wiki": "Nondualism",
+   "src": [
+    {
+     "t": "Krishnamurti Foundation India",
+     "u": "https://www.kfoundation.org/"
+    },
+    {
+     "t": "Wikipedia: Nondualism",
+     "u": "https://en.wikipedia.org/wiki/Nondualism"
+    }
+   ]
+  }
+ ]
+}

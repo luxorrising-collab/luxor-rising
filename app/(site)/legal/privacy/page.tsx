@@ -30,7 +30,7 @@ export default function PrivacyPage() {
           <h1 className="display" style={{ margin: ".3rem 0 .5rem" }}>
             Privacy Policy
           </h1>
-          <p className={styles.updated}>Last updated 13 December 2026</p>
+          <p className={styles.updated}>Last updated 26 December 2026</p>
 
           <p className={styles.lead}>
             We collect only what we need to arrange your trip and run the site, we
@@ -130,6 +130,22 @@ export default function PrivacyPage() {
               withdraw at any time.
             </li>
           </ul>
+
+          <h2 id="knowledge">Knowledge &amp; research: lamps, comments and messages</h2>
+          <p>
+            In our <Link href="/knowledge">Knowledge &amp; research</Link> section you can light a lamp for a
+            person, place, practice or text, suggest a name, leave a comment, or write to us. A lamp or a
+            suggestion stores only what you chose (for example which person you lit a lamp for) with a{" "}
+            <strong>keyed, one-way hash of your IP address and browser type</strong>, so each visitor is counted
+            once and spam is limited. We never store the IP address itself, and we only show totals. A comment
+            stores the name you choose to show and your text; comments may be checked before they appear. If
+            you write to us through the form, we store your name, email, organisation, website and message so
+            we can reply. The legal basis is our legitimate interest in counting fairly and preventing abuse
+            (Art. 6(1)(f) GDPR) and, for comments and messages, your request to us (Art. 6(1)(b) GDPR). This
+            data is kept in our storage provider (Supabase). Ask us at{" "}
+            <a href="mailto:luxor.rising.com@gmail.com">luxor.rising.com@gmail.com</a> to remove a comment or
+            a message, and we will delete it.
+          </p>
 
           <h2>Property listings and agency details</h2>
           <p>

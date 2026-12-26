@@ -1,0 +1,8698 @@
+{
+ "_note": "Impact on the Timeline of Now, est. A measure of documented reach and sourced connections on this timeline, never of holiness, truth or worth. Live lamps and postcards are not included.",
+ "updated": "2026-12-25",
+ "graph": {
+  "nodes": 506,
+  "edges": 1484
+ },
+ "method": {
+  "lives": "Reach 45 (people who follow or read them today, est., log scale) + light passed on 25 (lives, traditions, schools, practices, temples and texts lit through sourced links) + recognition 10 + resonance 20 (lamps and postcards here; 0 in the snapshot).",
+  "temples": "Whole history 35 + height 15 + today 10 + visitors a year 12 (est.) + lives remembered 13 + light passed on 15.",
+  "practices": "Light passed on 40 + lives who taught or kept it 40 + lamps lit here 20 (0 in the snapshot).",
+  "schools": "Light passed on 75 (through sourced links) + years kept 25 (half if it has ended). Members (est.) are known for few schools, so shown, not scored.",
+  "texts": "Reach 45 (people who keep it today, est.) + light passed on 35 (through sourced links) + years since composed 20 (half if read in study only)."
+ },
+ "lives": [
+  {
+   "rank": 1,
+   "id": "jesus-of-nazareth",
+   "n": "Jesus of Nazareth",
+   "score": 79,
+   "parts": {
+    "reach": 44.2,
+    "light": 25,
+    "recognition": 10
+   },
+   "lit": {
+    "lives": 102,
+    "traditions": 4,
+    "schools": 15,
+    "practices": 12,
+    "temples": 49,
+    "texts": 4
+   }
+  },
+  {
+   "rank": 2,
+   "id": "abraham",
+   "n": "Abraham",
+   "score": 76,
+   "parts": {
+    "reach": 42,
+    "light": 24.2,
+    "recognition": 10
+   },
+   "lit": {
+    "lives": 117,
+    "traditions": 5,
+    "schools": 19,
+    "practices": 14,
+    "temples": 59,
+    "texts": 7
+   }
+  },
+  {
+   "rank": 3,
+   "id": "siddhartha-gautama-the-buddha",
+   "n": "Siddhartha Gautama, the Buddha",
+   "score": 73,
+   "parts": {
+    "reach": 39.1,
+    "light": 23.7,
+    "recognition": 10
+   },
+   "lit": {
+    "lives": 56,
+    "traditions": 4,
+    "schools": 15,
+    "practices": 14,
+    "temples": 32,
+    "texts": 4
+   }
+  },
+  {
+   "rank": 4,
+   "id": "peter",
+   "n": "Peter",
+   "score": 70,
+   "parts": {
+    "reach": 42,
+    "light": 20.4,
+    "recognition": 7.5
+   },
+   "lit": {
+    "lives": 50,
+    "traditions": 0,
+    "schools": 12,
+    "practices": 9,
+    "temples": 17,
+    "texts": 4
+   }
+  },
+  {
+   "rank": 5,
+   "id": "paul-of-tarsus",
+   "n": "Paul of Tarsus",
+   "score": 70,
+   "parts": {
+    "reach": 44.2,
+    "light": 20.9,
+    "recognition": 5
+   },
+   "lit": {
+    "lives": 50,
+    "traditions": 0,
+    "schools": 13,
+    "practices": 9,
+    "temples": 18,
+    "texts": 4
+   }
+  },
+  {
+   "rank": 6,
+   "id": "muhammad",
+   "n": "Muhammad",
+   "score": 70,
+   "parts": {
+    "reach": 43.8,
+    "light": 21.4,
+    "recognition": 4.5
+   },
+   "lit": {
+    "lives": 34,
+    "traditions": 3,
+    "schools": 10,
+    "practices": 4,
+    "temples": 19,
+    "texts": 3
+   }
+  },
+  {
+   "rank": 7,
+   "id": "virgin-mary",
+   "n": "The Virgin Mary",
+   "score": 66,
+   "parts": {
+    "reach": 42,
+    "light": 21.6,
+    "recognition": 2
+   },
+   "lit": {
+    "lives": 80,
+    "traditions": 2,
+    "schools": 10,
+    "practices": 7,
+    "temples": 37,
+    "texts": 3
+   }
+  },
+  {
+   "rank": 8,
+   "id": "moses",
+   "n": "Moses",
+   "score": 65,
+   "parts": {
+    "reach": 31,
+    "light": 24.4,
+    "recognition": 10
+   },
+   "lit": {
+    "lives": 110,
+    "traditions": 5,
+    "schools": 17,
+    "practices": 13,
+    "temples": 54,
+    "texts": 6
+   }
+  },
+  {
+   "rank": 9,
+   "id": "isaiah",
+   "n": "Isaiah",
+   "score": 60,
+   "parts": {
+    "reach": 30,
+    "light": 23.1,
+    "recognition": 6.5
+   },
+   "lit": {
+    "lives": 99,
+    "traditions": 2,
+    "schools": 17,
+    "practices": 13,
+    "temples": 46,
+    "texts": 6
+   }
+  },
+  {
+   "rank": 10,
+   "id": "john-the-baptist",
+   "n": "John the Baptist",
+   "score": 56,
+   "parts": {
+    "reach": 30,
+    "light": 21.1,
+    "recognition": 4.5
+   },
+   "lit": {
+    "lives": 80,
+    "traditions": 2,
+    "schools": 10,
+    "practices": 7,
+    "temples": 37,
+    "texts": 3
+   }
+  },
+  {
+   "rank": 11,
+   "id": "guru-nanak",
+   "n": "Guru Nanak",
+   "score": 56,
+   "parts": {
+    "reach": 32.4,
+    "light": 16.9,
+    "recognition": 6.5
+   },
+   "lit": {
+    "lives": 8,
+    "traditions": 1,
+    "schools": 3,
+    "practices": 3,
+    "temples": 5,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 12,
+   "id": "john-the-apostle",
+   "n": "John the Apostle",
+   "score": 55,
+   "parts": {
+    "reach": 30,
+    "light": 20.4,
+    "recognition": 5
+   },
+   "lit": {
+    "lives": 47,
+    "traditions": 0,
+    "schools": 12,
+    "practices": 9,
+    "temples": 17,
+    "texts": 4
+   }
+  },
+  {
+   "rank": 13,
+   "id": "mark-the-evangelist",
+   "n": "Mark the Evangelist",
+   "score": 55,
+   "parts": {
+    "reach": 30,
+    "light": 20.3,
+    "recognition": 5
+   },
+   "lit": {
+    "lives": 49,
+    "traditions": 0,
+    "schools": 12,
+    "practices": 9,
+    "temples": 17,
+    "texts": 4
+   }
+  },
+  {
+   "rank": 14,
+   "id": "laozi",
+   "n": "Laozi",
+   "score": 54,
+   "parts": {
+    "reach": 30,
+    "light": 18.6,
+    "recognition": 5
+   },
+   "lit": {
+    "lives": 17,
+    "traditions": 1,
+    "schools": 7,
+    "practices": 3,
+    "temples": 2,
+    "texts": 4
+   }
+  },
+  {
+   "rank": 15,
+   "id": "anthony-the-great",
+   "n": "Anthony the Great",
+   "score": 53,
+   "parts": {
+    "reach": 30,
+    "light": 17.7,
+    "recognition": 5
+   },
+   "lit": {
+    "lives": 30,
+    "traditions": 0,
+    "schools": 5,
+    "practices": 4,
+    "temples": 5,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 16,
+   "id": "ali-ibn-abi-talib",
+   "n": "Ali ibn Abi Talib",
+   "score": 53,
+   "parts": {
+    "reach": 37.8,
+    "light": 15.7,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 13,
+    "traditions": 2,
+    "schools": 3,
+    "practices": 3,
+    "temples": 8,
+    "texts": 2
+   }
+  },
+  {
+   "rank": 17,
+   "id": "nagarjuna",
+   "n": "Nagarjuna",
+   "score": 52,
+   "parts": {
+    "reach": 30,
+    "light": 17.3,
+    "recognition": 5
+   },
+   "lit": {
+    "lives": 25,
+    "traditions": 0,
+    "schools": 6,
+    "practices": 4,
+    "temples": 9,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 18,
+   "id": "plato",
+   "n": "Plato",
+   "score": 52,
+   "parts": {
+    "reach": 24,
+    "light": 18.2,
+    "recognition": 10
+   },
+   "lit": {
+    "lives": 29,
+    "traditions": 1,
+    "schools": 6,
+    "practices": 4,
+    "temples": 1,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 19,
+   "id": "fatima-al-zahra",
+   "n": "Fatima al-Zahra",
+   "score": 52,
+   "parts": {
+    "reach": 37.8,
+    "light": 14.7,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 9,
+    "traditions": 2,
+    "schools": 3,
+    "practices": 1,
+    "temples": 7,
+    "texts": 2
+   }
+  },
+  {
+   "rank": 20,
+   "id": "yajnavalkya",
+   "n": "Yajnavalkya",
+   "score": 50,
+   "parts": {
+    "reach": 30,
+    "light": 17.9,
+    "recognition": 2.5
+   },
+   "lit": {
+    "lives": 25,
+    "traditions": 0,
+    "schools": 7,
+    "practices": 7,
+    "temples": 9,
+    "texts": 2
+   }
+  },
+  {
+   "rank": 21,
+   "id": "confucius",
+   "n": "Confucius",
+   "score": 50,
+   "parts": {
+    "reach": 30,
+    "light": 17.3,
+    "recognition": 2.5
+   },
+   "lit": {
+    "lives": 9,
+    "traditions": 1,
+    "schools": 5,
+    "practices": 2,
+    "temples": 2,
+    "texts": 2
+   }
+  },
+  {
+   "rank": 22,
+   "id": "bab",
+   "n": "The Báb",
+   "score": 49,
+   "parts": {
+    "reach": 29.4,
+    "light": 14.8,
+    "recognition": 5
+   },
+   "lit": {
+    "lives": 2,
+    "traditions": 1,
+    "schools": 2,
+    "practices": 0,
+    "temples": 2,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 23,
+   "id": "augustine-of-hippo",
+   "n": "Augustine of Hippo",
+   "score": 48,
+   "parts": {
+    "reach": 30,
+    "light": 15.1,
+    "recognition": 2.5
+   },
+   "lit": {
+    "lives": 15,
+    "traditions": 0,
+    "schools": 3,
+    "practices": 3,
+    "temples": 4,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 24,
+   "id": "adi-shankara",
+   "n": "Adi Shankara",
+   "score": 47,
+   "parts": {
+    "reach": 30,
+    "light": 17.4,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 16,
+    "traditions": 1,
+    "schools": 5,
+    "practices": 5,
+    "temples": 10,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 25,
+   "id": "socrates",
+   "n": "Socrates",
+   "score": 47,
+   "parts": {
+    "reach": 24,
+    "light": 16.1,
+    "recognition": 7
+   },
+   "lit": {
+    "lives": 22,
+    "traditions": 0,
+    "schools": 6,
+    "practices": 3,
+    "temples": 0,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 26,
+   "id": "plotinus",
+   "n": "Plotinus",
+   "score": 47,
+   "parts": {
+    "reach": 24,
+    "light": 16.7,
+    "recognition": 6.5
+   },
+   "lit": {
+    "lives": 26,
+    "traditions": 0,
+    "schools": 7,
+    "practices": 4,
+    "temples": 1,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 27,
+   "id": "bahaullah",
+   "n": "Bahá'u'lláh",
+   "score": 47,
+   "parts": {
+    "reach": 29.4,
+    "light": 14.8,
+    "recognition": 2.5
+   },
+   "lit": {
+    "lives": 1,
+    "traditions": 1,
+    "schools": 2,
+    "practices": 0,
+    "temples": 2,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 28,
+   "id": "maimonides",
+   "n": "Maimonides",
+   "score": 46,
+   "parts": {
+    "reach": 30,
+    "light": 11.3,
+    "recognition": 5
+   },
+   "lit": {
+    "lives": 10,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 1,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 29,
+   "id": "kabir",
+   "n": "Kabir",
+   "score": 46,
+   "parts": {
+    "reach": 24,
+    "light": 15,
+    "recognition": 6.5
+   },
+   "lit": {
+    "lives": 9,
+    "traditions": 1,
+    "schools": 3,
+    "practices": 3,
+    "temples": 5,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 30,
+   "id": "bodhidharma",
+   "n": "Bodhidharma",
+   "score": 46,
+   "parts": {
+    "reach": 30,
+    "light": 16.2,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 15,
+    "traditions": 0,
+    "schools": 6,
+    "practices": 3,
+    "temples": 3,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 31,
+   "id": "patanjali",
+   "n": "Patanjali",
+   "score": 45,
+   "parts": {
+    "reach": 30,
+    "light": 14.5,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 7,
+    "traditions": 0,
+    "schools": 2,
+    "practices": 5,
+    "temples": 2,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 32,
+   "id": "huineng",
+   "n": "Huineng",
+   "score": 45,
+   "parts": {
+    "reach": 30,
+    "light": 12.4,
+    "recognition": 2.5
+   },
+   "lit": {
+    "lives": 9,
+    "traditions": 0,
+    "schools": 2,
+    "practices": 1,
+    "temples": 2,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 33,
+   "id": "parshvanatha",
+   "n": "Parshvanatha",
+   "score": 44,
+   "parts": {
+    "reach": 27.9,
+    "light": 16.4,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 6,
+    "traditions": 1,
+    "schools": 3,
+    "practices": 2,
+    "temples": 8,
+    "texts": 2
+   }
+  },
+  {
+   "rank": 34,
+   "id": "mahavira",
+   "n": "Mahavira",
+   "score": 44,
+   "parts": {
+    "reach": 27.9,
+    "light": 16,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 4,
+    "traditions": 1,
+    "schools": 2,
+    "practices": 2,
+    "temples": 6,
+    "texts": 2
+   }
+  },
+  {
+   "rank": 35,
+   "id": "guru-arjan",
+   "n": "Guru Arjan",
+   "score": 44,
+   "parts": {
+    "reach": 32.4,
+    "light": 11.7,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 4,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 3,
+    "temples": 2,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 36,
+   "id": "linji-yixuan",
+   "n": "Linji Yixuan",
+   "score": 44,
+   "parts": {
+    "reach": 30,
+    "light": 11.4,
+    "recognition": 2.5
+   },
+   "lit": {
+    "lives": 5,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 1,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 37,
+   "id": "elijah",
+   "n": "Elijah",
+   "score": 43,
+   "parts": {
+    "reach": 24,
+    "light": 15.1,
+    "recognition": 4
+   },
+   "lit": {
+    "lives": 25,
+    "traditions": 1,
+    "schools": 0,
+    "practices": 2,
+    "temples": 6,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 38,
+   "id": "ramanuja",
+   "n": "Ramanuja",
+   "score": 43,
+   "parts": {
+    "reach": 30,
+    "light": 13,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 3,
+    "traditions": 1,
+    "schools": 2,
+    "practices": 2,
+    "temples": 6,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 39,
+   "id": "mahapajapati-gotami",
+   "n": "Mahapajapati Gotami",
+   "score": 43,
+   "parts": {
+    "reach": 24,
+    "light": 16.8,
+    "recognition": 2.5
+   },
+   "lit": {
+    "lives": 19,
+    "traditions": 0,
+    "schools": 6,
+    "practices": 6,
+    "temples": 9,
+    "texts": 2
+   }
+  },
+  {
+   "rank": 40,
+   "id": "thomas-aquinas",
+   "n": "Thomas Aquinas",
+   "score": 43,
+   "parts": {
+    "reach": 30,
+    "light": 10.3,
+    "recognition": 2.5
+   },
+   "lit": {
+    "lives": 9,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 1,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 41,
+   "id": "chaitanya",
+   "n": "Chaitanya",
+   "score": 42,
+   "parts": {
+    "reach": 30,
+    "light": 12,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 10,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 1,
+    "temples": 3,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 42,
+   "id": "pythagoras",
+   "n": "Pythagoras",
+   "score": 42,
+   "parts": {
+    "reach": 24,
+    "light": 15.7,
+    "recognition": 2.5
+   },
+   "lit": {
+    "lives": 20,
+    "traditions": 0,
+    "schools": 5,
+    "practices": 3,
+    "temples": 0,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 43,
+   "id": "zhiyi",
+   "n": "Zhiyi",
+   "score": 42,
+   "parts": {
+    "reach": 30,
+    "light": 9.3,
+    "recognition": 2.5
+   },
+   "lit": {
+    "lives": 5,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 0,
+    "temples": 2,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 44,
+   "id": "swami-vivekananda",
+   "n": "Swami Vivekananda",
+   "score": 41,
+   "parts": {
+    "reach": 24,
+    "light": 11.9,
+    "recognition": 5
+   },
+   "lit": {
+    "lives": 5,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 2,
+    "temples": 2,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 45,
+   "id": "padmasambhava",
+   "n": "Padmasambhava",
+   "score": 41,
+   "parts": {
+    "reach": 30,
+    "light": 11,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 6,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 3,
+    "temples": 2,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 46,
+   "id": "heraclitus",
+   "n": "Heraclitus",
+   "score": 41,
+   "parts": {
+    "reach": 24,
+    "light": 14.5,
+    "recognition": 2
+   },
+   "lit": {
+    "lives": 18,
+    "traditions": 0,
+    "schools": 4,
+    "practices": 3,
+    "temples": 0,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 47,
+   "id": "paisius-velichkovsky",
+   "n": "Paisius Velichkovsky",
+   "score": 41,
+   "parts": {
+    "reach": 24,
+    "light": 11.5,
+    "recognition": 5
+   },
+   "lit": {
+    "lives": 12,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 1,
+    "temples": 0,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 48,
+   "id": "hillel-the-elder",
+   "n": "Hillel the Elder",
+   "score": 40,
+   "parts": {
+    "reach": 24,
+    "light": 16.3,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 27,
+    "traditions": 0,
+    "schools": 7,
+    "practices": 6,
+    "temples": 7,
+    "texts": 3
+   }
+  },
+  {
+   "rank": 49,
+   "id": "dogen",
+   "n": "Dogen",
+   "score": 40,
+   "parts": {
+    "reach": 30,
+    "light": 9.6,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 2,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 0,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 50,
+   "id": "mary-magdalene",
+   "n": "Mary Magdalene",
+   "score": 40,
+   "parts": {
+    "reach": 24,
+    "light": 14,
+    "recognition": 2.5
+   },
+   "lit": {
+    "lives": 18,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 3,
+    "temples": 4,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 51,
+   "id": "john-of-the-cross",
+   "n": "John of the Cross",
+   "score": 40,
+   "parts": {
+    "reach": 24,
+    "light": 11.3,
+    "recognition": 5
+   },
+   "lit": {
+    "lives": 6,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 1,
+    "temples": 3,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 52,
+   "id": "mencius",
+   "n": "Mencius",
+   "score": 40,
+   "parts": {
+    "reach": 30,
+    "light": 7.1,
+    "recognition": 2.5
+   },
+   "lit": {
+    "lives": 3,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 53,
+   "id": "xuanzang",
+   "n": "Xuanzang",
+   "score": 40,
+   "parts": {
+    "reach": 24,
+    "light": 16.2,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 26,
+    "traditions": 0,
+    "schools": 4,
+    "practices": 2,
+    "temples": 8,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 54,
+   "id": "hermes-trismegistus",
+   "n": "Hermes Trismegistus",
+   "score": 39,
+   "parts": {
+    "reach": 24,
+    "light": 11.1,
+    "recognition": 4
+   },
+   "lit": {
+    "lives": 2,
+    "traditions": 0,
+    "schools": 4,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 55,
+   "id": "pachomius",
+   "n": "Pachomius",
+   "score": 39,
+   "parts": {
+    "reach": 24,
+    "light": 14.8,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 16,
+    "traditions": 0,
+    "schools": 4,
+    "practices": 0,
+    "temples": 3,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 56,
+   "id": "isaac-of-nineveh",
+   "n": "Isaac of Nineveh",
+   "score": 39,
+   "parts": {
+    "reach": 24,
+    "light": 9.6,
+    "recognition": 5
+   },
+   "lit": {
+    "lives": 7,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 1,
+    "temples": 0,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 57,
+   "id": "parmenides",
+   "n": "Parmenides",
+   "score": 39,
+   "parts": {
+    "reach": 24,
+    "light": 14.5,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 18,
+    "traditions": 0,
+    "schools": 4,
+    "practices": 3,
+    "temples": 0,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 58,
+   "id": "imhotep",
+   "n": "Imhotep",
+   "score": 38,
+   "parts": {
+    "reach": 24,
+    "light": 12.3,
+    "recognition": 2
+   },
+   "lit": {
+    "lives": 3,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 1,
+    "temples": 4,
+    "texts": 4
+   }
+  },
+  {
+   "rank": 59,
+   "id": "amenemope",
+   "n": "Amenemope",
+   "score": 38,
+   "parts": {
+    "reach": 24,
+    "light": 14.2,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 9,
+    "traditions": 0,
+    "schools": 5,
+    "practices": 4,
+    "temples": 4,
+    "texts": 5
+   }
+  },
+  {
+   "rank": 60,
+   "id": "zoroaster",
+   "n": "Zoroaster",
+   "score": 38,
+   "parts": {
+    "reach": 18.3,
+    "light": 18,
+    "recognition": 2
+   },
+   "lit": {
+    "lives": 10,
+    "traditions": 4,
+    "schools": 4,
+    "practices": 3,
+    "temples": 7,
+    "texts": 2
+   }
+  },
+  {
+   "rank": 61,
+   "id": "ramakrishna",
+   "n": "Ramakrishna",
+   "score": 38,
+   "parts": {
+    "reach": 24,
+    "light": 11.3,
+    "recognition": 2.5
+   },
+   "lit": {
+    "lives": 6,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 1,
+    "temples": 3,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 62,
+   "id": "zhuangzi",
+   "n": "Zhuangzi",
+   "score": 38,
+   "parts": {
+    "reach": 24,
+    "light": 13.6,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 9,
+    "traditions": 0,
+    "schools": 5,
+    "practices": 1,
+    "temples": 0,
+    "texts": 2
+   }
+  },
+  {
+   "rank": 63,
+   "id": "moinuddin-chishti",
+   "n": "Moinuddin Chishti",
+   "score": 38,
+   "parts": {
+    "reach": 30,
+    "light": 3.5,
+    "recognition": 4
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 64,
+   "id": "empedocles",
+   "n": "Empedocles",
+   "score": 38,
+   "parts": {
+    "reach": 24,
+    "light": 14.2,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 17,
+    "traditions": 0,
+    "schools": 4,
+    "practices": 3,
+    "temples": 0,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 65,
+   "id": "meister-eckhart",
+   "n": "Meister Eckhart",
+   "score": 37,
+   "parts": {
+    "reach": 24,
+    "light": 12.6,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 11,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 2,
+    "temples": 2,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 66,
+   "id": "rumi",
+   "n": "Rumi",
+   "score": 37,
+   "parts": {
+    "reach": 24,
+    "light": 12.6,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 10,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 2,
+    "temples": 2,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 67,
+   "id": "tsongkhapa",
+   "n": "Tsongkhapa",
+   "score": 37,
+   "parts": {
+    "reach": 30,
+    "light": 7.1,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 2,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 1,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 68,
+   "id": "diotima",
+   "n": "Diotima",
+   "score": 36,
+   "parts": {
+    "reach": 18,
+    "light": 15.6,
+    "recognition": 2.5
+   },
+   "lit": {
+    "lives": 23,
+    "traditions": 0,
+    "schools": 5,
+    "practices": 3,
+    "temples": 0,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 69,
+   "id": "origen",
+   "n": "Origen",
+   "score": 36,
+   "parts": {
+    "reach": 24,
+    "light": 9.9,
+    "recognition": 2.5
+   },
+   "lit": {
+    "lives": 7,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 1,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 70,
+   "id": "catherine-of-siena",
+   "n": "Catherine of Siena",
+   "score": 36,
+   "parts": {
+    "reach": 24,
+    "light": 12.2,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 12,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 2,
+    "temples": 3,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 71,
+   "id": "thomas-merton",
+   "n": "Thomas Merton",
+   "score": 36,
+   "parts": {
+    "reach": 24,
+    "light": 9.7,
+    "recognition": 2.5
+   },
+   "lit": {
+    "lives": 2,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 1,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 72,
+   "id": "shams-tabrizi",
+   "n": "Shams Tabrizi",
+   "score": 36,
+   "parts": {
+    "reach": 24,
+    "light": 9.6,
+    "recognition": 2.5
+   },
+   "lit": {
+    "lives": 4,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 2,
+    "temples": 1,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 73,
+   "id": "abdul-qadir-gilani",
+   "n": "Abdul Qadir Gilani",
+   "score": 36,
+   "parts": {
+    "reach": 30,
+    "light": 5.6,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 1,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 74,
+   "id": "wang-chongyang",
+   "n": "Wang Chongyang",
+   "score": 36,
+   "parts": {
+    "reach": 30,
+    "light": 3.5,
+    "recognition": 2.5
+   },
+   "lit": {
+    "lives": 1,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 75,
+   "id": "kumarajiva",
+   "n": "Kumārajīva",
+   "score": 36,
+   "parts": {
+    "reach": 24,
+    "light": 11.7,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 13,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 1,
+    "temples": 2,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 76,
+   "id": "gargi-vachaknavi",
+   "n": "Gargi Vachaknavi",
+   "score": 35,
+   "parts": {
+    "reach": 18,
+    "light": 17.5,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 23,
+    "traditions": 0,
+    "schools": 7,
+    "practices": 7,
+    "temples": 9,
+    "texts": 2
+   }
+  },
+  {
+   "rank": 77,
+   "id": "thich-nhat-hanh",
+   "n": "Thich Nhat Hanh",
+   "score": 35,
+   "parts": {
+    "reach": 24,
+    "light": 8.2,
+    "recognition": 2.5
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 0,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 78,
+   "id": "macarius-of-egypt",
+   "n": "Macarius of Egypt",
+   "score": 35,
+   "parts": {
+    "reach": 24,
+    "light": 8.4,
+    "recognition": 2.5
+   },
+   "lit": {
+    "lives": 5,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 79,
+   "id": "symeon-the-new-theologian",
+   "n": "Symeon the New Theologian",
+   "score": 35,
+   "parts": {
+    "reach": 24,
+    "light": 5.6,
+    "recognition": 5
+   },
+   "lit": {
+    "lives": 2,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 80,
+   "id": "julian-of-norwich",
+   "n": "Julian of Norwich",
+   "score": 35,
+   "parts": {
+    "reach": 24,
+    "light": 11.1,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 11,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 2,
+    "temples": 2,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 81,
+   "id": "kukai",
+   "n": "Kukai",
+   "score": 35,
+   "parts": {
+    "reach": 30,
+    "light": 4.8,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 1,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 82,
+   "id": "atisha",
+   "n": "Atisha",
+   "score": 35,
+   "parts": {
+    "reach": 24,
+    "light": 8.3,
+    "recognition": 2.5
+   },
+   "lit": {
+    "lives": 2,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 1,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 83,
+   "id": "ajahn-mun",
+   "n": "Ajahn Mun",
+   "score": 35,
+   "parts": {
+    "reach": 24,
+    "light": 6.5,
+    "recognition": 5
+   },
+   "lit": {
+    "lives": 2,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 84,
+   "id": "akhenaten",
+   "n": "Akhenaten",
+   "score": 34,
+   "parts": {
+    "reach": 24,
+    "light": 10.4,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 1,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 1,
+    "temples": 3,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 85,
+   "id": "philo-of-alexandria",
+   "n": "Philo of Alexandria",
+   "score": 34,
+   "parts": {
+    "reach": 24,
+    "light": 8.2,
+    "recognition": 2
+   },
+   "lit": {
+    "lives": 5,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 1,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 86,
+   "id": "andal",
+   "n": "Andal",
+   "score": 34,
+   "parts": {
+    "reach": 24,
+    "light": 9.8,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 3,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 0,
+    "temples": 3,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 87,
+   "id": "epictetus",
+   "n": "Epictetus",
+   "score": 34,
+   "parts": {
+    "reach": 24,
+    "light": 5.4,
+    "recognition": 4.5
+   },
+   "lit": {
+    "lives": 3,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 88,
+   "id": "clement-of-alexandria",
+   "n": "Clement of Alexandria",
+   "score": 34,
+   "parts": {
+    "reach": 24,
+    "light": 7.1,
+    "recognition": 2.5
+   },
+   "lit": {
+    "lives": 4,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 1,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 89,
+   "id": "evagrius-ponticus",
+   "n": "Evagrius Ponticus",
+   "score": 34,
+   "parts": {
+    "reach": 24,
+    "light": 7.5,
+    "recognition": 2.5
+   },
+   "lit": {
+    "lives": 5,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 90,
+   "id": "bayazid-bastami",
+   "n": "Bayazid Bastami",
+   "score": 34,
+   "parts": {
+    "reach": 24,
+    "light": 7.7,
+    "recognition": 2.5
+   },
+   "lit": {
+    "lives": 6,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 91,
+   "id": "mansur-al-hallaj",
+   "n": "Mansur al-Hallaj",
+   "score": 34,
+   "parts": {
+    "reach": 24,
+    "light": 10.4,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 5,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 2,
+    "temples": 1,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 92,
+   "id": "al-ghazali",
+   "n": "Al-Ghazali",
+   "score": 34,
+   "parts": {
+    "reach": 24,
+    "light": 9.9,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 5,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 1,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 93,
+   "id": "zhu-xi",
+   "n": "Zhu Xi",
+   "score": 34,
+   "parts": {
+    "reach": 30,
+    "light": 3.5,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 1,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 94,
+   "id": "attar-of-nishapur",
+   "n": "Attar of Nishapur",
+   "score": 34,
+   "parts": {
+    "reach": 24,
+    "light": 9.6,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 4,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 2,
+    "temples": 1,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 95,
+   "id": "basava",
+   "n": "Basava",
+   "score": 34,
+   "parts": {
+    "reach": 30,
+    "light": 3.5,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 1,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 96,
+   "id": "honen",
+   "n": "Hōnen",
+   "score": 34,
+   "parts": {
+    "reach": 30,
+    "light": 3.5,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 1,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 97,
+   "id": "mahatma-gandhi",
+   "n": "Mahatma Gandhi",
+   "score": 33,
+   "parts": {
+    "reach": 24,
+    "light": 8.8,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 3,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 1,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 98,
+   "id": "ramana-maharshi",
+   "n": "Ramana Maharshi",
+   "score": 33,
+   "parts": {
+    "reach": 24,
+    "light": 8.9,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 4,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 2,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 99,
+   "id": "14th-dalai-lama",
+   "n": "The 14th Dalai Lama",
+   "score": 33,
+   "parts": {
+    "reach": 30,
+    "light": 0,
+    "recognition": 2.5
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 100,
+   "id": "tahirih",
+   "n": "Táhirih",
+   "score": 33,
+   "parts": {
+    "reach": 18,
+    "light": 12.3,
+    "recognition": 2.5
+   },
+   "lit": {
+    "lives": 1,
+    "traditions": 1,
+    "schools": 2,
+    "practices": 0,
+    "temples": 2,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 101,
+   "id": "leo-tolstoy",
+   "n": "Leo Tolstoy",
+   "score": 33,
+   "parts": {
+    "reach": 24,
+    "light": 6.9,
+    "recognition": 2.5
+   },
+   "lit": {
+    "lives": 4,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 1,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 102,
+   "id": "isaac-luria",
+   "n": "Isaac Luria",
+   "score": 32,
+   "parts": {
+    "reach": 24,
+    "light": 7.7,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 2,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 0,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 103,
+   "id": "baal-shem-tov",
+   "n": "Baal Shem Tov",
+   "score": 32,
+   "parts": {
+    "reach": 23.1,
+    "light": 8.7,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 1,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 0,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 104,
+   "id": "mirabai",
+   "n": "Mirabai",
+   "score": 32,
+   "parts": {
+    "reach": 24,
+    "light": 7.7,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 5,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 2,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 105,
+   "id": "milarepa",
+   "n": "Milarepa",
+   "score": 32,
+   "parts": {
+    "reach": 24,
+    "light": 7.9,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 2,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 1,
+    "temples": 2,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 106,
+   "id": "diogenes",
+   "n": "Diogenes",
+   "score": 32,
+   "parts": {
+    "reach": 24,
+    "light": 5.4,
+    "recognition": 2.5
+   },
+   "lit": {
+    "lives": 3,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 107,
+   "id": "francis-of-assisi",
+   "n": "Francis of Assisi",
+   "score": 32,
+   "parts": {
+    "reach": 12.4,
+    "light": 15,
+    "recognition": 5
+   },
+   "lit": {
+    "lives": 13,
+    "traditions": 0,
+    "schools": 3,
+    "practices": 4,
+    "temples": 4,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 108,
+   "id": "therese-of-lisieux",
+   "n": "Thérèse of Lisieux",
+   "score": 32,
+   "parts": {
+    "reach": 24,
+    "light": 5.6,
+    "recognition": 2.5
+   },
+   "lit": {
+    "lives": 1,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 109,
+   "id": "simone-weil",
+   "n": "Simone Weil",
+   "score": 32,
+   "parts": {
+    "reach": 24,
+    "light": 8.4,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 3,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 1,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 110,
+   "id": "karaikkal-ammaiyar",
+   "n": "Karaikkal Ammaiyar",
+   "score": 31,
+   "parts": {
+    "reach": 18,
+    "light": 12.8,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 13,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 2,
+    "temples": 7,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 111,
+   "id": "yeshe-tsogyal",
+   "n": "Yeshe Tsogyal",
+   "score": 31,
+   "parts": {
+    "reach": 18,
+    "light": 8,
+    "recognition": 5
+   },
+   "lit": {
+    "lives": 2,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 1,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 112,
+   "id": "marcus-aurelius",
+   "n": "Marcus Aurelius",
+   "score": 31,
+   "parts": {
+    "reach": 24,
+    "light": 6.6,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 4,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 1,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 113,
+   "id": "clare-of-assisi",
+   "n": "Clare of Assisi",
+   "score": 31,
+   "parts": {
+    "reach": 13.8,
+    "light": 14.4,
+    "recognition": 2.5
+   },
+   "lit": {
+    "lives": 13,
+    "traditions": 0,
+    "schools": 3,
+    "practices": 3,
+    "temples": 3,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 114,
+   "id": "jakob-bohme",
+   "n": "Jakob Böhme",
+   "score": 31,
+   "parts": {
+    "reach": 24,
+    "light": 6.9,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 3,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 115,
+   "id": "rabia-al-adawiyya",
+   "n": "Rabia al-Adawiyya",
+   "score": 31,
+   "parts": {
+    "reach": 24,
+    "light": 6.8,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 3,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 1,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 116,
+   "id": "amadou-bamba",
+   "n": "Amadou Bamba",
+   "score": 31,
+   "parts": {
+    "reach": 27.3,
+    "light": 3.5,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 117,
+   "id": "black-elk",
+   "n": "Black Elk",
+   "score": 31,
+   "parts": {
+    "reach": 24,
+    "light": 4.7,
+    "recognition": 2
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 1,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 118,
+   "id": "paramahansa-yogananda",
+   "n": "Paramahansa Yogananda",
+   "score": 30,
+   "parts": {
+    "reach": 24,
+    "light": 6.4,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 1,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 1,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 119,
+   "id": "machig-labdron",
+   "n": "Machig Labdrön",
+   "score": 30,
+   "parts": {
+    "reach": 24,
+    "light": 6.4,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 1,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 120,
+   "id": "james-son-of-zebedee",
+   "n": "James, son of Zebedee",
+   "score": 30,
+   "parts": {
+    "reach": 24,
+    "light": 3.5,
+    "recognition": 2.5
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 121,
+   "id": "george-fox",
+   "n": "George Fox",
+   "score": 30,
+   "parts": {
+    "reach": 21.5,
+    "light": 8.7,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 1,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 122,
+   "id": "emanuel-swedenborg",
+   "n": "Emanuel Swedenborg",
+   "score": 30,
+   "parts": {
+    "reach": 24,
+    "light": 3.5,
+    "recognition": 2.5
+   },
+   "lit": {
+    "lives": 1,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 123,
+   "id": "seraphim-of-sarov",
+   "n": "Seraphim of Sarov",
+   "score": 30,
+   "parts": {
+    "reach": 24,
+    "light": 3.5,
+    "recognition": 2.5
+   },
+   "lit": {
+    "lives": 1,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 124,
+   "id": "ahmad-al-tijani",
+   "n": "Ahmad al-Tijani",
+   "score": 30,
+   "parts": {
+    "reach": 30,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 125,
+   "id": "shinran",
+   "n": "Shinran",
+   "score": 30,
+   "parts": {
+    "reach": 30,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 126,
+   "id": "nichiren",
+   "n": "Nichiren",
+   "score": 30,
+   "parts": {
+    "reach": 30,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 127,
+   "id": "jinul",
+   "n": "Jinul",
+   "score": 30,
+   "parts": {
+    "reach": 30,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 128,
+   "id": "mahasi-sayadaw",
+   "n": "Mahasi Sayadaw",
+   "score": 30,
+   "parts": {
+    "reach": 24,
+    "light": 3.5,
+    "recognition": 2.5
+   },
+   "lit": {
+    "lives": 1,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 129,
+   "id": "isaiah-shembe",
+   "n": "Isaiah Shembe",
+   "score": 30,
+   "parts": {
+    "reach": 30,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 130,
+   "id": "simon-kimbangu",
+   "n": "Simon Kimbangu",
+   "score": 30,
+   "parts": {
+    "reach": 30,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 131,
+   "id": "helena-blavatsky",
+   "n": "Helena Blavatsky",
+   "score": 29,
+   "parts": {
+    "reach": 24,
+    "light": 4.8,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 1,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 132,
+   "id": "thomas",
+   "n": "Thomas",
+   "score": 28,
+   "parts": {
+    "reach": 24,
+    "light": 3.5,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 133,
+   "id": "brigid-of-kildare",
+   "n": "Brigid of Kildare",
+   "score": 28,
+   "parts": {
+    "reach": 24,
+    "light": 3.5,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 134,
+   "id": "juan-diego",
+   "n": "Juan Diego",
+   "score": 28,
+   "parts": {
+    "reach": 24,
+    "light": 3.5,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 135,
+   "id": "teresa-of-avila",
+   "n": "Teresa of Ávila",
+   "score": 28,
+   "parts": {
+    "reach": 12.6,
+    "light": 10.5,
+    "recognition": 5
+   },
+   "lit": {
+    "lives": 8,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 1,
+    "temples": 2,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 136,
+   "id": "hafez",
+   "n": "Hafez",
+   "score": 28,
+   "parts": {
+    "reach": 24,
+    "light": 3.5,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 1,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 137,
+   "id": "jiddu-krishnamurti",
+   "n": "Jiddu Krishnamurti",
+   "score": 28,
+   "parts": {
+    "reach": 24,
+    "light": 3.5,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 138,
+   "id": "mila-tomasova",
+   "n": "Míla Tomášová",
+   "score": 28,
+   "parts": {
+    "reach": 18,
+    "light": 7.1,
+    "recognition": 2.5
+   },
+   "lit": {
+    "lives": 2,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 1,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 139,
+   "id": "sergius-of-radonezh",
+   "n": "Sergius of Radonezh",
+   "score": 28,
+   "parts": {
+    "reach": 24,
+    "light": 3.5,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 140,
+   "id": "tekle-haymanot",
+   "n": "Tekle Haymanot",
+   "score": 28,
+   "parts": {
+    "reach": 24,
+    "light": 3.5,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 141,
+   "id": "marguerite-porete",
+   "n": "Marguerite Porete",
+   "score": 28,
+   "parts": {
+    "reach": 18,
+    "light": 9.9,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 9,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 1,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 142,
+   "id": "ptahhotep",
+   "n": "Ptahhotep",
+   "score": 27,
+   "parts": {
+    "reach": 18,
+    "light": 8.9,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 1,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 3
+   }
+  },
+  {
+   "rank": 143,
+   "id": "deganawida",
+   "n": "Deganawida",
+   "score": 26,
+   "parts": {
+    "reach": 18,
+    "light": 7.7,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 1,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 144,
+   "id": "wovoka",
+   "n": "Wovoka",
+   "score": 26,
+   "parts": {
+    "reach": 18,
+    "light": 7.8,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 2,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 2,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 145,
+   "id": "mazu",
+   "n": "Mazu",
+   "score": 26,
+   "parts": {
+    "reach": 24,
+    "light": 0,
+    "recognition": 2
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 146,
+   "id": "enheduanna",
+   "n": "Enheduanna",
+   "score": 26,
+   "parts": {
+    "reach": 18,
+    "light": 7.5,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 4,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 4,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 147,
+   "id": "tukaram",
+   "n": "Tukaram",
+   "score": 25,
+   "parts": {
+    "reach": 18,
+    "light": 6.9,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 4,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 1,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 148,
+   "id": "ignatius-of-loyola",
+   "n": "Ignatius of Loyola",
+   "score": 25,
+   "parts": {
+    "reach": 12.8,
+    "light": 12,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 4,
+    "practices": 2,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 149,
+   "id": "tran-nhan-tong",
+   "n": "Trần Nhân Tông",
+   "score": 25,
+   "parts": {
+    "reach": 18,
+    "light": 7.3,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 1,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 0,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 150,
+   "id": "amenhotep-son-of-hapu",
+   "n": "Amenhotep son of Hapu",
+   "score": 24,
+   "parts": {
+    "reach": 18,
+    "light": 6.4,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 1,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 151,
+   "id": "rabbi-akiva",
+   "n": "Rabbi Akiva",
+   "score": 24,
+   "parts": {
+    "reach": 24,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 152,
+   "id": "sarada-devi",
+   "n": "Sarada Devi",
+   "score": 24,
+   "parts": {
+    "reach": 18,
+    "light": 3.5,
+    "recognition": 2.5
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 153,
+   "id": "sri-aurobindo",
+   "n": "Sri Aurobindo",
+   "score": 24,
+   "parts": {
+    "reach": 18,
+    "light": 6.4,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 1,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 154,
+   "id": "neem-karoli-baba",
+   "n": "Neem Karoli Baba",
+   "score": 24,
+   "parts": {
+    "reach": 24,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 155,
+   "id": "mata-amritanandamayi",
+   "n": "Mata Amritanandamayi",
+   "score": 24,
+   "parts": {
+    "reach": 24,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 156,
+   "id": "hakuin-ekaku",
+   "n": "Hakuin Ekaku",
+   "score": 24,
+   "parts": {
+    "reach": 24,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 157,
+   "id": "wang-yangming",
+   "n": "Wang Yangming",
+   "score": 24,
+   "parts": {
+    "reach": 24,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 158,
+   "id": "andrew",
+   "n": "Andrew",
+   "score": 24,
+   "parts": {
+    "reach": 24,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 159,
+   "id": "hildegard-of-bingen",
+   "n": "Hildegard of Bingen",
+   "score": 24,
+   "parts": {
+    "reach": 24,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 160,
+   "id": "gregory-palamas",
+   "n": "Gregory Palamas",
+   "score": 24,
+   "parts": {
+    "reach": 24,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 161,
+   "id": "martin-de-porres",
+   "n": "Martin de Porres",
+   "score": 24,
+   "parts": {
+    "reach": 24,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 162,
+   "id": "rose-of-lima",
+   "n": "Rose of Lima",
+   "score": 24,
+   "parts": {
+    "reach": 24,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 163,
+   "id": "edith-stein",
+   "n": "Edith Stein",
+   "score": 24,
+   "parts": {
+    "reach": 24,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 164,
+   "id": "ibn-arabi",
+   "n": "Ibn Arabi",
+   "score": 24,
+   "parts": {
+    "reach": 24,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 165,
+   "id": "sitting-bull",
+   "n": "Sitting Bull",
+   "score": 24,
+   "parts": {
+    "reach": 18,
+    "light": 6.4,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 1,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 2,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 166,
+   "id": "davi-kopenawa",
+   "n": "Davi Kopenawa",
+   "score": 24,
+   "parts": {
+    "reach": 24,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 167,
+   "id": "ralph-waldo-emerson",
+   "n": "Ralph Waldo Emerson",
+   "score": 24,
+   "parts": {
+    "reach": 24,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 168,
+   "id": "eduard-tomas",
+   "n": "Eduard Tomáš",
+   "score": 24,
+   "parts": {
+    "reach": 18,
+    "light": 6.4,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 1,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 1,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 169,
+   "id": "john-of-kronstadt",
+   "n": "John of Kronstadt",
+   "score": 24,
+   "parts": {
+    "reach": 18,
+    "light": 3.5,
+    "recognition": 2.5
+   },
+   "lit": {
+    "lives": 1,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 170,
+   "id": "silouan-the-athonite",
+   "n": "Silouan the Athonite",
+   "score": 24,
+   "parts": {
+    "reach": 24,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 171,
+   "id": "yared",
+   "n": "Yared",
+   "score": 24,
+   "parts": {
+    "reach": 24,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 172,
+   "id": "moses-the-black",
+   "n": "Moses the Black",
+   "score": 24,
+   "parts": {
+    "reach": 24,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 173,
+   "id": "francis-de-sales",
+   "n": "Francis de Sales",
+   "score": 24,
+   "parts": {
+    "reach": 24,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 174,
+   "id": "xuyun",
+   "n": "Xuyun",
+   "score": 24,
+   "parts": {
+    "reach": 24,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 175,
+   "id": "wonhyo",
+   "n": "Wonhyo",
+   "score": 24,
+   "parts": {
+    "reach": 24,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 176,
+   "id": "jnaneshwar",
+   "n": "Jnaneshwar",
+   "score": 24,
+   "parts": {
+    "reach": 18,
+    "light": 5.9,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 4,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 177,
+   "id": "sor-juana-ines-de-la-cruz",
+   "n": "Sor Juana Inés de la Cruz",
+   "score": 24,
+   "parts": {
+    "reach": 24,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 178,
+   "id": "benedict-of-nursia",
+   "n": "Benedict of Nursia",
+   "score": 23,
+   "parts": {
+    "reach": 10.7,
+    "light": 12.3,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 7,
+    "traditions": 0,
+    "schools": 2,
+    "practices": 2,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 179,
+   "id": "maria-sabina",
+   "n": "María Sabina",
+   "score": 23,
+   "parts": {
+    "reach": 18,
+    "light": 4.7,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 1,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 180,
+   "id": "pablo-amaringo",
+   "n": "Pablo Amaringo",
+   "score": 23,
+   "parts": {
+    "reach": 18,
+    "light": 4.7,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 1,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 181,
+   "id": "ajahn-chah",
+   "n": "Ajahn Chah",
+   "score": 22,
+   "parts": {
+    "reach": 18,
+    "light": 3.5,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 182,
+   "id": "kateri-tekakwitha",
+   "n": "Kateri Tekakwitha",
+   "score": 22,
+   "parts": {
+    "reach": 18,
+    "light": 3.5,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 183,
+   "id": "bulleh-shah",
+   "n": "Bulleh Shah",
+   "score": 22,
+   "parts": {
+    "reach": 18,
+    "light": 3.5,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 184,
+   "id": "anandamayi-ma",
+   "n": "Anandamayi Ma",
+   "score": 21,
+   "parts": {
+    "reach": 18,
+    "light": 0,
+    "recognition": 2.5
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 185,
+   "id": "lalla",
+   "n": "Lalla",
+   "score": 20,
+   "parts": {
+    "reach": 18,
+    "light": 0,
+    "recognition": 2
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 186,
+   "id": "maria-skobtsova",
+   "n": "Maria Skobtsova",
+   "score": 20,
+   "parts": {
+    "reach": 18,
+    "light": 0,
+    "recognition": 2
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 187,
+   "id": "nachman-of-breslov",
+   "n": "Nachman of Breslov",
+   "score": 19,
+   "parts": {
+    "reach": 15.3,
+    "light": 3.5,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 188,
+   "id": "avvaiyar",
+   "n": "Avvaiyar",
+   "score": 18,
+   "parts": {
+    "reach": 18,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 189,
+   "id": "akka-mahadevi",
+   "n": "Akka Mahadevi",
+   "score": 18,
+   "parts": {
+    "reach": 18,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 190,
+   "id": "nisargadatta-maharaj",
+   "n": "Nisargadatta Maharaj",
+   "score": 18,
+   "parts": {
+    "reach": 18,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 191,
+   "id": "shunryu-suzuki",
+   "n": "Shunryu Suzuki",
+   "score": 18,
+   "parts": {
+    "reach": 18,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 192,
+   "id": "sun-buer",
+   "n": "Sun Bu'er",
+   "score": 18,
+   "parts": {
+    "reach": 18,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 193,
+   "id": "apollonius-of-tyana",
+   "n": "Apollonius of Tyana",
+   "score": 18,
+   "parts": {
+    "reach": 18,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 194,
+   "id": "hypatia",
+   "n": "Hypatia",
+   "score": 18,
+   "parts": {
+    "reach": 18,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 195,
+   "id": "amma-syncletica",
+   "n": "Amma Syncletica",
+   "score": 18,
+   "parts": {
+    "reach": 18,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 196,
+   "id": "macrina-the-younger",
+   "n": "Macrina the Younger",
+   "score": 18,
+   "parts": {
+    "reach": 18,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 197,
+   "id": "hadewijch",
+   "n": "Hadewijch",
+   "score": 18,
+   "parts": {
+    "reach": 18,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 198,
+   "id": "mechthild-of-magdeburg",
+   "n": "Mechthild of Magdeburg",
+   "score": 18,
+   "parts": {
+    "reach": 18,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 199,
+   "id": "kimpa-vita",
+   "n": "Kimpa Vita",
+   "score": 18,
+   "parts": {
+    "reach": 18,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 200,
+   "id": "dhul-nun-al-misri",
+   "n": "Dhul-Nun al-Misri",
+   "score": 18,
+   "parts": {
+    "reach": 18,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 201,
+   "id": "topiltzin-quetzalcoatl",
+   "n": "Topiltzin Quetzalcoatl",
+   "score": 18,
+   "parts": {
+    "reach": 18,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 202,
+   "id": "nezahualcoyotl",
+   "n": "Nezahualcoyotl",
+   "score": 18,
+   "parts": {
+    "reach": 18,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 203,
+   "id": "handsome-lake",
+   "n": "Handsome Lake",
+   "score": 18,
+   "parts": {
+    "reach": 18,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 204,
+   "id": "nil-sorsky",
+   "n": "Nil Sorsky",
+   "score": 18,
+   "parts": {
+    "reach": 18,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 205,
+   "id": "tikhon-of-zadonsk",
+   "n": "Tikhon of Zadonsk",
+   "score": 18,
+   "parts": {
+    "reach": 18,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 206,
+   "id": "xenia-of-saint-petersburg",
+   "n": "Xenia of Saint Petersburg",
+   "score": 18,
+   "parts": {
+    "reach": 18,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 207,
+   "id": "theophan-the-recluse",
+   "n": "Theophan the Recluse",
+   "score": 18,
+   "parts": {
+    "reach": 18,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 208,
+   "id": "ambrose-of-optina",
+   "n": "Ambrose of Optina",
+   "score": 18,
+   "parts": {
+    "reach": 18,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 209,
+   "id": "elizabeth-feodorovna",
+   "n": "Elizabeth Feodorovna",
+   "score": 18,
+   "parts": {
+    "reach": 18,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 210,
+   "id": "walatta-petros",
+   "n": "Walatta Petros",
+   "score": 18,
+   "parts": {
+    "reach": 18,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 211,
+   "id": "nana-asmau",
+   "n": "Nana Asma'u",
+   "score": 18,
+   "parts": {
+    "reach": 18,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 212,
+   "id": "wei-huacun",
+   "n": "Wei Huacun",
+   "score": 18,
+   "parts": {
+    "reach": 18,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 213,
+   "id": "mugai-nyodai",
+   "n": "Mugai Nyodai",
+   "score": 18,
+   "parts": {
+    "reach": 18,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 214,
+   "id": "sera-khandro",
+   "n": "Sera Khandro",
+   "score": 18,
+   "parts": {
+    "reach": 18,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 215,
+   "id": "mae-chee-kaew",
+   "n": "Mae Chee Kaew",
+   "score": 18,
+   "parts": {
+    "reach": 18,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 216,
+   "id": "dipa-ma",
+   "n": "Dipa Ma",
+   "score": 18,
+   "parts": {
+    "reach": 18,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 217,
+   "id": "suhrawardi",
+   "n": "Suhrawardi",
+   "score": 18,
+   "parts": {
+    "reach": 18,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 218,
+   "id": "lalon-fakir",
+   "n": "Lalon Fakir",
+   "score": 18,
+   "parts": {
+    "reach": 18,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 219,
+   "id": "ikkyu",
+   "n": "Ikkyū",
+   "score": 18,
+   "parts": {
+    "reach": 18,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 220,
+   "id": "ryokan",
+   "n": "Ryōkan",
+   "score": 18,
+   "parts": {
+    "reach": 18,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 221,
+   "id": "sunan-kalijaga",
+   "n": "Sunan Kalijaga",
+   "score": 18,
+   "parts": {
+    "reach": 18,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 222,
+   "id": "mother-teresa",
+   "n": "Mother Teresa",
+   "score": 10,
+   "parts": {
+    "reach": 10.2,
+    "light": 0,
+    "recognition": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  }
+ ],
+ "temples": [
+  {
+   "rank": 1,
+   "id": "temple-mount",
+   "n": "Temple Mount and Western Wall",
+   "score": 91,
+   "lit": {
+    "lives": 88,
+    "traditions": 2,
+    "schools": 13,
+    "practices": 10,
+    "temples": 40,
+    "texts": 5
+   }
+  },
+  {
+   "rank": 2,
+   "id": "bodh-gaya",
+   "n": "Mahabodhi Temple, Bodh Gaya",
+   "score": 83,
+   "lit": {
+    "lives": 17,
+    "traditions": 1,
+    "schools": 6,
+    "practices": 8,
+    "temples": 11,
+    "texts": 2
+   }
+  },
+  {
+   "rank": 3,
+   "id": "kaaba",
+   "n": "Kaaba, Masjid al-Haram",
+   "score": 80,
+   "lit": {
+    "lives": 18,
+    "traditions": 2,
+    "schools": 4,
+    "practices": 3,
+    "temples": 8,
+    "texts": 3
+   }
+  },
+  {
+   "rank": 4,
+   "id": "prophets-mosque",
+   "n": "Prophet's Mosque, Medina",
+   "score": 80,
+   "lit": {
+    "lives": 13,
+    "traditions": 2,
+    "schools": 4,
+    "practices": 3,
+    "temples": 7,
+    "texts": 2
+   }
+  },
+  {
+   "rank": 5,
+   "id": "kushinagar",
+   "n": "Kushinagar",
+   "score": 73,
+   "lit": {
+    "lives": 7,
+    "traditions": 0,
+    "schools": 3,
+    "practices": 2,
+    "temples": 3,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 6,
+   "id": "mount-athos",
+   "n": "Mount Athos",
+   "score": 73,
+   "lit": {
+    "lives": 13,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 1,
+    "temples": 0,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 7,
+   "id": "sarnath",
+   "n": "Sarnath (Deer Park)",
+   "score": 72,
+   "lit": {
+    "lives": 7,
+    "traditions": 0,
+    "schools": 3,
+    "practices": 2,
+    "temples": 3,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 8,
+   "id": "lumbini",
+   "n": "Lumbini, Maya Devi Temple",
+   "score": 72,
+   "lit": {
+    "lives": 7,
+    "traditions": 0,
+    "schools": 3,
+    "practices": 2,
+    "temples": 3,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 9,
+   "id": "triveni-sangam",
+   "n": "Triveni Sangam, Prayagraj",
+   "score": 71,
+   "lit": {
+    "lives": 12,
+    "traditions": 0,
+    "schools": 4,
+    "practices": 1,
+    "temples": 5,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 10,
+   "id": "holy-sepulchre",
+   "n": "Church of the Holy Sepulchre",
+   "score": 70,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 11,
+   "id": "assisi",
+   "n": "Assisi, Basilica of Saint Francis",
+   "score": 70,
+   "lit": {
+    "lives": 8,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 2,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 12,
+   "id": "st-peters",
+   "n": "St Peter's Basilica",
+   "score": 70,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 13,
+   "id": "kailash",
+   "n": "Mount Kailash",
+   "score": 69,
+   "lit": {
+    "lives": 2,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 1,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 14,
+   "id": "ephesus",
+   "n": "Ephesus and the House of the Virgin Mary",
+   "score": 69,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 15,
+   "id": "karbala",
+   "n": "Shrine of Imam Husayn, Karbala",
+   "score": 69,
+   "lit": {
+    "lives": 3,
+    "traditions": 1,
+    "schools": 2,
+    "practices": 0,
+    "temples": 2,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 16,
+   "id": "vaishali",
+   "n": "Vaishali (Vesali)",
+   "score": 68,
+   "lit": {
+    "lives": 43,
+    "traditions": 4,
+    "schools": 10,
+    "practices": 8,
+    "temples": 27,
+    "texts": 4
+   }
+  },
+  {
+   "rank": 17,
+   "id": "rajgir-vulture-peak",
+   "n": "Rajgir and Vulture Peak",
+   "score": 68,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 18,
+   "id": "nativity",
+   "n": "Church of the Nativity, Bethlehem",
+   "score": 68,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 19,
+   "id": "kashi-vishwanath",
+   "n": "Kashi Vishwanath Temple",
+   "score": 67,
+   "lit": {
+    "lives": 6,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 1,
+    "temples": 2,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 20,
+   "id": "haridwar",
+   "n": "Har Ki Pauri, Haridwar",
+   "score": 66,
+   "lit": {
+    "lives": 5,
+    "traditions": 1,
+    "schools": 2,
+    "practices": 3,
+    "temples": 4,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 21,
+   "id": "annunciation",
+   "n": "Basilica of the Annunciation, Nazareth",
+   "score": 66,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 22,
+   "id": "wadi-natrun",
+   "n": "Wadi el-Natrun (Scetis)",
+   "score": 65,
+   "lit": {
+    "lives": 5,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 23,
+   "id": "mount-tai",
+   "n": "Mount Tai (Taishan)",
+   "score": 64,
+   "lit": {
+    "lives": 15,
+    "traditions": 1,
+    "schools": 7,
+    "practices": 3,
+    "temples": 2,
+    "texts": 4
+   }
+  },
+  {
+   "rank": 24,
+   "id": "dwarka",
+   "n": "Dwarkadhish Temple",
+   "score": 64,
+   "lit": {
+    "lives": 4,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 25,
+   "id": "heliopolis",
+   "n": "Heliopolis (Iunu)",
+   "score": 63,
+   "lit": {
+    "lives": 24,
+    "traditions": 0,
+    "schools": 5,
+    "practices": 4,
+    "temples": 4,
+    "texts": 4
+   }
+  },
+  {
+   "rank": 26,
+   "id": "hagia-sophia",
+   "n": "Hagia Sophia",
+   "score": 63,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 27,
+   "id": "st-catherines-monastery",
+   "n": "Saint Catherine's Monastery, Sinai",
+   "score": 63,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 28,
+   "id": "jokhang",
+   "n": "Jokhang Temple, Lhasa",
+   "score": 62,
+   "lit": {
+    "lives": 3,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 1,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 29,
+   "id": "bear-butte",
+   "n": "Bear Butte (Mato Paha)",
+   "score": 61,
+   "lit": {
+    "lives": 2,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 1,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 30,
+   "id": "wutai-shan",
+   "n": "Mount Wutai",
+   "score": 61,
+   "lit": {
+    "lives": 1,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 31,
+   "id": "enryakuji",
+   "n": "Enryaku-ji, Mount Hiei",
+   "score": 61,
+   "lit": {
+    "lives": 6,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 0,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 32,
+   "id": "santiago",
+   "n": "Santiago de Compostela Cathedral",
+   "score": 61,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 33,
+   "id": "luxor-temple",
+   "n": "Luxor Temple",
+   "score": 60,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 34,
+   "id": "srisailam",
+   "n": "Mallikarjuna Temple, Srisailam",
+   "score": 60,
+   "lit": {
+    "lives": 1,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 35,
+   "id": "mashhad",
+   "n": "Imam Reza Shrine, Mashhad",
+   "score": 60,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 36,
+   "id": "tirumala",
+   "n": "Venkateswara Temple, Tirumala",
+   "score": 60,
+   "lit": {
+    "lives": 3,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 0,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 37,
+   "id": "puri",
+   "n": "Jagannath Temple, Puri",
+   "score": 60,
+   "lit": {
+    "lives": 10,
+    "traditions": 1,
+    "schools": 2,
+    "practices": 3,
+    "temples": 5,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 38,
+   "id": "nalanda",
+   "n": "Nalanda Mahavihara",
+   "score": 59,
+   "lit": {
+    "lives": 26,
+    "traditions": 0,
+    "schools": 3,
+    "practices": 3,
+    "temples": 6,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 39,
+   "id": "tepeyac",
+   "n": "Basilica of Our Lady of Guadalupe",
+   "score": 59,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 40,
+   "id": "saqqara",
+   "n": "Step Pyramid of Djoser, Saqqara",
+   "score": 58,
+   "lit": {
+    "lives": 2,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 1,
+    "texts": 5
+   }
+  },
+  {
+   "rank": 41,
+   "id": "karnak",
+   "n": "Karnak",
+   "score": 58,
+   "lit": {
+    "lives": 1,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 1,
+    "temples": 2,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 42,
+   "id": "dome-of-the-rock",
+   "n": "Dome of the Rock",
+   "score": 58,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 43,
+   "id": "kedarnath",
+   "n": "Kedarnath Temple",
+   "score": 58,
+   "lit": {
+    "lives": 12,
+    "traditions": 0,
+    "schools": 4,
+    "practices": 1,
+    "temples": 5,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 44,
+   "id": "najaf-imam-ali",
+   "n": "Shrine of Ali, Najaf",
+   "score": 58,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 45,
+   "id": "borobudur",
+   "n": "Borobudur",
+   "score": 58,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 46,
+   "id": "angkor-wat",
+   "n": "Angkor Wat",
+   "score": 58,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 47,
+   "id": "pawapuri",
+   "n": "Jal Mandir, Pawapuri",
+   "score": 57,
+   "lit": {
+    "lives": 4,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 2,
+    "temples": 1,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 48,
+   "id": "patmos",
+   "n": "Patmos, the Cave of the Apocalypse",
+   "score": 57,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 49,
+   "id": "monte-cassino",
+   "n": "Monte Cassino",
+   "score": 57,
+   "lit": {
+    "lives": 3,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 1,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 50,
+   "id": "arunachala",
+   "n": "Arunachala and Annamalaiyar Temple",
+   "score": 57,
+   "lit": {
+    "lives": 4,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 2,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 51,
+   "id": "mevlana-museum",
+   "n": "Mevlana Mausoleum, Konya",
+   "score": 57,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 52,
+   "id": "shwedagon",
+   "n": "Shwedagon Pagoda",
+   "score": 57,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 53,
+   "id": "paro-taktsang",
+   "n": "Paro Taktsang (Tiger's Nest)",
+   "score": 57,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 54,
+   "id": "delphi",
+   "n": "Delphi",
+   "score": 56,
+   "lit": {
+    "lives": 23,
+    "traditions": 0,
+    "schools": 5,
+    "practices": 3,
+    "temples": 0,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 55,
+   "id": "hebron-cave-of-patriarchs",
+   "n": "Cave of the Patriarchs, Hebron",
+   "score": 56,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 56,
+   "id": "srirangam",
+   "n": "Ranganathaswamy Temple, Srirangam",
+   "score": 56,
+   "lit": {
+    "lives": 4,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 0,
+    "temples": 3,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 57,
+   "id": "pandharpur",
+   "n": "Vithoba Temple, Pandharpur",
+   "score": 56,
+   "lit": {
+    "lives": 5,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 58,
+   "id": "vrindavan",
+   "n": "Vrindavan",
+   "score": 56,
+   "lit": {
+    "lives": 6,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 1,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 59,
+   "id": "eleusis",
+   "n": "Eleusis, the Sanctuary of the Mysteries",
+   "score": 55,
+   "lit": {
+    "lives": 3,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 60,
+   "id": "shaolin",
+   "n": "Shaolin Monastery",
+   "score": 55,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 61,
+   "id": "nanhua",
+   "n": "Nanhua Temple",
+   "score": 55,
+   "lit": {
+    "lives": 9,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 1,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 62,
+   "id": "koyasan",
+   "n": "Mount Kōya",
+   "score": 55,
+   "lit": {
+    "lives": 1,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 63,
+   "id": "uluru",
+   "n": "Uluru",
+   "score": 54,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 64,
+   "id": "sanchi",
+   "n": "Sanchi, the Great Stupa",
+   "score": 54,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 65,
+   "id": "gilani",
+   "n": "Shrine of Abdul Qadir Gilani, Baghdad",
+   "score": 54,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 66,
+   "id": "abydos",
+   "n": "Abydos",
+   "score": 53,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 67,
+   "id": "ur-ziggurat",
+   "n": "Ur and its Ziggurat",
+   "score": 53,
+   "lit": {
+    "lives": 31,
+    "traditions": 3,
+    "schools": 0,
+    "practices": 2,
+    "temples": 9,
+    "texts": 3
+   }
+  },
+  {
+   "rank": 68,
+   "id": "qufu",
+   "n": "Temple of Confucius, Qufu",
+   "score": 53,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 69,
+   "id": "taxila",
+   "n": "Taxila",
+   "score": 53,
+   "lit": {
+    "lives": 9,
+    "traditions": 0,
+    "schools": 3,
+    "practices": 2,
+    "temples": 4,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 70,
+   "id": "aksum-mary-of-zion",
+   "n": "Mary of Zion, Aksum",
+   "score": 53,
+   "lit": {
+    "lives": 1,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 71,
+   "id": "samye",
+   "n": "Samye Monastery",
+   "score": 53,
+   "lit": {
+    "lives": 3,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 1,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 72,
+   "id": "safed",
+   "n": "Safed",
+   "score": 53,
+   "lit": {
+    "lives": 3,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 0,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 73,
+   "id": "st-anthony",
+   "n": "Monastery of Saint Anthony",
+   "score": 52,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 74,
+   "id": "kildare",
+   "n": "St Brigid's Cathedral, Kildare",
+   "score": 52,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 75,
+   "id": "sringeri",
+   "n": "Sringeri Sharada Peetham",
+   "score": 52,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 76,
+   "id": "kartarpur",
+   "n": "Gurdwara Darbar Sahib Kartarpur",
+   "score": 52,
+   "lit": {
+    "lives": 5,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 3,
+    "temples": 2,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 77,
+   "id": "dendera",
+   "n": "Temple of Hathor, Dendera",
+   "score": 51,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 78,
+   "id": "maimonides-tomb",
+   "n": "Tomb of Maimonides, Tiberias",
+   "score": 51,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 79,
+   "id": "eiheiji",
+   "n": "Eihei-ji",
+   "score": 51,
+   "lit": {
+    "lives": 1,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 80,
+   "id": "lourdes",
+   "n": "Sanctuary of Our Lady of Lourdes",
+   "score": 51,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 81,
+   "id": "la-verna",
+   "n": "La Verna",
+   "score": 50,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 82,
+   "id": "uman",
+   "n": "Tomb of Rebbe Nachman, Uman",
+   "score": 50,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 83,
+   "id": "fatima",
+   "n": "Sanctuary of Fátima",
+   "score": 50,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 84,
+   "id": "ise",
+   "n": "Ise Grand Shrine",
+   "score": 49,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 85,
+   "id": "yazd-atash-behram",
+   "n": "Yazd Atash Behram",
+   "score": 49,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 86,
+   "id": "iona-abbey",
+   "n": "Iona Abbey",
+   "score": 49,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 87,
+   "id": "avila",
+   "n": "Ávila",
+   "score": 49,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 88,
+   "id": "potala",
+   "n": "Potala Palace",
+   "score": 49,
+   "lit": {
+    "lives": 2,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 89,
+   "id": "lisieux",
+   "n": "Basilica of Sainte-Thérèse, Lisieux",
+   "score": 49,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 90,
+   "id": "cholula",
+   "n": "Great Pyramid of Cholula",
+   "score": 48,
+   "lit": {
+    "lives": 1,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 91,
+   "id": "lalibela",
+   "n": "Rock-Hewn Churches of Lalibela",
+   "score": 48,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 92,
+   "id": "optina",
+   "n": "Optina Monastery",
+   "score": 48,
+   "lit": {
+    "lives": 17,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 1,
+    "temples": 0,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 93,
+   "id": "wudang",
+   "n": "Wudang Mountains",
+   "score": 47,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 94,
+   "id": "dakshineswar",
+   "n": "Dakshineswar Kali Temple",
+   "score": 47,
+   "lit": {
+    "lives": 6,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 1,
+    "temples": 2,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 95,
+   "id": "gethsemani",
+   "n": "Abbey of Gethsemani",
+   "score": 47,
+   "lit": {
+    "lives": 3,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 1,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 96,
+   "id": "philae",
+   "n": "Philae, Temple of Isis",
+   "score": 46,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 97,
+   "id": "teotihuacan",
+   "n": "Teotihuacan",
+   "score": 46,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 98,
+   "id": "debre-libanos",
+   "n": "Debre Libanos",
+   "score": 46,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 99,
+   "id": "chennai",
+   "n": "San Thome Basilica, Chennai",
+   "score": 46,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 100,
+   "id": "santo-domingo-lima",
+   "n": "Basilica and Convent of Santo Domingo, Lima",
+   "score": 46,
+   "lit": {
+    "lives": 2,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 101,
+   "id": "deir-el-bahari",
+   "n": "Deir el-Bahari",
+   "score": 45,
+   "lit": {
+    "lives": 1,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 1,
+    "temples": 2,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 102,
+   "id": "ajmer",
+   "n": "Ajmer Sharif Dargah",
+   "score": 45,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 103,
+   "id": "trinity-lavra",
+   "n": "Trinity Lavra of St Sergius",
+   "score": 45,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 104,
+   "id": "amritsar",
+   "n": "Golden Temple (Harmandir Sahib)",
+   "score": 45,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 105,
+   "id": "osun-osogbo",
+   "n": "Osun-Osogbo Sacred Grove",
+   "score": 44,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 106,
+   "id": "sarov",
+   "n": "Sarov Monastery",
+   "score": 44,
+   "lit": {
+    "lives": 13,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 1,
+    "temples": 0,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 107,
+   "id": "belur-math",
+   "n": "Belur Math",
+   "score": 44,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 108,
+   "id": "shrine-of-the-bab",
+   "n": "Shrine of the Báb",
+   "score": 44,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 109,
+   "id": "kellia",
+   "n": "Kellia",
+   "score": 43,
+   "lit": {
+    "lives": 4,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 110,
+   "id": "nankana-sahib",
+   "n": "Gurdwara Janam Asthan, Nankana Sahib",
+   "score": 43,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 111,
+   "id": "touba",
+   "n": "Great Mosque of Touba",
+   "score": 43,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 112,
+   "id": "plum-village",
+   "n": "Plum Village",
+   "score": 43,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 113,
+   "id": "ellora-caves",
+   "n": "Ellora Caves",
+   "score": 42,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 114,
+   "id": "palitana",
+   "n": "Palitana Temples, Shatrunjaya",
+   "score": 42,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 115,
+   "id": "stonehenge",
+   "n": "Stonehenge",
+   "score": 40,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 116,
+   "id": "medinet-habu",
+   "n": "Medinet Habu",
+   "score": 40,
+   "lit": {
+    "lives": 1,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 1,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 117,
+   "id": "srivilliputhur",
+   "n": "Srivilliputhur Andal Temple",
+   "score": 40,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 118,
+   "id": "aurobindo-ashram",
+   "n": "Sri Aurobindo Ashram, Puducherry",
+   "score": 39,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 119,
+   "id": "shravanabelagola",
+   "n": "Shravanabelagola",
+   "score": 38,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 120,
+   "id": "ajanta-caves",
+   "n": "Ajanta Caves",
+   "score": 37,
+   "lit": {
+    "lives": 7,
+    "traditions": 0,
+    "schools": 3,
+    "practices": 2,
+    "temples": 3,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 121,
+   "id": "shrine-of-bahaullah",
+   "n": "Shrine of Bahá'u'lláh, Bahjí",
+   "score": 37,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 122,
+   "id": "edfu",
+   "n": "Temple of Horus, Edfu",
+   "score": 36,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 123,
+   "id": "wat-pah-pong",
+   "n": "Wat Nong Pah Pong",
+   "score": 35,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 124,
+   "id": "barabar-caves",
+   "n": "Barabar Caves",
+   "score": 34,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 125,
+   "id": "tabennisi",
+   "n": "Tabennisi (Tabenna)",
+   "score": 34,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 126,
+   "id": "gobekli-tepe",
+   "n": "Göbekli Tepe",
+   "score": 32,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 127,
+   "id": "abu-simbel",
+   "n": "Abu Simbel",
+   "score": 32,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 128,
+   "id": "kahnawake",
+   "n": "Saint Francis Xavier Mission, Kahnawake",
+   "score": 32,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 129,
+   "id": "isla-del-sol",
+   "n": "Isla del Sol, Lake Titicaca",
+   "score": 31,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 130,
+   "id": "kasur",
+   "n": "Shrine of Bulleh Shah, Kasur",
+   "score": 30,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 131,
+   "id": "qumran",
+   "n": "Qumran and the Dead Sea Scrolls",
+   "score": 29,
+   "lit": {
+    "lives": 15,
+    "traditions": 1,
+    "schools": 0,
+    "practices": 0,
+    "temples": 3,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 132,
+   "id": "chavin-de-huantar",
+   "n": "Chavín de Huántar",
+   "score": 28,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 133,
+   "id": "ojai",
+   "n": "Krishnamurti Center, Ojai",
+   "score": 27,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 134,
+   "id": "newgrange",
+   "n": "Newgrange (Brú na Bóinne)",
+   "score": 24,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 135,
+   "id": "machu-picchu",
+   "n": "Machu Picchu",
+   "score": 23,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  }
+ ],
+ "practices": [
+  {
+   "rank": 1,
+   "id": "bhakti",
+   "n": "Bhakti, loving devotion",
+   "score": 79,
+   "parts": {
+    "light": 40,
+    "keepers": 38.8,
+    "lamps": 0
+   },
+   "lit": {
+    "lives": 19,
+    "traditions": 0,
+    "schools": 2,
+    "practices": 1,
+    "temples": 7,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 2,
+   "id": "hesychasm",
+   "n": "Hesychasm and the Jesus Prayer",
+   "score": 75,
+   "parts": {
+    "light": 35.4,
+    "keepers": 40,
+    "lamps": 0
+   },
+   "lit": {
+    "lives": 13,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 1,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 3,
+   "id": "dhikr",
+   "n": "Dhikr, remembrance",
+   "score": 68,
+   "parts": {
+    "light": 36,
+    "keepers": 32.4,
+    "lamps": 0
+   },
+   "lit": {
+    "lives": 16,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 1,
+    "temples": 4,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 4,
+   "id": "zazen",
+   "n": "Zazen",
+   "score": 67,
+   "parts": {
+    "light": 34.4,
+    "keepers": 32.4,
+    "lamps": 0
+   },
+   "lit": {
+    "lives": 12,
+    "traditions": 0,
+    "schools": 2,
+    "practices": 1,
+    "temples": 2,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 5,
+   "id": "vipassana",
+   "n": "Insight meditation",
+   "score": 64,
+   "parts": {
+    "light": 29.3,
+    "keepers": 34.3,
+    "lamps": 0
+   },
+   "lit": {
+    "lives": 10,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 2,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 6,
+   "id": "contemplative-prayer",
+   "n": "Contemplative prayer",
+   "score": 59,
+   "parts": {
+    "light": 34.1,
+    "keepers": 25.1,
+    "lamps": 0
+   },
+   "lit": {
+    "lives": 11,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 1,
+    "temples": 3,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 7,
+   "id": "japa",
+   "n": "Japa, mantra repetition",
+   "score": 59,
+   "parts": {
+    "light": 33.9,
+    "keepers": 25.1,
+    "lamps": 0
+   },
+   "lit": {
+    "lives": 12,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 1,
+    "temples": 5,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 8,
+   "id": "naam-simran",
+   "n": "Naam simran",
+   "score": 57,
+   "parts": {
+    "light": 35.3,
+    "keepers": 21.6,
+    "lamps": 0
+   },
+   "lit": {
+    "lives": 4,
+    "traditions": 1,
+    "schools": 2,
+    "practices": 2,
+    "temples": 4,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 9,
+   "id": "sama",
+   "n": "Sama",
+   "score": 52,
+   "parts": {
+    "light": 29.9,
+    "keepers": 21.6,
+    "lamps": 0
+   },
+   "lit": {
+    "lives": 6,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 1,
+    "temples": 3,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 10,
+   "id": "neti-neti",
+   "n": "Neti neti",
+   "score": 51,
+   "parts": {
+    "light": 33.7,
+    "keepers": 17.1,
+    "lamps": 0
+   },
+   "lit": {
+    "lives": 12,
+    "traditions": 0,
+    "schools": 4,
+    "practices": 1,
+    "temples": 5,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 11,
+   "id": "samayika",
+   "n": "Samayika",
+   "score": 50,
+   "parts": {
+    "light": 33.1,
+    "keepers": 17.1,
+    "lamps": 0
+   },
+   "lit": {
+    "lives": 2,
+    "traditions": 1,
+    "schools": 2,
+    "practices": 1,
+    "temples": 6,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 12,
+   "id": "kirtan",
+   "n": "Kirtan",
+   "score": 49,
+   "parts": {
+    "light": 23.9,
+    "keepers": 25.1,
+    "lamps": 0
+   },
+   "lit": {
+    "lives": 8,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 13,
+   "id": "koan",
+   "n": "Koan practice",
+   "score": 49,
+   "parts": {
+    "light": 20.9,
+    "keepers": 27.9,
+    "lamps": 0
+   },
+   "lit": {
+    "lives": 4,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 14,
+   "id": "anapanasati",
+   "n": "Mindfulness of breathing",
+   "score": 48,
+   "parts": {
+    "light": 22.7,
+    "keepers": 25.1,
+    "lamps": 0
+   },
+   "lit": {
+    "lives": 2,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 0,
+    "temples": 2,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 15,
+   "id": "dzogchen",
+   "n": "Dzogchen",
+   "score": 45,
+   "parts": {
+    "light": 19.7,
+    "keepers": 25.1,
+    "lamps": 0
+   },
+   "lit": {
+    "lives": 3,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 1,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 16,
+   "id": "karma-yoga",
+   "n": "Karma yoga, selfless action",
+   "score": 45,
+   "parts": {
+    "light": 27.6,
+    "keepers": 17.1,
+    "lamps": 0
+   },
+   "lit": {
+    "lives": 6,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 2,
+    "temples": 2,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 17,
+   "id": "shabbat",
+   "n": "Shabbat",
+   "score": 44,
+   "parts": {
+    "light": 27.1,
+    "keepers": 17.1,
+    "lamps": 0
+   },
+   "lit": {
+    "lives": 7,
+    "traditions": 0,
+    "schools": 2,
+    "practices": 1,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 18,
+   "id": "self-inquiry",
+   "n": "Self-inquiry",
+   "score": 41,
+   "parts": {
+    "light": 19.2,
+    "keepers": 21.6,
+    "lamps": 0
+   },
+   "lit": {
+    "lives": 3,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 1,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 19,
+   "id": "muraqaba",
+   "n": "Muraqaba, watchful meditation",
+   "score": 41,
+   "parts": {
+    "light": 23.5,
+    "keepers": 17.1,
+    "lamps": 0
+   },
+   "lit": {
+    "lives": 7,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 2,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 20,
+   "id": "mindfulness",
+   "n": "Mindfulness",
+   "score": 40,
+   "parts": {
+    "light": 18.7,
+    "keepers": 21.6,
+    "lamps": 0
+   },
+   "lit": {
+    "lives": 1,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 0,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 21,
+   "id": "seva",
+   "n": "Seva, selfless service",
+   "score": 40,
+   "parts": {
+    "light": 22.8,
+    "keepers": 17.1,
+    "lamps": 0
+   },
+   "lit": {
+    "lives": 1,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 2,
+    "temples": 2,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 22,
+   "id": "neidan",
+   "n": "Neidan, inner alchemy",
+   "score": 36,
+   "parts": {
+    "light": 14.3,
+    "keepers": 21.6,
+    "lamps": 0
+   },
+   "lit": {
+    "lives": 2,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 23,
+   "id": "stoic-exercises",
+   "n": "Stoic exercises",
+   "score": 35,
+   "parts": {
+    "light": 17.5,
+    "keepers": 17.1,
+    "lamps": 0
+   },
+   "lit": {
+    "lives": 4,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 24,
+   "id": "lectio-divina",
+   "n": "Lectio divina",
+   "score": 35,
+   "parts": {
+    "light": 23.7,
+    "keepers": 10.8,
+    "lamps": 0
+   },
+   "lit": {
+    "lives": 6,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 0,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 25,
+   "id": "pranayama",
+   "n": "Pranayama, breath regulation",
+   "score": 33,
+   "parts": {
+    "light": 15.8,
+    "keepers": 17.1,
+    "lamps": 0
+   },
+   "lit": {
+    "lives": 2,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 1,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 26,
+   "id": "tonglen",
+   "n": "Tonglen",
+   "score": 31,
+   "parts": {
+    "light": 9,
+    "keepers": 21.6,
+    "lamps": 0
+   },
+   "lit": {
+    "lives": 1,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 27,
+   "id": "vision-quest",
+   "n": "Vision quest",
+   "score": 31,
+   "parts": {
+    "light": 13.5,
+    "keepers": 17.1,
+    "lamps": 0
+   },
+   "lit": {
+    "lives": 1,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 1,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 28,
+   "id": "tummo",
+   "n": "Tummo, inner fire",
+   "score": 27,
+   "parts": {
+    "light": 15.9,
+    "keepers": 10.8,
+    "lamps": 0
+   },
+   "lit": {
+    "lives": 3,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 29,
+   "id": "contemplation-one",
+   "n": "Neoplatonic contemplation",
+   "score": 26,
+   "parts": {
+    "light": 9,
+    "keepers": 17.1,
+    "lamps": 0
+   },
+   "lit": {
+    "lives": 1,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 30,
+   "id": "temple-sleep",
+   "n": "Temple sleep",
+   "score": 17,
+   "parts": {
+    "light": 0,
+    "keepers": 17.1,
+    "lamps": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 31,
+   "id": "yoga-of-attention",
+   "n": "Yoga of attention",
+   "score": 17,
+   "parts": {
+    "light": 0,
+    "keepers": 17.1,
+    "lamps": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 32,
+   "id": "metta",
+   "n": "Loving-kindness",
+   "score": 17,
+   "parts": {
+    "light": 0,
+    "keepers": 17.1,
+    "lamps": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 33,
+   "id": "chod",
+   "n": "Chöd",
+   "score": 17,
+   "parts": {
+    "light": 0,
+    "keepers": 17.1,
+    "lamps": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 34,
+   "id": "spiritual-exercises",
+   "n": "The Spiritual Exercises",
+   "score": 17,
+   "parts": {
+    "light": 0,
+    "keepers": 17.1,
+    "lamps": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 35,
+   "id": "centering-prayer",
+   "n": "Centering prayer",
+   "score": 17,
+   "parts": {
+    "light": 0,
+    "keepers": 17.1,
+    "lamps": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 36,
+   "id": "examen",
+   "n": "The Examen",
+   "score": 17,
+   "parts": {
+    "light": 0,
+    "keepers": 17.1,
+    "lamps": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 37,
+   "id": "hitbodedut",
+   "n": "Hitbodedut, secluded prayer",
+   "score": 12,
+   "parts": {
+    "light": 12.2,
+    "keepers": 0,
+    "lamps": 0
+   },
+   "lit": {
+    "lives": 1,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 38,
+   "id": "ashtanga-yoga",
+   "n": "Eight-limbed yoga",
+   "score": 11,
+   "parts": {
+    "light": 0,
+    "keepers": 10.8,
+    "lamps": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 39,
+   "id": "kriya-yoga",
+   "n": "Kriya Yoga",
+   "score": 11,
+   "parts": {
+    "light": 0,
+    "keepers": 10.8,
+    "lamps": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 40,
+   "id": "integral-yoga",
+   "n": "Integral yoga",
+   "score": 11,
+   "parts": {
+    "light": 0,
+    "keepers": 10.8,
+    "lamps": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 41,
+   "id": "silent-worship",
+   "n": "Silent worship",
+   "score": 11,
+   "parts": {
+    "light": 0,
+    "keepers": 10.8,
+    "lamps": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 42,
+   "id": "sweat-lodge",
+   "n": "Sweat lodge",
+   "score": 11,
+   "parts": {
+    "light": 0,
+    "keepers": 10.8,
+    "lamps": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 43,
+   "id": "velada",
+   "n": "Velada",
+   "score": 11,
+   "parts": {
+    "light": 0,
+    "keepers": 10.8,
+    "lamps": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 44,
+   "id": "ayahuasca-ceremony",
+   "n": "Ayahuasca ceremony",
+   "score": 11,
+   "parts": {
+    "light": 0,
+    "keepers": 10.8,
+    "lamps": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 45,
+   "id": "maranasati",
+   "n": "Mindfulness of death",
+   "score": 11,
+   "parts": {
+    "light": 0,
+    "keepers": 10.8,
+    "lamps": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 46,
+   "id": "yoga-nidra",
+   "n": "Yoga nidra",
+   "score": 11,
+   "parts": {
+    "light": 0,
+    "keepers": 10.8,
+    "lamps": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 47,
+   "id": "zuowang",
+   "n": "Zuowang, sitting and forgetting",
+   "score": 11,
+   "parts": {
+    "light": 0,
+    "keepers": 10.8,
+    "lamps": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 48,
+   "id": "pratikramana",
+   "n": "Pratikramana, turning back",
+   "score": 11,
+   "parts": {
+    "light": 0,
+    "keepers": 10.8,
+    "lamps": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 49,
+   "id": "kusti",
+   "n": "Kusti, the sacred cord prayer",
+   "score": 11,
+   "parts": {
+    "light": 0,
+    "keepers": 10.8,
+    "lamps": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 50,
+   "id": "despacho",
+   "n": "Despacho",
+   "score": 0,
+   "parts": {
+    "light": 0,
+    "keepers": 0,
+    "lamps": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 51,
+   "id": "wirikuta-pilgrimage",
+   "n": "Pilgrimage to Wirikuta",
+   "score": 0,
+   "parts": {
+    "light": 0,
+    "keepers": 0,
+    "lamps": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 52,
+   "id": "qigong",
+   "n": "Qigong",
+   "score": 0,
+   "parts": {
+    "light": 0,
+    "keepers": 0,
+    "lamps": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 53,
+   "id": "kaddish",
+   "n": "Shiva and the Mourner's Kaddish",
+   "score": 0,
+   "parts": {
+    "light": 0,
+    "keepers": 0,
+    "lamps": 0
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  }
+ ],
+ "schools": [
+  {
+   "rank": 1,
+   "id": "stoicism",
+   "n": "Stoicism",
+   "score": 84,
+   "parts": {
+    "light": 75,
+    "years": 9.4
+   },
+   "members": null,
+   "lit": {
+    "lives": 100,
+    "traditions": 4,
+    "schools": 13,
+    "practices": 9,
+    "temples": 45,
+    "texts": 2
+   }
+  },
+  {
+   "rank": 2,
+   "id": "mahayana",
+   "n": "Mahayana",
+   "score": 82,
+   "parts": {
+    "light": 59.1,
+    "years": 22.8
+   },
+   "members": null,
+   "lit": {
+    "lives": 34,
+    "traditions": 0,
+    "schools": 7,
+    "practices": 6,
+    "temples": 9,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 3,
+   "id": "sufism",
+   "n": "Sufism",
+   "score": 82,
+   "parts": {
+    "light": 60.4,
+    "years": 21.4
+   },
+   "members": null,
+   "lit": {
+    "lives": 27,
+    "traditions": 1,
+    "schools": 6,
+    "practices": 5,
+    "temples": 9,
+    "texts": 2
+   }
+  },
+  {
+   "rank": 4,
+   "id": "chan-zen",
+   "n": "Chan (Zen)",
+   "score": 77,
+   "parts": {
+    "light": 55.1,
+    "years": 21.8
+   },
+   "members": null,
+   "lit": {
+    "lives": 25,
+    "traditions": 0,
+    "schools": 5,
+    "practices": 3,
+    "temples": 3,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 5,
+   "id": "bhakti-movement",
+   "n": "Bhakti movement",
+   "score": 76,
+   "parts": {
+    "light": 54.3,
+    "years": 21.6
+   },
+   "members": null,
+   "lit": {
+    "lives": 19,
+    "traditions": 1,
+    "schools": 4,
+    "practices": 3,
+    "temples": 8,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 6,
+   "id": "lao-zhuang-taoism",
+   "n": "Classical Taoism (Laozi and Zhuangzi)",
+   "score": 75,
+   "parts": {
+    "light": 52.1,
+    "years": 23.2
+   },
+   "members": null,
+   "lit": {
+    "lives": 16,
+    "traditions": 0,
+    "schools": 6,
+    "practices": 3,
+    "temples": 2,
+    "texts": 2
+   }
+  },
+  {
+   "rank": 7,
+   "id": "platonism",
+   "n": "Platonism (the Academy)",
+   "score": 75,
+   "parts": {
+    "light": 66.1,
+    "years": 8.5
+   },
+   "members": null,
+   "lit": {
+    "lives": 84,
+    "traditions": 2,
+    "schools": 15,
+    "practices": 0,
+    "temples": 34,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 8,
+   "id": "upanishads",
+   "n": "Upanishadic teaching",
+   "score": 73,
+   "parts": {
+    "light": 49.4,
+    "years": 23.6
+   },
+   "members": null,
+   "lit": {
+    "lives": 12,
+    "traditions": 0,
+    "schools": 5,
+    "practices": 3,
+    "temples": 6,
+    "texts": 2
+   }
+  },
+  {
+   "rank": 9,
+   "id": "desert-monasticism",
+   "n": "Desert monasticism",
+   "score": 73,
+   "parts": {
+    "light": 50.9,
+    "years": 22.2
+   },
+   "members": null,
+   "lit": {
+    "lives": 23,
+    "traditions": 0,
+    "schools": 3,
+    "practices": 2,
+    "temples": 3,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 10,
+   "id": "sant-tradition",
+   "n": "Sant tradition",
+   "score": 70,
+   "parts": {
+    "light": 50.2,
+    "years": 19.7
+   },
+   "members": null,
+   "lit": {
+    "lives": 12,
+    "traditions": 1,
+    "schools": 2,
+    "practices": 3,
+    "temples": 4,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 11,
+   "id": "hermeticism",
+   "n": "Hermeticism",
+   "score": 66,
+   "parts": {
+    "light": 43.1,
+    "years": 22.5
+   },
+   "members": null,
+   "lit": {
+    "lives": 11,
+    "traditions": 0,
+    "schools": 7,
+    "practices": 0,
+    "temples": 0,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 12,
+   "id": "advaita-vedanta",
+   "n": "Advaita Vedanta",
+   "score": 66,
+   "parts": {
+    "light": 44.3,
+    "years": 21.4
+   },
+   "members": null,
+   "lit": {
+    "lives": 10,
+    "traditions": 0,
+    "schools": 2,
+    "practices": 3,
+    "temples": 3,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 13,
+   "id": "rabbinic-judaism",
+   "n": "Rabbinic Judaism",
+   "score": 64,
+   "parts": {
+    "light": 41.9,
+    "years": 22.5
+   },
+   "members": null,
+   "lit": {
+    "lives": 8,
+    "traditions": 0,
+    "schools": 3,
+    "practices": 2,
+    "temples": 2,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 14,
+   "id": "neoplatonism",
+   "n": "Neoplatonism",
+   "score": 61,
+   "parts": {
+    "light": 52.5,
+    "years": 8.4
+   },
+   "members": null,
+   "lit": {
+    "lives": 21,
+    "traditions": 0,
+    "schools": 7,
+    "practices": 2,
+    "temples": 2,
+    "texts": 2
+   }
+  },
+  {
+   "rank": 15,
+   "id": "vajrayana",
+   "n": "Vajrayana (Tibetan Buddhism)",
+   "score": 59,
+   "parts": {
+    "light": 37.7,
+    "years": 21.6
+   },
+   "members": null,
+   "lit": {
+    "lives": 8,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 3,
+    "temples": 2,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 16,
+   "id": "chishti",
+   "n": "Chishti order",
+   "score": 59,
+   "parts": {
+    "light": 37.8,
+    "years": 20.8
+   },
+   "members": null,
+   "lit": {
+    "lives": 2,
+    "traditions": 0,
+    "schools": 2,
+    "practices": 3,
+    "temples": 3,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 17,
+   "id": "pythagoreans",
+   "n": "Pythagoreans",
+   "score": 57,
+   "parts": {
+    "light": 46.6,
+    "years": 9.9
+   },
+   "members": null,
+   "lit": {
+    "lives": 16,
+    "traditions": 1,
+    "schools": 5,
+    "practices": 0,
+    "temples": 0,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 18,
+   "id": "kabbalah",
+   "n": "Kabbalah",
+   "score": 56,
+   "parts": {
+    "light": 36.2,
+    "years": 20
+   },
+   "members": null,
+   "lit": {
+    "lives": 3,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 1,
+    "temples": 2,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 19,
+   "id": "hesychasm",
+   "n": "Hesychasm",
+   "score": 56,
+   "parts": {
+    "light": 36.8,
+    "years": 19.6
+   },
+   "members": null,
+   "lit": {
+    "lives": 13,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 1,
+    "temples": 0,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 20,
+   "id": "theosophical-society",
+   "n": "Theosophical Society",
+   "score": 56,
+   "parts": {
+    "light": 41.3,
+    "years": 14.9
+   },
+   "members": null,
+   "lit": {
+    "lives": 6,
+    "traditions": 0,
+    "schools": 3,
+    "practices": 1,
+    "temples": 2,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 21,
+   "id": "mesoamerican-traditions",
+   "n": "Mesoamerican traditions",
+   "score": 55,
+   "parts": {
+    "light": 30.5,
+    "years": 24
+   },
+   "members": null,
+   "lit": {
+    "lives": 3,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 1,
+    "temples": 0,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 22,
+   "id": "confucianism",
+   "n": "Confucianism (Ru school)",
+   "score": 55,
+   "parts": {
+    "light": 32.1,
+    "years": 23.3
+   },
+   "members": null,
+   "lit": {
+    "lives": 1,
+    "traditions": 0,
+    "schools": 2,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 23,
+   "id": "shaivism-tantra",
+   "n": "Shaivism and Tantra",
+   "score": 55,
+   "parts": {
+    "light": 33.5,
+    "years": 21.8
+   },
+   "members": null,
+   "lit": {
+    "lives": 12,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 1,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 24,
+   "id": "carmelites",
+   "n": "Carmelites",
+   "score": 54,
+   "parts": {
+    "light": 34.5,
+    "years": 19.9
+   },
+   "members": null,
+   "lit": {
+    "lives": 9,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 1,
+    "temples": 2,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 25,
+   "id": "franciscans",
+   "n": "Franciscans",
+   "score": 52,
+   "parts": {
+    "light": 31.9,
+    "years": 19.9
+   },
+   "members": null,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 4,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 26,
+   "id": "old-kingdom-solar-religion",
+   "n": "Old Kingdom solar religion and the Pyramid Texts",
+   "score": 51,
+   "parts": {
+    "light": 42,
+    "years": 9.1
+   },
+   "members": null,
+   "lit": {
+    "lives": 3,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 0,
+    "temples": 1,
+    "texts": 5
+   }
+  },
+  {
+   "rank": 27,
+   "id": "benedictines",
+   "n": "Benedictine family",
+   "score": 51,
+   "parts": {
+    "light": 28.8,
+    "years": 21.7
+   },
+   "members": null,
+   "lit": {
+    "lives": 4,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 1,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 28,
+   "id": "jesuits",
+   "n": "Jesuits (Society of Jesus)",
+   "score": 51,
+   "parts": {
+    "light": 32.2,
+    "years": 18.4
+   },
+   "members": null,
+   "lit": {
+    "lives": 1,
+    "traditions": 0,
+    "schools": 3,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 29,
+   "id": "theravada",
+   "n": "Theravada",
+   "score": 50,
+   "parts": {
+    "light": 27.2,
+    "years": 23
+   },
+   "members": null,
+   "lit": {
+    "lives": 1,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 0,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 30,
+   "id": "sikh-gurus",
+   "n": "The Ten Gurus and the Guru Granth",
+   "score": 47,
+   "parts": {
+    "light": 39.2,
+    "years": 7.9
+   },
+   "members": null,
+   "lit": {
+    "lives": 5,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 3,
+    "temples": 2,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 31,
+   "id": "classical-yoga",
+   "n": "Classical Yoga (Yoga Sutras)",
+   "score": 44,
+   "parts": {
+    "light": 22,
+    "years": 22
+   },
+   "members": null,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 32,
+   "id": "modern-non-dual",
+   "n": "Modern non-dual teaching",
+   "score": 44,
+   "parts": {
+    "light": 30.7,
+    "years": 13.6
+   },
+   "members": null,
+   "lit": {
+    "lives": 5,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 1,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 33,
+   "id": "lakota-ways",
+   "n": "Lakota sacred ways",
+   "score": 42,
+   "parts": {
+    "light": 24.4,
+    "years": 17.2
+   },
+   "members": null,
+   "lit": {
+    "lives": 2,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 2,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 34,
+   "id": "babi-movement",
+   "n": "Bábí movement",
+   "score": 40,
+   "parts": {
+    "light": 35.2,
+    "years": 4.6
+   },
+   "members": null,
+   "lit": {
+    "lives": 2,
+    "traditions": 1,
+    "schools": 1,
+    "practices": 0,
+    "temples": 2,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 35,
+   "id": "pure-land",
+   "n": "Pure Land Buddhism",
+   "score": 37,
+   "parts": {
+    "light": 14.9,
+    "years": 22
+   },
+   "members": null,
+   "lit": {
+    "lives": 2,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 36,
+   "id": "soto-zen",
+   "n": "Sōtō Zen",
+   "score": 37,
+   "parts": {
+    "light": 17.4,
+    "years": 19.9
+   },
+   "members": null,
+   "lit": {
+    "lives": 2,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 37,
+   "id": "qadiriyya",
+   "n": "Qadiriyya",
+   "score": 35,
+   "parts": {
+    "light": 14.9,
+    "years": 20.1
+   },
+   "members": null,
+   "lit": {
+    "lives": 1,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 38,
+   "id": "neo-confucianism",
+   "n": "Neo-Confucianism",
+   "score": 31,
+   "parts": {
+    "light": 11,
+    "years": 20.5
+   },
+   "members": null,
+   "lit": {
+    "lives": 1,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 39,
+   "id": "haudenosaunee-great-law",
+   "n": "Haudenosaunee Great Law of Peace",
+   "score": 31,
+   "parts": {
+    "light": 11,
+    "years": 20.2
+   },
+   "members": null,
+   "lit": {
+    "lives": 1,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 40,
+   "id": "vegetalismo",
+   "n": "Amazonian vegetalismo",
+   "score": 31,
+   "parts": {
+    "light": 16.5,
+    "years": 14.8
+   },
+   "members": null,
+   "lit": {
+    "lives": 1,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 1,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 41,
+   "id": "andean-traditions",
+   "n": "Andean traditions",
+   "score": 25,
+   "parts": {
+    "light": 0,
+    "years": 25
+   },
+   "members": null,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 42,
+   "id": "digambara",
+   "n": "Digambara",
+   "score": 23,
+   "parts": {
+    "light": 0,
+    "years": 22.5
+   },
+   "members": null,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 43,
+   "id": "svetambara",
+   "n": "Svetambara",
+   "score": 23,
+   "parts": {
+    "light": 0,
+    "years": 22.5
+   },
+   "members": null,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 44,
+   "id": "parsi-zoroastrianism",
+   "n": "Parsi Zoroastrianism",
+   "score": 21,
+   "parts": {
+    "light": 0,
+    "years": 20.9
+   },
+   "members": 61000,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 45,
+   "id": "vishishtadvaita",
+   "n": "Vishishtadvaita and Sri Vaishnavism",
+   "score": 20,
+   "parts": {
+    "light": 0,
+    "years": 20.3
+   },
+   "members": null,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 46,
+   "id": "quanzhen",
+   "n": "Quanzhen Taoism",
+   "score": 20,
+   "parts": {
+    "light": 0,
+    "years": 20.1
+   },
+   "members": null,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 47,
+   "id": "mevlevi",
+   "n": "Mevlevi order",
+   "score": 20,
+   "parts": {
+    "light": 0,
+    "years": 19.7
+   },
+   "members": null,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 48,
+   "id": "quakers",
+   "n": "Quakers (Religious Society of Friends)",
+   "score": 18,
+   "parts": {
+    "light": 0,
+    "years": 17.6
+   },
+   "members": 380000,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 49,
+   "id": "khalsa",
+   "n": "Khalsa",
+   "score": 17,
+   "parts": {
+    "light": 0,
+    "years": 17.2
+   },
+   "members": null,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 50,
+   "id": "hasidism",
+   "n": "Hasidism",
+   "score": 17,
+   "parts": {
+    "light": 0,
+    "years": 16.8
+   },
+   "members": 725000,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 51,
+   "id": "bahai-faith",
+   "n": "Bahá'í Faith",
+   "score": 15,
+   "parts": {
+    "light": 0,
+    "years": 15.1
+   },
+   "members": 5000000,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 52,
+   "id": "ramakrishna-order",
+   "n": "Ramakrishna Math and Mission",
+   "score": 14,
+   "parts": {
+    "light": 0,
+    "years": 14.4
+   },
+   "members": null,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 53,
+   "id": "plum-village",
+   "n": "Plum Village tradition",
+   "score": 12,
+   "parts": {
+    "light": 0,
+    "years": 12.2
+   },
+   "members": null,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 54,
+   "id": "rhineland-mystics",
+   "n": "Rhineland mystics",
+   "score": 7,
+   "parts": {
+    "light": 0,
+    "years": 7.4
+   },
+   "members": null,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 55,
+   "id": "amarna-atenism",
+   "n": "Amarna religion (Atenism)",
+   "score": 5,
+   "parts": {
+    "light": 0,
+    "years": 4.5
+   },
+   "members": null,
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  }
+ ],
+ "texts": [
+  {
+   "rank": 1,
+   "id": "tanakh",
+   "n": "The Hebrew Bible",
+   "score": 99,
+   "parts": {
+    "reach": 44.9,
+    "light": 35,
+    "years": 19.1
+   },
+   "lit": {
+    "lives": 113,
+    "traditions": 2,
+    "schools": 20,
+    "practices": 13,
+    "temples": 51,
+    "texts": 5
+   }
+  },
+  {
+   "rank": 2,
+   "id": "new-testament",
+   "n": "The New Testament",
+   "score": 96,
+   "parts": {
+    "reach": 44.9,
+    "light": 32.8,
+    "years": 18
+   },
+   "lit": {
+    "lives": 64,
+    "traditions": 0,
+    "schools": 17,
+    "practices": 10,
+    "temples": 22,
+    "texts": 3
+   }
+  },
+  {
+   "rank": 3,
+   "id": "upanishads",
+   "n": "The Upanishads",
+   "score": 90,
+   "parts": {
+    "reach": 42.3,
+    "light": 28.8,
+    "years": 18.9
+   },
+   "lit": {
+    "lives": 32,
+    "traditions": 0,
+    "schools": 8,
+    "practices": 10,
+    "temples": 12,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 4,
+   "id": "bhagavad-gita",
+   "n": "Bhagavad Gita",
+   "score": 90,
+   "parts": {
+    "reach": 42.3,
+    "light": 29,
+    "years": 18.3
+   },
+   "lit": {
+    "lives": 32,
+    "traditions": 1,
+    "schools": 7,
+    "practices": 9,
+    "temples": 15,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 5,
+   "id": "quran",
+   "n": "The Qur'an",
+   "score": 90,
+   "parts": {
+    "reach": 44.2,
+    "light": 29,
+    "years": 17.3
+   },
+   "lit": {
+    "lives": 32,
+    "traditions": 2,
+    "schools": 8,
+    "practices": 4,
+    "temples": 15,
+    "texts": 2
+   }
+  },
+  {
+   "rank": 6,
+   "id": "rigveda",
+   "n": "Rigveda",
+   "score": 88,
+   "parts": {
+    "reach": 42.3,
+    "light": 26.6,
+    "years": 19.4
+   },
+   "lit": {
+    "lives": 26,
+    "traditions": 0,
+    "schools": 7,
+    "practices": 8,
+    "temples": 12,
+    "texts": 2
+   }
+  },
+  {
+   "rank": 7,
+   "id": "pali-canon",
+   "n": "The Pali Canon and the Dhammapada",
+   "score": 83,
+   "parts": {
+    "reach": 34.8,
+    "light": 29.3,
+    "years": 18.6
+   },
+   "lit": {
+    "lives": 35,
+    "traditions": 1,
+    "schools": 11,
+    "practices": 9,
+    "temples": 17,
+    "texts": 3
+   }
+  },
+  {
+   "rank": 8,
+   "id": "lotus-sutra",
+   "n": "The Lotus Sutra",
+   "score": 78,
+   "parts": {
+    "reach": 33.3,
+    "light": 26.9,
+    "years": 18.2
+   },
+   "lit": {
+    "lives": 32,
+    "traditions": 0,
+    "schools": 8,
+    "practices": 3,
+    "temples": 8,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 9,
+   "id": "heart-sutra",
+   "n": "The Heart Sutra",
+   "score": 78,
+   "parts": {
+    "reach": 35.9,
+    "light": 25,
+    "years": 17.3
+   },
+   "lit": {
+    "lives": 25,
+    "traditions": 0,
+    "schools": 3,
+    "practices": 6,
+    "temples": 9,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 10,
+   "id": "dao-de-jing",
+   "n": "Dao De Jing",
+   "score": 77,
+   "parts": {
+    "reach": 33.3,
+    "light": 25.5,
+    "years": 18.5
+   },
+   "lit": {
+    "lives": 19,
+    "traditions": 0,
+    "schools": 7,
+    "practices": 5,
+    "temples": 3,
+    "texts": 2
+   }
+  },
+  {
+   "rank": 11,
+   "id": "yoga-sutras",
+   "n": "Yoga Sutras of Patanjali",
+   "score": 76,
+   "parts": {
+    "reach": 37.3,
+    "light": 21.2,
+    "years": 17.9
+   },
+   "lit": {
+    "lives": 7,
+    "traditions": 0,
+    "schools": 2,
+    "practices": 5,
+    "temples": 2,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 12,
+   "id": "analects",
+   "n": "The Analects",
+   "score": 70,
+   "parts": {
+    "reach": 33.3,
+    "light": 18.4,
+    "years": 18.6
+   },
+   "lit": {
+    "lives": 4,
+    "traditions": 0,
+    "schools": 3,
+    "practices": 0,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 13,
+   "id": "zhuangzi",
+   "n": "Zhuangzi",
+   "score": 68,
+   "parts": {
+    "reach": 27.5,
+    "light": 22.5,
+    "years": 18.4
+   },
+   "lit": {
+    "lives": 15,
+    "traditions": 0,
+    "schools": 6,
+    "practices": 4,
+    "temples": 2,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 14,
+   "id": "masnavi",
+   "n": "The Masnavi",
+   "score": 67,
+   "parts": {
+    "reach": 30.8,
+    "light": 20.7,
+    "years": 15.8
+   },
+   "lit": {
+    "lives": 16,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 2,
+    "temples": 5,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 15,
+   "id": "tirukkural",
+   "n": "Tirukkural",
+   "score": 63,
+   "parts": {
+    "reach": 32.5,
+    "light": 12.6,
+    "years": 17.7
+   },
+   "lit": {
+    "lives": 5,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 1,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 16,
+   "id": "guru-granth-sahib",
+   "n": "Guru Granth Sahib",
+   "score": 63,
+   "parts": {
+    "reach": 28.5,
+    "light": 20.5,
+    "years": 14.4
+   },
+   "lit": {
+    "lives": 6,
+    "traditions": 1,
+    "schools": 2,
+    "practices": 3,
+    "temples": 5,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 17,
+   "id": "acaranga",
+   "n": "Acaranga Sutra",
+   "score": 60,
+   "parts": {
+    "reach": 22.1,
+    "light": 19,
+    "years": 18.5
+   },
+   "lit": {
+    "lives": 5,
+    "traditions": 1,
+    "schools": 1,
+    "practices": 3,
+    "temples": 3,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 18,
+   "id": "philokalia",
+   "n": "The Philokalia",
+   "score": 56,
+   "parts": {
+    "reach": 25,
+    "light": 17.5,
+    "years": 13.1
+   },
+   "lit": {
+    "lives": 13,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 1,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 19,
+   "id": "zohar",
+   "n": "The Zohar",
+   "score": 51,
+   "parts": {
+    "reach": 19.2,
+    "light": 16.4,
+    "years": 15.7
+   },
+   "lit": {
+    "lives": 3,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 1,
+    "temples": 2,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 20,
+   "id": "hidden-words",
+   "n": "The Hidden Words",
+   "score": 46,
+   "parts": {
+    "reach": 22.5,
+    "light": 11.5,
+    "years": 12.2
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 0,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 21,
+   "id": "gathas",
+   "n": "The Gathas",
+   "score": 42,
+   "parts": {
+    "reach": 9,
+    "light": 13.3,
+    "years": 19.4
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 1,
+    "practices": 1,
+    "temples": 1,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 22,
+   "id": "amenemope",
+   "n": "The Instruction of Amenemope",
+   "score": 38,
+   "parts": {
+    "reach": 0,
+    "light": 28.8,
+    "years": 9.6
+   },
+   "lit": {
+    "lives": 52,
+    "traditions": 1,
+    "schools": 14,
+    "practices": 12,
+    "temples": 16,
+    "texts": 6
+   }
+  },
+  {
+   "rank": 23,
+   "id": "plato-dialogues",
+   "n": "The Dialogues of Plato",
+   "score": 36,
+   "parts": {
+    "reach": 0,
+    "light": 26.4,
+    "years": 9.3
+   },
+   "lit": {
+    "lives": 35,
+    "traditions": 1,
+    "schools": 9,
+    "practices": 4,
+    "temples": 2,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 24,
+   "id": "popol-vuh",
+   "n": "Popol Vuh",
+   "score": 31,
+   "parts": {
+    "reach": 16.7,
+    "light": 0,
+    "years": 14.6
+   },
+   "lit": {
+    "lives": 0,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 0,
+    "texts": 0
+   }
+  },
+  {
+   "rank": 25,
+   "id": "ptahhotep",
+   "n": "The Instruction of Ptahhotep",
+   "score": 30,
+   "parts": {
+    "reach": 0,
+    "light": 19.8,
+    "years": 10
+   },
+   "lit": {
+    "lives": 9,
+    "traditions": 0,
+    "schools": 5,
+    "practices": 4,
+    "temples": 4,
+    "texts": 5
+   }
+  },
+  {
+   "rank": 26,
+   "id": "pyramid-texts",
+   "n": "Pyramid Texts",
+   "score": 20,
+   "parts": {
+    "reach": 0,
+    "light": 9.6,
+    "years": 10
+   },
+   "lit": {
+    "lives": 1,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 0,
+    "temples": 1,
+    "texts": 1
+   }
+  },
+  {
+   "rank": 27,
+   "id": "book-of-the-dead",
+   "n": "The Book of Coming Forth by Day",
+   "score": 18,
+   "parts": {
+    "reach": 0,
+    "light": 8.5,
+    "years": 9.7
+   },
+   "lit": {
+    "lives": 1,
+    "traditions": 0,
+    "schools": 0,
+    "practices": 1,
+    "temples": 2,
+    "texts": 0
+   }
+  }
+ ]
+}

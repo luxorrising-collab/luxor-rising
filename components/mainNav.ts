@@ -64,7 +64,16 @@ export const MAIN_NAV: NavLink[] = [
     ],
   },
   { href: "/private-guide", label: "Private Guide" },
-  { href: "/insiders-guide", label: "Insider's Guide" },
+  {
+    // Knowledge & research is the hub (its label opens /knowledge); the timeline and the guide unfold under it. No URL changed.
+    href: "/knowledge",
+    label: "Knowledge & research",
+    parentLink: true,
+    children: [
+      { href: "/knowledge/timeline-of-now", label: "Timeline of Now", blurb: "Saints, sages, temples and texts through time" },
+      { href: "/insiders-guide", label: "Insider's Guide", blurb: "Practical guides to Luxor and its temples" },
+    ],
+  },
   { href: "/about", label: "About" },
 ];
 
@@ -95,6 +104,7 @@ export const FOOTER_COLUMNS: FooterColumn[] = [
       { href: "/private-guide", label: "Private Guide" },
       { href: "/concierge-day#how", label: "How it works" },
       { href: "/insiders-guide", label: "Insider's Guide" },
+      { href: "/knowledge", label: "Knowledge & research" },
       { href: "/reviews", label: "Reviews" },
     ],
   },

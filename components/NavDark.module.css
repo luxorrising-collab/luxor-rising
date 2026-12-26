@@ -1,0 +1,89 @@
+/* The Knowledge section's bar: espresso and gold, flowing into the night hero
+   below with no seam. Switched on by Nav.tsx for /knowledge and below; every
+   other page keeps the cream bar from Nav.module.css. The tripled class only
+   lifts these rules above the cream ones (.nav.solid .x). */
+
+.dark.dark.dark {
+  background: linear-gradient(180deg, rgba(16, 10, 5, 0.97), rgba(20, 13, 7, 0.94));
+  backdrop-filter: blur(14px) saturate(1.1);
+  -webkit-backdrop-filter: blur(14px) saturate(1.1);
+  box-shadow: none;
+  padding: 0.95rem 0;
+}
+/* a faint gold hairline that fades out at both ends, not a border */
+.dark.dark.dark::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(201, 160, 99, 0.22) 30%, rgba(201, 160, 99, 0.22) 70%, transparent);
+  pointer-events: none;
+}
+
+/* logo in gold */
+.dark.dark.dark [data-nav="brand"] { color: #e5c98a; letter-spacing: 0.01em; }
+.dark.dark.dark [data-nav="brand"] span { color: #c9a063; }
+.dark.dark.dark [data-nav="brand"] img { filter: drop-shadow(0 0 10px rgba(229, 201, 138, 0.35)); }
+
+/* menu: cream at 80%, gold on hover and for the current section; a little more air */
+.dark.dark.dark [data-nav="links"] { gap: clamp(1.4rem, 2.4vw, 2.4rem); }
+.dark.dark.dark [data-nav="links"] a,
+.dark.dark.dark [data-nav="links"] button { color: rgba(250, 243, 228, 0.8); }
+.dark.dark.dark [data-nav="links"] a:hover,
+.dark.dark.dark [data-nav="links"] button:hover,
+.dark.dark.dark [data-nav="links"] a[aria-current="page"] { color: #f3dfa6; }
+.dark.dark.dark [data-nav="links"] [data-active] { color: #e5c98a; }
+
+/* dropdowns: dark glass with gold */
+.dark.dark.dark [data-nav="ddmenu"] {
+  background: rgba(26, 18, 11, 0.98);
+  border: 1px solid rgba(201, 160, 99, 0.28);
+  border-radius: 12px;
+  box-shadow: 0 24px 48px -20px rgba(0, 0, 0, 0.7), 0 0 0 1px rgba(0, 0, 0, 0.2);
+  padding: 0.5rem;
+}
+.dark.dark.dark [data-nav="ddmenu"] a { color: rgba(250, 243, 228, 0.88) !important; border-radius: 8px; padding-block: 0.7rem; }
+.dark.dark.dark [data-nav="ddmenu"] a:hover { background: rgba(201, 160, 99, 0.12); color: #f3dfa6 !important; }
+.dark.dark.dark [data-nav="ddmenu"] a small { color: rgba(250, 243, 228, 0.55); }
+
+/* "Design your day": gold outline, filled gold on hover */
+.dark.dark.dark [data-nav="cta"] { border-color: rgba(229, 201, 138, 0.7); color: #f3dfa6 !important; }
+.dark.dark.dark [data-nav="cta"]:hover { background: linear-gradient(180deg, #f1d89f, #c9a063); border-color: #c9a063; color: #2a1c10 !important; }
+.dark.dark.dark .cart { border-color: rgba(229, 201, 138, 0.7); color: #f3dfa6; }
+.dark.dark.dark .cart:hover { background: #c9a063; border-color: #c9a063; color: #2a1c10; }
+
+/* the menu button: cream bars, gold when open */
+.dark.dark.dark [data-nav="burger"] span,
+.dark.dark.dark [data-nav="burger"] span::before,
+.dark.dark.dark [data-nav="burger"] span::after { background: #f3dfa6; }
+.dark.dark.dark [data-nav="burger"][aria-expanded="true"] span { background: transparent; }
+.dark.dark.dark [data-nav="burger"]:focus-visible { outline: 2px solid #e5c98a; outline-offset: 2px; border-radius: 8px; }
+
+/* phone menu: full-height night panel */
+@media (max-width: 920px) {
+  .dark.dark.dark [data-nav="mobile"] {
+    background: linear-gradient(180deg, rgba(20, 13, 7, 0.99), rgba(26, 18, 11, 0.99));
+    border-top: 1px solid rgba(201, 160, 99, 0.18);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  /* open: the night panel fills the screen under the bar, so the page below never shows through */
+  .dark.dark.dark [data-nav="mobile"]:not([inert]) { height: calc(100dvh - var(--kn-bar, 72px) - var(--promo-offset, 0px)); }
+  .dark.dark.dark [data-nav="mobile"] nav { padding-top: 1.4rem; }
+  .dark.dark.dark [data-nav="mobile"] nav a,
+  .dark.dark.dark [data-nav="mobile"] nav > div > div > a { padding-block: 1rem; }
+  .dark.dark.dark [data-nav="mobile"] nav > div > a { padding-block: 0.85rem; }
+  .dark.dark.dark [data-nav="mobile"] a,
+  .dark.dark.dark [data-nav="mobile"] span { color: rgba(250, 243, 228, 0.86); }
+  .dark.dark.dark [data-nav="mobile"] nav > a,
+  .dark.dark.dark [data-nav="mobile"] nav > div,
+  .dark.dark.dark [data-nav="mobile"] nav > div > div,
+  .dark.dark.dark [data-nav="mobile"] nav > div > a { border-color: rgba(201, 160, 99, 0.16); }
+  .dark.dark.dark [data-nav="mobile"] nav > div > a { background: rgba(201, 160, 99, 0.06); }
+  .dark.dark.dark [data-nav="mobile"] [data-active] { color: #f3dfa6 !important; }
+  .dark.dark.dark [data-nav="mobile"] button { color: #e5c98a; border-color: rgba(201, 160, 99, 0.16); }
+  .dark.dark.dark [data-nav="mobile"] button span { color: inherit; }
+  .dark.dark.dark [data-nav="mobilecta"] { background: linear-gradient(180deg, #f1d89f, #c9a063); border-color: #c9a063; color: #2a1c10 !important; }
+  .dark.dark.dark .mobileDay { border-color: rgba(229, 201, 138, 0.6); color: #f3dfa6; }
+}

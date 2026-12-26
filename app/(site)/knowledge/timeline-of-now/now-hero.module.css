@@ -1,0 +1,11 @@
+/* On a phone the timeline is the hero: the title stays short so the timeline begins high on the screen. */
+@media (max-width: 760px) {
+  .nowHero { padding-bottom: 1rem; }
+  .nowHero h1 { font-size: 2.4rem; margin-bottom: 0.4rem; }
+  .nowHero p:not(:first-of-type) {
+    font-size: 15px; line-height: 1.5; margin-bottom: 0;
+    display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
+  }
+  /* the same counts lead to the same pages in the section menu below the timeline */
+  .nowHero ul { display: none; }
+}

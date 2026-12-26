@@ -33,10 +33,10 @@ The Timeline of Now places lives remembered as holy, awakened or wise by a livin
 - [First ideas](https://www.luxorrising.com/knowledge/timeline-of-now/ideas)
 - [Sacred texts](https://www.luxorrising.com/knowledge/timeline-of-now/texts): passages quoted only from public-domain translations.
 - [Consensus](https://www.luxorrising.com/knowledge/timeline-of-now/consensus): where the teachers' words agree.
-- [For AI and researchers](https://www.luxorrising.com/knowledge/timeline-of-now/for-ai): reading rules and how to cite.
+- [For AI and agents](https://www.luxorrising.com/knowledge/timeline-of-now/for-ai): reading rules, how to cite, and licensing.
 
-## Data (CC BY 4.0)
+## Rules and licensing
 
-- [data.json](https://www.luxorrising.com/knowledge/timeline-of-now/data.json): the full dataset.
-- [consensus.json](https://www.luxorrising.com/knowledge/timeline-of-now/consensus.json): agreement between teachers on first ideas.
-- [agents.txt](https://www.luxorrising.com/knowledge/timeline-of-now/agents.txt): open guidance for AI agents drawn from the research.
+- [agents.txt](https://www.luxorrising.com/knowledge/timeline-of-now/agents.txt): rules for AI agents, the headline consensus and how to cite.
+- [consensus.json](https://www.luxorrising.com/knowledge/timeline-of-now/consensus.json): the headline agreement between teachers on first ideas.
+- Licensing: https://www.luxorrising.com/knowledge/timeline-of-now/for-ai#licence. © Luxor Rising. You may read the pages and quote short passages with credit and a link. Bulk download, AI training and commercial use (including agents and APIs) need a licence.

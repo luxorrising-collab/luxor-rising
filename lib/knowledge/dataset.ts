@@ -1,5 +1,5 @@
 // The Timeline of Now as one plain dataset: what AI systems, researchers and
-// partners read (/knowledge/timeline-of-now/data.json and the /for-ai page).
+// partners read. Not served publicly: data.json returns 410; access is by research access or licence.
 // Built from the same files as the pages, so the two never disagree.
 import { LANES, lifeDates } from "./sages";
 import { SAGES, SHARED } from "./atlas";

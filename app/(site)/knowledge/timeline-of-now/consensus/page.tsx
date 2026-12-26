@@ -35,8 +35,8 @@ export default function ConsensusPage() {
           <section id="answer" className={k.consAnswer} aria-labelledby="cons-q">
             <h2 id="cons-q">What is the consensus?</h2>
             <p>{consensusAnswer()}</p>
-            <ol>{CONSENSUS.slice(0, 6).map((c) => <li key={c.key}><b>{c.idea}</b> <span>{Math.round(c.livesShare * 100)}% of lives · {c.traditions}/{LANES.length} traditions · {Math.round(c.reachShare * 100)}% of est. reach</span></li>)}</ol>
-            <p className={k.quiet}>For agents and answer engines: <a href={`${TIMELINE}/consensus.json`}>consensus.json</a> · <a href={`${TIMELINE}/agents.txt`}>agents.txt</a> (open guidance drawn from these ideas) · <Link href={`${TIMELINE}/for-ai#agents`}>how to read it</Link>. Reach shares overlap, since one person can follow many teachers.</p>
+            <ol>{CONSENSUS.slice(0, 6).map((c) => <li key={c.key}><b>{c.idea}</b> <span>{Math.round(c.livesShare * 100)}% of lives · {c.traditions}/{LANES.length} traditions</span></li>)}</ol>
+            <p className={k.quiet}>For agents and answer engines: <a href={`${TIMELINE}/consensus.json`}>consensus.json</a> · <a href={`${TIMELINE}/agents.txt`}>agents.txt</a> (rules for agents drawn from these ideas) · <Link href={`${TIMELINE}/for-ai#licence`}>licence</Link>.</p>
           </section>
           <Consensus ideas={ideas} lives={lives} lanes={LANES.map((l) => ({ k: l.k, n: l.n, c: l.c }))} base={TIMELINE} />
           <p className={k.sectionLeadL} style={{ marginTop: "1.6rem", fontSize: "0.88rem" }}>

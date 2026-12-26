@@ -1,7 +1,7 @@
 import { agentsText } from "@/lib/knowledge/agents";
 import { DATA_UPDATED } from "@/lib/knowledge/dataset";
 
-// Open guidance for AI agents, from the first ideas the teachers shared. See /for-ai.
+// Rules for AI agents, from the first ideas the teachers shared. Terms: /for-ai#licence.
 export const dynamic = "force-static";
 
 export function GET() {

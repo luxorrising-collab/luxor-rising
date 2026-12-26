@@ -393,3 +393,43 @@
   .eras button { flex: none; }
 }
 .lgText { width: 8px; height: 11px; border-radius: 1px; background: #fff8e4; border: 1px solid #e5c98a; box-shadow: 0 0 6px rgba(243, 223, 166, 0.6); }
+
+/* ---- phones: the timeline fills the screen, the chrome around it stays thin, the card reads like a page ---- */
+@media (max-width: 760px) {
+  .app { height: calc(100svh - 64px); min-height: 560px; scroll-margin-top: 64px; }
+  .views button { height: 40px; }
+  .bar { padding-top: 8px; padding-bottom: 6px; gap: 6px; }
+  .controls { padding-top: 6px; padding-bottom: max(6px, env(safe-area-inset-bottom)); gap: 6px; }
+  .row { gap: 6px; }
+  .nav [data-k="zout"], .nav [data-k="zin"] { display: none; }
+  .scrub { height: 30px; }
+
+  /* the card is a sheet over the whole screen, so a life reads like a page */
+  .card { position: fixed; z-index: 61; max-height: 78svh; padding: 8px 20px max(24px, env(safe-area-inset-bottom)); }
+  .card.full { max-height: calc(100svh - 64px); }
+  .card :global(.body) { font-size: 16.5px; line-height: 1.6; }
+  .card :global(h2) { font-size: 28px; line-height: 1.1; }
+  .card :global(.trad) { font-size: 12px; }
+  .card :global(.dates) { font-size: 15px; }
+  .card :global(.about) { font-size: 19px; line-height: 1.4; }
+  .card :global(h3) { font-size: 12.5px; margin-top: 18px; }
+  .card :global(.chips) { gap: 8px; }
+  .card :global(.chips button) { min-height: 38px; font-size: 15px; padding: 6px 13px; }
+  .card :global(.acts) { flex-wrap: wrap; }
+  .card :global(.acts button) { min-height: 46px; font-size: 15px; }
+  .card :global(.more) { font-size: 16px; }
+  .card :global(.srcs) { font-size: 15px; line-height: 1.6; }
+  .card :global(blockquote) { margin: 12px 0; padding-left: 14px; border-left: 2px solid var(--color-gold-soft); }
+  .card :global(.x) { width: 40px; height: 40px; font-size: 22px; }
+  .card :global(li .t) { font-size: 19px; }
+  .card :global(li .d) { font-size: 14.5px; }
+  .tip { max-width: min(300px, calc(100% - 24px)); font-size: 14.5px; }
+}
+@media (max-width: 760px) {
+  /* eras and the walk share one row: the eras scroll, the walk stays at hand */
+  .row { flex-wrap: nowrap; }
+  .eras { flex: 1 1 auto; flex-basis: auto; }
+  .nav { width: auto; flex: none; }
+  .play { flex: none; padding: 0 12px; font-size: 13.5px; }
+  .eras button, .nav button { height: 38px; }
+}

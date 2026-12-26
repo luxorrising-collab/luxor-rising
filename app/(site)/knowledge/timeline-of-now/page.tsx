@@ -17,6 +17,7 @@ import { SectionNav } from "./SubShell";
 import sn from "./subnav.module.css";
 import Closing from "./Closing";
 import k from "../knowledge.module.css";
+import nh from "./now-hero.module.css";
 
 const SITE = "https://www.luxorrising.com";
 const PATH = TIMELINE;
@@ -97,7 +98,7 @@ export default function TimelineOfNowPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
       <Nav scrollAware={false} ctaHref="/concierge-day" ctaLabel="Design your day" />
 
-      <header className={`${k.nightHero} ${k.heroTight} ${sn.hero}`}>
+      <header className={`${k.nightHero} ${k.heroTight} ${sn.hero} ${nh.nowHero}`}>
         <div className="wrap">
           <nav className={k.crumbsL} aria-label="Breadcrumb">
             <Link href="/knowledge">Knowledge &amp; research</Link>

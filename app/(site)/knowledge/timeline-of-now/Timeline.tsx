@@ -1298,6 +1298,8 @@ export default function Timeline() {
       raf = requestAnimationFrame(frame);
     }
     function start() {
+      // on a phone the timeline opens calm: lives, rivers, temples and texts; schools, practices and first ideas wait behind their buttons
+      if (matchMedia("(max-width: 599px)").matches) for (const k of ["trad", "prac", "ideas"] as const) { lay[k] = false; R.querySelector(`[data-layer="${k}"]`)?.setAttribute("aria-pressed", "false"); }
       resize();
       const v = location.hash.slice(1), view = VIEWS[v] ? v : W < 600 ? "ancient-wisdom" : "all-of-history";
       const want = new URLSearchParams(location.search).get("life"), wp = want ? P.find((x) => x.id === want) : undefined;
@@ -1312,9 +1314,12 @@ export default function Timeline() {
     const ro = new ResizeObserver(() => { if (W) resize(); }); ro.observe(stage);
     start();
     document.fonts?.ready.then(() => { if (!alive) return; wcache = new Map(); pack(); });
+    // on a phone the card is a sheet over the screen: once the timeline is scrolled away, it closes
+    const io = new IntersectionObserver(([en]) => { if (!en.isIntersecting && !card.hidden && !wide()) closeCard(); }, { threshold: 0.12 });
+    io.observe(R);
 
     return () => {
-      alive = false; cancelAnimationFrame(raf); cancelFly(); clearInterval(playT); clearTimeout(zt); clearTimeout(hintT);
+      alive = false; io.disconnect(); cancelAnimationFrame(raf); cancelFly(); clearInterval(playT); clearTimeout(zt); clearTimeout(hintT);
       ro.disconnect(); unsubVotes(); window.removeEventListener("now:show", onShow); window.removeEventListener("now:view", onView); window.removeEventListener("timeline:open", onOpen); window.removeEventListener("timeline:filter", onFilt); document.removeEventListener("pointerdown", onDocDown);
       card.removeEventListener("click", onCard); R.removeEventListener("click", onControls); R.removeEventListener("keydown", onKey);
     };

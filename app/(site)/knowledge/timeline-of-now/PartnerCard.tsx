@@ -1,8 +1,9 @@
 "use client";
 
-// Research with us: scholars, teachers, communities and people who build AI and agents
-// can write to us here (app/api/knowledge/partner). It is an invitation to research and
-// learning, not a partnership offer: no fees, no promises, and it never changes any order.
+// An invitation to research: scholars, teachers, communities, writers and people who build
+// AI and agents can write to us here (app/api/knowledge/partner), with a correction, a
+// research question, or a request for research access or a licence. It makes no promises
+// and never changes the order of anything on the timeline.
 // The kind values stay the ones the database accepts (see supabase/knowledge-setup-ALL.sql).
 
 import { useState } from "react";
@@ -10,17 +11,17 @@ import Link from "next/link";
 
 const KINDS = [
   { k: "research", n: "Researcher, scholar or library" },
-  { k: "other", n: "I build AI systems or agents" },
+  { k: "other", n: "I build AI systems or agents (licence)" },
   { k: "school", n: "Teacher, school or centre of practice" },
   { k: "temple", n: "A temple or community, with a correction" },
   { k: "media", n: "Writer, film or media" },
 ];
 
 export const OFFER = [
-  { h: "Open data to learn from", p: "Lives, temples, practices, first ideas and who influenced whom, with every source, as one JSON file. Free to use with credit." },
-  { h: "For AI and agents", p: "A plain guide for reading the research without overstating it, the consensus as data, and open guidance for agents drawn from the shared first ideas." },
-  { h: "Corrections from those who keep it", p: "If your tradition, temple or practice is described wrongly, tell us. We check each correction against sources and say what changed." },
-  { h: "Questions worth asking together", p: "Pilgrim counts through history, who influenced whom, where the teachers agree. If you research these, we would like to learn from you." },
+  { h: "Corrections from those who keep it", p: "If your tradition, temple or practice is described wrongly, tell us. We check each correction against sources, say what changed and credit you if you wish." },
+  { h: "Questions worth researching together", p: "Pilgrim counts through history, who influenced whom, where the teachers agree. If you study these, we would like to learn from you." },
+  { h: "Research access", p: "Scholars and libraries working on a specific question can ask for access to the parts of the research they need." },
+  { h: "Licences for agents and commercial use", p: "Using the research in an AI agent, an API, a product or for training needs a licence. Tell us what you are building and we will send terms." },
 ];
 
 export default function PartnerCard() {
@@ -44,15 +45,15 @@ export default function PartnerCard() {
   return (
     <div className="ptCard">
       <div className="ptIntro">
-        <span className="ptKick">Research and learning</span>
-        <h2>Learn from it, <em>correct it</em>, build on it</h2>
-        <p>The Timeline of Now is open research. Scholars, teachers, communities and people who build AI systems and agents are welcome to use it, question it and help make it more accurate.</p>
-        <p className="ptLinks"><Link href="/knowledge/timeline-of-now/for-ai">How to read and cite it</Link><a href="/knowledge/timeline-of-now/data.json">data.json</a><a href="/knowledge/timeline-of-now/agents.txt">agents.txt</a></p>
+        <span className="ptKick">An invitation to research</span>
+        <h2>Question it, <em>correct it</em>, research with us</h2>
+        <p>The Timeline of Now is research in progress, open to everyone to read. Scholars, teachers, temples and traditions, writers and people who build AI systems and agents are welcome to question it and help make it more accurate.</p>
+        <p className="ptLinks"><Link href="/knowledge/timeline-of-now/for-ai">Rules for agents</Link><Link href="/knowledge/timeline-of-now/for-ai#licence">Licence</Link><a href="/knowledge/timeline-of-now/agents.txt">agents.txt</a></p>
       </div>
       <ul className="ptOffer">
         {OFFER.map((o) => <li key={o.h}><b>{o.h}</b><span>{o.p}</span></li>)}
       </ul>
-      <p className="ptFine">This is an invitation to research, not a partnership offer. Nothing is paid either way, and writing to us never changes the order of anything here.</p>
+      <p className="ptFine">This is an invitation to research, not a partnership offer. Writing to us never changes the order of anything here.</p>
       {state === "done" ? (
         <p className="ptDone" role="status"><b>Thank you.</b> We read every message and answer those we can help with.</p>
       ) : state === "soon" ? (

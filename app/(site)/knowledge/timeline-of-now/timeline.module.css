@@ -433,3 +433,8 @@
   .play { flex: none; padding: 0 12px; font-size: 13.5px; }
   .eras button, .nav button { height: 38px; }
 }
+/* phones: the timeline is a tall page of its own; swipe up and down through the ages, sideways through the years */
+@media (max-width: 599px) {
+  .app { height: auto; min-height: 0; }
+  .stage { flex: none; height: max(760px, 122svh); }
+}

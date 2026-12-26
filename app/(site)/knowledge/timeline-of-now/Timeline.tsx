@@ -118,10 +118,10 @@ export default function Timeline() {
     const nodePos = new Map<string, { y: number; ty: number }>();
     let IDF = `italic 600 12.5px ${FONT_D}`, SMF = `500 11px ${FONT_B}`, SITEF = `600 11.5px ${FONT_B}`, narrow = false;
     const setFonts = () => {
-      const n2 = W > 0 && W < 600; if (n2 === narrow && NAMEF.includes(n2 ? "13.5px" : "12px")) return;
+      const n2 = W > 0 && W < 600; if (n2 === narrow && NAMEF.includes(n2 ? "15px" : "12px")) return;
       narrow = n2;
-      NAMEF = `500 ${narrow ? 13.5 : 12}px ${FONT_B}`; NAMEB = `600 ${narrow ? 14 : 12.5}px ${FONT_B}`;
-      IDF = `italic 600 ${narrow ? 13.5 : 12.5}px ${FONT_D}`; SMF = `500 ${narrow ? 12.5 : 11}px ${FONT_B}`; SITEF = `600 ${narrow ? 12.5 : 11.5}px ${FONT_B}`;
+      NAMEF = `500 ${narrow ? 15 : 12}px ${FONT_B}`; NAMEB = `600 ${narrow ? 15.5 : 12.5}px ${FONT_B}`;
+      IDF = `italic 600 ${narrow ? 15.5 : 12.5}px ${FONT_D}`; SMF = `500 ${narrow ? 13.5 : 11}px ${FONT_B}`; SITEF = `600 ${narrow ? 14 : 11.5}px ${FONT_B}`;
       wcache = new Map();
     };
     const PID = new Map(P.map((p) => [p.id, p]));
@@ -221,6 +221,7 @@ export default function Timeline() {
     // ---- layout: one river ordered by age, the oldest at the top -----------------------------
     // No columns of religions: every life and every tradition takes its place by when it began.
     // A tradition is its own thread, born where its founder's life touches it and flowing to now.
+    let packedA = 0, packedS = 0, movedAt = 0;
     function pack(snap?: boolean) {
       showEv = W * S < 230;
       const ends: number[] = []; evRows = [];
@@ -234,7 +235,7 @@ export default function Timeline() {
       fieldTop = TOP + evH + 16;
       fieldBot = H - AX - 12;
       const avail = Math.max(80, fieldBot - fieldTop);
-      const R = Math.max(12, Math.min(84, Math.floor(avail / 12)));
+      const R = Math.max(12, Math.min(84, Math.floor(avail / (narrow ? 19 : 12))));
       rowH = avail / R;
       // everything by age: temples, traditions, lives, practices and first ideas in one order,
       // so the oldest known (the first temples, in deep time) stands at the very top
@@ -248,8 +249,11 @@ export default function Timeline() {
       if (lay.ideas) for (const fi of IDEA_FIRST) { const x0 = X(fi.y); items.push({ y0: fi.y, x0: x0 - 8, x1: x0 + 16 + lw(fi.n, IDF), ord: 4, n: `idea:${fi.k}` }); }
       if (lay.texts) for (const tx of TEXTS) { const x0 = X(tx.from); items.push({ y0: tx.from, x0: x0 - 8, x1: x0 + 16 + lw(tx.n, IDF), ord: 5, n: `text:${tx.id}` }); }
       items.sort((a, b) => a.y0 - b.y0 || a.ord - b.ord);
-      const end: number[] = new Array(R).fill(-Infinity), N = items.length;
-      items.forEach((it, i) => {
+      // on a phone the rows are shared only by what is in view (and a little around it), so the tall sky is used top to bottom
+      const shown = narrow ? items.filter((it) => it.x1 > W * 0.02 && it.x0 < W * 0.98) : items;
+      packedA = A; packedS = S;
+      const end: number[] = new Array(R).fill(-Infinity), N = shown.length;
+      shown.forEach((it, i) => {
         const want = Math.round((i / Math.max(1, N - 1)) * (R - 1));
         let r = -1;
         for (let k = 0; k < R * 2 && r < 0; k++) {
@@ -262,6 +266,13 @@ export default function Timeline() {
         const map = it.p ? pos : it.t ? threadPos : nodePos, id = it.p ? it.p.i : it.t ?? it.n!;
         const o = (map as Map<number | string, { y: number; ty: number }>).get(id);
         if (!o || snap) (map as Map<number | string, { y: number; ty: number }>).set(id, { y: ty, ty }); else o.ty = ty;
+      });
+      // what is out of view on a phone still needs a place: it keeps its last one, or takes its row by age
+      if (shown !== items) items.forEach((it, i) => {
+        const map = (it.p ? pos : it.t ? threadPos : nodePos) as Map<number | string, { y: number; ty: number }>, id = it.p ? it.p.i : it.t ?? it.n!;
+        if (map.has(id)) return;
+        const ty = fieldTop + (Math.round((i / Math.max(1, items.length - 1)) * (R - 1)) + 0.5) * rowH;
+        map.set(id, { y: ty, ty });
       });
       dirty = true;
     }
@@ -345,6 +356,7 @@ export default function Timeline() {
         cx.fillStyle = y === 0 ? "rgba(243,223,166,.18)" : "rgba(250,243,228,.05)"; cx.fillRect(x, TOP, 1, H - TOP - AX);
         cx.fillStyle = "rgba(250,243,228,.5)"; cx.fillRect(x, H - AX, 1, 8);
         cx.fillStyle = y === 0 ? "#E5C98A" : "rgba(250,243,228,.62)"; cx.fillText(tickLabel(y), x, H - 10);
+        if (narrow && H > 700) { cx.globalAlpha = 0.55; cx.fillText(tickLabel(y), x, TOP - 8); cx.globalAlpha = 1; }
       };
       if (y1 > DEEP) {
         const a0 = Math.max(y0, DEEP), minor = step / (step % 5 === 0 ? 5 : 2);
@@ -839,7 +851,7 @@ export default function Timeline() {
       };
       anim = requestAnimationFrame(go);
     }
-    function flyToRange(a: number, b: number) { const ua = u(a), vw = viewW(), pad = vw * 0.04, s1 = (u(b) - ua) / Math.max(100, vw - 2 * pad); fly(ua - pad * s1, ua - pad * s1 + W * s1); }
+    function flyToRange(a: number, b: number) { const ua = u(a), vw = viewW(), pad = vw * 0.04, padR = narrow ? vw * 0.26 : pad, s1 = (u(b) - ua) / Math.max(100, vw - pad - padR); fly(ua - pad * s1, ua - pad * s1 + W * s1); }
     function flyToLife(p: P) {
       if (p === JESUS) { flyToRange(...VIEWS["life-of-christ"].r); return; }
       const span = Math.min(900, Math.max(70, (p.d - p.b) * 3.2)), c = (p.b + p.d) / 2;
@@ -1292,6 +1304,8 @@ export default function Timeline() {
       if (!alive) return;
       const bx = X(0), beamOn = bx > -400 && bx < W + 400;
       const on = active(); if (on && !wasActive) { dirty = true; resize(); } wasActive = on;
+      // phones: once a drag or zoom has settled, the rows are shared again by what is now in view
+      if (narrow && on && !anim && (A !== packedA || S !== packedS)) { if (!movedAt) movedAt = now; else if (now - movedAt > 260) { movedAt = 0; pack(); dirty = true; } } else movedAt = 0;
       if (W && on && (dirty || (beamOn && !reduce && now - lastDraw > 32))) {
         const dt = Math.min(0.1, (now - (lastDraw || now)) / 1000); lastDraw = now; draw(now, dt);
       }
@@ -1305,7 +1319,7 @@ export default function Timeline() {
       const want = new URLSearchParams(location.search).get("life"), wp = want ? P.find((x) => x.id === want) : undefined;
       if (view === "life-of-christ") select(JESUS);
       else if (wide()) intro();
-      const r = VIEWS[view].r, pad0 = viewW() * 0.04; S = (u(r[1]) - u(r[0])) / Math.max(100, viewW() - 2 * pad0); A = u(r[0]) - pad0 * S;
+      const r = VIEWS[view].r, pad0 = viewW() * 0.04, padR0 = narrow ? viewW() * 0.26 : pad0; S = (u(r[1]) - u(r[0])) / Math.max(100, viewW() - pad0 - padR0); A = u(r[0]) - pad0 * S;
       R.querySelector(`[data-era="${view}"]`)?.setAttribute("aria-pressed", "true");
       clampS(); clampA(); pack(true);
       if (wp) { select(wp); flyToLife(wp); }

@@ -282,7 +282,7 @@ export default function SignatureBlock({
             <span className={styles.moreEyebrow}>The day in brief</span>
             {c.summary ? <p className={styles.moreText}>{c.summary}</p> : null}
             <p className={styles.morePrice}>
-              From <b>€{c.own?.from ?? from}</b> a day · private, for one to four guests
+              From <b>€{c.own?.from ?? from}</b> a day · private, for one to five guests
             </p>
             {!c.own && tierFrom ? (
               <p className={styles.moreText}>When you reserve, you choose how deep the day goes.</p>

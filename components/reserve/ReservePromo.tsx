@@ -27,7 +27,7 @@ export default function ReservePromo({ applied }: { applied: boolean }) {
         <span className={p.label}>{CHRISTMAS.label}</span>
         <span className={p.line}>
           Two travel for the price of one on every Luxor day. Book by {CHRISTMAS.endsLabel}, travel any time.{" "}
-          <span className={p.sub}>A third and fourth guest as usual.</span>
+          <span className={p.sub}>Guests three to five as usual.</span>
         </span>
         <span className={`${p.state} ${applied ? p.stateOn : ""}`}>
           {applied ? "✓ In your price" : "Add a second guest"}

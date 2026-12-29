@@ -74,11 +74,11 @@ export async function POST(req: Request) {
       { status: 400 },
     );
   }
-  // The price is for quote.guests (1–4 on a Luxor day). A request for more —
+  // The price is for quote.guests (1–5 on a Luxor day, lib/group-size.ts). A request for more —
   // or a fractional or zero count — is refused rather than charged as fewer.
   if (guests != null && (!Number.isInteger(Number(guests)) || Number(guests) !== quote.guests)) {
     return NextResponse.json(
-      { error: "Online booking is for one to four guests. For a larger group, please ask your concierge." },
+      { error: "Online booking is for one to five guests. For six or more, please ask your concierge for a private proposal." },
       { status: 400 },
     );
   }

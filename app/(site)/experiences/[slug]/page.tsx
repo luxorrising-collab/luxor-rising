@@ -26,6 +26,7 @@ import { resolveGift } from "@/lib/gifts";
 import { buildConciergeDayCards, dydExpHref } from "@/lib/experience-cards";
 import { REAL_BY_EXPERIENCE } from "@/lib/real-clips";
 import { experiencePath } from "@/lib/public-slug";
+import { MAX_ONLINE_GUESTS } from "@/lib/group-size";
 import ViewingScope from "@/components/reserve/ViewingScope";
 
 // Christmas 1+1 prices are baked into this page; re-render hourly so they switch off after lib/promo.ts endsAt.
@@ -799,7 +800,7 @@ export default async function ExperienceDetailPage({ params }: { params: Promise
               name={entry.name || entry.title}
               slug={slug}
               basePrice={basePrice}
-              maxGuests={entry.maxGuests ?? 4}
+              maxGuests={entry.maxGuests ?? MAX_ONLINE_GUESTS}
               groupSupplement={entry.groupSupplement.map((t) => ({
                 minGuests: t.minGuests ?? 0,
                 extraPerGuest: t.extraPerGuest ?? 0,

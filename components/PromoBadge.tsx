@@ -8,7 +8,7 @@
 import styles from "./PromoBadge.module.css";
 import { CHRISTMAS, isPromoActive } from "@/lib/promo";
 
-const TITLE = `${CHRISTMAS.label}: two travel for the price of one on every Luxor day booked by ${CHRISTMAS.endsLabel}, whenever you travel. A third and fourth guest as usual.`;
+const TITLE = `${CHRISTMAS.label}: two travel for the price of one on every Luxor day booked by ${CHRISTMAS.endsLabel}, whenever you travel. Guests three to five as usual.`;
 
 function Star() {
   return (
@@ -37,7 +37,7 @@ export function PromoGuestNote({ className }: { className?: string }) {
       <Star />
       <span>
         <b>{CHRISTMAS.label}:</b> the second guest is on us when you book by {CHRISTMAS.endsLabel}, so two travel for the
-        price of one, whenever you travel. A third and fourth guest as usual.
+        price of one, whenever you travel. Guests three to five as usual.
       </span>
     </p>
   );

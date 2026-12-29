@@ -24,7 +24,7 @@ type DayCount = 1 | 2 | 3 | 4 | 5;
 type SignatureJourney = "medinet" | "karnak" | "balloon";
 // "light" = concierge-only (Adventure Light). "reality" = Reality Hunting, the
 // business/land/investment day — bespoke, so it routes to the enquiry path
-// (never Stripe checkout), the same way 5+ groups and 5+ days do.
+// (never Stripe checkout), the same way 6+ groups and 5+ days do.
 type Journey = SignatureJourney | "light" | "reality" | "original";
 type Pay = PayMode;
 
@@ -132,7 +132,7 @@ const REALITY_LOCAL = [
 
 // Original — the full sightseeing day. Everything under our bar is included: the
 // inexpensive temples & tombs, a private felucca and a desert trip, with all
-// entries in the price. Bookable at a flat rate per day (1–4 guests).
+// entries in the price. Bookable at a flat rate per day (1–5 guests).
 const ORIGINAL_RATE = ORIGINAL_DAY_RATE;
 const ORIGINAL_SUBTITLE =
   "Everything Luxor has to offer in one unhurried day — the great temples and tombs, a private felucca and the desert, with entry to every site you visit included.";
@@ -211,6 +211,7 @@ const REALITY_POINTS = [
 ];
 
 import { IC, iconFor } from "@/lib/brochure-icons";
+import { GUEST_LABELS, BIG_GROUP_FROM } from "@/lib/group-size";
 export { iconFor };
 
 // The experiences shown in each day's brochure (icon + name + a line).
@@ -436,7 +437,7 @@ function pickKey(e: React.KeyboardEvent, pick: () => void) {
     pick();
   }
 }
-// A small − n + counter for the 5+ guests / 5+ days paths — easier than typing
+// A small − n + counter for the 6+ guests / 5+ days paths — easier than typing
 // into a number field on a phone.
 function Stepper({
   label,
@@ -728,7 +729,7 @@ const DEFAULT_CARDS = {
     hook: CONSIGLIERE_INTRO,
     points: LIGHT_POINTS,
     meta: CONSIGLIERE_META,
-    priceNote: "1–4 guests · extras paid locally",
+    priceNote: "1–5 guests · extras paid locally",
     lead: LIGHT_LEAD,
     expLede: "",
     experiences: ADVENTURE_EXPS,
@@ -1046,11 +1047,11 @@ export default function DayConfigurator({
     setJourney(j);
     setExpanded((prev) => (prev === key ? null : key));
   };
-  // 5+ guests or 5+ days → a private proposal. The checkout column keeps its
+  // 6+ guests or 5+ days → a private proposal. The checkout column keeps its
   // look but turns into a short request form instead of a payment. Reality
   // Hunting is bespoke, so it always takes that same proposal path.
   const [bigGroup, setBigGroup] = useState(false);
-  const [bigGroupCount, setBigGroupCount] = useState(6);
+  const [bigGroupCount, setBigGroupCount] = useState(BIG_GROUP_FROM);
   const [moreDays, setMoreDays] = useState(false);
   const [moreDaysCount, setMoreDaysCount] = useState(6);
   const proposal = bigGroup || moreDays || isReality;
@@ -1962,7 +1963,7 @@ export default function DayConfigurator({
 
           {/* Step 2: who's coming and for how long — small answers first, so every day card
               below can show its real price.
-              5+ guests or 5+ days turn the checkout into a private proposal. */}
+              6+ guests or 5+ days turn the checkout into a private proposal. */}
           <div className={styles.step} data-step="guests">
             <div className={styles.stepH}>
               <div className={`${styles.stepN} ${partyDone ? styles.stepDone : ""}`} aria-hidden>
@@ -1972,7 +1973,7 @@ export default function DayConfigurator({
             </div>
             <span className={styles.dsPartH}>Who&apos;s coming</span>
             <div className={styles.grpOpts}>
-              {[1, 2, 3, 4].map((g) => (
+              {GUEST_LABELS.map((_, i) => i + 1).map((g) => (
                 <button
                   key={g}
                   type="button"
@@ -1984,7 +1985,7 @@ export default function DayConfigurator({
                     setBigGroup(false);
                   }}
                 >
-                  {g === 1 ? "Just me" : g === 2 ? "Two of us" : g === 3 ? "Three of us" : "Four of us"}
+                  {GUEST_LABELS[g - 1]}
                 </button>
               ))}
               <button
@@ -1996,21 +1997,21 @@ export default function DayConfigurator({
                   setBigGroup(true);
                 }}
               >
-                5 or more
+                {BIG_GROUP_FROM} or more
               </button>
             </div>
             {bigGroup && (
               <Stepper
                 label="How many of you?"
                 value={bigGroupCount}
-                min={5}
+                min={BIG_GROUP_FROM}
                 max={60}
                 onChange={setBigGroupCount}
               />
             )}
             <div className={styles.grpNote}>
               {bigGroup
-                ? "Groups of five or more are arranged personally — your checkout becomes a short request, and your concierge replies within 24 hours with a private proposal."
+                ? "Groups of six or more are arranged personally — your checkout becomes a short request, and your concierge replies within 24 hours with a private proposal."
                 : isReality
                   ? "Coming alone, or with partners, advisors or family? Add them — we'll shape the day around who's at the table."
                   : group > 1
@@ -2843,7 +2844,7 @@ export default function DayConfigurator({
               <TrustLine text={socialProof} starsClassName={styles.stars} />
             </div>
 
-            {/* 5+ guests or 5+ days: same card, but a short proposal request
+            {/* 6+ guests or 5+ days: same card, but a short proposal request
                 instead of a payment — the dream stays on screen above it */}
             {proposal ? (
               <div className={styles.prop}>

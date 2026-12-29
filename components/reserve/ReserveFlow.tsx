@@ -48,6 +48,7 @@ import type { DepthKey, ReserveDepth } from "@/lib/reserve-depths";
 import o from "@/components/DayConfigurator.module.css";
 import s from "./ReserveFlow.module.css";
 import c from "@/app/(site)/concierge-day/ConciergeDayPage.module.css";
+import { GUEST_LABELS, BIG_GROUP_FROM } from "@/lib/group-size";
 import TrustLine from "@/components/TrustLine";
 
 export type { DepthKey, ReserveDepth };
@@ -115,7 +116,7 @@ const DAY_STAYS = STAYS.filter((x) => !["hotel", "boat"].includes(x.key));
 const SINGLE_STAYS = STAYS.filter((x) => ["hotel", "boat", "unsure"].includes(x.key));
 
 const OCCASIONS = ["Just because", "Honeymoon", "Anniversary", "Birthday", "A proposal", "Something else"];
-const GUESTS = ["Just me", "Two of us", "Three of us", "Four of us"];
+const GUESTS = GUEST_LABELS;
 
 type StepKey = "depth" | "exp" | "guests" | "date" | "touches" | "review";
 const STEP_LABEL: Record<StepKey, string> = {
@@ -1555,8 +1556,8 @@ export default function ReserveFlow({
               {g}
             </button>
           ))}
-          <a className={s.sq} href={waHref("Hello! We are a group of five or more and would love a private day.")} target="_blank" rel="noreferrer">
-            5 or more
+          <a className={s.sq} href={waHref("Hello! We are a group of six or more and would love a private day.")} target="_blank" rel="noreferrer">
+            {BIG_GROUP_FROM} or more
           </a>
         </div>
         {/* the Christmas 1+1 offer, right after the guest count (the site bar
@@ -1567,10 +1568,10 @@ export default function ReserveFlow({
             ? `${euro(Math.round(base / guests))} per person — adding guests lowers the per-person rate.`
             : "Travelling with your partner or friends? Add them — the per-person price drops."}
         </p>
-        {/* the prices are set for one to four guests (pricing rules): a larger
-            group is planned with the concierge, never priced here */}
+        {/* the prices are set for one to five guests (lib/group-size.ts): a
+            larger group is planned with the concierge, never priced here */}
         <p className={s.note}>
-          Five or more? Your day is private for one to four guests; for a larger group,{" "}
+          Six or more? Your day is booked here for one to five guests; for a larger group,{" "}
           <Link href="/private-guide#request">ask your concierge →</Link>
         </p>
         {!single && (

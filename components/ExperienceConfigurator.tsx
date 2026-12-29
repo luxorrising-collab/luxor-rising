@@ -10,6 +10,7 @@ import StickyBar from "./StickyBar";
 import { GIFTS } from "./GiftMarks";
 import { GIFT_DEFAULTS, type GiftKey } from "@/lib/gifts";
 import { trackBeginCheckout } from "@/lib/analytics";
+import { MAX_ONLINE_GUESTS, BIG_GROUP_FROM, GUEST_LABELS } from "@/lib/group-size";
 import TrustLine from "@/components/TrustLine";
 
 type Pay = PayMode;
@@ -90,7 +91,7 @@ export default function ExperienceConfigurator({
   name = "this experience",
   slug = "",
   basePrice = 140,
-  maxGuests = 4,
+  maxGuests = MAX_ONLINE_GUESTS,
   groupSupplement = [
     { minGuests: 2, extraPerGuest: 70 },
     { minGuests: 3, extraPerGuest: 55 },
@@ -228,14 +229,19 @@ export default function ExperienceConfigurator({
                   onClick={() => setGroup(g)}
                   aria-pressed={group === g}
                 >
-                  {g === 1 ? "Just me" : g === 2 ? "Two of us" : `${g} of us`}
+                  {GUEST_LABELS[g - 1] ?? `${g} of us`}
                 </button>
               ))}
+              {maxGuests >= MAX_ONLINE_GUESTS && (
+                <Link className={styles.grp} href="/private-guide#request">
+                  {BIG_GROUP_FROM} or more
+                </Link>
+              )}
             </div>
             <div className={styles.grpNote}>
               {group > 1
                 ? euro(perPerson) + " per person — adding guests lowers the per-person rate."
-                : `Travelling with your partner or friends? Add them — the per-person price drops. Private, up to ${maxGuests} guests.`}
+                : `Travelling with your partner or friends? Add them — the per-person price drops. Private, up to ${maxGuests} guests${maxGuests >= MAX_ONLINE_GUESTS ? "; six or more, ask your concierge for a private proposal" : ""}.`}
             </div>
           </div>
 

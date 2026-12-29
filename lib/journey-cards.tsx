@@ -60,7 +60,7 @@ const CHECK = "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18ZM8.2 12.3l2.6 2.6 5-5.4";
 export const journeyFacts = (fromPrice: number) => [
   { icon: FEAT.onus, label: `From €${fromPrice} / day` },
   { icon: fic(PIN_PATH), label: "Door to door from Hurghada & Marsa Alam" },
-  { icon: fic(PEOPLE), label: "Private · up to 4 guests" },
+  { icon: fic(PEOPLE), label: "Private · up to 5 guests" },
   { icon: FEAT.crowd, label: "Pickup & return up to 24 h either side" },
   { icon: fic(CHECK), label: "Confirmed within 24 h" },
 ];

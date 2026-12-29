@@ -477,7 +477,7 @@ faq:
       brief and coordinate everyone, and stay reachable all day.
   - question: Can children come, and what if heat or walking is hard for us?
     answer: >-
-      Yes. Children are welcome and count towards the four guests. Tell us their
+      Yes. Children are welcome and count towards the five guests. Tell us their
       ages, and anything that makes heat, steps or long walks hard, when you book:
       your concierge paces the day around it, keeps the car close and plans the
       breaks. Some tombs have steep steps and narrow passages, so he'll suggest the
@@ -506,9 +506,9 @@ faq:
       pay 20% today or in full, and we confirm your order within 24 hours.
       Booking less than three days ahead? Pay in full, or pay 20% today and the
       rest locally on the day.
-  - question: We're more than four, or want several days. Can you do it?
+  - question: We're six or more, or want several days. Can you do it?
     answer: >-
-      Yes. Choose "5 or more" guests or "5+ days" in the builder, and your
+      Yes. Choose "6 or more" guests or "5+ days" in the builder, and your
       concierge sends a private proposal shaped around your group.
   - question: What if something goes wrong on the day?
     answer: >-
@@ -967,7 +967,7 @@ cards:
       - "Your concierge on the ground all day, door to door"
       - "Anything more, arranged locally on the day"
     meta: "The must-sees & a Nile sail · concierge all day · more on request"
-    priceNote: "1–4 guests · extras paid locally"
+    priceNote: "1–5 guests · extras paid locally"
     lead: "The essentials, done properly. Karnak, Luxor Temple, the Valley of the Kings, Hatshepsut and Medinet Habu are included, with your concierge door to door. Anything more you'd love is arranged on the spot and paid locally."
     expLede: "The must-sees of Luxor are included: Karnak, Luxor Temple, the Valley of the Kings, Hatshepsut and Medinet Habu, with a sail on the Nile. Anything else you would love to see, your concierge arranges on the day, and it is paid locally."
     experiences:

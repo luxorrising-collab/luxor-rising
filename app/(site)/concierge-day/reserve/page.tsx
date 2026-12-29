@@ -9,6 +9,7 @@ import { LIGHT_DAY_RATE } from "@/lib/pricing-math";
 import { buildDepths, type ReserveDepth } from "@/lib/reserve-depths";
 import { singleTier } from "@/lib/single-experience";
 import { SIGNATURE_DAYS, signatureRank } from "@/lib/signature-days";
+import { MAX_ONLINE_GUESTS } from "@/lib/group-size";
 import ReserveFlow, { type ReserveExp } from "@/components/reserve/ReserveFlow";
 
 export const metadata: Metadata = {
@@ -74,7 +75,7 @@ export default async function ReservePage({
   const single = sp.single && SLUG_RE.test(sp.single) && singleTier(sp.single) ? sp.single : undefined;
   const pick = sp.pick && SLUG_RE.test(sp.pick) && exps.some((e) => e.slug === sp.pick) ? sp.pick : undefined;
   const g = Number(sp.guests);
-  const guests = Number.isInteger(g) && g >= 1 && g <= 4 ? g : undefined;
+  const guests = Number.isInteger(g) && g >= 1 && g <= MAX_ONLINE_GUESTS ? g : undefined;
   const depth: ReserveDepth["key"] | undefined =
     sp.depth === "adventure" || sp.depth === "original" || sp.depth === "signature" ? sp.depth : undefined;
 

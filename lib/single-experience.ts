@@ -15,6 +15,7 @@ import {
   ORIGINAL_DAY_RATE,
   type GroupSupplementTier,
 } from "@/lib/pricing-math";
+import { MAX_ONLINE_GUESTS } from "@/lib/group-size";
 
 export type SingleTier = "Adventure" | "Original" | "Signature";
 export type SingleRules = {
@@ -80,7 +81,7 @@ export function singleTotal(slug: string, guests: number, rules: SingleRules, de
   const ok = singleDepths(slug);
   const tier = depth ?? ok[0];
   if (!tier || !ok.includes(tier)) return null;
-  const g = Math.max(1, Math.min(4, Math.round(guests)));
+  const g = Math.max(1, Math.min(MAX_ONLINE_GUESTS, Math.round(guests)));
   const day =
     tier === "Adventure"
       ? lightTotal(1, g, rules.lightDayRate ?? LIGHT_DAY_RATE, undefined, rules.now)

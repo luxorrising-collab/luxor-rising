@@ -31,7 +31,7 @@ export default function TermsPage() {
           <h1 className="display" style={{ margin: ".3rem 0 .5rem" }}>
             Terms &amp; Conditions
           </h1>
-          <p className={styles.updated}>Last updated 13 December 2026</p>
+          <p className={styles.updated}>Last updated 29 December 2026</p>
 
           <p className={styles.lead}>
             These terms govern your use of Luxor Rising, including our{" "}
@@ -88,10 +88,15 @@ export default function TermsPage() {
               booking is confirmed.
             </li>
             <li>
+              Online booking is for one to five guests; the price is for the
+              whole group. For six or more, your concierge sends a private
+              proposal and its price before anything is paid.
+            </li>
+            <li>
               Christmas 1+1 offer: on Luxor days (Adventure, Original and
               Signature, and experiences booked on their own) booked by 31
               December 2026, the second guest is at no extra cost, for travel
-              on any date you choose; a third and fourth guest are priced as
+              on any date you choose; guests three to five are priced as
               usual. Other terms unchanged.
             </li>
             <li>

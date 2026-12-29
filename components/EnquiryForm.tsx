@@ -100,8 +100,8 @@ export default function EnquiryForm({ note, topic }: { note?: string; topic?: st
           <select id="eq-group" name="group" defaultValue="Two of us">
             <option>Just me</option>
             <option>Two of us</option>
-            <option>3–4</option>
-            <option>5+</option>
+            <option>3–5</option>
+            <option>6+</option>
           </select>
         </div>
       </div>

@@ -14,6 +14,7 @@ import {
 } from "@/lib/pricing-math";
 import { singleTotal } from "@/lib/single-experience";
 import { promoFor } from "@/lib/promo";
+import { MAX_ONLINE_GUESTS } from "@/lib/group-size";
 
 // Authoritative, SERVER-SIDE price for a booking. The checkout route charges
 // this — never a figure sent by the browser — so the price cannot be tampered
@@ -43,7 +44,7 @@ export type Quote = {
   promoId?: string;
   /** The number of guests this price is for (the request is clamped to the
    *  product's range). The checkout refuses a booking whose guests differ, so
-   *  five guests can never be charged as four. */
+   *  six guests can never be charged as five. */
   guests: number;
 };
 
@@ -71,7 +72,7 @@ export async function quoteBooking(input: QuoteInput): Promise<Quote | null> {
   const conc = /^concierge-day-(\d+)d$/.exec(input.slug);
   if (conc) {
     const days = clamp(Number(conc[1]), 1, 5);
-    const guests = clamp(input.guests, 1, 4);
+    const guests = clamp(input.guests, 1, MAX_ONLINE_GUESTS);
     const dayRate = pricingRules?.dayRate ?? 800;
     const volumeDiscount: VolumeDiscountTier[] = (pricingRules?.volumeDiscount ?? []).map((t) => ({
       minDays: t.minDays ?? 0,
@@ -94,7 +95,7 @@ export async function quoteBooking(input: QuoteInput): Promise<Quote | null> {
   const orig = /^concierge-original-(\d+)d$/.exec(input.slug);
   if (orig) {
     const days = clamp(Number(orig[1]), 1, 5);
-    const guests = clamp(input.guests, 1, 4);
+    const guests = clamp(input.guests, 1, MAX_ONLINE_GUESTS);
     const volumeDiscount: VolumeDiscountTier[] = (pricingRules?.volumeDiscount ?? []).map((t) => ({
       minDays: t.minDays ?? 0,
       discountPercent: t.discountPercent ?? 0,
@@ -113,7 +114,7 @@ export async function quoteBooking(input: QuoteInput): Promise<Quote | null> {
   const light = /^concierge-light-(\d+)d$/.exec(input.slug);
   if (light) {
     const days = clamp(Number(light[1]), 1, 5);
-    const guests = clamp(input.guests, 1, 4);
+    const guests = clamp(input.guests, 1, MAX_ONLINE_GUESTS);
     const volumeDiscount: VolumeDiscountTier[] = (pricingRules?.volumeDiscount ?? []).map((t) => ({
       minDays: t.minDays ?? 0,
       discountPercent: t.discountPercent ?? 0,
@@ -144,13 +145,13 @@ export async function quoteBooking(input: QuoteInput): Promise<Quote | null> {
     let total = half;
     if (input.photo) total += PHOTO_PRO;
     if (input.seaTransfer) total += priceMap.get(SEA_TRANSFER_SLUG) ?? SEA_TRANSFER_FALLBACK;
-    return { totalCents: Math.round(total) * 100, depositPercent, promoId: promoFor(clamp(input.guests, 1, 4), now)?.id, guests: clamp(input.guests, 1, 4) };
+    return { totalCents: Math.round(total) * 100, depositPercent, promoId: promoFor(clamp(input.guests, 1, MAX_ONLINE_GUESTS), now)?.id, guests: clamp(input.guests, 1, MAX_ONLINE_GUESTS) };
   }
 
   const base = priceMap.get(input.slug) ?? entry.basePrice ?? 0;
   if (base <= 0) return null; // no sellable price → not bookable via Stripe
 
-  const maxGuests = entry.maxGuests ?? 4;
+  const maxGuests = entry.maxGuests ?? MAX_ONLINE_GUESTS;
   const guests = clamp(input.guests, 1, maxGuests);
   const supplement: ExpSupplementTier[] = (entry.groupSupplement ?? []).map((t) => ({
     minGuests: t.minGuests ?? 0,

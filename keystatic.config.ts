@@ -1129,7 +1129,7 @@ export default config({
         }),
         priceNote: fields.text({
           label: "Price note",
-          description: 'e.g. "/ day · ≤4 guests, private"',
+          description: 'e.g. "/ day · ≤5 guests, private"',
         }),
         heroImages: fields.array(
           fields.image({

@@ -22,10 +22,20 @@ export function extraPerDay(g: number, groupSupplement: GroupSupplementTier[], n
   let s = 0;
   for (let i = 2; i <= g; i++) {
     if (i === 2 && skipSecond) continue;
-    const tier = groupSupplement.find((t) => t.minGuests === i);
+    const tier = tierFor(groupSupplement, i);
     if (tier) s += tier.extraPerDay;
   }
   return s;
+}
+
+/** The tier for guest i: its own, or — for a guest past the last tier set (the
+ *  fifth, when the table stops at four) — the last tier below it, so every extra
+ *  guest adds the same step. */
+function tierFor<T extends { minGuests: number }>(tiers: T[], i: number): T | undefined {
+  const own = tiers.find((t) => t.minGuests === i);
+  if (own || !tiers.length) return own;
+  const last = tiers.reduce((b, t) => (t.minGuests > b.minGuests ? t : b));
+  return last.minGuests >= 2 && i > last.minGuests ? last : undefined;
 }
 
 /** Largest volume discount whose day threshold is met (0 if none). */
@@ -88,7 +98,7 @@ export function lightTotal(
 export function expExtra(g: number, groupSupplement: ExpSupplementTier[]): number {
   let s = 0;
   for (let i = 2; i <= g; i++) {
-    const tier = groupSupplement.find((t) => t.minGuests === i);
+    const tier = tierFor(groupSupplement, i);
     if (tier) s += tier.extraPerGuest;
   }
   return s;

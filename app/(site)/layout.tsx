@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     template: "%s | Luxor Rising",
   },
   description:
-    "Private, unhurried days in ancient Egypt — arranged one experience at a time, for no more than four guests, by people who live here.",
+    "Private, unhurried days in ancient Egypt — arranged one experience at a time, for no more than five guests, by people who live here.",
   openGraph: {
     type: "website",
     siteName: "Luxor Rising",
@@ -109,7 +109,7 @@ export default async function RootLayout({
         logo: `${SITE}/images/logo-emblem.png`,
         image: `${SITE}/images/heroImage.jpg`,
         description:
-          "Private, unhurried days in ancient Egypt — arranged one experience at a time, for no more than four guests, by people who live here.",
+          "Private, unhurried days in ancient Egypt — arranged one experience at a time, for no more than five guests, by people who live here.",
         areaServed: [
           { "@type": "City", name: "Luxor" },
           { "@type": "City", name: "Hurghada" },

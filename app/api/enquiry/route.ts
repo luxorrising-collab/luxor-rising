@@ -31,8 +31,10 @@ const TOPIC_LABEL: Record<string, string> = {
 const GROUP_SIZE: Record<string, number> = {
   "Just me": 1,
   "Two of us": 2,
-  "3–4": 4,
-  "5+": 5,
+  "3–4": 4, // older form label, still accepted
+  "5+": 5, // older form label, still accepted
+  "3–5": 4,
+  "6+": 6,
 };
 
 const isEmail = (s: string) => /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(s);

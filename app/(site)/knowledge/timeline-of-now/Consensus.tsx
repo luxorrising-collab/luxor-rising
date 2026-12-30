@@ -9,6 +9,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import s from "./consensus.module.css";
+import { shareLink, trackShare } from "@/lib/share-tracking";
 import MosaicScene, { type Strength } from "./MosaicScene";
 
 export type CIdea = { k: string; n: string; line: string; story: string; first?: { id: string; n: string } };
@@ -128,10 +129,12 @@ export default function Consensus({ ideas, lives, lanes, base }: { ideas: CIdea[
   const agree = mine.filter((i) => core.some((c) => c.i === i)).length;
   const toggleMine = (i: number) => setMine((m) => (m.includes(i) ? m.filter((x) => x !== i) : [...m, i]));
   const shareMine = async () => {
-    const url = `${location.origin}${base}/consensus?mine=${mine.map((i) => ideas[i].k).join(",")}#yours`;
+    const raw = `${location.origin}${base}/consensus?mine=${mine.map((i) => ideas[i].k).join(",")}#yours`;
     const text = `My picture of reality: ${mine.map((i) => ideas[i].n).join(", ")}. Closest to me on the Timeline of Now: ${kin.slice(0, 3).map((x) => x.l.n).join(", ")}.`;
-    try { if (navigator.share) { await navigator.share({ title: "My picture of reality", text, url }); return; } } catch { /* cancelled */ }
+    const native = "share" in navigator, ch = native ? "native" : "copy", m = shareLink(raw, ch), url = m.url;
+    try { if (native) { await navigator.share({ title: "My picture of reality", text, url }); trackShare({ key: "consensus:mine", channel: ch, sid: m.sid, gen: m.gen }); return; } } catch { /* cancelled */ return; }
     navigator.clipboard?.writeText(`${text} ${url}`).catch(() => {});
+    trackShare({ key: "consensus:mine", channel: ch, sid: m.sid, gen: m.gen });
   };
 
   const oi = open != null ? ideas[open] : null;

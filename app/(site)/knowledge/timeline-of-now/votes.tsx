@@ -16,6 +16,7 @@ import { createRoot, type Root } from "react-dom/client";
 import { GREETINGS, DESIGNS, cardImage, cardPath, type CardKind } from "@/lib/knowledge/postcard-links";
 import { experienceHref } from "@/lib/public-slug";
 import LAMPS from "@/lib/knowledge/lamps.generated.json";
+import { shareLink, trackLamp, trackPostcardOpen, trackShare, noteShareArrival } from "@/lib/share-tracking";
 import "./votes.css";
 
 /** The lamps a light already carries: one per 10,000 people who keep it today (est.). */
@@ -102,6 +103,7 @@ export async function vote(id: string) {
   state = { ...state, voted: { ...state.voted, [id]: today() } };
   saveVoted(state.voted);
   noteLamp("lamp");
+  trackLamp({ key: id });
   const c = countOf(id);
   state = { ...state, counts: { ...state.counts, [id]: { voices: c.voices + 1, shares: c.shares } }, last: { key: id, n: baseOf(id) + c.voices + 1 } };
   emit();
@@ -116,7 +118,11 @@ export const CHANNELS: { k: string; n: string; url: (u: string, t: string) => st
   { k: "email", n: "E-mail", url: (u, t) => `mailto:?subject=${encodeURIComponent(t)}&body=${encodeURIComponent(`${t}\n\n${u}`)}` },
 ];
 
-export async function share(id: string, channel: string, url: string, text: string) {
+export async function share(id: string, channel: string, rawUrl: string, text: string) {
+  // mark the link (channel, share id, generation) and measure the send
+  const marked = shareLink(rawUrl, channel), url = marked.url;
+  const q = new URL(url).searchParams;
+  trackShare({ key: id, channel, sid: marked.sid, gen: marked.gen, design: q.get("d") ?? undefined, greeting: q.get("g") ?? undefined });
   noteLamp("postcard");
   const c = countOf(id);
   state = { ...state, counts: { ...state.counts, [id]: { voices: c.voices, shares: c.shares + 1 } } };
@@ -232,6 +238,7 @@ export function refreshVoteHTML(root: HTMLElement) {
 type PC = { kind: CardKind; id: string; name: string; lit: boolean };
 let root: Root | null = null, host: HTMLDivElement | null = null;
 export function openPostcard(pc: PC) {
+  trackPostcardOpen({ key: voteKey(pc.kind, pc.id), kind: pc.kind, lit: pc.lit });
   if (!host) { host = document.createElement("div"); document.body.appendChild(host); root = createRoot(host); }
   root!.render(<Postcard key={`${pc.kind}:${pc.id}:${Date.now()}`} {...pc} onClose={() => root!.render(null)} />);
 }
@@ -254,7 +261,8 @@ function Postcard({ kind, id, name, lit, onClose }: PC & { onClose: () => void }
   }, [onClose]);
   const send = async (ch: string) => {
     if (ch === "native") {
-      try { await navigator.share({ title: text, url: link }); share(key, "native", link, text); setNote("Sent. Thank you for passing the light on."); } catch { /* cancelled */ }
+      const marked = shareLink(link, "native").url;
+      try { await navigator.share({ title: text, url: marked }); share(key, "native", marked, text); setNote("Sent. Thank you for passing the light on."); } catch { /* cancelled */ }
       return;
     }
     await share(key, ch, link, text);
@@ -329,6 +337,8 @@ export function LevelBar({ dark = false }: { dark?: boolean }) {
 /** The lamp you carry: a small light in the corner with your count; open it to see how lamps work. */
 export function LampHud() {
   useVotes();
+  // every Timeline page: note a visit that came from a shared postcard (once)
+  useEffect(() => { noteShareArrival(); }, []);
   const [open, setOpen] = useState(false);
   const [j, setJ] = useState<Journal | null>(null);
   useEffect(() => { const f = () => setJ(journal()); queueMicrotask(f); return subscribe(f); }, []);

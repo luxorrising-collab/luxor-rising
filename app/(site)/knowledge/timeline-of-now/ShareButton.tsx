@@ -1,12 +1,13 @@
 "use client";
 
 import type { CardKind } from "@/lib/knowledge/postcard-links";
+import { shareLink } from "@/lib/share-tracking";
 import { openPostcard, share, voteKey } from "./votes";
 
 /** Share this page: the phone's own share sheet where there is one, else the postcard with every channel. */
 export default function ShareButton({ kind, id, name, path, dark = false }: { kind: CardKind; id: string; name: string; path: string; dark?: boolean }) {
   const go = async () => {
-    const url = new URL(path, location.origin).toString(), text = `${name}, on the Timeline of Now`;
+    const url = shareLink(new URL(path, location.origin).toString(), "native").url, text = `${name}, on the Timeline of Now`;
     if ("share" in navigator) {
       try { await navigator.share({ title: text, url }); share(voteKey(kind, id), "native", url, text); return; } catch { return; }
     }

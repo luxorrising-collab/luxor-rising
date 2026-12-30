@@ -8,6 +8,7 @@
 import { useEffect, useRef, useState } from "react";
 import { lampFromComment, share, voteKey, CHANNELS } from "./votes";
 import type { CardKind } from "@/lib/knowledge/postcard-links";
+import { shareLink } from "@/lib/share-tracking";
 import { cardPath } from "@/lib/knowledge/postcard-links";
 
 type C = { id: number | string; name: string | null; body: string; created_at: string; mine?: boolean };
@@ -61,7 +62,7 @@ export default function Comments({ kind, id, name, dark = false }: { kind: CardK
   const link = typeof location !== "undefined" ? new URL(cardPath(kind, id), location.origin).toString() : "";
   const shareText = sent ? `“${sent.body.length > 180 ? `${sent.body.slice(0, 177)}…` : sent.body}” On ${name}, Timeline of Now` : "";
   const send = (ch: string) => {
-    if (ch === "native") { navigator.share?.({ title: name, text: shareText, url: link }).then(() => share(key, "native", link, shareText)).catch(() => {}); return; }
+    if (ch === "native") { const marked = shareLink(link, "native").url; navigator.share?.({ title: name, text: shareText, url: marked }).then(() => share(key, "native", marked, shareText)).catch(() => {}); return; }
     share(key, ch, link, shareText);
   };
 
